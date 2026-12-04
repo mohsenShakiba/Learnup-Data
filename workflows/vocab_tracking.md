@@ -40,7 +40,7 @@
 - Do not infer irregular relationships by removing letters. Use an explicitly reviewed alias when one is provided, such as `frozen` -> `freeze`. Other advanced/irregular forms still need manual review; `bought` must not automatically introduce `buy`. Word-family counting does not unlock grammar or senses that are above the lesson's level.
 - Do not track names, speaker labels, countries, punctuation, or basic function forms not in the level's vocabulary CSV.
 - If a useful conversation word is not in the vocabulary available at that level or below, either replace it or add it to the appropriate vocabulary CSV and classify it.
-- Follow [Natural Dialogue](natural_dialogue.md) when selecting and using target words. If a word forces awkward dialogue, choose another unused word or expand a relevant part of the scene while retaining at least 10 new lemmas. Do not add words to the canonical CSV merely to reach the minimum.
+- Follow [Natural Dialogue](dialog.md#natural-dialogue-workflow) when selecting and using target words. If a word forces awkward dialogue, choose another unused word or expand a relevant part of the scene while retaining at least 10 new lemmas. Do not add words to the canonical CSV merely to reach the minimum.
 
 ## Tracker Rules
 

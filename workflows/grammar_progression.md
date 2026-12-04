@@ -139,7 +139,7 @@ Basic forms of these constructions already introduced at A1, A2, B1, or B2 remai
 
 ## Authoring and Review Checklist
 
-Use this checklist together with [Natural Dialogue](natural_dialogue.md) and [Vocabulary Tracking](vocab_tracking.md). Each conversation must also introduce at least 10 new vocabulary lemmas. Grammar compliance alone does not establish that an exchange sounds natural.
+Use this checklist together with [Natural Dialogue](dialog.md#natural-dialogue-workflow) and [Vocabulary Tracking](vocab_tracking.md). Each conversation must also introduce at least 10 new vocabulary lemmas. Grammar compliance alone does not establish that an exchange sounds natural.
 
 Before finalizing a lesson:
 
