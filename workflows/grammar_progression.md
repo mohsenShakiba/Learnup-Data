@@ -121,19 +121,8 @@ Basic forms of these constructions already introduced at A1, A2, or B1 remain av
 | Introduced in lesson | Grammar available from that lesson onward |
 | --- | --- |
 | 1 | Word formation |
-| 2 | Advanced article use |
-| 3 | Advanced determiners and quantifiers |
-| 4 | Nominalization |
-| 5 | Participle clauses |
-| 6 | Cleft and pseudo-cleft sentences |
-| 7 | Advanced inversion |
-| 8 | Ellipsis and substitution |
-| 9 | Mixed conditionals |
-| 10 | Advanced modality |
-| 11 | Hedging and softening |
-| 12 | Register and discourse control |
 
-This order follows the `order` values in the C1-C2 grammar JSON files. All current C1 grammar rows now have an introduction lesson. Conversations 13 onward review the available grammar unless additional topics are mapped first.
+Lesson 1 illustrates word formation with the prefix `mis-` in `misleading` and the suffix `-ly` in `frankly`. The remaining C1 topics have no introduction lesson assigned in `grammars/c1_grammar_to_lessons.csv`.
 
 Basic forms of these constructions already introduced at A1, A2, B1, or B2 remain available through inheritance; their additional C1 uses need a mapped introduction.
 
