@@ -1,0 +1,16 @@
+The Fraud Alert
+A: Wait a second—I just got a fraud alert by email. It says someone spent three hundred pounds on my credit card ten minutes ago.
+B: Three hundred pounds? Do you still have your card with you?
+A: Let me check my pocket. Yes, it's right here. The email says I need to click this link immediately to verify my details and cancel the transaction.
+B: Hold on—don't open that link in your browser! Half of those messages are spam, and they just want your password.
+A: Look at the email address: it's just random letters and numbers, not my credit card company. How did they even know which card I use?
+B: They email thousands of people with the same trick and hope someone panics. Sign in to your real app first and check your balance.
+A: OK, I'm signing in now... Good news, my balance hasn't moved at all. Nobody has tried to withdraw any money, and there's no new payment.
+B: Good thing you stopped before clicking it. That's exactly how identity theft happens—if you type your password on a fake page, they can get straight into your account.
+A: It's so frustrating how convincing these fake emails look now. I almost fell for it because I actually bought train tickets online an hour ago.
+B: That's why they catch people out. The timing makes you panic. You should forward the email to your credit card company to notify their security team.
+A: Good idea. Should I freeze my card anyway, or would that just cause a lot of disruption with my regular bills?
+B: Since you didn't click the link or authorize any payment, your card is fine. Once you get confirmation that they received your report, just delete the email.
+A: I'm forwarding it now, though I might still call the number on my card later just to reassure myself. Thanks for stopping me—lunch is on me today!
+
+Vocabulary: alert, authorize, browser, confirmation, disruption, fraud, frustrating, notify, reassure, spam, theft, transaction, verify, withdraw

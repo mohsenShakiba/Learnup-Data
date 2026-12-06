@@ -1,0 +1,15 @@
+The Cancelled Flight
+A: The airline's just texted. They've cancelled our flight to Rome. Some kind of mechanical problem.
+B: Oh no. Claire's wedding is at noon tomorrow. Can we still get there tonight?
+A: Let me check the app.
+B: OK, let's get in the queue at the ticket counter in the meantime.
+A: The next direct flight doesn't depart until tomorrow afternoon. There's one via Milan this evening, though.
+B: How long would we have in Milan?
+A: Ninety minutes. We'd land in Rome around eleven tonight, but there are only a handful of seats left.
+B: Let's take that one. Do we have to pay the fare difference?
+A: No, it says there's no extra charge. I'll book it now. There we go. We're both on it.
+B: Let me see. Hang on, the Milan flight leaves from the other terminal!
+A: Good thing you spotted that. What about the suitcases we checked in?
+B: Let's stay in the queue and ask the clerk if we need to collect them first.
+
+Vocabulary: clerk, counter, depart, fare, handful, meantime, mechanical, noon, terminal, via
