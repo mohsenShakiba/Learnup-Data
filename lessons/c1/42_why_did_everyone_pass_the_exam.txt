@@ -1,0 +1,31 @@
+Why Did Everyone Pass the Exam?
+A: Professor Wilson, every single student in your class passed the final exam this semester.
+B: Yes. I'm quite pleased with the results.
+A: The university administration is somewhat concerned.
+B: I see. How many students were you hoping would fail?
+A: None, of course. But last year, nearly a third of your students failed. We'd like to establish what changed.
+B: Well, I can tell you what didn't change. The passing grade is still seventy percent.
+A: And the difficulty of the exam?
+B: All four sections took the same exam. I didn't even see the questions until the morning of the test.
+A: Did you modify the curriculum?
+B: No. However, I started using artificial intelligence to help me understand why individual students were struggling.
+A: You used AI to grade their assignments?
+B: No, I graded them myself. I used AI to identify patterns in their mistakes.
+A: Could you explain how that worked?
+B: I wanted to understand what my students struggled with most, so I asked the university's AI system to analyze their work and group similar mistakes together.
+A: For instance?
+B: Two students might give the same incorrect answer. One might have made a simple calculation error, while the other might have a fundamental misunderstanding of the subject.
+A: And the system could distinguish between the two?
+B: In most cases, yes. Of course, I always reviewed its suggestions.
+A: How did that change the way you taught?
+B: Previously, if ten students struggled with a particular topic, I would explain it again to the entire class.
+A: And now?
+B: Now I prepare different exercises for different groups of students, depending on the difficulties they're having.
+A: Doesn't that involve considerably more work?
+B: It used to. With AI, I can prepare three different sets of exercises in the time it used to take me to prepare one.
+A: And how do you know whether those exercises are effective?
+B: I give the students a similar problem a few days later. Their answers give me a much clearer indication of who still needs help.
+A: Thank you for explaining your approach, Professor Wilson. Would you be willing to share it with your colleagues at our next department meeting?
+B: Of course. I'd be happy to.
+
+Vocabulary: administration, calculation, curriculum, distinguish, establish, fundamental, indication, instance, modify, somewhat
