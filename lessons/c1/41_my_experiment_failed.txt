@@ -1,0 +1,31 @@
+My Experiment Failed
+A: Professor, I think I'm going to have to start my research all over again.
+B: What happened?
+A: My results are exactly the opposite of what I expected.
+B: And why is that a problem?
+A: Well, I was trying to demonstrate that listening to music while studying is beneficial.
+B: Remind me how you conducted your experiment.
+A: I divided forty participants into two groups at random. Both groups had five minutes to study the same list of twenty words.
+B: And one group listened to music while the other studied in silence?
+A: Exactly. Then I asked them to write down as many words as they could remember.
+B: How did they do?
+A: The students who listened to music remembered an average of eleven words. The others remembered fifteen.
+B: Have you determined whether that difference is meaningful?
+A: I haven't finished my analysis yet.
+B: What kind of music did you play?
+A: Classical music. I wanted to ensure that everyone in the first group listened to the same piece.
+B: Did you ask them whether they enjoyed classical music?
+A: No. Does that matter?
+B: It might. The effect of music on concentration could vary depending on personal preference.
+A: I hadn't considered that.
+B: That's one limitation you could discuss in your paper.
+A: So you're saying I can still submit it?
+B: Of course. When I evaluate your research, I'm interested in how you reached your conclusions, not whether you proved yourself right.
+A: That's a relief. I thought the whole experiment was a failure.
+B: Although I would suggest one revision.
+A: What's that?
+B: What's the title of your paper?
+A: "How Music Improves Memory."
+B: How about "Does Music Improve Memory?"
+
+Vocabulary: beneficial, demonstrate, ensure, evaluate, limitation, meaningful, participant, preference, revision, vary
