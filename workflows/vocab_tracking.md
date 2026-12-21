@@ -26,6 +26,26 @@
 | `lessons/c2_missing_vocabs.csv` | C2 lemmas not introduced yet. |
 | `lessons/need_attention.csv` | Conversation words not covered by the intended vocabulary lists. |
 
+## Lesson vocabulary order
+
+The lesson displays the comma-separated entries in `Core Vocabs:` in file order.
+If the lesson has no core list, it uses `Vocabulary:`. Keep expressions such as
+*nice to meet you* together. Each entry has its own one-based `LessonVocab.Order`
+within the lesson, even when other lessons use the same word.
+
+After reordering an existing lesson, run the [sync script](../scripts/sync_lesson_vocab_order.py)
+with Python 3 and psycopg 3. Set `DATABASE_URL` or use PostgreSQL's standard
+connection environment variables and `~/.pgpass`. The database needs the
+`AddLessonVocabOrder` migration. Preview the changes first, then apply them.
+
+```sh
+python3 scripts/sync_lesson_vocab_order.py a1 1-5
+python3 scripts/sync_lesson_vocab_order.py a1 1-5 --apply
+```
+
+The script checks every selected lesson title and vocabulary list before writing.
+It updates only positions and rolls back the batch if verification fails.
+
 ## Vocabulary Selection
 
 - Every conversation must introduce **at least 10 distinct new lemmas** from its level's canonical vocabulary CSV. Each must occur in the actual dialogue; a title or `Vocabulary:` entry alone does not satisfy the minimum.
