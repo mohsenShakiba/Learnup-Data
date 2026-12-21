@@ -5,11 +5,10 @@ import csv
 import importlib.util
 import io
 import json
-import sqlite3
 import tempfile
 import threading
 import unittest
-from contextlib import closing, redirect_stdout
+from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 from urllib.error import HTTPError
@@ -53,7 +52,7 @@ class TranslationTests(unittest.TestCase):
         self.addCleanup(self.temp.cleanup)
         root = Path(self.temp.name)
         self.args = argparse.Namespace(
-            input=root / "input.csv", output=root / "output.csv", checkpoint=root / "progress.sqlite3",
+            input=root / "input.csv", output=root / "output.csv",
             limit=None, delay=0, max_retries=1, timeout=10, workers=1,
             model="claude-sonnet-4-6", dry_run=False,
         )
@@ -120,6 +119,8 @@ class TranslationTests(unittest.TestCase):
 
     def test_validation_rejects_incomplete_or_non_persian_senses(self):
         for field, value in (("example_fa", "English only"), ("translation_fa", "book"),
+                             ("translation_fa", "اربab"), ("grammar_fa", "با接 'that' می‌آید."),
+                             ("example_fa", "امتحان برای همه믿을 سخت بود."),
                              ("definition_en", ""), ("part_of_speech", "noune")):
             invalid = entry()
             invalid["senses"][0][field] = value
@@ -159,49 +160,58 @@ class TranslationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             vocab.validate_entries({"entries": [invalid]}, self.batch)
 
-    def test_dictionary_fields_survive_checkpoint_append_and_export(self):
+    def test_dictionary_fields_survive_csv_round_trip(self):
         expected = entry()
         # Different noun/verb pronunciations must remain attached to their senses.
         expected["senses"][0]["pronunciation_uk"] = "/ˈrek.ɔːd/"
         expected["senses"][1]["pronunciation_uk"] = "/rɪˈkɔːd/"
-        with closing(vocab.open_checkpoint(self.args.checkpoint)) as db:
-            with db:
-                db.execute("INSERT INTO translations_v2 VALUES (?, ?, ?, ?)", (
-                    "book", "A1", json.dumps(expected, ensure_ascii=False), self.args.model,
-                ))
-            completed = vocab.load_completed(db, self.batch)
+        vocab.export_csv(self.args.output, self.batch, {("book", "A1"): expected})
+        completed = vocab.load_completed(self.args.output, self.batch)
         self.assertEqual(completed[("book", "A1")], expected)
-        vocab.export_csv(self.args.output, self.batch, {})
-        vocab.append_entry(self.args.output, expected)
-        appended = self.args.output.read_bytes()
-        vocab.export_csv(self.args.output, self.batch, completed)
-        self.assertEqual(self.args.output.read_bytes(), appended)
         with self.args.output.open(encoding="utf-8-sig", newline="") as handle:
             rows = list(csv.DictReader(handle))
         for row, sense in zip(rows, expected["senses"]):
             for field in vocab.SENSE_FIELDS:
                 self.assertEqual(row[field], sense[field])
 
-    def test_legacy_checkpoint_is_preserved_and_word_regenerated_once(self):
-        self.args.input.write_text("lemma,level\nbook,A1\n", encoding="utf-8")
-        legacy = entry()
-        for sense in legacy["senses"]:
-            for field in ("grammar_en", "grammar_fa", "word_forms", "pronunciation_uk", "pronunciation_us"):
-                del sense[field]
-        legacy_json = json.dumps(legacy)
-        with closing(sqlite3.connect(self.args.checkpoint)) as db:
-            db.execute("CREATE TABLE translations_v1 (lemma TEXT, level TEXT, entry_json TEXT, model TEXT)")
-            db.execute("INSERT INTO translations_v1 VALUES (?, ?, ?, ?)", ("book", "A1", legacy_json, "old-model"))
-            db.commit()
-        with patch.dict(vocab.os.environ, {"ANTHROPIC_API_KEY": "test-key"}), \
-                patch.object(vocab, "translate_batch", return_value=[entry()]) as translate, \
+    def test_resume_preserves_editorial_changes_and_skips_completed_words(self):
+        edited = entry()
+        edited["senses"][0]["translation_fa"] = "کتاب، جلد"
+        vocab.export_csv(self.args.output, self.batch, {("book", "A1"): edited})
+        with patch.object(vocab, "load_api_key", return_value="test-key"), \
+                patch.object(vocab, "translate_batch", return_value=[entry("run", "A2")]) as translate, \
                 redirect_stdout(io.StringIO()):
             vocab.run(self.args)
-            vocab.run(self.args)
+            saved = self.args.output.read_bytes()
+            with patch.object(vocab, "export_csv") as export:
+                vocab.run(self.args)
+            export.assert_not_called()
         self.assertEqual(translate.call_count, 1)
-        with closing(sqlite3.connect(self.args.checkpoint)) as db:
-            self.assertEqual(db.execute("SELECT entry_json FROM translations_v1").fetchone()[0], legacy_json)
-            self.assertEqual(db.execute("SELECT COUNT(*) FROM translations_v2").fetchone()[0], 1)
+        self.assertEqual(translate.call_args.args[0], [{"lemma": "run", "level": "A2"}])
+        self.assertEqual(self.args.output.read_bytes(), saved)
+        completed = vocab.load_completed(self.args.output, vocab.load_vocabulary(self.args.input))
+        self.assertEqual(completed[("book", "A1")], edited)
+
+    def test_invalid_existing_output_is_never_overwritten(self):
+        vocab.export_csv(self.args.output, self.batch, {("book", "A1"): entry()})
+        original = self.args.output.read_bytes()
+        for invalid in (original + b'run,A2,"unfinished', b"lemma,level", original + original,
+                        original.replace(b"book,A1,", b"other,A1,"),
+                        original.replace(b"verb,2,", b"verb,3,")):
+            self.args.output.write_bytes(invalid)
+            with self.subTest(tail=invalid[-30:]), patch.object(vocab, "translate_batch") as translate, \
+                    redirect_stdout(io.StringIO()), self.assertRaises((ValueError, csv.Error)):
+                vocab.run(self.args)
+            translate.assert_not_called()
+            self.assertEqual(self.args.output.read_bytes(), invalid)
+
+    def test_interrupted_save_keeps_previous_csv_intact(self):
+        vocab.export_csv(self.args.output, self.batch, {("book", "A1"): entry()})
+        original = self.args.output.read_bytes()
+        with patch.object(vocab.os, "replace", side_effect=KeyboardInterrupt), self.assertRaises(KeyboardInterrupt):
+            vocab.export_csv(self.args.output, self.batch, {})
+        self.assertEqual(self.args.output.read_bytes(), original)
+        self.assertEqual(set(self.args.output.parent.iterdir()), {self.args.input, self.args.output})
 
     def test_rate_limit_is_retried(self):
         rate_limit = HTTPError("https://example.test", 429, "rate limited", {"Retry-After": "3"}, io.BytesIO(b"quota"))
@@ -268,9 +278,6 @@ class TranslationTests(unittest.TestCase):
             self.assertEqual(len(batch), 1)
             item = batch[0]
             if calls:
-                # A separate connection sees only committed transactions.
-                with closing(sqlite3.connect(args.checkpoint)) as db:
-                    self.assertEqual(db.execute("SELECT lemma FROM translations_v2").fetchall(), [("book",)])
                 with args.output.open(encoding="utf-8-sig", newline="") as handle:
                     self.assertEqual([row["lemma"] for row in csv.DictReader(handle)], ["book", "book"])
             calls.append(item["lemma"])
@@ -281,14 +288,11 @@ class TranslationTests(unittest.TestCase):
             self.assertEqual(vocab.run(self.args), 0)
         self.assertEqual(calls, ["book", "run"])
 
-    def test_ctrl_c_and_partial_csv_resume_at_first_unfinished_word(self):
+    def test_ctrl_c_resumes_at_first_unfinished_word(self):
         with patch.dict(vocab.os.environ, {"ANTHROPIC_API_KEY": "test-key"}), \
                 patch.object(vocab, "translate_batch", side_effect=[[entry()], KeyboardInterrupt]), \
                 redirect_stdout(io.StringIO()), self.assertRaises(KeyboardInterrupt):
             vocab.run(self.args)
-        # Simulate an abrupt stop leaving an incomplete CSV tail.
-        with self.args.output.open("a", encoding="utf-8") as handle:
-            handle.write('run,A2,"unfinished')
 
         def translate(batch, api_key, args):
             self.assertEqual(batch, [{"lemma": "run", "level": "A2"}])
@@ -308,7 +312,6 @@ class TranslationTests(unittest.TestCase):
             self.assertEqual(vocab.run(self.args), 0)
         translate.assert_not_called()
         self.assertFalse(self.args.output.exists())
-        self.assertFalse(self.args.checkpoint.exists())
 
 
 if __name__ == "__main__":
