@@ -1,0 +1,70 @@
+{
+  "level": "a1",
+  "lesson": 2,
+  "title": "Meeting Alex and Mia",
+  "provider": "elevenlabs",
+  "model": "eleven_v4",
+  "sample_rate_hz": 24000,
+  "tempo": 0.9,
+  "conversation": "conversation.mp3",
+  "turns": [
+    {
+      "speaker": "A",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "Hi, are you the new teacher?",
+      "file": "01.mp3",
+      "start_ms": 0,
+      "end_ms": 2080
+    },
+    {
+      "speaker": "B",
+      "voice": "EXAVITQu4vr4xnSDxMaL",
+      "text": "Yes, I’m Mia. I’m the new English teacher.",
+      "file": "02.mp3",
+      "start_ms": 2815,
+      "end_ms": 6369
+    },
+    {
+      "speaker": "A",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "Nice to meet you, Mia. I’m Alex Lee.",
+      "file": "03.mp3",
+      "start_ms": 6999,
+      "end_ms": 9676
+    },
+    {
+      "speaker": "B",
+      "voice": "EXAVITQu4vr4xnSDxMaL",
+      "text": "Are you a teacher too?",
+      "file": "04.mp3",
+      "start_ms": 10302,
+      "end_ms": 11821
+    },
+    {
+      "speaker": "A",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "No, I’m a writer.",
+      "file": "05.mp3",
+      "start_ms": 12611,
+      "end_ms": 14140
+    },
+    {
+      "speaker": "B",
+      "voice": "EXAVITQu4vr4xnSDxMaL",
+      "text": "Oh, I know your books! They’re really good.",
+      "file": "06.mp3",
+      "start_ms": 14788,
+      "end_ms": 18659
+    },
+    {
+      "speaker": "A",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "Thank you!",
+      "file": "07.mp3",
+      "start_ms": 19356,
+      "end_ms": 20260
+    }
+  ],
+  "fingerprint": "576ede0f5db8277a5feb2528103720ee22ce84ad6c8e64c282f9e030ff18079f",
+  "duration_ms": 20260
+}

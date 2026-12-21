@@ -1,0 +1,62 @@
+{
+  "level": "a1",
+  "lesson": 1,
+  "title": "Meeting Someone New",
+  "provider": "elevenlabs",
+  "model": "eleven_v4",
+  "sample_rate_hz": 24000,
+  "tempo": 0.9,
+  "conversation": "conversation.mp3",
+  "turns": [
+    {
+      "speaker": "A",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "Hi. My name is Sam.",
+      "file": "01.mp3",
+      "start_ms": 0,
+      "end_ms": 2145
+    },
+    {
+      "speaker": "B",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "text": "Hello, Sam. Nice to meet you.",
+      "file": "02.mp3",
+      "start_ms": 2761,
+      "end_ms": 5341
+    },
+    {
+      "speaker": "A",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "Nice to meet you too.",
+      "file": "03.mp3",
+      "start_ms": 5960,
+      "end_ms": 7373
+    },
+    {
+      "speaker": "B",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "text": "Where are you from?",
+      "file": "04.mp3",
+      "start_ms": 7984,
+      "end_ms": 9240
+    },
+    {
+      "speaker": "A",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "I’m from France. And you?",
+      "file": "05.mp3",
+      "start_ms": 10025,
+      "end_ms": 12225
+    },
+    {
+      "speaker": "B",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "text": "I’m from Italy.",
+      "file": "06.mp3",
+      "start_ms": 12927,
+      "end_ms": 14295
+    }
+  ],
+  "fingerprint": "f9f15fdd6088e68820d7a2330edf676367834a2f179c05026de206ebad0dbe6a",
+  "duration_ms": 14295
+}

@@ -1,2 +1,4 @@
 .anthropic-api-key
 __pycache__/
+.venv-audio/
+/audio/.elevenlabs/
