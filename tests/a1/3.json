@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 3,
+    "Question": "Sara ___ a pencil.",
+    "Options": [
+      {"Text": "has", "IsCorrect": true},
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "have", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "لازم داشتن",
+    "Options": [
+      {"Text": "know", "IsCorrect": false},
+      {"Text": "meet", "IsCorrect": false},
+      {"Text": "have", "IsCorrect": false},
+      {"Text": "need", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you have a pen?",
+    "Options": [
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": false},
+      {"Text": "Do", "IsCorrect": true},
+      {"Text": "Is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "student",
+    "Options": [
+      {"Text": "معلم", "IsCorrect": false},
+      {"Text": "نویسنده", "IsCorrect": false},
+      {"Text": "دانش‌آموز", "IsCorrect": true},
+      {"Text": "کتاب", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "It’s ___ old book.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "a", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "an", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خودکار",
+    "Options": [
+      {"Text": "pencil", "IsCorrect": false},
+      {"Text": "pen", "IsCorrect": true},
+      {"Text": "book", "IsCorrect": false},
+      {"Text": "name", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sam ___ a pen for class.",
+    "Options": [
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "needs", "IsCorrect": true},
+      {"Text": "need", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "too",
+    "Options": [
+      {"Text": "هم", "IsCorrect": true},
+      {"Text": "از", "IsCorrect": false},
+      {"Text": "و", "IsCorrect": false},
+      {"Text": "کجا", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sara and I ___ from Italy.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "معلم",
+    "Options": [
+      {"Text": "teacher", "IsCorrect": true},
+      {"Text": "student", "IsCorrect": false},
+      {"Text": "writer", "IsCorrect": false},
+      {"Text": "class", "IsCorrect": false}
+    ]
+  }
+]

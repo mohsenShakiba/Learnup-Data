@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 1,
+    "Question": "سلام",
+    "Options": [
+      {"Text": "yes", "IsCorrect": false},
+      {"Text": "hi", "IsCorrect": true},
+      {"Text": "bye", "IsCorrect": false},
+      {"Text": "no", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I ___ from Italy.",
+    "Options": [
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My name ___ Sam.",
+    "Options": [
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Where ___ you from?",
+    "Options": [
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "from",
+    "Options": [
+      {"Text": "به", "IsCorrect": false},
+      {"Text": "از", "IsCorrect": true},
+      {"Text": "با", "IsCorrect": false},
+      {"Text": "برای", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "They ___ here.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "am", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "She ___ from Italy.",
+    "Options": [
+      {"Text": "not is", "IsCorrect": false},
+      {"Text": "are not", "IsCorrect": false},
+      {"Text": "am not", "IsCorrect": false},
+      {"Text": "is not", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "آشنا شدن با",
+    "Options": [
+      {"Text": "say", "IsCorrect": false},
+      {"Text": "meet", "IsCorrect": true},
+      {"Text": "call", "IsCorrect": false},
+      {"Text": "ask", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you from France?",
+    "Options": [
+      {"Text": "Are", "IsCorrect": true},
+      {"Text": "Am", "IsCorrect": false},
+      {"Text": "Be", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Yes, ___.",
+    "Options": [
+      {"Text": "I is", "IsCorrect": false},
+      {"Text": "I’m", "IsCorrect": false},
+      {"Text": "I are", "IsCorrect": false},
+      {"Text": "I am", "IsCorrect": true}
+    ]
+  }
+]

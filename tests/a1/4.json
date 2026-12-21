@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 2,
+    "Question": "early",
+    "Options": [
+      {"Text": "همیشه", "IsCorrect": false},
+      {"Text": "زود", "IsCorrect": true},
+      {"Text": "حالا", "IsCorrect": false},
+      {"Text": "دیر", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My first class starts ___ nine.",
+    "Options": [
+      {"Text": "in", "IsCorrect": false},
+      {"Text": "on", "IsCorrect": false},
+      {"Text": "at", "IsCorrect": true},
+      {"Text": "to", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "pencil",
+    "Options": [
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "کلاس", "IsCorrect": false},
+      {"Text": "خودکار", "IsCorrect": false},
+      {"Text": "مداد", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We have class ___ Monday.",
+    "Options": [
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "in", "IsCorrect": false},
+      {"Text": "on", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "It’s ___ good idea.",
+    "Options": [
+      {"Text": "a", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "an", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "شروع کردن",
+    "Options": [
+      {"Text": "call", "IsCorrect": false},
+      {"Text": "start", "IsCorrect": true},
+      {"Text": "finish", "IsCorrect": false},
+      {"Text": "need", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Mia ___ English every day.",
+    "Options": [
+      {"Text": "study", "IsCorrect": false},
+      {"Text": "is study", "IsCorrect": false},
+      {"Text": "studies", "IsCorrect": true},
+      {"Text": "to study", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "nice to meet you",
+    "Options": [
+      {"Text": "از آشنایی باهات خوشحالم", "IsCorrect": true},
+      {"Text": "خواهش می‌کنم", "IsCorrect": false},
+      {"Text": "خداحافظ", "IsCorrect": false},
+      {"Text": "ممنونم", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I study ___ the morning.",
+    "Options": [
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "in", "IsCorrect": true},
+      {"Text": "on", "IsCorrect": false},
+      {"Text": "to", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کتاب",
+    "Options": [
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "pen", "IsCorrect": false},
+      {"Text": "book", "IsCorrect": true},
+      {"Text": "pencil", "IsCorrect": false}
+    ]
+  }
+]

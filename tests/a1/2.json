@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 2,
+    "Question": "writer",
+    "Options": [
+      {"Text": "معلم", "IsCorrect": false},
+      {"Text": "نویسنده", "IsCorrect": true},
+      {"Text": "دانش‌آموز", "IsCorrect": false},
+      {"Text": "نام", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Mia is ___ English teacher.",
+    "Options": [
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "a", "IsCorrect": false},
+      {"Text": "an", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "جدید",
+    "Options": [
+      {"Text": "old", "IsCorrect": false},
+      {"Text": "good", "IsCorrect": false},
+      {"Text": "new", "IsCorrect": true},
+      {"Text": "bad", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ Alex a teacher?",
+    "Options": [
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Am", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": true},
+      {"Text": "Be", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "name",
+    "Options": [
+      {"Text": "اسم", "IsCorrect": true},
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "معلم", "IsCorrect": false},
+      {"Text": "نویسنده", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’m ___ writer.",
+    "Options": [
+      {"Text": "a", "IsCorrect": true},
+      {"Text": "an", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خداحافظ",
+    "Options": [
+      {"Text": "hello", "IsCorrect": false},
+      {"Text": "yes", "IsCorrect": false},
+      {"Text": "no", "IsCorrect": false},
+      {"Text": "goodbye", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "It’s a book. ___ book is new.",
+    "Options": [
+      {"Text": "An", "IsCorrect": false},
+      {"Text": "The", "IsCorrect": true},
+      {"Text": "It’s", "IsCorrect": false},
+      {"Text": "They’re", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "where",
+    "Options": [
+      {"Text": "هم", "IsCorrect": false},
+      {"Text": "از", "IsCorrect": false},
+      {"Text": "کجا", "IsCorrect": true},
+      {"Text": "و", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Hi, ___ Mia.",
+    "Options": [
+      {"Text": "My", "IsCorrect": false},
+      {"Text": "I’m", "IsCorrect": true},
+      {"Text": "I", "IsCorrect": false},
+      {"Text": "Am", "IsCorrect": false}
+    ]
+  }
+]

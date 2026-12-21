@@ -1,4 +1,4 @@
-"""Offline checks: python -m unittest discover -s tests -v"""
+"""Offline checks: python3 -m unittest discover -s scripts/tests -v"""
 
 import argparse
 import csv
@@ -15,7 +15,7 @@ from unittest.mock import patch
 from urllib.error import HTTPError
 
 
-SCRIPT = Path(__file__).resolve().parents[1] / "scripts/translate_vocab.py"
+SCRIPT = Path(__file__).resolve().parents[1] / "translate_vocab.py"
 SPEC = importlib.util.spec_from_file_location("translate_vocab", SCRIPT)
 vocab = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(vocab)

@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 2,
+    "Question": "bag",
+    "Options": [
+      {"Text": "میز", "IsCorrect": false},
+      {"Text": "مداد", "IsCorrect": false},
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "کیف", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ the book on the table?",
+    "Options": [
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Do", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": true},
+      {"Text": "Does", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "دیر",
+    "Options": [
+      {"Text": "early", "IsCorrect": false},
+      {"Text": "late", "IsCorrect": true},
+      {"Text": "first", "IsCorrect": false},
+      {"Text": "new", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The book ___ in the bag.",
+    "Options": [
+      {"Text": "isn’t", "IsCorrect": true},
+      {"Text": "doesn’t", "IsCorrect": false},
+      {"Text": "don’t", "IsCorrect": false},
+      {"Text": "aren’t", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ Maya have the book?",
+    "Options": [
+      {"Text": "Do", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": true},
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "class",
+    "Options": [
+      {"Text": "معلم", "IsCorrect": false},
+      {"Text": "دانش‌آموز", "IsCorrect": false},
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "کلاس", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We have English class ___ ten.",
+    "Options": [
+      {"Text": "in", "IsCorrect": false},
+      {"Text": "on", "IsCorrect": false},
+      {"Text": "at", "IsCorrect": true},
+      {"Text": "to", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "شاید",
+    "Options": [
+      {"Text": "really", "IsCorrect": false},
+      {"Text": "too", "IsCorrect": false},
+      {"Text": "here", "IsCorrect": false},
+      {"Text": "maybe", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Maya ___ need the book.",
+    "Options": [
+      {"Text": "doesn’t", "IsCorrect": true},
+      {"Text": "isn’t", "IsCorrect": false},
+      {"Text": "don’t", "IsCorrect": false},
+      {"Text": "aren’t", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sara ___ a green pen.",
+    "Options": [
+      {"Text": "have", "IsCorrect": false},
+      {"Text": "has", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": false}
+    ]
+  }
+]
