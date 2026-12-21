@@ -17,4 +17,4 @@ A: فردا چی؟
 B: بهتره فردا هم خونه بمونی.
 
 Vocabulary: about, cold, doctor, feel, rest, should, stay, tired, very, well
-Core Vocabs: doctor, have a cold, how do you feel?, not very well, tired, should I go?, stay home, rest, what about tomorrow?
+Core Vocabs: doctor, cold, feel, well, tired, should, stay, rest

@@ -23,4 +23,4 @@ B: باشه. آهان، زیر میز یه نوری می‌بینم!
 A: اِ! ایناهاش! کِی افتاد؟
 
 Vocabulary: again, can, cannot, fall, find, floor, hand, hear, last, light, number, phone
-Core Vocabs: phone, I can’t find my phone, can, can’t, can you help me?, I’ll call you, hear, see, fall, floor, can you call me again?, light, there it is
+Core Vocabs: phone, find, can, can’t, help, call, hear, see, fall, floor, again, light

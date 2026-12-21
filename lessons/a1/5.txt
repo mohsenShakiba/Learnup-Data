@@ -25,4 +25,4 @@ A: ممنون!
 B: خواهش می‌کنم.
 
 Vocabulary: bag, green, help, in, let, maybe, me, on, sofa, table
-Core Vocabs: table, bag, sofa, maybe, green, red, blue, here, there, here it is
+Core Vocabs: table, bag, sofa, maybe, green, red, blue, here, there, help

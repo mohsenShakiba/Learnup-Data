@@ -23,4 +23,4 @@ B: پنج دلار.
 A: چه خوب! برای باغچه یه دونه می‌خوام.
 
 Vocabulary: beautiful, care, dollar, easy, garden, local, lot, market, much, of, once, plant, water, week
-Core Vocabs: plant, beautiful, easy, hard, take care of, water, a lot of water, once a week, market, how much is a small one?, dollar, garden
+Core Vocabs: plant, beautiful, easy, hard, care, water, once, week, market, much, dollar, garden

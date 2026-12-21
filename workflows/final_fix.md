@@ -1,6 +1,6 @@
 # Revising A1 conversations
 
-Use this guide to review an existing English conversation and turn it into a short bilingual lesson. [A1/3](../lessons/a1/3.txt) is a complete example. [A1/4](../lessons/a1/4.txt) shows how to introduce a useful question as one expression.
+Use this guide to review an existing English conversation and turn it into a short bilingual lesson. [A1/3](../lessons/a1/3.txt) shows how to teach *Here you go* and *You're welcome* in context. [A1/4](../lessons/a1/4.txt) shows how to teach individual words from an ordinary question.
 
 ## Start in a new chat
 
@@ -30,7 +30,7 @@ Reuse these characters when the role fits. Keep a supporting character when the 
 1. Identify the situation, what each person knows, and what changes by the end. Keep the original purpose. Give the speakers a reason to talk in the opening turns and a natural place to stop.
 2. Look up the lesson number in the [A1 grammar map](../grammars/a1_grammar_to_lessons.csv). Follow [Grammar Progression](grammar_progression.md) for the structures learners should produce. Give the current grammar point a natural use, such as *at home* and *at nine* for place and time.
 3. Keep the dialogue easy to say aloud. Use everyday American English, short turns, and natural contractions such as “I’m,” “it’s,” and “you’re.” Keep full forms where speech requires them, as in “Yes, I am.”
-4. A slightly advanced expression is fine when the situation makes its meaning clear and learners can use it as a whole. “Let me help you” works early. “Let me help you find it” adds a third verb. Simplify language that needs several new explanations. An early expression does not move the formal grammar lesson forward.
+4. A slightly advanced line can work when the situation makes its meaning clear. “Let me help you” works early. “Let me help you find it” adds a third verb. Simplify language that needs several new explanations. Using a line in the dialogue does not qualify it as a core expression or move the formal grammar lesson forward.
 5. Read the exchange aloud without the title or summary. Keep useful repetition and vary mechanical exchanges. In A1/5, “Is it on the table?” followed by “Maybe it’s in your bag” gives Maya two different ways to help. Apply the plausibility and wording checks in [Dialogue](dialog.md).
 
 ## 4. Write the Persian
@@ -46,24 +46,46 @@ Translate the complete exchange in a second block. Match every English turn to o
 | List | What belongs here |
 | --- | --- |
 | `Vocabulary:` | Alphabetized A1 dictionary forms first used in this lesson’s English dialogue, including eligible function words. |
-| `Core Vocabs:` | A short selection of words and reusable expressions to teach directly, in a useful learning order. |
+| `Core Vocabs:` | Individual words and expressions that pass the Persian meaning test below, in a useful learning order. |
 
 - Follow [Vocabulary Tracking](vocab_tracking.md). Check earlier **English turns** in both filename formats against [the A1 list](../vocabs/a1.csv). Exclude titles, summaries, Persian lines, speaker labels, names, and both vocabulary lists. Normalize forms such as *books → book*, *starts → start*, and *don’t → do + not*. Count each eligible lemma once.
 - The course target is at least 10 new lemmas. Choose words that fit the scene. If a user-approved version falls short, preserve it and report the actual count. Never pad the dialogue or count an absent word.
 - When a first use moves, adjust the affected `Vocabulary:` lines. Introducing *maybe* in A1/5 moved its credit from A1/23. When removing a word, find its next actual use and assign credit there. Leave other conversations and their core lists intact. Check the counts of affected lessons and flag shortfalls.
 - Update the [used](../lessons/a1_used_vocabs.csv) and [missing](../lessons/a1_missing_vocabs.csv) trackers only when coverage across the whole level changes. Moving a first use between lessons leaves both trackers unchanged.
 
-### Choose core words, expressions, and opposites
+### Decide whether a phrase qualifies as an expression
 
-1. Choose words learners can use on their own and expressions they can reuse as a whole. Keep both in `Core Vocabs:`. A word can be worth teaching separately even when it appears in an expression, as with *late* and *I’m late*.
+**Could a Persian-speaking learner who knows the individual words and grammar understand the intended meaning in this turn?** If yes, leave the phrase in the dialogue and choose individual words for `Core Vocabs:` as needed. If a direct reading would miss the speaker’s meaning, teach the phrase as an expression.
+
+Compare a direct Persian rendering with what the speaker means in the scene. Allow normal Persian word order, omitted pronouns, and natural wording. A difference in wording alone is insufficient. A common greeting, polite reply, or complete sentence must pass the same test as any other phrase.
+
+| English in context | What a Persian speaker would understand | Decision |
+| --- | --- | --- |
+| *Here you go* in A1/3 and A1/13 | «اینجا می‌ری» suggests movement. The speaker is handing something over and means «بفرما». | Keep |
+| *You're welcome* in A1/3 | «خوش اومدی» greets someone. The speaker is responding to thanks with «خواهش می‌کنم». | Keep |
+| *I can't wait* in A1/19 | «نمی‌تونم صبر کنم» could imply an inability to wait. The speaker means «دلم می‌خواد هرچی زودتر برم خونه». | Keep |
+| *Thank you* in A1/3 | «ازت تشکر می‌کنم» already conveys the gratitude expressed by «ممنون». | Omit |
+| *Here it is* in A1/5 | «اینجاست» directly identifies the book’s location. | Omit |
+| *What about you?* in A1/12 | «تو چطور؟» returns the question to the other speaker. | Omit |
+| *You know what?* in A1/12 | «می‌دونی چیه؟» introduces a change of mind in Persian, too. | Omit |
+
+Check the actual sense in each scene. In A1/13, *a piece of cake* means «یه تیکه کیک». The idiom *It's a piece of cake* would describe an easy task.
+
+Every multiword entry in `Core Vocabs:` must also match the `expression` column of [expressions.csv](../expressions/expressions.csv). Check the meaning first, even for existing rows. Copy the catalog wording and punctuation. For a missing expression, check spelling and apostrophe variants before adding a new ID and category. The automated check verifies membership. The meaning check requires reading both sides of the dialogue.
+
+Keep *next to* and *get up* in `Vocabulary:` when they earn first-use credit as A1 lemmas. Leave them out of the expression catalog and `Core Vocabs:`. A change to expression selection alone leaves the dialogue, translation, first-use list, and trackers intact.
+
+### Choose core words and pairs
+
+1. Select the individual words and qualifying expressions most useful in this scene. A lesson can have only individual words.
 2. Look for a common A1 opposite that makes the meaning clearer. Check the sense in the scene. A class can *start* and *finish*. A machine can *start* and *stop*. For arriving at class, teach *early* and *late* together.
-3. Include a natural conversational pair when it helps learners respond, such as *thank you* and *you’re welcome*. These are complementary expressions. For words like *pencil* or *sofa*, skip the search for an opposite.
-4. Put the two items next to each other, separated by a comma. If one partner is absent from the dialogue, add it only to `Core Vocabs:`. Its first actual use in English dialogue still determines its `Vocabulary:` entry and tracker status.
+3. Check each side of a conversational pair independently. In A1/3, both *Thank you* and *You're welcome* belong in the dialogue. Only *You're welcome* qualifies for the core list from that pair.
+4. Place selected partners next to each other, separated by a comma. If one partner is absent from the dialogue, add it only to `Core Vocabs:`. Its first actual use in English dialogue still determines its `Vocabulary:` entry and tracker status.
 5. Keep the list selective. There is no quota for core items or pairs and no separate expressions section.
 
 In A1/4, *early* and *finish* appear only in the core list.
 
-> Core Vocabs: at home, time, what time is it?, start, finish, early, late, I’m late, call, good idea
+> Core Vocabs: home, time, start, finish, early, late, call, idea
 
 ## 6. Save and verify
 
@@ -89,13 +111,14 @@ A: ممنون!
 B: خواهش می‌کنم.
 
 Vocabulary: class, do, for, go, have, here, it, need, not, pen, pencil, sorry, welcome
-Core Vocabs: pen, pencil, class, have, need, sorry, here you go, thank you, you’re welcome
+Core Vocabs: pen, pencil, class, have, need, sorry, Here you go, You're welcome
 ```
 
 Use as many turns as the scene needs. Run the level check from the project root on each edited lesson with its actual filename. This example assumes A1/6 has been converted.
 
 ```sh
 python3 scripts/level_check.py lessons/a1/6.txt a1
+python3 -m unittest scripts.tests.test_a1_expressions
 ```
 
 - Inspect above-level and unlisted words. The checker can split contractions. Review the title, grammar, first uses, and Persian separately.

@@ -19,4 +19,4 @@ B: وای، دیرم شد! باید به معلم زنگ بزنم.
 A: فکر خوبیه.
 
 Vocabulary: at, but, call, first, home, idea, late, nine, start, time, what
-Core Vocabs: at home, time, what time is it?, start, finish, early, late, I’m late, call, good idea
+Core Vocabs: home, time, start, finish, early, late, call, idea

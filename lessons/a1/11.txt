@@ -21,4 +21,4 @@ A: تاکسی بگیریم؟
 B: آره، یکی نزدیک ایستگاه اتوبوسه.
 
 Vocabulary: ago, bus, come, leave, minute, miss, mistake, only, say, stop, taxi, we
-Core Vocabs: bus, bus stop, miss the bus, make a mistake, leave, come, five minutes ago, in an hour, take a taxi
+Core Vocabs: bus, stop, miss, I'm sorry, mistake, leave, come, minute, ago, hour, taxi
