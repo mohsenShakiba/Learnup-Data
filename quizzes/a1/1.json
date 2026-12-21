@@ -1,0 +1,202 @@
+[
+  {
+    "Type": 1,
+    "Question": "سلام",
+    "Options": [
+      {"Text": "yes", "IsCorrect": false},
+      {"Text": "hi", "IsCorrect": true},
+      {"Text": "bye", "IsCorrect": false},
+      {"Text": "no", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "you",
+    "Options": [
+      {"Text": "من", "IsCorrect": false},
+      {"Text": "او", "IsCorrect": false},
+      {"Text": "ما", "IsCorrect": false},
+      {"Text": "تو", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Hi, ___ Sam.",
+    "Options": [
+      {"Text": "My", "IsCorrect": false},
+      {"Text": "I", "IsCorrect": false},
+      {"Text": "I’m", "IsCorrect": true},
+      {"Text": "Am", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "اسم",
+    "Options": [
+      {"Text": "name", "IsCorrect": true},
+      {"Text": "country", "IsCorrect": false},
+      {"Text": "age", "IsCorrect": false},
+      {"Text": "city", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "yes",
+    "Options": [
+      {"Text": "بله", "IsCorrect": true},
+      {"Text": "سلام", "IsCorrect": false},
+      {"Text": "نه", "IsCorrect": false},
+      {"Text": "خداحافظ", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I ___ from Italy.",
+    "Options": [
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "من",
+    "Options": [
+      {"Text": "he", "IsCorrect": false},
+      {"Text": "I", "IsCorrect": true},
+      {"Text": "you", "IsCorrect": false},
+      {"Text": "she", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "from",
+    "Options": [
+      {"Text": "به", "IsCorrect": false},
+      {"Text": "از", "IsCorrect": true},
+      {"Text": "با", "IsCorrect": false},
+      {"Text": "برای", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My ___ is Sam.",
+    "Options": [
+      {"Text": "country", "IsCorrect": false},
+      {"Text": "city", "IsCorrect": false},
+      {"Text": "age", "IsCorrect": false},
+      {"Text": "name", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sam ___ from France.",
+    "Options": [
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خداحافظ",
+    "Options": [
+      {"Text": "hello", "IsCorrect": false},
+      {"Text": "yes", "IsCorrect": false},
+      {"Text": "goodbye", "IsCorrect": true},
+      {"Text": "no", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "too",
+    "Options": [
+      {"Text": "هم", "IsCorrect": true},
+      {"Text": "اینجا", "IsCorrect": false},
+      {"Text": "هنوز", "IsCorrect": false},
+      {"Text": "فقط", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Where are you ___?",
+    "Options": [
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "too", "IsCorrect": false},
+      {"Text": "from", "IsCorrect": true},
+      {"Text": "of", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "آشنا شدن با",
+    "Options": [
+      {"Text": "say", "IsCorrect": false},
+      {"Text": "meet", "IsCorrect": true},
+      {"Text": "call", "IsCorrect": false},
+      {"Text": "ask", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "and",
+    "Options": [
+      {"Text": "پس", "IsCorrect": false},
+      {"Text": "یا", "IsCorrect": false},
+      {"Text": "ولی", "IsCorrect": false},
+      {"Text": "و", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you from France?",
+    "Options": [
+      {"Text": "Are", "IsCorrect": true},
+      {"Text": "Am", "IsCorrect": false},
+      {"Text": "Be", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کجا",
+    "Options": [
+      {"Text": "where", "IsCorrect": true},
+      {"Text": "here", "IsCorrect": false},
+      {"Text": "from", "IsCorrect": false},
+      {"Text": "there", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "nice",
+    "Options": [
+      {"Text": "ناراحت‌کننده", "IsCorrect": false},
+      {"Text": "خوشایند", "IsCorrect": true},
+      {"Text": "سخت", "IsCorrect": false},
+      {"Text": "عجیب", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Nice to meet you ___.",
+    "Options": [
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "from", "IsCorrect": false},
+      {"Text": "and", "IsCorrect": false},
+      {"Text": "too", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Yes, ___.",
+    "Options": [
+      {"Text": "I is", "IsCorrect": false},
+      {"Text": "I’m", "IsCorrect": false},
+      {"Text": "I are", "IsCorrect": false},
+      {"Text": "I am", "IsCorrect": true}
+    ]
+  }
+]

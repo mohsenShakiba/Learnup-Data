@@ -3,382 +3,231 @@
     "name": "Basic negatives and questions",
     "levelId": 1,
     "order": 15,
-    "estimatedTimeMinutes": 8,
-    "description": "ساخت جمله‌های منفی و پرسشی پایه با be و do.",
+    "estimatedTimeMinutes": 3,
+    "description": "ساخت جملهٔ منفی، سؤال و پاسخ کوتاه با be، do و does",
+    "parentGrammarId": 0,
     "lessons": [
       {
-        "title": "منفی کردن جمله‌های ساده",
+        "title": "جمله‌های منفی و پرسشی",
         "htmlTag": 1,
-        "content": "منفی کردن جمله‌های ساده",
+        "content": "جمله‌های منفی و پرسشی",
         "order": 1,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "منفی کردن جمله‌های ساده",
+        "title": "جمله‌های منفی و پرسشی",
         "htmlTag": 0,
-        "content": "برای منفی کردن جمله در انگلیسی روش یکسانی برای همه فعل‌ها نداریم. با فعل be مستقیما not می‌آوریم، اما با بیشتر فعل‌های معمول باید از do not یا does not استفاده کنیم. شناخت این تفاوت برای ساخت جمله‌های درست ضروری است.",
+        "content": "وقتی فعل جمله am، is یا are است، در سؤال‌های بله یا خیر آن را قبل از فاعل می‌آوریم. برای منفی کردن جمله، بعد از فعل not می‌آید.",
         "order": 2,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
+        "title": "دو جواب منفی با is",
         "htmlTag": 2,
-        "content": "الگوی سریع",
+        "content": "دو جواب منفی با is",
         "order": 3,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
+        "title": "دو جواب منفی با is",
         "htmlTag": 0,
-        "content": "برای منفی و پرسشی کردن، اول نوع فعل را تشخیص دهید: اگر be داریم، خود be جابه‌جا یا منفی می‌شود؛ اگر فعل معمول داریم، معمولاً do یا does لازم است.",
+        "content": "Is it on the table?",
         "order": 4,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: منفی با فعل be",
-        "htmlTag": 2,
-        "content": "کاربرد 1: منفی با فعل be",
+        "title": "دو جواب منفی با is",
+        "htmlTag": 0,
+        "content": "«روی میزه؟»",
         "order": 5,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: منفی با فعل be",
+        "title": "دو جواب منفی با is",
         "htmlTag": 0,
-        "content": "I am not tired.",
+        "content": "No, it isn’t.\nNo, it’s not.",
         "order": 6,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: منفی با فعل be",
+        "title": "دو جواب منفی با is",
         "htmlTag": 0,
-        "content": "در این جمله not مستقیم بعد از am آمده است. چون فعل اصلی جمله be است، برای منفی کردن به do نیاز نداریم.",
+        "content": "«نه، نیست.»\n«نه، نیست.»",
         "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: منفی با فعل معمول",
-        "htmlTag": 2,
-        "content": "کاربرد 2: منفی با فعل معمول",
+        "title": "دو جواب منفی با is",
+        "htmlTag": 0,
+        "content": "هر دو جواب درست‌اند. در اولی is not به شکل isn’t و در دومی it is به شکل it’s کوتاه شده است. شکل کوتاه are not هم aren’t است.",
         "order": 8,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: منفی با فعل معمول",
-        "htmlTag": 0,
-        "content": "They do not like fish.",
+        "title": "منفی کردن فعل‌های دیگر",
+        "htmlTag": 2,
+        "content": "منفی کردن فعل‌های دیگر",
         "order": 9,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: منفی با فعل معمول",
+        "title": "منفی کردن فعل‌های دیگر",
         "htmlTag": 0,
-        "content": "اینجا چون like یک فعل معمول است، از do not استفاده کرده‌ایم. فعل اصلی بعد از آن به شکل پایه باقی مانده است.",
+        "content": "در حال ساده با I، you، we و they از do not و با he، she، it یا اسم یک نفر از does not استفاده می‌کنیم. شکل کوتاه آن‌ها don’t و doesn’t است. فعل اصلی به شکل پایه می‌آید.",
         "order": 10,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
+        "title": "منفی کردن فعل‌های دیگر",
+        "htmlTag": 0,
+        "content": "I don’t need the book.\nMaya doesn’t need the book.",
         "order": 11,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
+        "title": "منفی کردن فعل‌های دیگر",
         "htmlTag": 0,
-        "content": "با he، she و it باید از does not استفاده کنیم، نه do not. همچنین وقتی does می‌آید، فعل اصلی دیگر s نمی‌گیرد و به شکل پایه برمی‌گردد.",
+        "content": "«من به کتاب احتیاج ندارم.»\n«مایا به کتاب احتیاج نداره.»",
         "order": 12,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "سؤال و پاسخ کوتاه با do و does",
         "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
+        "content": "سؤال و پاسخ کوتاه با do و does",
         "order": 13,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "سؤال و پاسخ کوتاه با do و does",
         "htmlTag": 0,
-        "content": "He does not play basketball.",
+        "content": "در سؤال، do یا does قبل از فاعل می‌آید و فعل اصلی به شکل پایه می‌ماند. برای همین در سؤال دوم می‌گوییم have. در پاسخ کوتاه هم از همان فعل کمکی استفاده می‌کنیم.",
         "order": 14,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "سؤال و پاسخ کوتاه با do و does",
         "htmlTag": 0,
-        "content": "در این مثال does not جمله را منفی کرده و play بدون s آمده است. این ساختار مخصوص سوم شخص مفرد است.",
+        "content": "Do you need the book?",
         "order": 15,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "We are not late.",
-        "order": 16,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "سؤال و پاسخ کوتاه با do و does",
         "htmlTag": 0,
-        "content": "اینجا منفی کردن فقط با افزودن not بعد از are انجام شده است. این تفاوت be با فعل‌های معمول را نشان می‌دهد.",
-        "order": 17,
+        "content": "«کتاب رو لازم داری؟»",
+        "order": 16,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سوال‌های بله یا خیر",
-        "htmlTag": 1,
-        "content": "سوال‌های بله یا خیر",
+        "title": "سؤال و پاسخ کوتاه با do و does",
+        "htmlTag": 0,
+        "content": "Yes, I do.",
+        "order": 17,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و پاسخ کوتاه با do و does",
+        "htmlTag": 0,
+        "content": "«آره، لازم دارم.»",
         "order": 18,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سوال‌های بله یا خیر",
+        "title": "سؤال و پاسخ کوتاه با do و does",
         "htmlTag": 0,
-        "content": "برای ساخت سوال‌های yes/no باید فعل کمکی یا خود be را به ابتدای جمله بیاوریم. این سوال‌ها معمولا پاسخ کوتاه بله یا خیر می‌خواهند و در مکالمه روزمره بسیار رایج هستند.",
+        "content": "Does Maya have the book?",
         "order": 19,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: پرسشی با be",
-        "htmlTag": 2,
-        "content": "کاربرد 1: پرسشی با be",
+        "title": "سؤال و پاسخ کوتاه با do و does",
+        "htmlTag": 0,
+        "content": "«کتاب دست مایاست؟»",
         "order": 20,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: پرسشی با be",
+        "title": "سؤال و پاسخ کوتاه با do و does",
         "htmlTag": 0,
-        "content": "Are you ready?",
+        "content": "No, she doesn’t.",
         "order": 21,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: پرسشی با be",
+        "title": "سؤال و پاسخ کوتاه با do و does",
         "htmlTag": 0,
-        "content": "در این سوال are قبل از فاعل آمده است. همین جابه‌جایی جمله خبری را به سوال بله یا خیر تبدیل کرده است.",
+        "content": "«نه، دست اون نیست.»",
         "order": 22,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: پرسشی با do و does",
+        "title": "پرسیدن جای کتاب",
         "htmlTag": 2,
-        "content": "کاربرد 2: پرسشی با do و does",
+        "content": "پرسیدن جای کتاب",
         "order": 23,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: پرسشی با do و does",
+        "title": "پرسیدن جای کتاب",
         "htmlTag": 0,
-        "content": "Does she work here?",
+        "content": "برای پرسیدن مکان از where استفاده می‌کنیم. در مکالمه، Where’s شکل کوتاه Where is است.",
         "order": 24,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: پرسشی با do و does",
-        "htmlTag": 0,
-        "content": "چون فعل اصلی work یک فعل معمول است، از does برای ساخت سوال استفاده شده است. فعل اصلی هم به شکل پایه آمده است.",
-        "order": 25,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
+        "title": "پرسیدن جای کتاب",
+        "htmlTag": 0,
+        "content": "Where’s my book?",
+        "order": 25,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن جای کتاب",
+        "htmlTag": 0,
+        "content": "«کتابم کجاست؟»",
         "order": 26,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
+        "title": "پرسیدن جای کتاب",
         "htmlTag": 0,
-        "content": "در پاسخ کوتاه معمولا همان فعل کمکی یا be را تکرار می‌کنیم. این کار هم طبیعی است و هم نشان می‌دهد ساختار سوال را درست فهمیده‌ایم.",
+        "content": "It’s on the sofa.",
         "order": 27,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
+        "title": "پرسیدن جای کتاب",
+        "htmlTag": 0,
+        "content": "«روی مبله.»",
         "order": 28,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "Do they speak English?",
-        "order": 29,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "اینجا do در اول جمله قرار گرفته تا سوال ساخته شود. چون فاعل they است، از do استفاده می‌کنیم.",
-        "order": 30,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "Is the shop open?",
-        "order": 31,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "در این مثال خود is در ابتدای جمله آمده است، چون be فعل اصلی است. این ساختار برای پرسیدن وضعیت یا ویژگی بسیار رایج است.",
-        "order": 32,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "سوال‌های wh و پاسخ کوتاه",
-        "htmlTag": 1,
-        "content": "سوال‌های wh و پاسخ کوتاه",
-        "order": 33,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "سوال‌های wh و پاسخ کوتاه",
-        "htmlTag": 0,
-        "content": "اگر بخواهیم اطلاعات مشخص‌تری بگیریم، از کلمه‌های پرسشی مثل where، what و when استفاده می‌کنیم. این کلمه‌ها معمولا در ابتدای جمله می‌آیند و بعد از آن‌ها ساختار پرسشی معمول ادامه پیدا می‌کند.",
-        "order": 34,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: پرسیدن درباره مکان",
-        "htmlTag": 2,
-        "content": "کاربرد 1: پرسیدن درباره مکان",
-        "order": 35,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: پرسیدن درباره مکان",
-        "htmlTag": 0,
-        "content": "Where do they live?",
-        "order": 36,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: پرسیدن درباره مکان",
-        "htmlTag": 0,
-        "content": "در این سوال where در ابتدا آمده و بعد از آن do و فاعل قرار گرفته‌اند. این الگو برای پرسیدن مکان با فعل معمول است.",
-        "order": 37,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: پرسیدن درباره اطلاعات پایه",
-        "htmlTag": 2,
-        "content": "کاربرد 2: پرسیدن درباره اطلاعات پایه",
-        "order": 38,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: پرسیدن درباره اطلاعات پایه",
-        "htmlTag": 0,
-        "content": "What is your name?",
-        "order": 39,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: پرسیدن درباره اطلاعات پایه",
-        "htmlTag": 0,
-        "content": "اینجا چون فعل اصلی be است، بعد از what مستقیما is آمده است. این ساختار برای سوال‌های معرفی و اطلاعات شخصی بسیار رایج است.",
-        "order": 40,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
-        "order": 41,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 0,
-        "content": "در سوال‌های wh هم باید به نوع فعل توجه کنیم. اگر جمله با be ساخته شود، از خود be استفاده می‌کنیم و اگر فعل معمول داشته باشیم، معمولا do یا does لازم می‌شود.",
-        "order": 42,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
-        "order": 43,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "When does the class start?",
-        "order": 44,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "در این مثال when زمان را می‌پرسد و چون فاعل سوم شخص مفرد است، does به کار رفته است. start هم به شکل پایه آمده است.",
-        "order": 45,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "Who is that girl?",
-        "order": 46,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "اینجا who برای پرسیدن هویت یک شخص استفاده شده و بعد از آن فعل be آمده است. این ساختار کوتاه و طبیعی است.",
-        "order": 47,
         "language": "fa",
         "voiceId": 0
       }

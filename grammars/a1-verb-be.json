@@ -1,441 +1,185 @@
 {
   "grammar": {
-    "name": "Subject pronouns and verb be",
+    "name": "To be",
     "levelId": 1,
     "order": 1,
-    "estimatedTimeMinutes": 11,
-    "description": "ضمیرهای فاعلی و فعل be در جمله‌های ساده و شکل منفی و پرسشی.",
+    "estimatedTimeMinutes": 3,
+    "description": "انتخاب شکل درست فعل be و کاربرد آن در جمله‌های مثبت، منفی و پرسشی",
     "parentGrammarId": 0,
     "lessons": [
       {
-        "title": "کاربرد اصلی فعل be",
+        "title": "فعل to be در زمان حال",
         "htmlTag": 1,
-        "content": "کاربرد اصلی فعل be",
+        "content": "فعل to be در زمان حال",
         "order": 1,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد اصلی فعل be",
+        "title": "فعل to be در زمان حال",
         "htmlTag": 0,
-        "content": "فعل be یکی از پایه‌ای‌ترین فعل‌های انگلیسی است و در جمله‌هایی به کار می‌رود که می‌خواهیم هویت، شغل، حالت یا ویژگی یک شخص یا چیز را بیان کنیم. در این حالت be خودش فعل اصلی جمله است و لازم نیست بعد از آن فعل دیگری بیاوریم.",
+        "content": "فعل to be یعنی «بودن». در زمان حال، فاعل مشخص می‌کند که از am، is یا are استفاده کنیم.",
         "order": 2,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
+        "title": "کاربرد am با I",
         "htmlTag": 2,
-        "content": "الگوی سریع",
+        "content": "کاربرد am با I",
         "order": 3,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
+        "title": "کاربرد am با I",
         "htmlTag": 0,
-        "content": "الگوی اصلی این است: فاعل + am/is/are + اسم، صفت یا عبارت مکانی. برای سؤال، be قبل از فاعل می‌آید؛ برای منفی، not بعد از be می‌آید.",
+        "content": "I am from France.",
         "order": 4,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "ضمیرهای فاعلی",
-        "htmlTag": 1,
-        "content": "ضمیرهای فاعلی",
+        "title": "کاربرد am با I",
+        "htmlTag": 0,
+        "content": "«من اهل فرانسه‌ام.» فقط با I از am استفاده می‌کنیم.",
         "order": 5,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "ضمیرهای فاعلی",
-        "htmlTag": 0,
-        "content": "ضمیرهای فاعلی جای اسم می‌آیند و قبل از فعل قرار می‌گیرند: I، you، he، she، it، we و they. در جمله‌های پایه، انتخاب شکل درست فعل be به همین ضمیر بستگی دارد.",
+        "title": "کاربرد is با he، she و it",
+        "htmlTag": 2,
+        "content": "کاربرد is با he، she و it",
         "order": 6,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "ضمیر و شکل درست be",
-        "htmlTag": 2,
-        "content": "ضمیر و شکل درست be",
+        "title": "کاربرد is با he، she و it",
+        "htmlTag": 0,
+        "content": "با اسم یک نفر هم از is استفاده می‌کنیم. مثلاً می‌گوییم «Sam is from France.»",
         "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "ضمیر و شکل درست be",
+        "title": "کاربرد is با he، she و it",
         "htmlTag": 0,
-        "content": "I am؛ you، we و they are؛ he، she و it is. مثلا: I am Maya. You are Tom. She is from Italy.",
+        "content": "He is from France.\nShe is from Italy.\nIt is cold.",
         "order": 8,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "جایگزینی اسم با ضمیر",
-        "htmlTag": 2,
-        "content": "جایگزینی اسم با ضمیر",
+        "title": "کاربرد is با he، she و it",
+        "htmlTag": 0,
+        "content": "«او اهل فرانسه است.» اینجا he به مرد یا پسر اشاره می‌کند.\n«او اهل ایتالیاست.» اینجا she به زن یا دختر اشاره می‌کند.\n«هوا سرد است.» از it برای اشاره به اشیا و در جمله‌هایی دربارهٔ هوا استفاده می‌کنیم.",
         "order": 9,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "جایگزینی اسم با ضمیر",
-        "htmlTag": 0,
-        "content": "Maya is from Italy. She is from Italy.",
+        "title": "کاربرد are با you، we و they",
+        "htmlTag": 2,
+        "content": "کاربرد are با you، we و they",
         "order": 10,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "جایگزینی اسم با ضمیر",
-        "htmlTag": 0,
-        "content": "در جمله دوم، she جای Maya آمده است. استفاده از ضمیر از تکرار اسم جلوگیری می‌کند و به ما کمک می‌کند شکل درست be را انتخاب کنیم.",
-        "order": 11,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: معرفی هویت یا نقش",
-        "htmlTag": 2,
-        "content": "کاربرد 1: معرفی هویت یا نقش",
+        "title": "کاربرد are با you، we و they",
+        "htmlTag": 0,
+        "content": "You are from Italy.\nWe are ready.\nThey are here.",
+        "order": 11,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "کاربرد are با you، we و they",
+        "htmlTag": 0,
+        "content": "«تو اهل ایتالیا هستی.» ضمیر you هم به معنی «تو» و هم به معنی «شما» است.\n«ما آماده‌ایم.»\n«آن‌ها اینجا هستند.»",
         "order": 12,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: معرفی هویت یا نقش",
-        "htmlTag": 0,
-        "content": "I am a student.",
+        "title": "جملهٔ منفی",
+        "htmlTag": 2,
+        "content": "جملهٔ منفی",
         "order": 13,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: معرفی هویت یا نقش",
+        "title": "جملهٔ منفی",
         "htmlTag": 0,
-        "content": "در این جمله am بین فاعل و اسم آمده تا هویت گوینده را نشان دهد. چون منظور معرفی شخص است، be نقش فعل اصلی را دارد.",
+        "content": "برای منفی کردن جمله، not را بعد از am، is یا are می‌آوریم.",
         "order": 14,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: بیان حالت یا احساس",
-        "htmlTag": 2,
-        "content": "کاربرد 2: بیان حالت یا احساس",
-        "order": 15,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: بیان حالت یا احساس",
+        "title": "جملهٔ منفی",
         "htmlTag": 0,
-        "content": "She is happy.",
-        "order": 16,
+        "content": "I am not from Italy.",
+        "order": 15,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: بیان حالت یا احساس",
+        "title": "جملهٔ منفی",
         "htmlTag": 0,
-        "content": "اینجا is برای توضیح حالت she استفاده شده است. بعد از be می‌توانیم صفت بیاوریم تا احساس یا وضعیت را توصیف کنیم.",
+        "content": "«من اهل ایتالیا نیستم.»",
+        "order": 16,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و پاسخ کوتاه",
+        "htmlTag": 2,
+        "content": "سؤال و پاسخ کوتاه",
         "order": 17,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
+        "title": "سؤال و پاسخ کوتاه",
+        "htmlTag": 0,
+        "content": "در سؤال‌های بله یا خیر، am، is یا are قبل از فاعل می‌آید.",
         "order": 18,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
+        "title": "سؤال و پاسخ کوتاه",
         "htmlTag": 0,
-        "content": "بعد از be معمولا اسم، صفت یا عبارت مکانی می‌آید. اگر بعد از فاعل یک فعل اصلی مثل play یا work داشته باشیم، دیگر از be به این شکل استفاده نمی‌کنیم.",
+        "content": "Are you from Italy?",
         "order": 19,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
+        "title": "سؤال و پاسخ کوتاه",
+        "htmlTag": 0,
+        "content": "«اهل ایتالیا هستی؟» جواب مثبت «Yes, I am.» و جواب منفی «No, I am not.» است.",
         "order": 20,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "سؤال و پاسخ کوتاه",
         "htmlTag": 0,
-        "content": "He is a teacher.",
+        "content": "Where are you from?",
         "order": 21,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "سؤال و پاسخ کوتاه",
         "htmlTag": 0,
-        "content": "در این مثال be قبل از اسم آمده و شغل او را معرفی می‌کند، پس ساختار برای معرفی یا طبقه‌بندی به کار رفته است.",
+        "content": "«اهل کجایی؟» اینجا هم are قبل از you می‌آید.",
         "order": 22,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "We are tired.",
-        "order": 23,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "اینجا are با یک صفت آمده تا وضعیت گروه را نشان دهد. این نمونه کاربرد be برای بیان حالت است.",
-        "order": 24,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "شکل‌های am، is و are",
-        "htmlTag": 1,
-        "content": "شکل‌های am، is و are",
-        "order": 25,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "شکل‌های am، is و are",
-        "htmlTag": 0,
-        "content": "فعل be با همه فاعل‌ها یک شکل ندارد. انتخاب بین am، is و are به فاعل جمله بستگی دارد و همین موضوع در جمله‌های منفی و پرسشی هم مهم است. اگر شکل فعل را اشتباه انتخاب کنیم، جمله از نظر گرامری نادرست می‌شود.",
-        "order": 26,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: انتخاب شکل درست با فاعل",
-        "htmlTag": 2,
-        "content": "کاربرد 1: انتخاب شکل درست با فاعل",
-        "order": 27,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: انتخاب شکل درست با فاعل",
-        "htmlTag": 0,
-        "content": "They are ready.",
-        "order": 28,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: انتخاب شکل درست با فاعل",
-        "htmlTag": 0,
-        "content": "چون فاعل they جمع است، باید از are استفاده کنیم. این مثال نشان می‌دهد شکل be همیشه با فاعل هماهنگ می‌شود.",
-        "order": 29,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: منفی کردن با not",
-        "htmlTag": 2,
-        "content": "کاربرد 2: منفی کردن با not",
-        "order": 30,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: منفی کردن با not",
-        "htmlTag": 0,
-        "content": "He is not busy.",
-        "order": 31,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: منفی کردن با not",
-        "htmlTag": 0,
-        "content": "در جمله منفی not بعد از is آمده است. برای منفی کردن be لازم نیست از do یا does استفاده کنیم و خود be مستقیم منفی می‌شود.",
-        "order": 32,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
-        "order": 33,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 0,
-        "content": "برای ساخت سوال با be، جای فعل و فاعل عوض می‌شود. این ویژگی be را از بسیاری از فعل‌های ساده جدا می‌کند، چون برای پرسشی کردن آن به do و does نیاز نداریم.",
-        "order": 34,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
-        "order": 35,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "Are you at home?",
-        "order": 36,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "در این سوال are قبل از فاعل آمده است. این جابه‌جایی علامت اصلی ساخت پرسشی با be است.",
-        "order": 37,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "I am not late.",
-        "order": 38,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "اینجا am با I آمده و not بعد از آن قرار گرفته است. این نمونه شکل منفی اول شخص مفرد را نشان می‌دهد.",
-        "order": 39,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "سن، مکان و مرور",
-        "htmlTag": 1,
-        "content": "سن، مکان و مرور",
-        "order": 40,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "سن، مکان و مرور",
-        "htmlTag": 0,
-        "content": "از be فقط برای معرفی یا صفت استفاده نمی‌کنیم. در انگلیسی برای گفتن سن، مکان و بعضی اطلاعات پایه روزمره هم از همین فعل استفاده می‌شود. این کاربردها در مکالمه‌های ساده بسیار رایج هستند.",
-        "order": 41,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: گفتن سن",
-        "htmlTag": 2,
-        "content": "کاربرد 1: گفتن سن",
-        "order": 42,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: گفتن سن",
-        "htmlTag": 0,
-        "content": "My brother is ten.",
-        "order": 43,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: گفتن سن",
-        "htmlTag": 0,
-        "content": "در انگلیسی سن را با be بیان می‌کنیم، نه با فعلی مثل have. این جمله نشان می‌دهد is همراه با عدد برای گفتن سن به کار می‌رود.",
-        "order": 44,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: گفتن مکان",
-        "htmlTag": 2,
-        "content": "کاربرد 2: گفتن مکان",
-        "order": 45,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: گفتن مکان",
-        "htmlTag": 0,
-        "content": "The keys are on the table.",
-        "order": 46,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: گفتن مکان",
-        "htmlTag": 0,
-        "content": "اینجا are وجود یا حالت را نشان نمی‌دهد، بلکه مکان keys را معرفی می‌کند. بعد از be یک عبارت مکانی آمده است.",
-        "order": 47,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
-        "order": 48,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 0,
-        "content": "در فارسی گاهی برای سن یا مالکیت از ساختار متفاوتی استفاده می‌کنیم، اما در انگلیسی برای سن باید از be استفاده کنیم. این تفاوت یکی از نکته‌های مهم برای یادگیری طبیعی جمله‌سازی است.",
-        "order": 49,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
-        "order": 50,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "The shop is open.",
-        "order": 51,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "در این مثال be همراه با صفت open آمده و وضعیت مغازه را توضیح می‌دهد. این کاربرد در تابلوها و مکالمه روزمره خیلی رایج است.",
-        "order": 52,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "Where are the children?",
-        "order": 53,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "این سوال با be برای پرسیدن مکان ساخته شده است. چون children جمع است، فعل are به کار رفته است.",
-        "order": 54,
         "language": "fa",
         "voiceId": 0
       }

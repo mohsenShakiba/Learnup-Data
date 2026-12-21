@@ -18,11 +18,69 @@ A lesson after the latest mapped introduction is a review lesson unless the mapp
 
 Grammar that is not listed in the CSV is also out of scope unless its use is explicitly added to the mapping first.
 
+## Writing a Grammar Lesson
+
+Use the compact LearnUp format for new and revised grammar lessons at every level. [Check the lesson's grammar scope](#determine-a-lessons-grammar-scope) and read the conversation that introduces the topic.
+
+### Choose what to teach
+
+1. **Give each topic its own file.** A conversation can introduce more than one topic. A1/1 links to [To be](../grammars/a1-verb-be.json) and [شکل‌های کوتاه در گفت‌وگو](../grammars/a1-contractions.json) separately. Keep the situation, such as meeting someone, as context for the examples.
+2. **Start with a useful example or a short rule in Persian.** Reuse a line from the conversation when it illustrates the point. In [Articles](../grammars/a1-articles.json), comparing “Are you a teacher?” with “Are you the new teacher?” makes the difference between a job and a specific person clear.
+3. **Cover the essential forms.** Give each use a short, descriptive Persian heading. Show what changes with the subject, word order, or meaning. Include important exceptions and short answers where relevant. For example, show all three subjects in the *he is / she is / it is* group. Cut repeated explanations, extra reviews, and examples that add no new information.
+4. **Keep it brief.** Aim for 2–3 minutes at A1. Use simple Persian explanations, natural American English examples, and Persian translations that match the speaker and situation. Leave exercises, quizzes, and practice prompts out of grammar files.
+
+### Build the JSON
+
+Save UTF-8 JSON in `grammars/<level>-<topic>.json`. Use [Present simple](../grammars/a1-present-simple.json) as a complete example.
+
+- In the top-level `grammar` object, match `name` to the CSV, set `levelId` and `order` for the grammar library, and write a short Persian `description`. Estimate `estimatedTimeMinutes` from the finished text. Use `parentGrammarId: 0` for a standalone topic. The CSV's `conversation_id` determines when the topic is introduced.
+- In `grammar.lessons`, number `order` consecutively from 1 across the whole file. Each entry needs `title`, `htmlTag`, `content`, `order`, `language`, and `voiceId`. Use `voiceId: 0` for entries without audio.
+- Use one Persian heading with `htmlTag: 1` at the start. Start each later section with `htmlTag: 2`. Set the heading's `content` and `title` to the same text and repeat that exact `title` on every entry in the section.
+- Use `htmlTag: 0` for paragraphs. Set `language` to `fa` for headings, explanations, and translations, and `en` for example cards. Keep the content plain text. LearnUp handles styling and reading direction.
+
+### Group examples into cards
+
+| Content | How to write it |
+| --- | --- |
+| One example | Follow one English paragraph with its Persian translation in «…». A brief note can follow the translation. |
+| Related forms or a useful contrast | Put the English sentences in one paragraph separated by `\n`. Follow it immediately with **one** Persian paragraph under the same title. Use one translation per line in the same sequence. LearnUp pairs the lines when the counts match. |
+| Full form and contraction | Put both forms in one English paragraph, full form first. In `I am from France.\nI’m from France.` only the verb form changes. Give the shared Persian meaning once on one line. LearnUp highlights matching *am*, *is*, and *are* pairs automatically. |
+| Dialogue or unrelated examples | Give each turn or independent example its own card and translation. Alternative replies to the same question can share a card, as in [Basic negatives and questions](../grammars/a1-basic-negatives-and-questions.json). |
+
+These two consecutive entries from [Articles](../grammars/a1-articles.json) produce one card with two translated examples. When copying them into `grammar.lessons`, use the section's title and the next two order numbers.
+
+```json
+[
+  {
+    "title": "حروف تعریف a، an و the",
+    "htmlTag": 0,
+    "content": "Are you a teacher?\nAre you the new teacher?",
+    "order": 2,
+    "language": "en",
+    "voiceId": 0
+  },
+  {
+    "title": "حروف تعریف a، an و the",
+    "htmlTag": 0,
+    "content": "«معلمی؟»\n«تو همون معلم جدیدی؟»",
+    "order": 3,
+    "language": "fa",
+    "voiceId": 0
+  }
+]
+```
+
+### Review the grammar file
+
+- Check the examples against the mapped lesson, the level vocabulary, and the conversation. Read each English line alongside its Persian translation.
+- Parse the JSON and check the section titles, entry order, and language tags. Check for blank lines or an explanation inserted between a grouped example and its translations.
+- Check the cards in LearnUp when previewing or publishing. Verify the translation order, full and short forms, and separate dialogue turns on a narrow screen. When updating a published topic, preserve its existing lesson links and verify the saved content against the file.
+
 ## Current A1 Introduction Order
 
 | Introduced in lesson | Grammar available from that lesson onward |
 | --- | --- |
-| 1 | Subject pronouns and verb be |
+| 1 | To be (am, is, are) and شکل‌های کوتاه در گفت‌وگو (contractions) |
 | 2 | Articles |
 | 3 | Present simple |
 | 4 | Prepositions of place and time |
@@ -128,7 +186,7 @@ Basic forms of these constructions already introduced at A1, A2, B1, or B2 remai
 
 ## Authoring and Review Checklist
 
-Use this checklist together with [Natural Dialogue](dialog.md#natural-dialogue-workflow) and [Vocabulary Tracking](vocab_tracking.md). Each conversation must also introduce at least 10 new vocabulary lemmas. Grammar compliance alone does not establish that an exchange sounds natural.
+For grammar files, follow [Writing a Grammar Lesson](#writing-a-grammar-lesson). For conversations, use this checklist together with [Natural Dialogue](dialog.md#natural-dialogue-workflow) and [Vocabulary Tracking](vocab_tracking.md). Each conversation must also introduce at least 10 new vocabulary lemmas. Grammar compliance alone does not establish that an exchange sounds natural.
 
 Before finalizing a lesson:
 

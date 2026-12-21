@@ -3,383 +3,175 @@
     "name": "Present simple",
     "levelId": 1,
     "order": 11,
-    "estimatedTimeMinutes": 8,
-    "description": "زمان حال ساده برای عادت‌ها و واقعیت‌های همیشگی.",
+    "estimatedTimeMinutes": 3,
+    "description": "بیان عادت‌ها و نیازها در حال ساده و انتخاب شکل درست فعل",
     "parentGrammarId": 0,
     "lessons": [
       {
-        "title": "کاربرد اصلی حال ساده",
+        "title": "حال ساده",
         "htmlTag": 1,
-        "content": "کاربرد اصلی حال ساده",
+        "content": "حال ساده",
         "order": 1,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد اصلی حال ساده",
+        "title": "حال ساده",
         "htmlTag": 0,
-        "content": "حال ساده برای کارهایی به کار می‌رود که عادت، برنامه تکراری یا حقیقت عمومی هستند. این زمان معمولا برای چیزی نیست که دقیقا همین الان در حال انجام است، بلکه برای الگوهای معمول زندگی و واقعیت‌ها استفاده می‌شود.",
+        "content": "برای بیان عادت‌ها، واقعیت‌ها و نیازها از حال ساده استفاده می‌کنیم.",
         "order": 2,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
-        "htmlTag": 2,
-        "content": "الگوی سریع",
+        "title": "حال ساده",
+        "htmlTag": 0,
+        "content": "I need a pen for class.",
         "order": 3,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
+        "title": "حال ساده",
         "htmlTag": 0,
-        "content": "حال ساده را برای عادت، برنامه تکراری و حقیقت کلی به کار ببرید. با he، she و it فعل معمولاً s یا es می‌گیرد.",
+        "content": "«برای کلاس یه خودکار لازم دارم.»",
         "order": 4,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: عادت و برنامه روزانه",
+        "title": "شکل فعل با فاعل‌های مختلف",
         "htmlTag": 2,
-        "content": "کاربرد 1: عادت و برنامه روزانه",
+        "content": "شکل فعل با فاعل‌های مختلف",
         "order": 5,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: عادت و برنامه روزانه",
+        "title": "شکل فعل با فاعل‌های مختلف",
         "htmlTag": 0,
-        "content": "I wake up at six.",
+        "content": "با I، you، we و they از شکل پایهٔ فعل استفاده می‌کنیم. با he، she، it یا اسم یک نفر، معمولاً به آخر فعل s اضافه می‌کنیم.",
         "order": 6,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: عادت و برنامه روزانه",
-        "htmlTag": 0,
-        "content": "این جمله یک کار تکراری و معمول را نشان می‌دهد. چون درباره برنامه همیشگی صحبت می‌کنیم، حال ساده مناسب است.",
-        "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: واقعیت عمومی",
-        "htmlTag": 2,
-        "content": "کاربرد 2: واقعیت عمومی",
+        "title": "شکل فعل با فاعل‌های مختلف",
+        "htmlTag": 0,
+        "content": "I work every day.\nShe works every day.",
+        "order": 7,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل فعل با فاعل‌های مختلف",
+        "htmlTag": 0,
+        "content": "«من هر روز کار می‌کنم.»\n«اون هر روز کار می‌کنه.»",
         "order": 8,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: واقعیت عمومی",
-        "htmlTag": 0,
-        "content": "Water boils at one hundred degrees.",
+        "title": "چند شکل دیگر سوم شخص مفرد",
+        "htmlTag": 2,
+        "content": "چند شکل دیگر سوم شخص مفرد",
         "order": 9,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: واقعیت عمومی",
+        "title": "چند شکل دیگر سوم شخص مفرد",
         "htmlTag": 0,
-        "content": "اینجا جمله یک حقیقت علمی یا عمومی را بیان می‌کند. برای این نوع اطلاعات از حال ساده استفاده می‌کنیم.",
+        "content": "در سوم شخص مفرد، اگر فعل به ch، sh، s، x یا z ختم شود، معمولاً es می‌گیرد. اگر قبل از y حرف بی‌صدا باشد، y به ies تبدیل می‌شود.",
         "order": 10,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
+        "title": "چند شکل دیگر سوم شخص مفرد",
+        "htmlTag": 0,
+        "content": "He watches TV.\nSam studies English.",
         "order": 11,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
+        "title": "چند شکل دیگر سوم شخص مفرد",
         "htmlTag": 0,
-        "content": "حال ساده معمولا با کلماتی مثل every day، usually و often همراه می‌شود، چون این کلمات هم به تکرار یا عادت اشاره می‌کنند و با معنای این زمان هماهنگ هستند.",
+        "content": "«اون تلویزیون تماشا می‌کنه.»\n«سَم انگلیسی می‌خونه.»",
         "order": 12,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
+        "title": "چند شکل دیگر سوم شخص مفرد",
+        "htmlTag": 0,
+        "content": "شکل سوم شخص مفردِ have می‌شود has.",
         "order": 13,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "چند شکل دیگر سوم شخص مفرد",
         "htmlTag": 0,
-        "content": "She walks to school every day.",
+        "content": "I have a pencil.\nSara has a pencil.",
         "order": 14,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "چند شکل دیگر سوم شخص مفرد",
         "htmlTag": 0,
-        "content": "در این مثال every day نشان می‌دهد عمل تکراری است. بنابراین زمان حال ساده انتخاب درستی است.",
+        "content": "«یه مداد دارم.»\n«سارا یه مداد داره.»",
         "order": 15,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "The sun rises in the east.",
+        "title": "سؤال و جواب در مکالمه",
+        "htmlTag": 2,
+        "content": "سؤال و جواب در مکالمه",
         "order": 16,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "سؤال و جواب در مکالمه",
         "htmlTag": 0,
-        "content": "این جمله درباره یک حقیقت همیشگی است، نه یک اتفاق موقت. به همین دلیل حال ساده به کار رفته است.",
+        "content": "در مکالمه، هم‌کلاسی سارا قبلاً از خودکار حرف زده، پس به جای a pen می‌گوید one.",
         "order": 17,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "شکل فعل و سوم شخص مفرد",
-        "htmlTag": 1,
-        "content": "شکل فعل و سوم شخص مفرد",
+        "title": "سؤال و جواب در مکالمه",
+        "htmlTag": 0,
+        "content": "Do you have one?",
         "order": 18,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "شکل فعل و سوم شخص مفرد",
+        "title": "سؤال و جواب در مکالمه",
         "htmlTag": 0,
-        "content": "در حال ساده بیشتر فاعل‌ها از شکل پایه فعل استفاده می‌کنند، اما با he، she و it معمولا به فعل s یا es اضافه می‌شود. این تفاوت کوچک یکی از مهم‌ترین نکته‌های ساختاری این زمان است.",
+        "content": "«تو خودکار داری؟»",
         "order": 19,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: شکل پایه با بیشتر فاعل‌ها",
-        "htmlTag": 2,
-        "content": "کاربرد 1: شکل پایه با بیشتر فاعل‌ها",
+        "title": "سؤال و جواب در مکالمه",
+        "htmlTag": 0,
+        "content": "Sorry, I don’t.",
         "order": 20,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: شکل پایه با بیشتر فاعل‌ها",
+        "title": "سؤال و جواب در مکالمه",
         "htmlTag": 0,
-        "content": "They play tennis on Fridays.",
+        "content": "«ببخشید، ندارم.»",
         "order": 21,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: شکل پایه با بیشتر فاعل‌ها",
-        "htmlTag": 0,
-        "content": "چون فاعل they است، فعل play بدون s آمده است. این الگو برای I، you، we و they هم رایج است.",
-        "order": 22,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: افزودن s با he، she، it",
-        "htmlTag": 2,
-        "content": "کاربرد 2: افزودن s با he، she، it",
-        "order": 23,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: افزودن s با he، she، it",
-        "htmlTag": 0,
-        "content": "My father works in an office.",
-        "order": 24,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: افزودن s با he، she، it",
-        "htmlTag": 0,
-        "content": "در این جمله فاعل سوم شخص مفرد است، پس فعل work به works تبدیل شده است. این تغییر یکی از نشانه‌های مهم حال ساده است.",
-        "order": 25,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
-        "order": 26,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 0,
-        "content": "اگر این s را با فاعل‌های he، she یا it فراموش کنیم، جمله ناقص به نظر می‌رسد. در مقابل، با I، you، we و they نباید این s را اضافه کنیم.",
-        "order": 27,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
-        "order": 28,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "He watches TV at night.",
-        "order": 29,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "اینجا فعل با he آمده و به watches تغییر کرده است. این نمونه نشان می‌دهد بعضی فعل‌ها در سوم شخص مفرد es می‌گیرند.",
-        "order": 30,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "We study English together.",
-        "order": 31,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "در این مثال چون فاعل we است، فعل study بدون s آمده است. این تفاوت با سوم شخص مفرد مهم است.",
-        "order": 32,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "منفی، پرسشی و مرور",
-        "htmlTag": 1,
-        "content": "منفی، پرسشی و مرور",
-        "order": 33,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "منفی، پرسشی و مرور",
-        "htmlTag": 0,
-        "content": "برای ساخت منفی و پرسشی در حال ساده معمولا از do و does کمک می‌گیریم. این ساختار باعث می‌شود فعل اصلی به شکل پایه برگردد و نقش زمان و پرسش یا منفی بودن را do یا does نشان دهد.",
-        "order": 34,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: منفی با do not و does not",
-        "htmlTag": 2,
-        "content": "کاربرد 1: منفی با do not و does not",
-        "order": 35,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: منفی با do not و does not",
-        "htmlTag": 0,
-        "content": "She does not drink coffee.",
-        "order": 36,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: منفی با do not و does not",
-        "htmlTag": 0,
-        "content": "چون فاعل she است، از does not استفاده شده و فعل drink به شکل پایه باقی مانده است. این الگوی استاندارد منفی در حال ساده است.",
-        "order": 37,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: پرسشی با do و does",
-        "htmlTag": 2,
-        "content": "کاربرد 2: پرسشی با do و does",
-        "order": 38,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: پرسشی با do و does",
-        "htmlTag": 0,
-        "content": "Do they live near here?",
-        "order": 39,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: پرسشی با do و does",
-        "htmlTag": 0,
-        "content": "در این سوال do به اول جمله آمده و جمله را پرسشی کرده است. فعل live هم بعد از فاعل به شکل پایه آمده است.",
-        "order": 40,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
-        "order": 41,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 0,
-        "content": "وقتی از does استفاده می‌کنیم، دیگر نباید به فعل اصلی s بدهیم. s فقط یک بار و روی does یا روی خود فعل در جمله مثبت سوم شخص مفرد ظاهر می‌شود.",
-        "order": 42,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
-        "order": 43,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "Does he work on Sundays?",
-        "order": 44,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "در این مثال does سوال را می‌سازد و فعل work بدون s می‌آید. این نکته از اشتباه‌های رایج زبان‌آموزان است.",
-        "order": 45,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "I do not understand this question.",
-        "order": 46,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "اینجا do not جمله را منفی کرده و فعل understand در شکل پایه مانده است. این نمونه برای اول شخص مفرد است.",
-        "order": 47,
         "language": "fa",
         "voiceId": 0
       }

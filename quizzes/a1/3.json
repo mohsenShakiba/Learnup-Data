@@ -1,0 +1,202 @@
+[
+  {
+    "Type": 1,
+    "Question": "خودکار",
+    "Options": [
+      {"Text": "pencil", "IsCorrect": false},
+      {"Text": "pen", "IsCorrect": true},
+      {"Text": "book", "IsCorrect": false},
+      {"Text": "bag", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "pencil",
+    "Options": [
+      {"Text": "مداد", "IsCorrect": true},
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "کیف", "IsCorrect": false},
+      {"Text": "خودکار", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sara ___ a pencil.",
+    "Options": [
+      {"Text": "has", "IsCorrect": true},
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "have", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "لازم داشتن",
+    "Options": [
+      {"Text": "know", "IsCorrect": false},
+      {"Text": "give", "IsCorrect": false},
+      {"Text": "have", "IsCorrect": false},
+      {"Text": "need", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "have",
+    "Options": [
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "دادن", "IsCorrect": false},
+      {"Text": "داشتن", "IsCorrect": true},
+      {"Text": "گرفتن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you have a pen?",
+    "Options": [
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": false},
+      {"Text": "Do", "IsCorrect": true},
+      {"Text": "Is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کلاس",
+    "Options": [
+      {"Text": "class", "IsCorrect": true},
+      {"Text": "teacher", "IsCorrect": false},
+      {"Text": "book", "IsCorrect": false},
+      {"Text": "student", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "go",
+    "Options": [
+      {"Text": "ماندن", "IsCorrect": false},
+      {"Text": "آمدن", "IsCorrect": false},
+      {"Text": "رفتن", "IsCorrect": true},
+      {"Text": "نشستن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I need a pencil ___ class.",
+    "Options": [
+      {"Text": "too", "IsCorrect": false},
+      {"Text": "for", "IsCorrect": true},
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "of", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sorry, I ___ have a pen.",
+    "Options": [
+      {"Text": "doesn’t", "IsCorrect": false},
+      {"Text": "not", "IsCorrect": false},
+      {"Text": "no", "IsCorrect": false},
+      {"Text": "don’t", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "ببخشید",
+    "Options": [
+      {"Text": "please", "IsCorrect": false},
+      {"Text": "thanks", "IsCorrect": false},
+      {"Text": "sorry", "IsCorrect": true},
+      {"Text": "welcome", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "student",
+    "Options": [
+      {"Text": "معلم", "IsCorrect": false},
+      {"Text": "دوست", "IsCorrect": false},
+      {"Text": "نویسنده", "IsCorrect": false},
+      {"Text": "دانش‌آموز", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sam ___ a pen for class.",
+    "Options": [
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "needs", "IsCorrect": true},
+      {"Text": "need", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "برای",
+    "Options": [
+      {"Text": "from", "IsCorrect": false},
+      {"Text": "and", "IsCorrect": false},
+      {"Text": "of", "IsCorrect": false},
+      {"Text": "for", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "book",
+    "Options": [
+      {"Text": "کتاب", "IsCorrect": true},
+      {"Text": "کلاس", "IsCorrect": false},
+      {"Text": "خودکار", "IsCorrect": false},
+      {"Text": "مداد", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Do you ___ it?",
+    "Options": [
+      {"Text": "need", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "needs", "IsCorrect": false},
+      {"Text": "to need", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "اینجا",
+    "Options": [
+      {"Text": "near", "IsCorrect": false},
+      {"Text": "here", "IsCorrect": true},
+      {"Text": "there", "IsCorrect": false},
+      {"Text": "where", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "teacher",
+    "Options": [
+      {"Text": "نویسنده", "IsCorrect": false},
+      {"Text": "معلم", "IsCorrect": true},
+      {"Text": "دانش‌آموز", "IsCorrect": false},
+      {"Text": "هم‌کلاسی", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Here you ___.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "has", "IsCorrect": false},
+      {"Text": "go", "IsCorrect": true},
+      {"Text": "goes", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ welcome.",
+    "Options": [
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "You", "IsCorrect": false},
+      {"Text": "Your", "IsCorrect": false},
+      {"Text": "You’re", "IsCorrect": true}
+    ]
+  }
+]
