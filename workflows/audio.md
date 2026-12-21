@@ -57,3 +57,45 @@ and 1,040 ms after a question directed to the other speaker. It leaves
 connected phrases intact when there is no clean place to pause.
 
 Listen for clear names, questions, contractions, and complete word endings.
+
+## Publish existing recordings to Learnup
+
+Run these commands from the Language project. The audio environment needs the
+dependencies in `scripts/requirements-audio.txt`, including psycopg. The command
+uses the existing Learnup API deployment key and pinned host key in
+`~/.ssh/learnup-test/` and the `learnup_remote` login in `~/.pgpass`.
+
+```sh
+.venv-audio/bin/python -m pip install -r scripts/requirements-audio.txt
+./deploy-audio a1 1-5 --dry-run
+./deploy-audio a1 1-5
+```
+
+The dry run checks the local lesson, recording metadata, files, and ordered
+English turns and speakers in PostgreSQL. Use `1` for a single lesson or
+`1,3-5` for a selection. Each lesson must already exist in the course.
+Publishing uses existing MP3s and consumes no ElevenLabs credits.
+
+The receiver compares SHA-256 checksums and requests only changed or missing
+files. It verifies the upload before replacing files and publishes
+`metadata.json` last. Only the full MP3, the numbered MP3s and the metadata
+are included. The generator cache stays local. Once the receiver confirms the
+installed checksums, the command sets the conversation's `VoiceId` to its
+folder (for example `audio/a1/1`) and sets the voiced flag. Repeating the
+command after an interruption is safe. Audio updates need no application restart.
+
+### Test server configuration
+
+The API service in `/etc/learnup/compose.yaml` mounts
+`/srv/learnup/audio:/files/audio:ro` alongside the existing writable
+`/opt/learnup/files:/files` mount. The host audio directory belongs to
+`learnup-api`. The root-owned executable `/usr/local/lib/learnup/receive-audio`
+is a copy of [the receiver](../scripts/receive_audio.py). The existing forced
+SSH command `/usr/local/lib/learnup/receive` dispatches the exact command
+`audio` to this executable for the API account only. Keep that dispatch when
+updating the server's release scripts.
+
+The player reads `metadata.json` for turn boundaries in milliseconds.
+Play and skip use `conversation.mp3`. Tapping a line plays its numbered clip.
+A deployed file can be checked through the Learnup tunnel at
+`/rest/Mobile/Files/audio/a1/1/metadata.json`.

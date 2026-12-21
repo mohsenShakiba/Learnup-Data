@@ -2,3 +2,6 @@
 __pycache__/
 .venv-audio/
 /audio/.elevenlabs/
+
+# Local development credentials
+/setup.sh
