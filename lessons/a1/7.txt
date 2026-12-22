@@ -1,20 +1,21 @@
 A New Job
 
-مایا از فردا می‌ره سر کار جدیدش و باید صبح زود بیدار شه.
+سارا از فردا می‌ره سر کار جدیدش و باید صبح زود بیدار شه.
 
-A: Maya starts a new job tomorrow.
+A: Sara starts a new job tomorrow.
 B: At the cafe near the park?
 A: Yes. She starts early, at seven every morning.
 B: Seven? She usually gets up at nine!
 A: I know. I need to call her at six.
 B: You? You always sleep until ten!
 
-A: مایا از فردا می‌ره سر کار جدیدش.
+A: سارا از فردا می‌ره سر کار جدیدش.
 B: توی همون کافه‌ی نزدیک پارک؟
 A: آره، کارش زود شروع می‌شه. هر روز صبح ساعت هفت.
-B: هفت؟ مایا معمولاً ساعت نُه از خواب پا می‌شه!
+B: هفت؟ سارا معمولاً ساعت نُه از خواب پا می‌شه!
 A: می‌دونم. باید ساعت شیش بهش زنگ بزنم.
 B: تو؟ تو که همیشه تا ساعت ده می‌خوابی!
 
 Vocabulary: always, early, every, get, get up, her, job, know, morning, she, sleep, tomorrow, until, up, usually
 Core Vocabs: job, tomorrow, every, morning, early, late, usually, always, never, sleep, until
+Speakers: A=Sam, B=Alex

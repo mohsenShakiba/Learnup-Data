@@ -28,3 +28,4 @@ A: می‌دونستم!
 
 Vocabulary: about, big, cheese, eat, free, hey, hungry, just, last, night, people, pizza, restaurant, salad, sit, think, window
 Core Vocabs: restaurant, open, closed, last, night, hungry, eat, sit, window, free, people, just, salad, small, big, cheese, pizza
+Speakers: A=Sam, B=Alex

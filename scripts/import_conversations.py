@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+from __future__ import annotations
+
 import argparse
 import mimetypes
 import sys
@@ -65,7 +67,11 @@ def get_lesson_order(path: Path) -> int:
 def build_multipart(path: Path) -> tuple[bytes, str]:
     boundary = uuid.uuid4().hex
     content_type = mimetypes.guess_type(path.name)[0] or "text/plain"
+    # The speaker assignments are local recording instructions.
     file_bytes = path.read_bytes()
+    lesson, newline, footer = file_bytes.rstrip().rpartition(b"\n")
+    if newline and footer.lstrip().startswith(b"Speakers:"):
+        file_bytes = lesson + newline
 
     lines = [
         f"--{boundary}".encode("utf-8"),

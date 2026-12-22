@@ -10,7 +10,7 @@ A: She works at the cafe across from the old hospital.
 B: Would you like anything else?
 A: Yes, I’d like a card, too.
 B: What should I write on it?
-A: “Happy birthday, Anna!”
+A: “Happy birthday, Sara!”
 B: Wait, I think I know her! She makes my coffee sometimes.
 A: Really?
 B: Yes! I’ll put in one more flower. This one’s from me.
@@ -23,10 +23,11 @@ A: همسرم توی کافه‌ی روبه‌روی بیمارستان قدیم
 B: چیز دیگه‌ای هم می‌خواین؟
 A: بله، یه کارت هم می‌خوام.
 B: روش چی بنویسم؟
-A: «آنا، تولدت مبارک!»
+A: «سارا، تولدت مبارک!»
 B: اِ، فکر کنم می‌شناسمش! بعضی وقتا برام قهوه درست می‌کنه.
 A: جدی؟
 B: آره! یه شاخه گل دیگه هم می‌ذارم. این یکی از طرف من!
 
 Vocabulary: across, address, anything, card, flower, hospital, more, old, send, sometimes, use, wife, write
 Core Vocabs: I'd like, Would you like, send, flower, wife, husband, around, leave, address, use, across, old, new, hospital, anything, else, write, card, birthday, coffee, sometimes, more
+Speakers: A=Alex, B=Mia

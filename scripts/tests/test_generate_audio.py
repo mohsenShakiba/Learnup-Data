@@ -24,7 +24,7 @@ class AudioTests(unittest.TestCase):
         self.path.parent.mkdir(parents=True)
         self.path.write_text(
             "Greetings\n\nسلام\n\nA: Hi, I'm Sam.\nB: Hello.\n\n"
-            "A: سلام.\nB: سلام.\n\nVocabulary: hello\nCore Vocabs: hi\n",
+            "A: سلام.\nB: سلام.\n\nVocabulary: hello\nCore Vocabs: hi\nSpeakers: A=Sam, B=Sara\n",
             encoding="utf-8",
         )
 
@@ -33,6 +33,32 @@ class AudioTests(unittest.TestCase):
                          ("Greetings", [("A", "Hi, I'm Sam."), ("B", "Hello.")]))
         self.path.write_text("Hello\nA: Hi!\nB: Hi!\nVocabulary: hi\n")
         self.assertEqual(audio.read_lesson(self.path)[1], [("A", "Hi!"), ("B", "Hi!")])
+
+    def test_revised_lesson_requires_two_known_characters(self):
+        lesson = self.path.read_text(encoding="utf-8").split("Speakers:")[0]
+        with patch.object(audio, "ROOT", self.root):
+            for footer in ("", "Speakers: A=Sam", "Speakers: A=Sam, B=Sam",
+                           "Speakers: A=Sam, B=Unknown", "Speakers: A=Sam, A=Mia",
+                           "Speakers: A=Sam, B=Sara\nSpeakers: A=Alex, B=Mia"):
+                with self.subTest(footer=footer), self.assertRaises(ValueError):
+                    self.path.write_text(lesson + footer, encoding="utf-8")
+                    audio.lesson_turns("a1", 1)
+
+    def test_lesson_assignments_follow_labels_when_b_starts(self):
+        self.path.write_text("Greetings\nB: Hi!\nA: Hello!\nVocabulary: hello\n"
+                             "Core Vocabs: hi\nSpeakers: A=Mia, B=Alex\n")
+        with patch.object(audio, "ROOT", self.root):
+            _, turns = audio.lesson_turns("a1", 1)
+        self.assertEqual(json.loads(audio.request_body(turns))["inputs"], [
+            {"text": "Hi!", "voice_id": audio.VOICES["Alex"]},
+            {"text": "Hello!", "voice_id": audio.VOICES["Mia"]},
+        ])
+
+    def test_unrevised_lesson_keeps_original_voices(self):
+        with patch.object(audio, "ROOT", self.root):
+            self.path.write_text("Greetings\nA: Hi!\nB: Hi!\nVocabulary: hi\n")
+            _, turns = audio.lesson_turns("a1", 1)
+            self.assertEqual([t["voice"] for t in turns], [audio.VOICES["Sam"], audio.VOICES["Sara"]])
 
     def test_ranges_and_filename_variants(self):
         self.assertEqual(audio.lesson_numbers("1-3,2,5"), [1, 2, 3, 5])

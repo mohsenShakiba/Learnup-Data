@@ -4,7 +4,7 @@ Use this guide to review an existing English conversation and turn it into a sho
 
 ## Start in a new chat
 
-> Follow `workflows/a1_conversations.md` and update the next A1 conversation. Work on one lesson, including the Persian summary, translation, both vocabulary lists, and first-use checks. Show me the revised dialogue.
+> Follow `workflows/a1_conversations.md` and update the next A1 conversation. Work on one lesson, including the Persian summary, translation, both vocabulary lists, speaker assignments, and first-use checks. Show me the revised dialogue.
 
 For a specific lesson, replace “the next A1 conversation” with its ID, such as **A1/6**. For feedback only, ask “Review A1/6 and suggest improvements without editing.”
 
@@ -12,18 +12,11 @@ For a specific lesson, replace “the next A1 conversation” with its ID, such 
 
 - Work in `lessons/a1/`. Read the leading digits as an integer, so `6.txt` and `06_a_cafe_near_here.txt` both mean A1/6. Ignore drafts starting with `_`. Sort numerically. Check for duplicate IDs before renaming.
 - For “next,” find the lowest numbered conversation that still needs conversion. Check its contents as well as its filename. A vocabulary edit in a later lesson does not mean the whole lesson is complete.
-- Read the current file, the preceding lesson if there is one, and relevant appearances of the same characters. Preserve the user’s latest edits. For a review, give an opinion and a concrete alternative. For an update, apply the requested version and revise the summary, translation, and vocabulary to match.
+- Read the current file and the preceding lesson if there is one. Preserve the user’s latest edits. For a review, give an opinion and a concrete alternative. For an update, apply the requested version and revise the summary, translation, vocabulary, and speaker assignments to match.
 
-## 2. Keep the characters consistent
+## 2. Choose the speakers
 
-| Character | Persian | Established background |
-| --- | --- | --- |
-| Sam | سَم | A student from France |
-| Sara | سارا | Sam’s friend and classmate |
-| Alex Lee | الکس لی | A teacher at Mia’s school |
-| Mia | میا | The new English teacher |
-
-Reuse these characters when the role fits. Keep a supporting character when the scene needs one. Maya (مایا) helps look for the book in A1/5. Keep her distinct from Mia. Avoid introducing a similar spelling such as Mya by accident. Leave unnamed speakers unnamed unless the scene needs an introduction.
+Follow [Characters and voices](characters.md). Assign two different speakers from Sam, Alex, Sara, and Mia, including for unnamed roles. Record the assignments on the lesson’s final `Speakers:` line. Keep their names and voices fixed. Their backgrounds can change from lesson to lesson.
 
 ## 3. Revise the English
 
@@ -31,7 +24,7 @@ Reuse these characters when the role fits. Keep a supporting character when the 
 2. Look up the lesson number in the [A1 grammar map](../grammars/a1_grammar_to_lessons.csv). Follow [Grammar Progression](grammar_progression.md) for the structures learners should produce. Give the current grammar point a natural use, such as *at home* and *at nine* for place and time.
 3. Keep the dialogue easy to say aloud. Use everyday American English, short turns, and natural contractions such as “I’m,” “it’s,” and “you’re.” Keep full forms where speech requires them, as in “Yes, I am.”
 4. A slightly advanced line can work when the situation makes its meaning clear. “Let me help you” works early. “Let me help you find it” adds a third verb. Simplify language that needs several new explanations. Using a line in the dialogue does not qualify it as a core expression or move the formal grammar lesson forward.
-5. Read the exchange aloud without the title or summary. Keep useful repetition and vary mechanical exchanges. In A1/5, “Is it on the table?” followed by “Maybe it’s in your bag” gives Maya two different ways to help. Apply the plausibility and wording checks in [Dialogue](dialog.md).
+5. Read the exchange aloud without the title or summary. Keep useful repetition and vary mechanical exchanges. In A1/5, “Is it on the table?” followed by “Maybe it’s in your bag” gives Sara two different ways to help. Apply the plausibility and wording checks in [Dialogue](dialog.md).
 
 ## 4. Write the Persian
 
@@ -89,7 +82,7 @@ In A1/4, *early* and *finish* appear only in the core list.
 
 ## 6. Save and verify
 
-Save as UTF-8 in `lessons/a1/<number>.txt`, such as `6.txt`. Rename the original in place. Keep the title on the first line. Follow the spacing in A1/3, with no extra section headings or blank line between the vocabulary lists.
+Save as UTF-8 in `lessons/a1/<number>.txt`, such as `6.txt`. Rename the original in place. Keep the title on the first line. End with `Vocabulary:`, `Core Vocabs:`, and `Speakers:` on three consecutive lines, as in A1/3.
 
 ```text
 A Pen for Class
@@ -110,19 +103,20 @@ B: نه، بیا. (بفرمایید)
 A: ممنون!
 B: خواهش می‌کنم.
 
-Vocabulary: class, do, for, go, have, here, it, need, not, pen, pencil, sorry, welcome
+Vocabulary: class, do, for, go, have, here, it, need, no, not, pen, pencil, sorry, thank
 Core Vocabs: pen, pencil, class, have, need, sorry, Here you go, You're welcome
+Speakers: A=Sam, B=Sara
 ```
 
 Use as many turns as the scene needs. Run the level check from the project root on each edited lesson with its actual filename. This example assumes A1/6 has been converted.
 
 ```sh
 python3 scripts/level_check.py lessons/a1/6.txt a1
-python3 -m unittest scripts.tests.test_a1_expressions
+python3 -m unittest scripts.tests.test_a1_expressions scripts.tests.test_a1_cast
 ```
 
 - Inspect above-level and unlisted words. The checker can split contractions. Review the title, grammar, first uses, and Persian separately.
 - Check added core partners manually for level and meaning. The level checker reads dialogue only. Verify that a core-only change leaves `Vocabulary:` and both trackers untouched.
-- Verify that the two dialogues have the same number and order of speakers. Check the summary against the final scene and reread the conversation after any vocabulary changes.
+- Verify that both dialogues use the same labels in the same order and that the final `Speakers:` line matches who speaks. Check the summary against the final scene and reread the conversation after any vocabulary changes.
 - Confirm one active file per lesson ID. Verify every A1 lemma occurs in exactly one tracker, with the used list alphabetized and the missing list in source order. Review the changes for unintended edits.
 - In the reply, link the lesson and show the revised conversation, core items, and new-word count. Mention any other files changed and unresolved checks. Leave the next lesson for the next request.

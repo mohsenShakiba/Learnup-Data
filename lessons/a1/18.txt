@@ -1,15 +1,15 @@
 Clothes in the Rain
 
-بارون گرفته و لیلا می‌ترسه دامن بنفشش خیس بشه.
+بارون گرفته و میا می‌ترسه دامن بنفشش خیس بشه.
 
-A: Leila, it’s raining! Your clothes are getting wet.
+A: Mia, it’s raining! Your clothes are getting wet.
 B: Oh no! Can you bring them in?
 A: Yes. Where should I put these shirts?
 B: On the chair, please. Is my purple skirt wet, too?
 A: No, it’s dry. I brought it in this morning.
 B: Oh, good! I want to wear it to the party tonight.
 
-A: لیلا، داره بارون میاد! لباس‌هات دارن خیس می‌شن.
+A: میا، داره بارون میاد! لباس‌هات دارن خیس می‌شن.
 B: وای! می‌تونی بیاریشون تو؟
 A: آره. این پیراهن‌ها رو کجا بذارم؟
 B: لطفاً بذارشون روی صندلی. دامن بنفشم هم خیس شده؟
@@ -18,3 +18,4 @@ B: آخیش! می‌خوام برای مهمونی امشب بپوشمش.
 
 Vocabulary: chair, clothes, dry, purple, put, rain, shirt, skirt, these, wear, wet
 Core Vocabs: rain, clothes, wet, dry, bring, shirt, put, chair, purple, skirt, wear
+Speakers: A=Sam, B=Mia

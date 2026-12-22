@@ -25,14 +25,17 @@ Set `ELEVENLABS_API_KEY` in the environment or put the key on one line in
 
 Use `--lessons 1` for a single lesson or `--lessons 1,4` for selected lessons.
 The script accepts both `1.txt` and `01_meeting_someone_new.txt` and stops
-if two files share an ID. Add `--dry-run` to check file selection without
-generating audio. The script skips unchanged lessons.
+if two files share an ID. Add `--dry-run` to check file selection and A/B
+assignments without generating audio. The script skips unchanged lessons.
+
+Follow [Characters and voices](characters.md) before recording. The generator
+reads the final `Speakers:` line in each lesson, such as `Speakers: A=Mia, B=Sam`
+in [A1/4](../lessons/a1/4.txt). Lessons with `Core Vocabs:` require two distinct
+characters. Older lessons without either line retain the Sam and Sara voices.
 
 Each generation sends only the English dialogue, voice IDs and synthesis
 settings to the [ElevenLabs dialogue API](https://elevenlabs.io/docs/api-reference/text-to-dialogue/convert-with-timestamps).
-Each new take uses one request and can consume paid credits. To change the cast,
-edit `CAST` and `VOICES` in the script. Keep Sam's voice consistent across
-lessons 1 and 4.
+Each new take uses one request and can consume paid credits.
 
 The original audio and timing data are cached in `audio/.elevenlabs/` and
 excluded from Git. The cache is keyed by the English lines, voices, model,
@@ -71,8 +74,9 @@ uses the existing Learnup API deployment key and pinned host key in
 ./deploy-audio a1 1-5
 ```
 
-The dry run checks the local lesson, recording metadata, files, and ordered
-English turns and speakers in PostgreSQL. Use `1` for a single lesson or
+The dry run checks the recording’s voice IDs against the local cast, verifies
+the files and metadata, and checks the ordered English turns and speakers in
+PostgreSQL. Use `1` for a single lesson or
 `1,3-5` for a selection. Each lesson must already exist in the course.
 Publishing uses existing MP3s and consumes no ElevenLabs credits.
 

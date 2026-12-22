@@ -1,8 +1,8 @@
 A New Plant
 
-لیلا به دوستش می‌گه چطور از گیاه جدیدش نگهداری می‌کنه.
+میا به دوستش می‌گه چطور از گیاه جدیدش نگهداری می‌کنه.
 
-A: Leila, the new plant is beautiful!
+A: Mia, the new plant is beautiful!
 B: Thank you!
 A: Does it need a lot of water?
 B: No, it’s easy to take care of. I water it once a week.
@@ -12,7 +12,7 @@ A: How much is a small one?
 B: Five dollars.
 A: Great! I want one for the garden.
 
-A: لیلا، گیاه جدیدت خیلی قشنگه!
+A: میا، گیاه جدیدت خیلی قشنگه!
 B: ممنون!
 A: خیلی آب می‌خواد؟
 B: نه، نگهداریش راحته. هفته‌ای یه بار بهش آب می‌دم.
@@ -24,3 +24,4 @@ A: چه خوب! برای باغچه یه دونه می‌خوام.
 
 Vocabulary: beautiful, care, dollar, easy, garden, local, lot, market, much, of, once, plant, water, week
 Core Vocabs: plant, beautiful, easy, hard, care, water, once, week, market, much, dollar, garden
+Speakers: A=Sam, B=Mia

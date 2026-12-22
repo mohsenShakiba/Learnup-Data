@@ -27,7 +27,7 @@ The groups reflect the original writing priorities. Conversation numbers show wh
 - [x] **[Basic adjectives](a1-basic-adjectives.json)** · [A1/2](../lessons/a1/2.txt)\
   Compare *a new book* with *The book is new.* Pair *a new book* with «یک کتاب جدید» to show how adjective placement differs in Persian. Use the same book in the two companion lessons on articles and basic plurals.
 - [x] **[Object pronouns](a1-object-pronouns.json)** · [A1/7](../lessons/a1/7.txt)\
-  Pair “She usually gets up at nine!” with “I need to call her at six.” Both pronouns refer to Maya. Show *I → me, you → you, he → him, she → her, it → it, we → us, they → them*. Include an example after a preposition. The [A1 vocabulary notes](../vocabs/a1-c1-translated.csv) explain individual forms. Focus on how learners choose between them in a sentence.
+  Pair “She usually gets up at nine!” with “I need to call her at six.” Both pronouns refer to Sara. Show *I → me, you → you, he → him, she → her, it → it, we → us, they → them*. Include an example after a preposition. The [A1 vocabulary notes](../vocabs/a1-c1-translated.csv) explain individual forms. Focus on how learners choose between them in a sentence.
 - [x] **[Countable and uncountable nouns](a1-countable-and-uncountable-nouns.json)** · [A1/9](../lessons/a1/9.txt)\
   Compare *a plant*, *two plants*, and *water*. Show how a unit lets us count *two glasses of water*. Revisit articles with *water / the water*. In the dialogue, “How much is a small one?” asks about price. Introduce *a lot of water* and contrast general *plants* with specific *the plants*. Save the quantity comparison for A1/28.
 - [x] **[Some and any](a1-some-and-any.json)** · [A1/20](../lessons/a1/20.txt)\

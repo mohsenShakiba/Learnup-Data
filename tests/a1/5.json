@@ -41,7 +41,7 @@
   },
   {
     "Type": 3,
-    "Question": "___ Maya have the book?",
+    "Question": "___ Sara have the book?",
     "Options": [
       {"Text": "Do", "IsCorrect": false},
       {"Text": "Does", "IsCorrect": true},
@@ -81,7 +81,7 @@
   },
   {
     "Type": 3,
-    "Question": "Maya ___ need the book.",
+    "Question": "Sara ___ need the book.",
     "Options": [
       {"Text": "doesn’t", "IsCorrect": true},
       {"Text": "isn’t", "IsCorrect": false},

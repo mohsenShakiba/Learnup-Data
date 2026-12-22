@@ -20,3 +20,4 @@ A: فکر خوبیه.
 
 Vocabulary: at, but, call, first, good, home, idea, late, nine, start, time
 Core Vocabs: home, time, start, finish, early, late, call, idea
+Speakers: A=Mia, B=Sam

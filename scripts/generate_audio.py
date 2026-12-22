@@ -27,13 +27,11 @@ REPLY_MS = 920
 ANSWER_MS = 1040
 MODEL = "eleven_v4"
 VOICES = {
-    "m1": "bIHbv24MWmeRgasZH58o",  # Will
-    "f1": "cgSgspJ2msm6clMCkdW9",  # Jessica
-    "m2": "cjVigY5qzO86Huf0OWal",  # Eric
-    "f2": "EXAVITQu4vr4xnSDxMaL",  # Sarah
+    "Sam": "bIHbv24MWmeRgasZH58o",  # Will
+    "Sara": "cgSgspJ2msm6clMCkdW9",  # Jessica
+    "Alex": "cjVigY5qzO86Huf0OWal",  # Eric
+    "Mia": "EXAVITQu4vr4xnSDxMaL",  # Sarah
 }
-# Sam is A in lesson 1 and B in lesson 4.
-CAST = {("a1", 2): ("m2", "f2"), ("a1", 4): ("f2", "m1"), ("a1", 5): ("m2", "f1")}
 
 
 def lesson_numbers(value):
@@ -61,7 +59,7 @@ def read_lesson(path):
     turns = []
     for line in lines[1:]:
         line = line.strip()
-        if line.startswith(("Vocabulary:", "Core Vocabs:")):
+        if line.startswith(("Vocabulary:", "Core Vocabs:", "Speakers:")):
             break
         match = re.fullmatch(r"([AB]):\s*(.*)", line)
         if not match:
@@ -81,13 +79,32 @@ def read_lesson(path):
     return lines[0].strip(), turns
 
 
+def read_cast(path):
+    """Read the lesson's A/B assignments independently of who speaks first."""
+    lines = path.read_text(encoding="utf-8-sig").rstrip().splitlines()
+    speakers = [line.strip() for line in lines if line.strip().startswith("Speakers:")]
+    if not speakers:
+        if any(line.strip().startswith("Core Vocabs:") for line in lines):
+            raise ValueError(f"Missing Speakers: line after Core Vocabs: in {path}")
+        # Keep the original voices for lessons that haven't been converted yet.
+        return {"A": "Sam", "B": "Sara"}
+    if len(speakers) != 1 or speakers[0] != lines[-1].strip():
+        raise ValueError(f"Expected one Speakers: line at the end of {path}")
+    match = re.fullmatch(r"Speakers: A=(\w+), B=(\w+)", speakers[0])
+    if not match:
+        raise ValueError(f"Expected 'Speakers: A=Sam, B=Sara' format in {path}")
+    a, b = match.groups()
+    if a not in VOICES or b not in VOICES or a == b:
+        raise ValueError(f"Choose two different characters from {', '.join(VOICES)} in {path}")
+    return {"A": a, "B": b}
+
+
 def lesson_turns(level, number):
     path = find_lesson(ROOT / "lessons" / level, number)
     title, dialogue = read_lesson(path)
-    cast = CAST.get((level, number), ("m1", "f1"))
-    voices = dict(zip("AB", (VOICES[name] for name in cast)))
+    cast = read_cast(path)
     turns = [
-        {"speaker": speaker, "voice": voices[speaker], "text": text, "file": f"{i:02d}.mp3"}
+        {"speaker": speaker, "voice": VOICES[cast[speaker]], "text": text, "file": f"{i:02d}.mp3"}
         for i, (speaker, text) in enumerate(dialogue, start=1)
     ]
     return title, turns
@@ -344,6 +361,10 @@ def generate(args, number):
     }
     folder = args.output / args.level / str(number)
     label = f"{args.level}/{number} {title} ({len(turns)} turns, ElevenLabs)"
+    if args.dry_run:
+        characters = {voice: name for name, voice in VOICES.items()}
+        cast = {t["speaker"]: characters[t["voice"]] for t in turns}
+        label += f" [A={cast['A']}, B={cast['B']}]"
     # Avoid another paid request when only the script or Persian translation changes.
     settings = [metadata, SENTENCE_MS, REPLY_MS, ANSWER_MS]
     metadata["fingerprint"] = hashlib.sha256(json.dumps(settings, sort_keys=True).encode()).hexdigest()

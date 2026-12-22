@@ -18,7 +18,7 @@
       {
         "title": "صفت‌های ملکی",
         "htmlTag": 0,
-        "content": "Maya, you left your bag on my desk yesterday.",
+        "content": "Sara, you left your bag on my desk yesterday.",
         "order": 2,
         "language": "en",
         "voiceId": 0
@@ -26,7 +26,7 @@
       {
         "title": "صفت‌های ملکی",
         "htmlTag": 0,
-        "content": "«مایا، دیروز کیفت رو روی میزم جا گذاشتی.»",
+        "content": "«سارا، دیروز کیفت رو روی میزم جا گذاشتی.»",
         "order": 3,
         "language": "fa",
         "voiceId": 0
@@ -34,7 +34,7 @@
       {
         "title": "صفت‌های ملکی",
         "htmlTag": 0,
-        "content": "کیف مال مایاست و میز مال دوستش. در فارسی «ـت» و «ـم» به اسم می‌چسبند. در انگلیسی your یا my قبل از اسم می‌آید.",
+        "content": "کیف مال ساراست و میز مال دوستش. در فارسی «ـت» و «ـم» به اسم می‌چسبند. در انگلیسی your یا my قبل از اسم می‌آید.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
@@ -82,7 +82,7 @@
       {
         "title": "یک چتر از زبان دو نفر",
         "htmlTag": 0,
-        "content": "مایا می‌گوید my umbrella و دوستش دربارهٔ همان چتر می‌گوید your umbrella. اینجا under یعنی «زیر».",
+        "content": "سارا می‌گوید my umbrella و دوستش دربارهٔ همان چتر می‌گوید your umbrella. اینجا under یعنی «زیر».",
         "order": 10,
         "language": "fa",
         "voiceId": 0
@@ -106,7 +106,7 @@
       {
         "title": "کیف او یا کیف آن‌ها؟",
         "htmlTag": 0,
-        "content": "«کیفش (مال سَم)»\n«کیفش (مال مایا)»",
+        "content": "«کیفش (مال سَم)»\n«کیفش (مال سارا)»",
         "order": 13,
         "language": "fa",
         "voiceId": 0
@@ -114,7 +114,7 @@
       {
         "title": "کیف او یا کیف آن‌ها؟",
         "htmlTag": 0,
-        "content": "در فارسی هر دو می‌شود «کیفش». در انگلیسی برای سَم از his و برای مایا از her استفاده می‌کنیم. صاحب کیف مهم است.",
+        "content": "در فارسی هر دو می‌شود «کیفش». در انگلیسی برای سَم از his و برای سارا از her استفاده می‌کنیم. صاحب کیف مهم است.",
         "order": 14,
         "language": "fa",
         "voiceId": 0
@@ -170,7 +170,7 @@
       {
         "title": "دو کاربرد her",
         "htmlTag": 0,
-        "content": "بعد از call، ضمیر her به خود مایا اشاره می‌کند. قبل از bag، صفت ملکی her می‌گوید کیف مال مایاست.",
+        "content": "بعد از call، ضمیر her به خود سارا اشاره می‌کند. قبل از bag، صفت ملکی her می‌گوید کیف مال ساراست.",
         "order": 21,
         "language": "fa",
         "voiceId": 0

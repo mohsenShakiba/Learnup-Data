@@ -1,8 +1,8 @@
 A Book at Home
 
-مایا کتابی که برای کلاس لازم داره رو پیدا نمی کنه.
+سارا به دوستش کمک می‌کنه کتابی رو که برای کلاس لازم داره پیدا کنه.
 
-A: Maya, where’s my book?
+A: Sara, where’s my book?
 B: The green one?
 A: Yes. I need it for class.
 B: Let me help you. Is it on the table?
@@ -13,7 +13,7 @@ B: Oh, here it is! It’s on the sofa.
 A: Thank you!
 B: You’re welcome.
 
-A: مایا، کتابم کجاست؟
+A: سارا، کتابم کجاست؟
 B: همون سبزه؟
 A: آره، برای کلاس لازمش دارم.
 B: بذار کمکت کنم. روی میزه؟
@@ -26,3 +26,4 @@ B: خواهش می‌کنم.
 
 Vocabulary: bag, book, green, help, in, let, maybe, me, on, sofa, table
 Core Vocabs: table, bag, sofa, maybe, green, red, blue, here, there, help
+Speakers: A=Alex, B=Sara

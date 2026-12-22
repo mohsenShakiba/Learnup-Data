@@ -1,15 +1,15 @@
 A Cafe Near Here
 
-یکی از دوستای مایا ازش می‌پرسه همین نزدیکی‌ها کافه‌ای هست یا نه.
+یکی از دوستای سارا ازش می‌پرسه همین نزدیکی‌ها کافه‌ای هست یا نه.
 
-A: Maya, is there a cafe near here?
+A: Sara, is there a cafe near here?
 B: There are two. There’s one near the park and one next to the school.
 A: Is the one near the park open now?
 B: No, but the one next to the school is open.
 A: Great! I really want a coffee.
 B: Me too. Let’s go!
 
-A: مایا، همین نزدیکی‌ها کافه‌ای هست؟
+A: سارا، همین نزدیکی‌ها کافه‌ای هست؟
 B: دو تا هست. یکی نزدیک پارکه، یکی هم کنار مدرسه.
 A: اونی که نزدیک پارکه الان بازه؟
 B: نه، ولی اونی که کنار مدرسه‌ست بازه.
@@ -18,3 +18,4 @@ B: منم همین‌طور. بریم!
 
 Vocabulary: cafe, coffee, great, near, next, next to, now, open, park, really, there, us, want
 Core Vocabs: cafe, coffee, near, far, park, school, open, closed
+Speakers: A=Mia, B=Sara

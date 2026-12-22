@@ -1,16 +1,16 @@
 Meeting Someone New
 
-سَم و آنا با هم آشنا می‌شن و می‌گن اهل کجان.
+سَم و سارا با هم آشنا می‌شن و می‌گن اهل کجان.
 
 A: Hi! My name is Sam. What’s your name?
-B: Hello, Sam. I’m Anna. Nice to meet you.
+B: Hello, Sam. I’m Sara. Nice to meet you.
 A: Nice to meet you too.
 B: Where are you from?
 A: I’m from France. And you?
 B: I’m from Italy.
 
 A: سلام! اسم من سَمه. اسم تو چیه؟
-B: سلام سَم. من آنام. از آشنایی باهات خوشحالم.
+B: سلام سَم. من سارام. از آشنایی باهات خوشحالم.
 A: منم از آشنایی باهات خوشحالم.
 B: اهل کجایی؟
 A: من اهل فرانسه‌ام. تو چطور؟
@@ -18,3 +18,4 @@ B: من اهل ایتالیا هستم.
 
 Vocabulary: and, from, hello, hi, meet, my, name, nice, to, too, what, where, you, your
 Core Vocabs: hi, bye, hello, goodbye, yes, no, I, you, name, my, your, where, meet, Nice to meet you
+Speakers: A=Sam, B=Sara

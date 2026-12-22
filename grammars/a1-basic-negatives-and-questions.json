@@ -106,7 +106,7 @@
       {
         "title": "سؤال با do و does",
         "htmlTag": 0,
-        "content": "Maya has the book.\nDoes Maya have the book?",
+        "content": "Sara has the book.\nDoes Sara have the book?",
         "order": 13,
         "language": "en",
         "voiceId": 0
@@ -114,7 +114,7 @@
       {
         "title": "سؤال با do و does",
         "htmlTag": 0,
-        "content": "«کتاب دست مایاست.»\n«کتاب دست مایاست؟»",
+        "content": "«کتاب دست ساراست.»\n«کتاب دست ساراست؟»",
         "order": 14,
         "language": "fa",
         "voiceId": 0
@@ -154,7 +154,7 @@
       {
         "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
-        "content": "I don’t have the book.\nMaya doesn’t have the book.",
+        "content": "I don’t have the book.\nSara doesn’t have the book.",
         "order": 19,
         "language": "en",
         "voiceId": 0
@@ -162,7 +162,7 @@
       {
         "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
-        "content": "«کتاب دست من نیست.»\n«کتاب دست مایا نیست.»",
+        "content": "«کتاب دست من نیست.»\n«کتاب دست سارا نیست.»",
         "order": 20,
         "language": "fa",
         "voiceId": 0

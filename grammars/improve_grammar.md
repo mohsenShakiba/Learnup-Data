@@ -53,7 +53,7 @@ Follow the [grammar writing guide](../workflows/grammar_progression.md#writing-a
 - [x] **[Present simple](a1-present-simple.json) · [A1/3](../lessons/a1/3.txt)**\
   Use *I have a pencil / Sara has a pencil* for the change of subject. Show how *Do you have a pen?* becomes *Do you have one?* once both speakers know what *one* means. Keep spelling examples brief and teach the full *do/does* contrast in A1/5.
 - [x] **[Basic negatives and questions](a1-basic-negatives-and-questions.json) · [A1/5](../lessons/a1/5.txt)**\
-  Teach the choice between *be* and ordinary verbs here. Show *The book is here → Is the book here?* beside *Maya has the book → Does Maya have the book?* Give the negative and short answers for each. Explain why *does* takes the third-person ending and *have* stays in its base form.
+  Teach the choice between *be* and ordinary verbs here. Show *The book is here → Is the book here?* beside *Sara has the book → Does Sara have the book?* Give the negative and short answers for each. Explain why *does* takes the third-person ending and *have* stays in its base form.
 - [x] **[There is / There are](a1-there-is-there-are.json) · [A1/6](../lessons/a1/6.txt)**\
   Use the two cafés from the conversation. Compare *There’s a cafe near here* with *There are two cafes near here*. Pair each question with both matching answers, including *Yes, there is / No, there isn’t* and *Yes, there are / No, there aren’t*. Contrast introducing a café with describing it in *It’s open*. Save *any* for A1/20.
 - [x] **[Past simple](a1-past-simple.json) · [A1/11](../lessons/a1/11.txt)**\
@@ -64,7 +64,7 @@ Follow the [grammar writing guide](../workflows/grammar_progression.md#writing-a
 ## Rework the longer or incomplete lessons
 
 - [x] **[Adverbs of frequency](a1-adverbs-of-frequency.json) · [A1/7](../lessons/a1/7.txt)**\
-  Use Maya’s routine to compare *She usually gets up early* and *She’s usually late*. Put *always, usually, often, sometimes,* and *never* in order. Explain why *never* already makes the meaning negative. Revisit frequency with *How often?* and *once a week* after question words.
+  Use Sara’s routine to compare *She usually gets up early* and *She’s usually late*. Put *always, usually, often, sometimes,* and *never* in order. Explain why *never* already makes the meaning negative. Revisit frequency with *How often?* and *once a week* after question words.
 - [x] **[Question words (wh-)](a1-question-words.json) · [A1/8](../lessons/a1/8.txt)**\
   Use the cake order to pair *What kind?*, *When do you need it?*, and *How long does it take?* with meaningful answers. Replace the abstract formula with two examples showing *be* and *do/does*. Compare *what time*, *how long*, and *how often*. Revisit *which* with the boxes in A1/14 and *how old* with the art class in A1/31. Save *whose* for A2, where the vocabulary list introduces it.
 - [x] **[Should for advice](a1-should-for-advice.json) · [A1/10](../lessons/a1/10.txt)**\
@@ -79,7 +79,7 @@ Follow the [grammar writing guide](../workflows/grammar_progression.md#writing-a
 ## Refine the compact lessons
 
 - [x] **[Contractions](a1-contractions.json) · [A1/1](../lessons/a1/1.txt)**\
-  Use *I am Anna / I’m Anna* and *What is your name? / What’s your name?* from the introduction. Give “Are you from France?” its own translation before the replies. Preserve the contrast between *Yes, I am* and *No, I’m not*. Leave *isn’t* and *aren’t* in A1/5.
+  Use *I am Sara / I’m Sara* and *What is your name? / What’s your name?* from the introduction. Give “Are you from France?” its own translation before the replies. Preserve the contrast between *Yes, I am* and *No, I’m not*. Leave *isn’t* and *aren’t* in A1/5.
 - [x] **[Articles](a1-articles.json) · [A1/2](../lessons/a1/2.txt)**\
   Keep the teacher dialogue. Isolate the article change with *a book / the book*. Compare *an hour* with *a one-hour class*. This keeps the sound contrast within A1 vocabulary. The word *university* is in the A2 list. Leave adjective placement and plural endings to their companion lessons. Keep the full explanation of *water / the water* in the [A1/9 countability lesson](a1-countable-and-uncountable-nouns.json).
 - [x] **[Prepositions of place and time](a1-prepositions-of-place-and-time.json) · [A1/4](../lessons/a1/4.txt)**\

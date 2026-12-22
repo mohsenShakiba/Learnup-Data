@@ -26,7 +26,7 @@ def prepare(level, number):
         raise ValueError(f"Incorrect metadata for {level}/{number}")
     end = 0
     for turn, actual in zip(turns, meta["turns"], strict=True):
-        if any(turn[k] != actual[k] for k in ("speaker", "text", "file")):
+        if any(turn[k] != actual[k] for k in ("speaker", "voice", "text", "file")):
             raise ValueError(f"Stale recording for {title} ({turn['file']})")
         if not end <= actual["start_ms"] < actual["end_ms"] <= meta["duration_ms"]:
             raise ValueError(f"Invalid timing for {title}")

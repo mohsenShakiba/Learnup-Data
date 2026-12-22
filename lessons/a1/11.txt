@@ -22,3 +22,4 @@ B: آره، یکی نزدیک ایستگاه اتوبوسه.
 
 Vocabulary: ago, bus, come, leave, make, minute, miss, mistake, only, say, stop, taxi
 Core Vocabs: bus, stop, miss, I'm sorry, mistake, leave, come, minute, ago, hour, taxi
+Speakers: A=Sara, B=Sam

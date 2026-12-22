@@ -1,8 +1,8 @@
 A Bag and an Umbrella
 
-مایا دیروز کیفش رو روی میز دوستش جا گذاشته.
+سارا دیروز کیفش رو روی میز دوستش جا گذاشته.
 
-A: Maya, you left your bag on my desk yesterday.
+A: Sara, you left your bag on my desk yesterday.
 B: Thanks! Did you see my umbrella?
 A: The black one?
 B: Yes. Where was it?
@@ -11,7 +11,7 @@ B: Let me buy you a coffee.
 A: Only a coffee? I brought your bag and your umbrella!
 B: OK, a coffee and a piece of cake!
 
-A: مایا، دیروز کیفت رو روی میزم جا گذاشتی.
+A: سارا، دیروز کیفت رو روی میزم جا گذاشتی.
 B: ممنون! چترم رو هم دیدی؟
 A: همون مشکیه؟
 B: آره. کجا بود؟
@@ -22,3 +22,4 @@ B: باشه، یه قهوه و یه تیکه کیک!
 
 Vocabulary: black, bring, buy, desk, OK, piece, see, umbrella, under, yesterday
 Core Vocabs: my, your, leave, desk, yesterday, today, umbrella, black, under, Here you go, bring, buy, piece
+Speakers: A=Alex, B=Sara

@@ -31,7 +31,7 @@
   },
   {
     "Type": 3,
-    "Question": "Maya needs ___ early.",
+    "Question": "Sara needs ___ early.",
     "Options": [
       {"Text": "is", "IsCorrect": false},
       {"Text": "does", "IsCorrect": false},
@@ -41,7 +41,7 @@
   },
   {
     "Type": 3,
-    "Question": "Maya usually ___ up at nine.",
+    "Question": "Sara usually ___ up at nine.",
     "Options": [
       {"Text": "to get", "IsCorrect": false},
       {"Text": "get", "IsCorrect": false},
@@ -81,7 +81,7 @@
   },
   {
     "Type": 3,
-    "Question": "Maya’s at home. I need to call ___.",
+    "Question": "Sara’s at home. I need to call ___.",
     "Options": [
       {"Text": "her", "IsCorrect": true},
       {"Text": "we", "IsCorrect": false},
