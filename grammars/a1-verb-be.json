@@ -4,182 +4,206 @@
     "levelId": 1,
     "order": 1,
     "estimatedTimeMinutes": 3,
-    "description": "انتخاب شکل درست فعل be و کاربرد آن در جمله‌های مثبت، منفی و پرسشی",
+    "description": "انتخاب am، is و are با ضمیرهای فاعلی و ساختن جملهٔ منفی و پرسشی",
     "parentGrammarId": 0,
     "lessons": [
       {
-        "title": "فعل to be در زمان حال",
+        "title": "فعل be در زمان حال",
         "htmlTag": 1,
-        "content": "فعل to be در زمان حال",
+        "content": "فعل be در زمان حال",
         "order": 1,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "فعل to be در زمان حال",
+        "title": "فعل be در زمان حال",
         "htmlTag": 0,
-        "content": "فعل to be یعنی «بودن». در زمان حال، فاعل مشخص می‌کند که از am، is یا are استفاده کنیم.",
+        "content": "I am from France.\nI’m from France.",
         "order": 2,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد am با I",
-        "htmlTag": 2,
-        "content": "کاربرد am با I",
+        "title": "فعل be در زمان حال",
+        "htmlTag": 0,
+        "content": "«اهل فرانسه‌ام.»",
         "order": 3,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد am با I",
+        "title": "فعل be در زمان حال",
         "htmlTag": 0,
-        "content": "I am from France.",
+        "content": "در فارسی می‌توانیم «من» را حذف کنیم و بگوییم «اهل فرانسه‌ام». در انگلیسی سَم باید فاعل جمله، یعنی I را هم بگوید. فعل be به معنی «بودن» با I به شکل am می‌آید.",
         "order": 4,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد am با I",
-        "htmlTag": 0,
-        "content": "«من اهل فرانسه‌ام.» فقط با I از am استفاده می‌کنیم.",
+        "title": "اسم یا ضمیر با is",
+        "htmlTag": 2,
+        "content": "اسم یا ضمیر با is",
         "order": 5,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد is با he، she و it",
-        "htmlTag": 2,
-        "content": "کاربرد is با he، she و it",
+        "title": "اسم یا ضمیر با is",
+        "htmlTag": 0,
+        "content": "Sam is here.\nHe is here.",
         "order": 6,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد is با he، she و it",
+        "title": "اسم یا ضمیر با is",
         "htmlTag": 0,
-        "content": "با اسم یک نفر هم از is استفاده می‌کنیم. مثلاً می‌گوییم «Sam is from France.»",
+        "content": "«سَم اینجاست.»\n«اون اینجاست.»",
         "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد is با he، she و it",
+        "title": "اسم یا ضمیر با is",
         "htmlTag": 0,
-        "content": "He is from France.\nShe is from Italy.\nIt is cold.",
+        "content": "Mia is here.\nShe is here.",
         "order": 8,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد is با he، she و it",
+        "title": "اسم یا ضمیر با is",
         "htmlTag": 0,
-        "content": "«او اهل فرانسه است.» اینجا he به مرد یا پسر اشاره می‌کند.\n«او اهل ایتالیاست.» اینجا she به زن یا دختر اشاره می‌کند.\n«هوا سرد است.» از it برای اشاره به اشیا و در جمله‌هایی دربارهٔ هوا استفاده می‌کنیم.",
+        "content": "«میا اینجاست.»\n«اون اینجاست.»",
         "order": 9,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد are با you، we و they",
-        "htmlTag": 2,
-        "content": "کاربرد are با you، we و they",
+        "title": "اسم یا ضمیر با is",
+        "htmlTag": 0,
+        "content": "در فارسی برای سَم و میا می‌گوییم «اون». در انگلیسی برای مرد یا پسر از he و برای زن یا دختر از she استفاده می‌کنیم. با he، she و it فعل is می‌آید.",
         "order": 10,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد are با you، we و they",
+        "title": "اسم یا ضمیر با is",
         "htmlTag": 0,
-        "content": "You are from Italy.\nWe are ready.\nThey are here.",
+        "content": "It is cold.\nIt’s cold.",
         "order": 11,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد are با you، we و they",
+        "title": "اسم یا ضمیر با is",
         "htmlTag": 0,
-        "content": "«تو اهل ایتالیا هستی.» ضمیر you هم به معنی «تو» و هم به معنی «شما» است.\n«ما آماده‌ایم.»\n«آن‌ها اینجا هستند.»",
+        "content": "«هوا سرده.»",
         "order": 12,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "جملهٔ منفی",
-        "htmlTag": 2,
-        "content": "جملهٔ منفی",
+        "title": "اسم یا ضمیر با is",
+        "htmlTag": 0,
+        "content": "برای اشاره به یک چیز از it استفاده می‌کنیم. برای گفتن وضعیت هوا هم it را در جای فاعل می‌آوریم.",
         "order": 13,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "جملهٔ منفی",
-        "htmlTag": 0,
-        "content": "برای منفی کردن جمله، not را بعد از am، is یا are می‌آوریم.",
+        "title": "سه ضمیر با are",
+        "htmlTag": 2,
+        "content": "سه ضمیر با are",
         "order": 14,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "جملهٔ منفی",
+        "title": "سه ضمیر با are",
         "htmlTag": 0,
-        "content": "I am not from Italy.",
+        "content": "You are here.\nWe are here.\nThey are here.",
         "order": 15,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "جملهٔ منفی",
+        "title": "سه ضمیر با are",
         "htmlTag": 0,
-        "content": "«من اهل ایتالیا نیستم.»",
+        "content": "«تو اینجایی.»\n«ما اینجاییم.»\n«اونا اینجان.»",
         "order": 16,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه",
-        "htmlTag": 2,
-        "content": "سؤال و پاسخ کوتاه",
+        "title": "سه ضمیر با are",
+        "htmlTag": 0,
+        "content": "ضمیر you هم برای «تو» و هم برای «شما» به کار می‌رود. در هر دو حالت فعل آن are است.",
         "order": 17,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه",
-        "htmlTag": 0,
-        "content": "در سؤال‌های بله یا خیر، am، is یا are قبل از فاعل می‌آید.",
+        "title": "منفی کردن و پرسیدن",
+        "htmlTag": 2,
+        "content": "منفی کردن و پرسیدن",
         "order": 18,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه",
+        "title": "منفی کردن و پرسیدن",
         "htmlTag": 0,
-        "content": "Are you from Italy?",
+        "content": "I am not from Italy.",
         "order": 19,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه",
+        "title": "منفی کردن و پرسیدن",
         "htmlTag": 0,
-        "content": "«اهل ایتالیا هستی؟» جواب مثبت «Yes, I am.» و جواب منفی «No, I am not.» است.",
+        "content": "«اهل ایتالیا نیستم.»",
         "order": 20,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه",
+        "title": "منفی کردن و پرسیدن",
         "htmlTag": 0,
-        "content": "Where are you from?",
+        "content": "برای منفی کردن، بعد از am، is یا are کلمهٔ not می‌آید. برای سؤال بله یا خیر، فعل را قبل از فاعل می‌آوریم.",
         "order": 21,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "منفی کردن و پرسیدن",
+        "htmlTag": 0,
+        "content": "Are they here?",
+        "order": 22,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه",
+        "title": "منفی کردن و پرسیدن",
         "htmlTag": 0,
-        "content": "«اهل کجایی؟» اینجا هم are قبل از you می‌آید.",
-        "order": 22,
+        "content": "«اونا اینجان؟»",
+        "order": 23,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "منفی کردن و پرسیدن",
+        "htmlTag": 0,
+        "content": "Yes, they are.\nNo, they’re not.",
+        "order": 24,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "منفی کردن و پرسیدن",
+        "htmlTag": 0,
+        "content": "«آره، اینجان.»\n«نه، اینجا نیستن.»",
+        "order": 25,
         "language": "fa",
         "voiceId": 0
       }

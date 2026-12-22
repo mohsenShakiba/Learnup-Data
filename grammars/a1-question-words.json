@@ -3,175 +3,311 @@
     "name": "Question words (wh-)",
     "levelId": 1,
     "order": 14,
-    "estimatedTimeMinutes": 8,
-    "description": "کلمات پرسشی برای ساختن سوال‌های اطلاعاتی.",
+    "estimatedTimeMinutes": 3,
+    "description": "انتخاب کلمهٔ پرسشی و ساختن سؤال با be یا do و does",
     "parentGrammarId": 0,
     "lessons": [
       {
-        "title": "کلمات پرسشی چه هستند؟",
+        "title": "کلمه‌های پرسشی",
         "htmlTag": 1,
-        "content": "کلمات پرسشی چه هستند؟",
+        "content": "کلمه‌های پرسشی",
         "order": 1,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کلمات پرسشی چه هستند؟",
+        "title": "کلمه‌های پرسشی",
         "htmlTag": 0,
-        "content": "کلمات پرسشی مثل what، where، who، when، why و how برای سوال‌هایی به کار می‌روند که جواب آن‌ها فقط بله یا خیر نیست، بلکه یک اطلاعات تازه است. این کلمات معمولا در ابتدای سوال می‌آیند.",
+        "content": "مشتری کیک تولد می‌خواهد. فروشنده برای پرسیدن نوع کیک، سؤال کوتاهی می‌پرسد.",
         "order": 2,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
-        "htmlTag": 2,
-        "content": "الگوی سریع",
+        "title": "کلمه‌های پرسشی",
+        "htmlTag": 0,
+        "content": "What kind?",
         "order": 3,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
+        "title": "کلمه‌های پرسشی",
         "htmlTag": 0,
-        "content": "در سؤال‌های اطلاعاتی، کلمه پرسشی اول می‌آید و بعد ساختار پرسشی ادامه پیدا می‌کند: wh-word + auxiliary/be + subject.",
+        "content": "«چه جور کیکی؟»",
         "order": 4,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: پرسیدن درباره چیز یا شخص",
-        "htmlTag": 2,
-        "content": "کاربرد 1: پرسیدن درباره چیز یا شخص",
-        "order": 5,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: پرسیدن درباره چیز یا شخص",
+        "title": "کلمه‌های پرسشی",
         "htmlTag": 0,
-        "content": "What is your name?",
-        "order": 6,
+        "content": "Chocolate, please.",
+        "order": 5,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: پرسیدن درباره چیز یا شخص",
+        "title": "کلمه‌های پرسشی",
         "htmlTag": 0,
-        "content": "کلمه what درباره یک چیز یا اطلاعات می‌پرسد. who هم به همین شکل اما درباره شخص استفاده می‌شود.",
+        "content": "«شکلاتی، لطفاً.»",
+        "order": 6,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "کلمه‌های پرسشی",
+        "htmlTag": 0,
+        "content": "با what دربارهٔ یک چیز و با what kind دربارهٔ نوع آن می‌پرسیم.",
         "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: پرسیدن درباره چیز یا شخص",
-        "htmlTag": 0,
-        "content": "Who is that man?",
+        "title": "پرسیدن زمان و ساعت",
+        "htmlTag": 2,
+        "content": "پرسیدن زمان و ساعت",
         "order": 8,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: پرسیدن درباره چیز یا شخص",
-        "htmlTag": 0,
-        "content": "اینجا who درباره یک شخص سوال می‌کند. جواب آن نام یا نقش یک نفر است.",
-        "order": 9,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: پرسیدن درباره مکان و زمان",
-        "htmlTag": 2,
-        "content": "کاربرد 2: پرسیدن درباره مکان و زمان",
+        "title": "پرسیدن زمان و ساعت",
+        "htmlTag": 0,
+        "content": "When do you need it?",
+        "order": 9,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن زمان و ساعت",
+        "htmlTag": 0,
+        "content": "«کِی لازمش دارین؟»",
         "order": 10,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: پرسیدن درباره مکان و زمان",
+        "title": "پرسیدن زمان و ساعت",
         "htmlTag": 0,
-        "content": "Where do you live?",
+        "content": "At five today.",
         "order": 11,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: پرسیدن درباره مکان و زمان",
+        "title": "پرسیدن زمان و ساعت",
         "htmlTag": 0,
-        "content": "where درباره مکان می‌پرسد و when درباره زمان. هر دو در ابتدای جمله می‌آیند.",
+        "content": "«امروز ساعت پنج.»",
         "order": 12,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: پرسیدن درباره مکان و زمان",
+        "title": "پرسیدن زمان و ساعت",
         "htmlTag": 0,
-        "content": "When does the class start?",
+        "content": "با when زمان را می‌پرسیم. اگر بخواهیم ساعت را بدانیم، از what time استفاده می‌کنیم.",
         "order": 13,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: پرسیدن درباره مکان و زمان",
-        "htmlTag": 0,
-        "content": "در این سوال when زمان شروع کلاس را می‌پرسد. ساختار سوال با does ساخته شده است.",
-        "order": 14,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
+        "title": "پرسیدن زمان و ساعت",
+        "htmlTag": 0,
+        "content": "What time is the party?\nWhat time does the party start?",
+        "order": 14,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن زمان و ساعت",
+        "htmlTag": 0,
+        "content": "«مهمونی ساعت چنده؟»\n«مهمونی ساعت چند شروع می‌شه؟»",
         "order": 15,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
+        "title": "پرسیدن زمان و ساعت",
         "htmlTag": 0,
-        "content": "بعد از کلمه پرسشی معمولا یک فعل کمکی مثل is، do یا does می‌آید و سپس فاعل. ترتیب درست باعث می‌شود سوال طبیعی به نظر برسد.",
+        "content": "At six.",
         "order": 16,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
+        "title": "پرسیدن زمان و ساعت",
+        "htmlTag": 0,
+        "content": "«ساعت شیش.»",
         "order": 17,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "پرسیدن زمان و ساعت",
         "htmlTag": 0,
-        "content": "Why are you late?",
+        "content": "در سؤال اول، is قبل از فاعل می‌آید. در دومی، does قبل از فاعل می‌آید و start به شکل ساده می‌ماند. با you از do استفاده می‌کنیم.",
         "order": 18,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "why درباره دلیل می‌پرسد. جواب آن معمولا با because شروع می‌شود.",
+        "title": "مدت زمان یا تعداد دفعات؟",
+        "htmlTag": 2,
+        "content": "مدت زمان یا تعداد دفعات؟",
         "order": 19,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "مدت زمان یا تعداد دفعات؟",
         "htmlTag": 0,
-        "content": "How do you go to work?",
+        "content": "How long does it take?",
         "order": 20,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "مدت زمان یا تعداد دفعات؟",
         "htmlTag": 0,
-        "content": "how درباره روش یا حالت می‌پرسد. اینجا درباره وسیله رفتن به محل کار سوال شده است.",
+        "content": "«چقدر طول می‌کشه؟»",
         "order": 21,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "مدت زمان یا تعداد دفعات؟",
+        "htmlTag": 0,
+        "content": "An hour.",
+        "order": 22,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "مدت زمان یا تعداد دفعات؟",
+        "htmlTag": 0,
+        "content": "«یه ساعت.»",
+        "order": 23,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "مدت زمان یا تعداد دفعات؟",
+        "htmlTag": 0,
+        "content": "با how long دربارهٔ مدت درست کردن کیک می‌پرسیم. برای اینکه بدانیم کاری هر چند وقت یک بار انجام می‌شود، از how often استفاده می‌کنیم.",
+        "order": 24,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "مدت زمان یا تعداد دفعات؟",
+        "htmlTag": 0,
+        "content": "How often do you go to the cafe?",
+        "order": 25,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "مدت زمان یا تعداد دفعات؟",
+        "htmlTag": 0,
+        "content": "«هر چند وقت یه بار می‌ری کافه؟»",
+        "order": 26,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "مدت زمان یا تعداد دفعات؟",
+        "htmlTag": 0,
+        "content": "Once a week.",
+        "order": 27,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "مدت زمان یا تعداد دفعات؟",
+        "htmlTag": 0,
+        "content": "«هفته‌ای یه بار.»",
+        "order": 28,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شخص، مکان و دلیل",
+        "htmlTag": 2,
+        "content": "شخص، مکان و دلیل",
+        "order": 29,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شخص، مکان و دلیل",
+        "htmlTag": 0,
+        "content": "با who دربارهٔ شخص، با where دربارهٔ مکان و با why دربارهٔ دلیل می‌پرسیم.",
+        "order": 30,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شخص، مکان و دلیل",
+        "htmlTag": 0,
+        "content": "Who is the cake for?",
+        "order": 31,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "شخص، مکان و دلیل",
+        "htmlTag": 0,
+        "content": "«کیک برای کیه؟»",
+        "order": 32,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شخص، مکان و دلیل",
+        "htmlTag": 0,
+        "content": "For Sara.",
+        "order": 33,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "شخص، مکان و دلیل",
+        "htmlTag": 0,
+        "content": "«برای سارا.»",
+        "order": 34,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شخص، مکان و دلیل",
+        "htmlTag": 0,
+        "content": "Where is the party?",
+        "order": 35,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "شخص، مکان و دلیل",
+        "htmlTag": 0,
+        "content": "«مهمونی کجاست؟»",
+        "order": 36,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شخص، مکان و دلیل",
+        "htmlTag": 0,
+        "content": "At home.",
+        "order": 37,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "شخص، مکان و دلیل",
+        "htmlTag": 0,
+        "content": "«خونه.»",
+        "order": 38,
         "language": "fa",
         "voiceId": 0
       }

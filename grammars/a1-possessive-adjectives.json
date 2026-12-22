@@ -3,383 +3,207 @@
     "name": "Possessive adjectives",
     "levelId": 1,
     "order": 8,
-    "estimatedTimeMinutes": 8,
-    "description": "صفت‌های ملکی برای نشان دادن مالکیت و رابطه.",
+    "estimatedTimeMinutes": 3,
+    "description": "انتخاب صفت ملکی، دو کاربرد her و فرق its با it’s",
     "parentGrammarId": 0,
     "lessons": [
       {
-        "title": "مالکیت با صفت ملکی",
+        "title": "صفت‌های ملکی",
         "htmlTag": 1,
-        "content": "مالکیت با صفت ملکی",
+        "content": "صفت‌های ملکی",
         "order": 1,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مالکیت با صفت ملکی",
+        "title": "صفت‌های ملکی",
         "htmlTag": 0,
-        "content": "صفت‌های ملکی مثل my، your، his و her قبل از اسم می‌آیند و نشان می‌دهند چیزی به چه کسی مربوط است. این کلمات خودشان اسم نیستند و باید همراه یک اسم یا عبارت اسمی استفاده شوند.",
+        "content": "Maya, you left your bag on my desk yesterday.",
         "order": 2,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
-        "htmlTag": 2,
-        "content": "الگوی سریع",
+        "title": "صفت‌های ملکی",
+        "htmlTag": 0,
+        "content": "«مایا، دیروز کیفت رو روی میزم جا گذاشتی.»",
         "order": 3,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
+        "title": "صفت‌های ملکی",
         "htmlTag": 0,
-        "content": "صفت ملکی همیشه قبل از اسم می‌آید و به‌تنهایی جای اسم نمی‌نشیند: my book، her bag، their house.",
+        "content": "کیف مال مایاست و میز مال دوستش. در فارسی به آخر اسم «ـت» یا «ـم» می‌چسبانیم. در انگلیسی قبل از اسم یک کلمهٔ جدا مثل your یا my می‌آوریم.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: my و your در مکالمه ساده",
+        "title": "یک چتر از زبان دو نفر",
         "htmlTag": 2,
-        "content": "کاربرد 1: my و your در مکالمه ساده",
+        "content": "یک چتر از زبان دو نفر",
         "order": 5,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: my و your در مکالمه ساده",
+        "title": "یک چتر از زبان دو نفر",
         "htmlTag": 0,
-        "content": "This is my phone.",
+        "content": "Did you see my umbrella?",
         "order": 6,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: my و your در مکالمه ساده",
+        "title": "یک چتر از زبان دو نفر",
         "htmlTag": 0,
-        "content": "در این جمله my قبل از phone آمده تا مالکیت را نشان دهد. بدون اسم بعد از آن، my به تنهایی کامل نیست.",
+        "content": "«چترم رو دیدی؟»",
         "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: his و her برای مالکیت شخص دیگر",
-        "htmlTag": 2,
-        "content": "کاربرد 2: his و her برای مالکیت شخص دیگر",
-        "order": 8,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: his و her برای مالکیت شخص دیگر",
+        "title": "یک چتر از زبان دو نفر",
         "htmlTag": 0,
-        "content": "Her bag is on the chair.",
-        "order": 9,
+        "content": "Your umbrella was under my desk.",
+        "order": 8,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: his و her برای مالکیت شخص دیگر",
+        "title": "یک چتر از زبان دو نفر",
         "htmlTag": 0,
-        "content": "اینجا her نشان می‌دهد کیف به یک زن یا دختر مربوط است. صفت ملکی قبل از اسم آمده و رابطه مالکیت را مشخص کرده است.",
+        "content": "«چترت زیر میزم بود.»",
+        "order": 9,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "یک چتر از زبان دو نفر",
+        "htmlTag": 0,
+        "content": "مایا از چتر خودش حرف می‌زند و می‌گوید my umbrella. دوستش همان چتر را در جواب با your umbrella مشخص می‌کند. اینجا under یعنی «زیر».",
         "order": 10,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
+        "title": "کیف او یا کیف آن‌ها؟",
         "htmlTag": 2,
-        "content": "نکته مهم",
+        "content": "کیف او یا کیف آن‌ها؟",
         "order": 11,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
+        "title": "کیف او یا کیف آن‌ها؟",
         "htmlTag": 0,
-        "content": "صفت ملکی با مالک هماهنگ می‌شود، نه با چیزی که مالک آن است. مثلا در her bag مهم این است که صاحب کیف زن است، نه این که خود bag چه جنسی دارد.",
+        "content": "his bag\nher bag",
         "order": 12,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
+        "title": "کیف او یا کیف آن‌ها؟",
+        "htmlTag": 0,
+        "content": "«کیفش (مال سَم)»\n«کیفش (مال مایا)»",
         "order": 13,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "کیف او یا کیف آن‌ها؟",
         "htmlTag": 0,
-        "content": "Our teacher is friendly.",
+        "content": "در فارسی برای هر دو می‌گوییم «کیفش». در انگلیسی برای سَم از his و برای مایا از her استفاده می‌کنیم. انتخاب صفت به صاحب کیف بستگی دارد.",
         "order": 14,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "در این مثال our نشان می‌دهد معلم به گروه گوینده مربوط است. صفت ملکی قبل از اسم teacher آمده است.",
-        "order": 15,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "کیف او یا کیف آن‌ها؟",
         "htmlTag": 0,
-        "content": "Their house is big.",
-        "order": 16,
+        "content": "our bags\ntheir bags",
+        "order": 15,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "کیف او یا کیف آن‌ها؟",
         "htmlTag": 0,
-        "content": "اینجا their مالکیت چند نفر را نشان می‌دهد و قبل از house قرار گرفته است.",
+        "content": "«کیف‌هامون»\n«کیف‌هاشون»",
+        "order": 16,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "کیف او یا کیف آن‌ها؟",
+        "htmlTag": 0,
+        "content": "برای «ما» از our و برای «آن‌ها» از their استفاده می‌کنیم. با جمع شدن اسم، صفت ملکی تغییر نمی‌کند.",
         "order": 17,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "انتخاب صفت ملکی درست",
-        "htmlTag": 1,
-        "content": "انتخاب صفت ملکی درست",
+        "title": "دو کاربرد her",
+        "htmlTag": 2,
+        "content": "دو کاربرد her",
         "order": 18,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "انتخاب صفت ملکی درست",
+        "title": "دو کاربرد her",
         "htmlTag": 0,
-        "content": "برای انتخاب صفت ملکی باید ببینیم صاحب چیزی چه کسی است. هر صفت ملکی به یک نوع فاعل یا صاحب اشاره می‌کند و اگر آن را اشتباه انتخاب کنیم، معنی جمله عوض می‌شود.",
+        "content": "I call her.\nHer bag is here.",
         "order": 19,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: its برای حیوان یا چیز",
-        "htmlTag": 2,
-        "content": "کاربرد 1: its برای حیوان یا چیز",
+        "title": "دو کاربرد her",
+        "htmlTag": 0,
+        "content": "«بهش زنگ می‌زنم.»\n«کیفش اینجاست.»",
         "order": 20,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: its برای حیوان یا چیز",
+        "title": "دو کاربرد her",
         "htmlTag": 0,
-        "content": "The cat is in its bed.",
+        "content": "بعد از call، ضمیر her به خود مایا اشاره می‌کند. قبل از bag، صفت ملکی her می‌گوید کیف مال مایاست.",
         "order": 21,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: its برای حیوان یا چیز",
-        "htmlTag": 0,
-        "content": "در این جمله its نشان می‌دهد تخت متعلق به cat است. از its برای چیزها و حیوانات، وقتی بخواهیم مالکیت را نشان دهیم، استفاده می‌کنیم.",
+        "title": "فرق its و it’s",
+        "htmlTag": 2,
+        "content": "فرق its و it’s",
         "order": 22,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: our و their برای گروه‌ها",
-        "htmlTag": 2,
-        "content": "کاربرد 2: our و their برای گروه‌ها",
+        "title": "فرق its و it’s",
+        "htmlTag": 0,
+        "content": "It’s a small dog.\nIts name is Max.",
         "order": 23,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: our و their برای گروه‌ها",
+        "title": "فرق its و it’s",
         "htmlTag": 0,
-        "content": "We love our city.",
+        "content": "«یه سگ کوچیکه.»\n«اسمش مَکسه.»",
         "order": 24,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: our و their برای گروه‌ها",
+        "title": "فرق its و it’s",
         "htmlTag": 0,
-        "content": "اینجا our با فاعل we هماهنگ است و نشان می‌دهد شهر به گوینده و گروه او مربوط است. صفت ملکی از روی مالک انتخاب می‌شود.",
+        "content": "اینجا it’s کوتاه‌شدهٔ it is است. برای گفتن اسم سگ از صفت ملکی its بدون آپاستروف استفاده می‌کنیم.",
         "order": 25,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
-        "order": 26,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 0,
-        "content": "your می‌تواند هم برای یک نفر و هم برای چند نفر باشد. بنابراین برای فهم دقیق‌تر آن، باید به موقعیت یا بقیه جمله نگاه کنیم.",
-        "order": 27,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
-        "order": 28,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "They clean their room every day.",
-        "order": 29,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "در این مثال their با فاعل they هماهنگ شده و مالکیت اتاق را نشان می‌دهد. حتی اگر room مفرد باشد، صفت ملکی جمع می‌تواند قبل از آن بیاید.",
-        "order": 30,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "Is this your pen?",
-        "order": 31,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "اینجا your برای پرسیدن مالکیت یک وسیله به کار رفته است. صفت ملکی همچنان قبل از اسم pen قرار دارد.",
-        "order": 32,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "تفاوت با ضمیرهای فاعلی",
-        "htmlTag": 1,
-        "content": "تفاوت با ضمیرهای فاعلی",
-        "order": 33,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "تفاوت با ضمیرهای فاعلی",
-        "htmlTag": 0,
-        "content": "صفت ملکی و ضمیر فاعلی شبیه هم به نظر می‌رسند، اما نقششان فرق دارد. ضمیر فاعلی جای فاعل می‌آید، ولی صفت ملکی فقط قبل از اسم قرار می‌گیرد و آن اسم را به یک مالک وصل می‌کند.",
-        "order": 34,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: مقایسه he و his",
-        "htmlTag": 2,
-        "content": "کاربرد 1: مقایسه he و his",
-        "order": 35,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: مقایسه he و his",
-        "htmlTag": 0,
-        "content": "He likes his job.",
-        "order": 36,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: مقایسه he و his",
-        "htmlTag": 0,
-        "content": "در این جمله he فاعل است، اما his قبل از job آمده تا مالکیت را نشان دهد. این مثال تفاوت نقش دو کلمه را روشن می‌کند.",
-        "order": 37,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: مقایسه they و their",
-        "htmlTag": 2,
-        "content": "کاربرد 2: مقایسه they و their",
-        "order": 38,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: مقایسه they و their",
-        "htmlTag": 0,
-        "content": "They wash their hands.",
-        "order": 39,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: مقایسه they و their",
-        "htmlTag": 0,
-        "content": "اینجا they نقش فاعل دارد و their اسم hands را توصیف می‌کند. پس یکی جای اسم می‌نشیند و دیگری همراه اسم می‌آید.",
-        "order": 40,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
-        "order": 41,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 0,
-        "content": "اگر بعد از کلمه مورد نظر اسم نیاید، آن کلمه دیگر صفت ملکی نیست. این نکته کمک می‌کند صفت ملکی را از ضمیرهای دیگر تشخیص دهیم.",
-        "order": 42,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
-        "order": 43,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "I know her brother.",
-        "order": 44,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "در این مثال her صفت ملکی است چون قبل از brother آمده و رابطه مالکیت یا نسبت را نشان می‌دهد.",
-        "order": 45,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "She knows my name.",
-        "order": 46,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "اینجا my پیش از name آمده است. این ساختار طبیعی‌ترین شکل نشان دادن مالکیت در سطح پایه است.",
-        "order": 47,
         "language": "fa",
         "voiceId": 0
       }

@@ -3,383 +3,215 @@
     "name": "Demonstratives",
     "levelId": 1,
     "order": 6,
-    "estimatedTimeMinutes": 8,
-    "description": "اسم‌های اشاره this، that، these و those.",
+    "estimatedTimeMinutes": 3,
+    "description": "اشاره به یک یا چند چیز دور و نزدیک با this، that، these و those",
     "parentGrammarId": 0,
     "lessons": [
       {
-        "title": "اشاره به نزدیک و دور",
+        "title": "اشاره به دور و نزدیک",
         "htmlTag": 1,
-        "content": "اشاره به نزدیک و دور",
+        "content": "اشاره به دور و نزدیک",
         "order": 1,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "اشاره به نزدیک و دور",
+        "title": "اشاره به دور و نزدیک",
         "htmlTag": 0,
-        "content": "اسم‌های اشاره به ما کمک می‌کنند نشان دهیم درباره کدام شخص یا چیز صحبت می‌کنیم و آیا آن مورد نزدیک است یا دور. در سطح پایه چهار شکل اصلی داریم: this و these برای نزدیک، و that و those برای دور.",
+        "content": "Is this box for you?",
         "order": 2,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
-        "htmlTag": 2,
-        "content": "الگوی سریع",
+        "title": "اشاره به دور و نزدیک",
+        "htmlTag": 0,
+        "content": "«این جعبه برای توئه؟»",
         "order": 3,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
+        "title": "اشاره به دور و نزدیک",
         "htmlTag": 0,
-        "content": "انتخاب this، that، these و those به دو چیز بستگی دارد: نزدیک یا دور بودن، و مفرد یا جمع بودن اسم.",
+        "content": "Yes, that’s for me.",
         "order": 4,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: this برای یک چیز نزدیک",
-        "htmlTag": 2,
-        "content": "کاربرد 1: this برای یک چیز نزدیک",
+        "title": "اشاره به دور و نزدیک",
+        "htmlTag": 0,
+        "content": "«آره، اون مال منه.»",
         "order": 5,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: this برای یک چیز نزدیک",
+        "title": "اشاره به دور و نزدیک",
         "htmlTag": 0,
-        "content": "This book is new.",
+        "content": "جعبه نزدیک همسایه است. او به جعبه اشاره می‌کند و می‌گوید this box. سارا از جای خودش به همان جعبه اشاره می‌کند و می‌گوید that. شکل کوتاه that is می‌شود that’s.",
         "order": 6,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: this برای یک چیز نزدیک",
-        "htmlTag": 0,
-        "content": "در این جمله this به یک کتاب نزدیک اشاره می‌کند. چون اسم مفرد است، از this استفاده شده است.",
+        "title": "یک جعبه یا چند جعبه؟",
+        "htmlTag": 2,
+        "content": "یک جعبه یا چند جعبه؟",
         "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: that برای یک چیز دور",
-        "htmlTag": 2,
-        "content": "کاربرد 2: that برای یک چیز دور",
-        "order": 8,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: that برای یک چیز دور",
+        "title": "یک جعبه یا چند جعبه؟",
         "htmlTag": 0,
-        "content": "That car is fast.",
-        "order": 9,
+        "content": "this box\nthat box",
+        "order": 8,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: that برای یک چیز دور",
+        "title": "یک جعبه یا چند جعبه؟",
         "htmlTag": 0,
-        "content": "اینجا that برای اشاره به یک ماشین دورتر به کار رفته است. تفاوت اصلی آن با this در حس فاصله است.",
-        "order": 10,
+        "content": "«این جعبه»\n«اون جعبه»",
+        "order": 9,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
+        "title": "یک جعبه یا چند جعبه؟",
+        "htmlTag": 0,
+        "content": "these boxes\nthose boxes",
+        "order": 10,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "یک جعبه یا چند جعبه؟",
+        "htmlTag": 0,
+        "content": "«این جعبه‌ها»\n«اون جعبه‌ها»",
         "order": 11,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
+        "title": "یک جعبه یا چند جعبه؟",
         "htmlTag": 0,
-        "content": "نزدیکی و دوری فقط فیزیکی نیست. گاهی در گفتگو this برای چیزی به کار می‌رود که از نظر ذهنی نزدیک‌تر یا در دسترس‌تر است و that برای چیزی که دورتر احساس می‌شود.",
+        "content": "در فارسی برای چند جعبه هم می‌گوییم «این» یا «اون». در انگلیسی برای چند چیز نزدیک، this به these تغییر می‌کند. برای چند چیز دور هم به جای that از those استفاده می‌کنیم.",
         "order": 12,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "وقتی اسم را تکرار نمی‌کنیم",
         "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
+        "content": "وقتی اسم را تکرار نمی‌کنیم",
         "order": 13,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "وقتی اسم را تکرار نمی‌کنیم",
         "htmlTag": 0,
-        "content": "This room is warm.",
+        "content": "Is this box for you?\nIs this for you?",
         "order": 14,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "وقتی اسم را تکرار نمی‌کنیم",
         "htmlTag": 0,
-        "content": "در این مثال گوینده به اتاقی اشاره می‌کند که نزدیک اوست یا داخل آن قرار دارد. به همین دلیل this طبیعی است.",
+        "content": "«این جعبه برای توئه؟»\n«این برای توئه؟»",
         "order": 15,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "وقتی اسم را تکرار نمی‌کنیم",
         "htmlTag": 0,
-        "content": "That house is very old.",
+        "content": "اگر معلوم باشد به چه چیزی اشاره می‌کنیم، می‌توانیم اسم را حذف کنیم. برای یک چیز از is و برای چند چیز از are استفاده می‌کنیم.",
         "order": 16,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "اینجا that نشان می‌دهد خانه از گوینده فاصله دارد یا به آن از دور اشاره می‌شود.",
-        "order": 17,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "تفاوت مفرد و جمع",
-        "htmlTag": 1,
-        "content": "تفاوت مفرد و جمع",
+        "title": "وقتی اسم را تکرار نمی‌کنیم",
+        "htmlTag": 0,
+        "content": "Are these boxes for you?\nAre these for you?",
+        "order": 17,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "وقتی اسم را تکرار نمی‌کنیم",
+        "htmlTag": 0,
+        "content": "«این جعبه‌ها مال توئن؟»\n«اینا مال توئن؟»",
         "order": 18,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "تفاوت مفرد و جمع",
+        "title": "وقتی اسم را تکرار نمی‌کنیم",
         "htmlTag": 0,
-        "content": "اسم‌های اشاره علاوه بر فاصله، باید با مفرد یا جمع بودن اسم هم هماهنگ باشند. this و that برای اسم مفرد هستند و these و those برای اسم جمع استفاده می‌شوند.",
+        "content": "Yes, they are.\nNo, they aren’t.",
         "order": 19,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: these برای چند چیز نزدیک",
-        "htmlTag": 2,
-        "content": "کاربرد 1: these برای چند چیز نزدیک",
+        "title": "وقتی اسم را تکرار نمی‌کنیم",
+        "htmlTag": 0,
+        "content": "«آره، مال منن.»\n«نه، مال من نیستن.»",
         "order": 20,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: these برای چند چیز نزدیک",
-        "htmlTag": 0,
-        "content": "These apples are fresh.",
+        "title": "انتخاب یک جعبه",
+        "htmlTag": 2,
+        "content": "انتخاب یک جعبه",
         "order": 21,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: these برای چند چیز نزدیک",
+        "title": "انتخاب یک جعبه",
         "htmlTag": 0,
-        "content": "چون apples جمع است و نزدیک گوینده فرض می‌شود، از these استفاده کرده‌ایم. فعل are هم جمع بودن را تایید می‌کند.",
+        "content": "وقتی چند جعبه هست و می‌خواهیم بدانیم منظور کدام است، از which استفاده می‌کنیم.",
         "order": 22,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: those برای چند چیز دور",
-        "htmlTag": 2,
-        "content": "کاربرد 2: those برای چند چیز دور",
+        "title": "انتخاب یک جعبه",
+        "htmlTag": 0,
+        "content": "Which box is for you?",
         "order": 23,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: those برای چند چیز دور",
+        "title": "انتخاب یک جعبه",
         "htmlTag": 0,
-        "content": "Those shoes are expensive.",
+        "content": "«کدوم جعبه برای توئه؟»",
         "order": 24,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: those برای چند چیز دور",
+        "title": "انتخاب یک جعبه",
         "htmlTag": 0,
-        "content": "در این جمله shoes جمع است و به چیزهایی دورتر اشاره می‌شود، پس those شکل درست است.",
+        "content": "That one.",
         "order": 25,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
+        "title": "انتخاب یک جعبه",
+        "htmlTag": 0,
+        "content": "«اونی که اونجاست.»",
         "order": 26,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 0,
-        "content": "اگر اسم جمع باشد، استفاده از this یا that اشتباه است. همیشه باید هم فاصله و هم تعداد را با هم در نظر بگیریم تا اسم اشاره درست را انتخاب کنیم.",
-        "order": 27,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
-        "order": 28,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "These students are quiet.",
-        "order": 29,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "اینجا these به گروهی از دانش‌آموزان نزدیک اشاره می‌کند. این مثال برای جمع نزدیک است.",
-        "order": 30,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "Those trees are tall.",
-        "order": 31,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "در این مثال those برای چند درخت دور به کار رفته و جمع بودن اسم را هم نشان می‌دهد.",
-        "order": 32,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "اسم اشاره بدون تکرار اسم",
-        "htmlTag": 1,
-        "content": "اسم اشاره بدون تکرار اسم",
-        "order": 33,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "اسم اشاره بدون تکرار اسم",
-        "htmlTag": 0,
-        "content": "گاهی اسم اشاره همراه اسم می‌آید و گاهی خودش به تنهایی نقش ضمیر می‌گیرد. وقتی مرجع از قبل روشن باشد، می‌توانیم اسم را حذف کنیم و فقط از this، that، these یا those استفاده کنیم.",
-        "order": 34,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: استفاده به جای اسم مفرد",
-        "htmlTag": 2,
-        "content": "کاربرد 1: استفاده به جای اسم مفرد",
-        "order": 35,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: استفاده به جای اسم مفرد",
-        "htmlTag": 0,
-        "content": "This is my bag.",
-        "order": 36,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: استفاده به جای اسم مفرد",
-        "htmlTag": 0,
-        "content": "در این جمله بعد از this اسم نیامده، اما شنونده از موقعیت می‌فهمد منظور چیست. پس this خودش نقش اشاره و جانشینی را با هم دارد.",
-        "order": 37,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: استفاده به جای اسم جمع",
-        "htmlTag": 2,
-        "content": "کاربرد 2: استفاده به جای اسم جمع",
-        "order": 38,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: استفاده به جای اسم جمع",
-        "htmlTag": 0,
-        "content": "Those are my keys.",
-        "order": 39,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: استفاده به جای اسم جمع",
-        "htmlTag": 0,
-        "content": "اینجا those بدون اسم آمده و به چند چیز مشخص اشاره می‌کند. این ساختار در معرفی یا پاسخ دادن بسیار رایج است.",
-        "order": 40,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
-        "order": 41,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "نکته مهم",
-        "htmlTag": 0,
-        "content": "وقتی اسم را حذف می‌کنیم، باید مطمئن باشیم شنونده مرجع را می‌فهمد. اگر مرجع روشن نباشد، بهتر است اسم را هم بیاوریم تا جمله مبهم نشود.",
-        "order": 42,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
-        "order": 43,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "Who is that?",
-        "order": 44,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "در این سوال that به یک شخص یا چیز دور اشاره می‌کند و اسم بعد از آن لازم نیست، چون اشاره در موقعیت گفتگو روشن است.",
-        "order": 45,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "These are for you.",
-        "order": 46,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "اینجا these به چند چیز نزدیک اشاره دارد و بدون اسم آمده است. جمله در موقعیتی طبیعی است که اشیا قابل دیدن باشند.",
-        "order": 47,
         "language": "fa",
         "voiceId": 0
       }

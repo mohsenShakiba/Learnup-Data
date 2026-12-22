@@ -4,230 +4,222 @@
     "levelId": 1,
     "order": 15,
     "estimatedTimeMinutes": 3,
-    "description": "ساخت جملهٔ منفی، سؤال و پاسخ کوتاه با be، do و does",
+    "description": "انتخاب بین فعل be و فعل‌های کمکی do و does در سؤال و جملهٔ منفی",
     "parentGrammarId": 0,
     "lessons": [
       {
-        "title": "جمله‌های منفی و پرسشی",
+        "title": "جمله‌های پرسشی و منفی",
         "htmlTag": 1,
-        "content": "جمله‌های منفی و پرسشی",
+        "content": "جمله‌های پرسشی و منفی",
         "order": 1,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "جمله‌های منفی و پرسشی",
+        "title": "جمله‌های پرسشی و منفی",
         "htmlTag": 0,
-        "content": "وقتی فعل جمله am، is یا are است، در سؤال‌های بله یا خیر آن را قبل از فاعل می‌آوریم. برای منفی کردن جمله، بعد از فعل not می‌آید.",
+        "content": "The book is here.\nThe book isn’t here.\nIs the book here?",
         "order": 2,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "دو جواب منفی با is",
-        "htmlTag": 2,
-        "content": "دو جواب منفی با is",
+        "title": "جمله‌های پرسشی و منفی",
+        "htmlTag": 0,
+        "content": "«کتاب اینجاست.»\n«کتاب اینجا نیست.»\n«کتاب اینجاست؟»",
         "order": 3,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "دو جواب منفی با is",
+        "title": "جمله‌های پرسشی و منفی",
         "htmlTag": 0,
-        "content": "Is it on the table?",
+        "content": "برای منفی کردن بعد از am، is یا are کلمهٔ not می‌آید. برای سؤال بله یا خیر، خود فعل را قبل از فاعل می‌آوریم.",
         "order": 4,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "دو جواب منفی با is",
-        "htmlTag": 0,
-        "content": "«روی میزه؟»",
-        "order": 5,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "دو جواب منفی با is",
+        "title": "جمله‌های پرسشی و منفی",
         "htmlTag": 0,
-        "content": "No, it isn’t.\nNo, it’s not.",
-        "order": 6,
+        "content": "Yes, it is.\nNo, it isn’t.",
+        "order": 5,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "دو جواب منفی با is",
+        "title": "جمله‌های پرسشی و منفی",
         "htmlTag": 0,
-        "content": "«نه، نیست.»\n«نه، نیست.»",
+        "content": "«آره، اینجاست.»\n«نه، اینجا نیست.»",
+        "order": 6,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "دو جواب منفی در مکالمه",
+        "htmlTag": 2,
+        "content": "دو جواب منفی در مکالمه",
         "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "دو جواب منفی با is",
+        "title": "دو جواب منفی در مکالمه",
         "htmlTag": 0,
-        "content": "هر دو جواب درست‌اند. در اولی is not به شکل isn’t و در دومی it is به شکل it’s کوتاه شده است. شکل کوتاه are not هم aren’t است.",
+        "content": "Is it on the table?",
         "order": 8,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "منفی کردن فعل‌های دیگر",
-        "htmlTag": 2,
-        "content": "منفی کردن فعل‌های دیگر",
+        "title": "دو جواب منفی در مکالمه",
+        "htmlTag": 0,
+        "content": "«روی میزه؟»",
         "order": 9,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "منفی کردن فعل‌های دیگر",
+        "title": "دو جواب منفی در مکالمه",
         "htmlTag": 0,
-        "content": "در حال ساده با I، you، we و they از do not و با he، she، it یا اسم یک نفر از does not استفاده می‌کنیم. شکل کوتاه آن‌ها don’t و doesn’t است. فعل اصلی به شکل پایه می‌آید.",
+        "content": "No, it isn’t.\nNo, it’s not.",
         "order": 10,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "منفی کردن فعل‌های دیگر",
-        "htmlTag": 0,
-        "content": "I don’t need the book.\nMaya doesn’t need the book.",
-        "order": 11,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "منفی کردن فعل‌های دیگر",
+        "title": "دو جواب منفی در مکالمه",
         "htmlTag": 0,
-        "content": "«من به کتاب احتیاج ندارم.»\n«مایا به کتاب احتیاج نداره.»",
+        "content": "«نه، نیست.»\n«نه، نیست.»",
+        "order": 11,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "دو جواب منفی در مکالمه",
+        "htmlTag": 0,
+        "content": "هر دو جواب درست‌اند. در اولی is not به isn’t و در دومی it is به it’s تبدیل شده است. شکل کوتاه are not هم aren’t است.",
         "order": 12,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه با do و does",
+        "title": "سؤال با do و does",
         "htmlTag": 2,
-        "content": "سؤال و پاسخ کوتاه با do و does",
+        "content": "سؤال با do و does",
         "order": 13,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه با do و does",
+        "title": "سؤال با do و does",
         "htmlTag": 0,
-        "content": "در سؤال، do یا does قبل از فاعل می‌آید و فعل اصلی به شکل پایه می‌ماند. برای همین در سؤال دوم می‌گوییم have. در پاسخ کوتاه هم از همان فعل کمکی استفاده می‌کنیم.",
+        "content": "برای سؤال با فعل‌هایی مثل have و need، قبل از I، you، we و they از do و قبل از he، she، it یا اسم یک نفر از does استفاده می‌کنیم.",
         "order": 14,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه با do و does",
+        "title": "سؤال با do و does",
         "htmlTag": 0,
-        "content": "Do you need the book?",
+        "content": "Maya has the book.\nDoes Maya have the book?",
         "order": 15,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه با do و does",
+        "title": "سؤال با do و does",
         "htmlTag": 0,
-        "content": "«کتاب رو لازم داری؟»",
+        "content": "«کتاب دست مایاست.»\n«کتاب دست مایاست؟»",
         "order": 16,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه با do و does",
+        "title": "سؤال با do و does",
         "htmlTag": 0,
-        "content": "Yes, I do.",
+        "content": "در سؤال، does خودش نشان می‌دهد فاعل سوم شخص مفرد است. پس has به شکل سادهٔ have برمی‌گردد.",
         "order": 17,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "سؤال و پاسخ کوتاه با do و does",
-        "htmlTag": 0,
-        "content": "«آره، لازم دارم.»",
-        "order": 18,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه با do و does",
+        "title": "سؤال با do و does",
         "htmlTag": 0,
-        "content": "Does Maya have the book?",
-        "order": 19,
+        "content": "Yes, she does.\nNo, she doesn’t.",
+        "order": 18,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه با do و does",
+        "title": "سؤال با do و does",
         "htmlTag": 0,
-        "content": "«کتاب دست مایاست؟»",
+        "content": "«آره، دست اونه.»\n«نه، دست اون نیست.»",
+        "order": 19,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "منفی کردن با don’t و doesn’t",
+        "htmlTag": 2,
+        "content": "منفی کردن با don’t و doesn’t",
         "order": 20,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه با do و does",
+        "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
-        "content": "No, she doesn’t.",
+        "content": "I don’t have the book.\nMaya doesn’t have the book.",
         "order": 21,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "سؤال و پاسخ کوتاه با do و does",
+        "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
-        "content": "«نه، دست اون نیست.»",
+        "content": "«کتاب دست من نیست.»\n«کتاب دست مایا نیست.»",
         "order": 22,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن جای کتاب",
-        "htmlTag": 2,
-        "content": "پرسیدن جای کتاب",
+        "title": "منفی کردن با don’t و doesn’t",
+        "htmlTag": 0,
+        "content": "شکل کوتاه do not می‌شود don’t و شکل کوتاه does not می‌شود doesn’t. بعد از هر دو، فعل اصلی به شکل ساده می‌آید.",
         "order": 23,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن جای کتاب",
+        "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
-        "content": "برای پرسیدن مکان از where استفاده می‌کنیم. در مکالمه، Where’s شکل کوتاه Where is است.",
+        "content": "Do you need the book?",
         "order": 24,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن جای کتاب",
+        "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
-        "content": "Where’s my book?",
+        "content": "«کتاب رو لازم داری؟»",
         "order": 25,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن جای کتاب",
-        "htmlTag": 0,
-        "content": "«کتابم کجاست؟»",
-        "order": 26,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن جای کتاب",
+        "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
-        "content": "It’s on the sofa.",
-        "order": 27,
+        "content": "Yes, I do.\nNo, I don’t.",
+        "order": 26,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن جای کتاب",
+        "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
-        "content": "«روی مبله.»",
-        "order": 28,
+        "content": "«آره، لازم دارم.»\n«نه، لازم ندارم.»",
+        "order": 27,
         "language": "fa",
         "voiceId": 0
       }

@@ -4,7 +4,7 @@
     "levelId": 1,
     "order": 11,
     "estimatedTimeMinutes": 3,
-    "description": "بیان عادت‌ها و نیازها در حال ساده و انتخاب شکل درست فعل",
+    "description": "گفتن عادت‌ها و نیازها، انتخاب have یا has و پرسیدن با Do you have",
     "parentGrammarId": 0,
     "lessons": [
       {
@@ -18,160 +18,176 @@
       {
         "title": "حال ساده",
         "htmlTag": 0,
-        "content": "برای بیان عادت‌ها، واقعیت‌ها و نیازها از حال ساده استفاده می‌کنیم.",
+        "content": "I need a pen.\nSam needs a pen.",
         "order": 2,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "حال ساده",
-        "htmlTag": 0,
-        "content": "I need a pen for class.",
-        "order": 3,
         "language": "en",
         "voiceId": 0
       },
       {
         "title": "حال ساده",
         "htmlTag": 0,
-        "content": "«برای کلاس یه خودکار لازم دارم.»",
+        "content": "«من یه خودکار لازم دارم.»\n«سَم یه خودکار لازم داره.»",
+        "order": 3,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "حال ساده",
+        "htmlTag": 0,
+        "content": "از حال ساده برای گفتن نیازها، عادت‌ها و واقعیت‌ها استفاده می‌کنیم. با I، you، we و they شکل سادهٔ فعل می‌آید. با he، she، it یا اسم یک نفر معمولاً به آخر فعل s اضافه می‌کنیم.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "شکل فعل با فاعل‌های مختلف",
+        "title": "یک عادت با دو فاعل",
         "htmlTag": 2,
-        "content": "شکل فعل با فاعل‌های مختلف",
+        "content": "یک عادت با دو فاعل",
         "order": 5,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "شکل فعل با فاعل‌های مختلف",
-        "htmlTag": 0,
-        "content": "با I، you، we و they از شکل پایهٔ فعل استفاده می‌کنیم. با he، she، it یا اسم یک نفر، معمولاً به آخر فعل s اضافه می‌کنیم.",
-        "order": 6,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "شکل فعل با فاعل‌های مختلف",
+        "title": "یک عادت با دو فاعل",
         "htmlTag": 0,
         "content": "I work every day.\nShe works every day.",
-        "order": 7,
+        "order": 6,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "شکل فعل با فاعل‌های مختلف",
+        "title": "یک عادت با دو فاعل",
         "htmlTag": 0,
         "content": "«من هر روز کار می‌کنم.»\n«اون هر روز کار می‌کنه.»",
+        "order": 7,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "یک عادت با دو فاعل",
+        "htmlTag": 0,
+        "content": "گاهی به آخر فعل es اضافه می‌کنیم، مثل watch که می‌شود watches. در study به جای y حروف ies می‌آید و می‌نویسیم studies. شکل سوم شخص go و do هم goes و does است.",
         "order": 8,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "چند شکل دیگر سوم شخص مفرد",
+        "title": "انتخاب بین have و has",
         "htmlTag": 2,
-        "content": "چند شکل دیگر سوم شخص مفرد",
+        "content": "انتخاب بین have و has",
         "order": 9,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "چند شکل دیگر سوم شخص مفرد",
+        "title": "انتخاب بین have و has",
         "htmlTag": 0,
-        "content": "در سوم شخص مفرد، اگر فعل به ch، sh، s، x یا z ختم شود، معمولاً es می‌گیرد. اگر قبل از y حرف بی‌صدا باشد، y به ies تبدیل می‌شود.",
+        "content": "I have a pencil.\nSara has a pencil.",
         "order": 10,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "چند شکل دیگر سوم شخص مفرد",
-        "htmlTag": 0,
-        "content": "He watches TV.\nSam studies English.",
-        "order": 11,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "چند شکل دیگر سوم شخص مفرد",
+        "title": "انتخاب بین have و has",
         "htmlTag": 0,
-        "content": "«اون تلویزیون تماشا می‌کنه.»\n«سَم انگلیسی می‌خونه.»",
+        "content": "«من یه مداد دارم.»\n«سارا یه مداد داره.»",
+        "order": 11,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "انتخاب بین have و has",
+        "htmlTag": 0,
+        "content": "با he، she، it یا اسم یک نفر، have به has تبدیل می‌شود.",
         "order": 12,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "چند شکل دیگر سوم شخص مفرد",
-        "htmlTag": 0,
-        "content": "شکل سوم شخص مفردِ have می‌شود has.",
+        "title": "پرسیدن با Do you have",
+        "htmlTag": 2,
+        "content": "پرسیدن با Do you have",
         "order": 13,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "چند شکل دیگر سوم شخص مفرد",
+        "title": "پرسیدن با Do you have",
         "htmlTag": 0,
-        "content": "I have a pencil.\nSara has a pencil.",
+        "content": "You have a pen.\nDo you have a pen?",
         "order": 14,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "چند شکل دیگر سوم شخص مفرد",
+        "title": "پرسیدن با Do you have",
         "htmlTag": 0,
-        "content": "«یه مداد دارم.»\n«سارا یه مداد داره.»",
+        "content": "«تو یه خودکار داری.»\n«خودکار داری؟»",
         "order": 15,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سؤال و جواب در مکالمه",
-        "htmlTag": 2,
-        "content": "سؤال و جواب در مکالمه",
+        "title": "پرسیدن با Do you have",
+        "htmlTag": 0,
+        "content": "برای پرسیدن اینکه کسی چیزی دارد یا نه، قبل از you فعل کمکی do می‌آوریم. در جواب کوتاه هم از do یا don’t استفاده می‌کنیم.",
         "order": 16,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سؤال و جواب در مکالمه",
+        "title": "پرسیدن با Do you have",
         "htmlTag": 0,
-        "content": "در مکالمه، هم‌کلاسی سارا قبلاً از خودکار حرف زده، پس به جای a pen می‌گوید one.",
+        "content": "Yes, I do.\nNo, I don’t.",
         "order": 17,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "سؤال و جواب در مکالمه",
-        "htmlTag": 0,
-        "content": "Do you have one?",
-        "order": 18,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "سؤال و جواب در مکالمه",
+        "title": "پرسیدن با Do you have",
         "htmlTag": 0,
-        "content": "«تو خودکار داری؟»",
+        "content": "«آره، دارم.»\n«نه، ندارم.»",
+        "order": 18,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن با Do you have",
+        "htmlTag": 0,
+        "content": "هم‌کلاسی سارا قبلاً از خودکار حرف زده است. برای همین به جای تکرار a pen از one استفاده می‌کند.",
         "order": 19,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سؤال و جواب در مکالمه",
+        "title": "پرسیدن با Do you have",
         "htmlTag": 0,
-        "content": "Sorry, I don’t.",
+        "content": "Do you have one?",
         "order": 20,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "سؤال و جواب در مکالمه",
+        "title": "پرسیدن با Do you have",
+        "htmlTag": 0,
+        "content": "«تو داری؟»",
+        "order": 21,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن با Do you have",
+        "htmlTag": 0,
+        "content": "Sorry, I don’t.",
+        "order": 22,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن با Do you have",
         "htmlTag": 0,
         "content": "«ببخشید، ندارم.»",
-        "order": 21,
+        "order": 23,
         "language": "fa",
         "voiceId": 0
       }

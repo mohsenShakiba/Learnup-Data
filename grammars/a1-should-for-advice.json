@@ -3,87 +3,167 @@
     "name": "Should for advice",
     "levelId": 1,
     "order": 17,
-    "estimatedTimeMinutes": 6,
-    "description": "استفاده از should برای توصیه‌های ساده.",
+    "estimatedTimeMinutes": 2,
+    "description": "پرسیدن نظر دیگران و توصیه کردن با should و shouldn’t",
     "parentGrammarId": 0,
     "lessons": [
       {
-        "title": "Should برای توصیه",
+        "title": "توصیه کردن با should",
         "htmlTag": 1,
-        "content": "Should برای توصیه",
+        "content": "توصیه کردن با should",
         "order": 1,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "Should برای توصیه",
+        "title": "توصیه کردن با should",
         "htmlTag": 0,
-        "content": "از should برای توصیه یا گفتنِ کار مناسب استفاده می‌کنیم. should اجبار نیست؛ فقط پیشنهاد یا نصیحت است.",
+        "content": "Should I go to school today?",
         "order": 2,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
-        "htmlTag": 2,
-        "content": "الگوی سریع",
+        "title": "توصیه کردن با should",
+        "htmlTag": 0,
+        "content": "«امروز برم مدرسه؟»",
         "order": 3,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
+        "title": "توصیه کردن با should",
         "htmlTag": 0,
-        "content": "فاعل + should + شکل پایهٔ فعل",
+        "content": "You should stay home and rest.",
         "order": 4,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "توصیهٔ مثبت",
-        "htmlTag": 2,
-        "content": "توصیهٔ مثبت",
+        "title": "توصیه کردن با should",
+        "htmlTag": 0,
+        "content": "«بهتره خونه بمونی و استراحت کنی.»",
         "order": 5,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "توصیهٔ مثبت",
+        "title": "توصیه کردن با should",
         "htmlTag": 0,
-        "content": "You should stay at home today.",
+        "content": "دانش‌آموز از پزشک نظر می‌خواهد. پزشک با should می‌گوید به نظرش چه کاری بهتر است. در فارسی برای این نوع توصیه معمولاً می‌گوییم «بهتره».",
         "order": 6,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "توصیهٔ مثبت",
-        "htmlTag": 0,
-        "content": "بعد از should همیشه شکل پایهٔ فعل می‌آید. بنابراین می‌گوییم should stay، نه should stays یا should to stay.",
+        "title": "شکل فعل بعد از should",
+        "htmlTag": 2,
+        "content": "شکل فعل بعد از should",
         "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "سؤال با should",
-        "htmlTag": 2,
-        "content": "سؤال با should",
-        "order": 8,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "سؤال با should",
+        "title": "شکل فعل بعد از should",
         "htmlTag": 0,
-        "content": "What should I do?",
-        "order": 9,
+        "content": "You should rest.\nShe should rest.",
+        "order": 8,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "سؤال با should",
+        "title": "شکل فعل بعد از should",
         "htmlTag": 0,
-        "content": "در سؤال، should قبل از فاعل می‌آید. با کلمهٔ پرسشی، الگو این است: What should + subject + base verb?",
+        "content": "«بهتره استراحت کنی.»\n«بهتره اون استراحت کنه.»",
+        "order": 9,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل فعل بعد از should",
+        "htmlTag": 0,
+        "content": "با همهٔ فاعل‌ها بعد از should شکل سادهٔ فعل را می‌آوریم. حتی با she هم فعل rest به همین شکل می‌ماند.",
         "order": 10,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "توصیهٔ منفی",
+        "htmlTag": 2,
+        "content": "توصیهٔ منفی",
+        "order": 11,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "توصیهٔ منفی",
+        "htmlTag": 0,
+        "content": "You should go to school today.\nYou shouldn’t go to school today.",
+        "order": 12,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "توصیهٔ منفی",
+        "htmlTag": 0,
+        "content": "«بهتره امروز بری مدرسه.»\n«بهتره امروز نری مدرسه.»",
+        "order": 13,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "توصیهٔ منفی",
+        "htmlTag": 0,
+        "content": "برای توصیه به انجام ندادن کاری، بعد از should کلمهٔ not می‌آوریم. شکل کوتاه should not می‌شود shouldn’t.",
+        "order": 14,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 2,
+        "content": "سؤال و جواب کوتاه",
+        "order": 15,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "برای سؤال، should را قبل از فاعل می‌آوریم. در جواب کوتاه هم از should یا shouldn’t استفاده می‌کنیم.",
+        "order": 16,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "Should I stay home today?",
+        "order": 17,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "«امروز خونه بمونم؟»",
+        "order": 18,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "Yes, you should.\nNo, you shouldn’t.",
+        "order": 19,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "«آره، بهتره بمونی.»\n«نه، بهتره نمونی.»",
+        "order": 20,
         "language": "fa",
         "voiceId": 0
       }

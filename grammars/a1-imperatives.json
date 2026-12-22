@@ -3,175 +3,151 @@
     "name": "Imperatives",
     "levelId": 1,
     "order": 16,
-    "estimatedTimeMinutes": 6,
-    "description": "جمله‌های امری برای دستور، راهنمایی و دعوت.",
+    "estimatedTimeMinutes": 2,
+    "description": "گفتن دستور، درخواست مؤدبانه و پیشنهاد انجام یک کار با هم",
     "parentGrammarId": 0,
     "lessons": [
       {
-        "title": "جمله امری چیست؟",
+        "title": "جملهٔ امری",
         "htmlTag": 1,
-        "content": "جمله امری چیست؟",
+        "content": "جملهٔ امری",
         "order": 1,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "جمله امری چیست؟",
+        "title": "جملهٔ امری",
         "htmlTag": 0,
-        "content": "جمله امری برای دادن دستور، راهنمایی، خواهش یا دعوت به کار می‌رود. در این جمله‌ها فاعل (you) گفته نمی‌شود و جمله مستقیم با شکل پایه فعل شروع می‌شود.",
+        "content": "Please take this bill to table two.",
         "order": 2,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
-        "htmlTag": 2,
-        "content": "الگوی سریع",
+        "title": "جملهٔ امری",
+        "htmlTag": 0,
+        "content": "«لطفاً این صورت‌حساب رو ببر سر میز دو.»",
         "order": 3,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
+        "title": "جملهٔ امری",
         "htmlTag": 0,
-        "content": "جمله امری با شکل پایه فعل شروع می‌شود و معمولاً فاعل ندارد. برای منفی کردن، don't را قبل از فعل پایه بیاورید.",
+        "content": "همکار مایا از او می‌خواهد کاری انجام بدهد. در جملهٔ امری مخاطب معلوم است، پس معمولاً you را نمی‌گوییم و فعل را به شکل ساده می‌آوریم.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: دستور و راهنمایی مثبت",
+        "title": "درخواست مؤدبانه با please",
         "htmlTag": 2,
-        "content": "کاربرد 1: دستور و راهنمایی مثبت",
+        "content": "درخواست مؤدبانه با please",
         "order": 5,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: دستور و راهنمایی مثبت",
+        "title": "درخواست مؤدبانه با please",
         "htmlTag": 0,
-        "content": "Open the window, please.",
+        "content": "Bring them to the kitchen.\nPlease bring them to the kitchen.",
         "order": 6,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: دستور و راهنمایی مثبت",
+        "title": "درخواست مؤدبانه با please",
         "htmlTag": 0,
-        "content": "جمله با فعل open و بدون فاعل شروع شده است. کلمه please آن را مودبانه‌تر می‌کند.",
+        "content": "«بیارشون آشپزخونه.»\n«لطفاً بیارشون آشپزخونه.»",
         "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: دستور و راهنمایی مثبت",
+        "title": "درخواست مؤدبانه با please",
         "htmlTag": 0,
-        "content": "Turn left at the corner.",
+        "content": "منظور از them ظرف‌های کثیف است. با please درخواست مؤدبانه‌تر می‌شود. می‌توانیم please را آخر جمله هم بیاوریم.",
         "order": 8,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: دستور و راهنمایی مثبت",
-        "htmlTag": 0,
-        "content": "این جمله یک راهنمایی مسیر است. شکل پایه فعل turn در ابتدا آمده است.",
+        "title": "دستور منفی با don’t",
+        "htmlTag": 2,
+        "content": "دستور منفی با don’t",
         "order": 9,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: امر منفی با don't",
-        "htmlTag": 2,
-        "content": "کاربرد 2: امر منفی با don't",
-        "order": 10,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: امر منفی با don't",
+        "title": "دستور منفی با don’t",
         "htmlTag": 0,
-        "content": "Don't worry.",
-        "order": 11,
+        "content": "Take the bill.\nDon’t take the bill.",
+        "order": 10,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: امر منفی با don't",
+        "title": "دستور منفی با don’t",
         "htmlTag": 0,
-        "content": "برای منفی کردن امر از don't پیش از فعل استفاده می‌کنیم. این ساختار یک هشدار یا دلگرمی است.",
+        "content": "«صورت‌حساب رو ببر.»\n«صورت‌حساب رو نبر.»",
+        "order": 11,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "دستور منفی با don’t",
+        "htmlTag": 0,
+        "content": "برای منفی کردن جملهٔ امری، قبل از فعل ساده don’t می‌آوریم. برای فعل be هم همین کار را می‌کنیم.",
         "order": 12,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: امر منفی با don't",
+        "title": "دستور منفی با don’t",
         "htmlTag": 0,
-        "content": "Don't be late.",
+        "content": "Don’t be late.",
         "order": 13,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: امر منفی با don't",
+        "title": "دستور منفی با don’t",
         "htmlTag": 0,
-        "content": "اینجا don't با فعل be آمده و معنای «دیر نکن» می‌دهد.",
+        "content": "«دیر نکن.»",
         "order": 14,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
+        "title": "پیشنهاد با let’s",
         "htmlTag": 2,
-        "content": "نکته مهم",
+        "content": "پیشنهاد با let’s",
         "order": 15,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
+        "title": "پیشنهاد با let’s",
         "htmlTag": 0,
-        "content": "جمله امری همیشه با شکل پایه فعل ساخته می‌شود و به فاعل نیاز ندارد. افزودن please لحن را مودبانه می‌کند و در موقعیت‌های رسمی مهم است.",
+        "content": "Go home.\nLet’s go home.",
         "order": 16,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
+        "title": "پیشنهاد با let’s",
+        "htmlTag": 0,
+        "content": "«برو خونه.»\n«بیا بریم خونه.»",
         "order": 17,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "پیشنهاد با let’s",
         "htmlTag": 0,
-        "content": "Please sit down.",
+        "content": "در جملهٔ اول گوینده از طرف مقابل می‌خواهد به خانه برود. در جملهٔ دوم با let’s پیشنهاد می‌دهد با هم به خانه بروند. در این پیشنهاد خود گوینده هم همراه آن‌هاست.",
         "order": 18,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "این یک دعوت مودبانه برای نشستن است. please می‌تواند اول یا آخر جمله بیاید.",
-        "order": 19,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "Let's go now.",
-        "order": 20,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "با let's یک پیشنهاد گروهی می‌سازیم که خود گوینده هم در آن شرکت دارد.",
-        "order": 21,
         "language": "fa",
         "voiceId": 0
       }

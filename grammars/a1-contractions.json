@@ -4,7 +4,7 @@
     "levelId": 1,
     "order": 2,
     "estimatedTimeMinutes": 2,
-    "description": "شکل‌های کوتاه فعل be در مکالمه و کاربرد شکل کامل در پاسخ کوتاه مثبت",
+    "description": "شکل‌های کوتاه فعل be در گفت‌وگو و کاربرد شکل کامل در جواب کوتاه",
     "parentGrammarId": 0,
     "lessons": [
       {
@@ -18,23 +18,23 @@
       {
         "title": "شکل‌های کوتاه در گفت‌وگو",
         "htmlTag": 0,
-        "content": "در مکالمه معمولاً فعل be را کوتاه می‌کنیم و به ضمیر می‌چسبانیم. هر دو جملهٔ زیر یعنی «من اهل فرانسه‌ام».",
-        "order": 2,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "شکل‌های کوتاه در گفت‌وگو",
-        "htmlTag": 0,
         "content": "I am from France.\nI’m from France.",
-        "order": 3,
+        "order": 2,
         "language": "en",
         "voiceId": 0
       },
       {
         "title": "شکل‌های کوتاه در گفت‌وگو",
         "htmlTag": 0,
-        "content": "سَم در مکالمه به جای I am می‌گوید I’m. در نوشتن، علامت آپاستروف (’) جای حرف a را می‌گیرد.",
+        "content": "«من اهل فرانسه‌ام.»",
+        "order": 3,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل‌های کوتاه در گفت‌وگو",
+        "htmlTag": 0,
+        "content": "سَم در گفت‌وگو به جای I am می‌گوید I’m. معنی جمله همان است. در نوشتن، علامت آپاستروف (’) جای حرف حذف‌شده را می‌گیرد.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
@@ -58,8 +58,16 @@
       {
         "title": "شکل کوتاه is",
         "htmlTag": 0,
-        "content": "«او اهل فرانسه است.» با حذف حرف i، فعل is به شکل ’s به ضمیر می‌چسبد. به همین ترتیب، she is می‌شود she’s و it is می‌شود it’s.",
+        "content": "«اون اهل فرانسه‌ست.»",
         "order": 7,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل کوتاه is",
+        "htmlTag": 0,
+        "content": "با حذف حرف i از is، شکل کوتاه آن به ضمیر می‌چسبد. به همین ترتیب، she is می‌شود she’s و it is می‌شود it’s.",
+        "order": 8,
         "language": "fa",
         "voiceId": 0
       },
@@ -67,7 +75,7 @@
         "title": "شکل کوتاه are",
         "htmlTag": 2,
         "content": "شکل کوتاه are",
-        "order": 8,
+        "order": 9,
         "language": "fa",
         "voiceId": 0
       },
@@ -75,63 +83,71 @@
         "title": "شکل کوتاه are",
         "htmlTag": 0,
         "content": "You are from Italy.\nYou’re from Italy.",
-        "order": 9,
+        "order": 10,
         "language": "en",
         "voiceId": 0
       },
       {
         "title": "شکل کوتاه are",
         "htmlTag": 0,
-        "content": "«تو اهل ایتالیا هستی.» شکل کوتاه you are می‌شود you’re. به همین ترتیب، we are می‌شود we’re و they are می‌شود they’re.",
-        "order": 10,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "چه وقت شکل کامل را می‌گوییم؟",
-        "htmlTag": 2,
-        "content": "چه وقت شکل کامل را می‌گوییم؟",
+        "content": "«تو اهل ایتالیا هستی.»",
         "order": 11,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "چه وقت شکل کامل را می‌گوییم؟",
+        "title": "شکل کوتاه are",
         "htmlTag": 0,
-        "content": "Are you from France?",
+        "content": "برای کوتاه کردن are حرف a را حذف می‌کنیم. به همین ترتیب، we are می‌شود we’re و they are می‌شود they’re.",
         "order": 12,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "چه وقت شکل کامل را می‌گوییم؟",
-        "htmlTag": 0,
-        "content": "Yes, I am.",
-        "order": 13,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "چه وقت شکل کامل را می‌گوییم؟",
-        "htmlTag": 0,
-        "content": "«بله، هستم.» در پایان پاسخ کوتاه مثبت، فعل را کامل می‌گوییم. در پاسخ منفی می‌توانیم I am not را به شکل I’m not بگوییم.",
-        "order": 14,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "چه وقت شکل کامل را می‌گوییم؟",
+        "title": "چه وقت فعل را کامل می‌گوییم؟",
+        "htmlTag": 2,
+        "content": "چه وقت فعل را کامل می‌گوییم؟",
+        "order": 13,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "چه وقت فعل را کامل می‌گوییم؟",
         "htmlTag": 0,
-        "content": "No, I’m not. I’m from Italy.",
-        "order": 15,
+        "content": "Are you from France?",
+        "order": 14,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "چه وقت شکل کامل را می‌گوییم؟",
+        "title": "چه وقت فعل را کامل می‌گوییم؟",
         "htmlTag": 0,
-        "content": "«نه، نیستم. من اهل ایتالیا هستم.» در هر دو جمله، I’m همان I am است.",
+        "content": "«اهل فرانسه‌ای؟»",
+        "order": 15,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "چه وقت فعل را کامل می‌گوییم؟",
+        "htmlTag": 0,
+        "content": "Yes, I am.\nNo, I’m not.",
         "order": 16,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "چه وقت فعل را کامل می‌گوییم؟",
+        "htmlTag": 0,
+        "content": "«آره، هستم.»\n«نه، نیستم.»",
+        "order": 17,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "چه وقت فعل را کامل می‌گوییم؟",
+        "htmlTag": 0,
+        "content": "در پایان جواب کوتاه مثبت، فعل را کامل می‌گوییم. در جواب منفی می‌توانیم I am را قبل از not کوتاه کنیم.",
+        "order": 18,
         "language": "fa",
         "voiceId": 0
       }

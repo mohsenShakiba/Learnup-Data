@@ -4,7 +4,7 @@
     "levelId": 1,
     "order": 4,
     "estimatedTimeMinutes": 3,
-    "description": "کاربرد a، an و the برای اشاره به افراد و چیزها",
+    "description": "انتخاب a و an از روی صدا و کاربرد the برای شخص یا چیز مشخص",
     "parentGrammarId": 0,
     "lessons": [
       {
@@ -34,8 +34,56 @@
       {
         "title": "حروف تعریف a، an و the",
         "htmlTag": 0,
-        "content": "سؤال اول دربارهٔ شغل طرف مقابل است. در سؤال دوم، منظور الکس یک نفر مشخص است، یعنی همان معلم جدید.",
+        "content": "سؤال اول دربارهٔ شغل یک نفر است. در سؤال دوم، الکس می‌خواهد بداند میا همان معلم جدید است یا نه.",
         "order": 4,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "یک کتاب یا همان کتاب؟",
+        "htmlTag": 2,
+        "content": "یک کتاب یا همان کتاب؟",
+        "order": 5,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "یک کتاب یا همان کتاب؟",
+        "htmlTag": 0,
+        "content": "a book\nthe book",
+        "order": 6,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "یک کتاب یا همان کتاب؟",
+        "htmlTag": 0,
+        "content": "«یه کتاب»\n«همون کتاب»",
+        "order": 7,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "یک کتاب یا همان کتاب؟",
+        "htmlTag": 0,
+        "content": "برای معرفی یک کتاب، وقتی هنوز معلوم نیست کدام کتاب را می‌گوییم، از a استفاده می‌کنیم. وقتی شنونده می‌داند منظور کدام کتاب است، the می‌آوریم.",
+        "order": 8,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "یک کتاب یا همان کتاب؟",
+        "htmlTag": 0,
+        "content": "It’s a book.\nThe book is new.",
+        "order": 9,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "یک کتاب یا همان کتاب؟",
+        "htmlTag": 0,
+        "content": "«یه کتابه.»\n«کتاب جدیده.»",
+        "order": 10,
         "language": "fa",
         "voiceId": 0
       },
@@ -43,15 +91,15 @@
         "title": "انتخاب بین a و an",
         "htmlTag": 2,
         "content": "انتخاب بین a و an",
-        "order": 5,
+        "order": 11,
         "language": "fa",
         "voiceId": 0
       },
       {
         "title": "انتخاب بین a و an",
         "htmlTag": 0,
-        "content": "وقتی منظورمان شخص یا چیز مشخصی نیست، قبل از اسم مفردِ قابل‌شمارش از a یا an استفاده می‌کنیم. برای گفتن شغل هم a یا an می‌آوریم.",
-        "order": 6,
+        "content": "قبل از اسم افراد مثل Mia معمولاً حرف تعریف نمی‌آوریم. برای گفتن شغل یک نفر از a یا an استفاده می‌کنیم. انتخاب بین این دو به اولین صدای کلمهٔ بعدی بستگی دارد.",
+        "order": 12,
         "language": "fa",
         "voiceId": 0
       },
@@ -59,7 +107,7 @@
         "title": "انتخاب بین a و an",
         "htmlTag": 0,
         "content": "I’m a writer.\nI’m an English teacher.",
-        "order": 7,
+        "order": 13,
         "language": "en",
         "voiceId": 0
       },
@@ -67,79 +115,39 @@
         "title": "انتخاب بین a و an",
         "htmlTag": 0,
         "content": "«من نویسنده‌ام.»\n«من معلم زبان انگلیسی‌ام.»",
-        "order": 8,
+        "order": 14,
         "language": "fa",
         "voiceId": 0
       },
       {
         "title": "انتخاب بین a و an",
         "htmlTag": 0,
-        "content": "صدای اول کلمهٔ بعدی مهم است. قبل از صدای همخوان مثل صدای اول writer از a و قبل از صدای واکه مثل صدای اول English از an استفاده می‌کنیم. در an hour حرف h تلفظ نمی‌شود.",
-        "order": 9,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "وقتی منظورمان مشخص است",
-        "htmlTag": 2,
-        "content": "وقتی منظورمان مشخص است",
-        "order": 10,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "وقتی منظورمان مشخص است",
-        "htmlTag": 0,
-        "content": "وقتی شنونده می‌داند منظورمان کدام شخص یا چیز است، از the استفاده می‌کنیم. در مثال زیر، the book همان کتابی است که در جملهٔ اول معرفی شده است.",
-        "order": 11,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "وقتی منظورمان مشخص است",
-        "htmlTag": 0,
-        "content": "It’s a book.\nThe book is new.",
-        "order": 12,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "وقتی منظورمان مشخص است",
-        "htmlTag": 0,
-        "content": "«یه کتابه.»\n«کتاب جدیده.»",
-        "order": 13,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "چه وقت حرف تعریف نمی‌آید؟",
-        "htmlTag": 2,
-        "content": "چه وقت حرف تعریف نمی‌آید؟",
-        "order": 14,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "چه وقت حرف تعریف نمی‌آید؟",
-        "htmlTag": 0,
-        "content": "قبل از اسم افراد مثل Mia معمولاً حرف تعریف نمی‌آوریم. اسم‌های غیرقابل‌شمارش مثل water هم وقتی معنای کلی دارند، بدون حرف تعریف می‌آیند.",
+        "content": "قبل از صدای همخوان مثل صدای اول writer از a و قبل از صدای واکه مثل صدای اول English از an استفاده می‌کنیم.",
         "order": 15,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "چه وقت حرف تعریف نمی‌آید؟",
+        "title": "انتخاب بین a و an",
         "htmlTag": 0,
-        "content": "Water is important.\nThe water is cold.",
+        "content": "an hour\na one-hour class",
         "order": 16,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "چه وقت حرف تعریف نمی‌آید؟",
+        "title": "انتخاب بین a و an",
         "htmlTag": 0,
-        "content": "«آب مهمه.»\n«این آب سرده.»",
+        "content": "«یه ساعت»\n«یه کلاس یک‌ساعته»",
         "order": 17,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "انتخاب بین a و an",
+        "htmlTag": 0,
+        "content": "حرف h در hour تلفظ نمی‌شود، پس می‌گوییم an hour. کلمهٔ one با صدای اولِ we شروع می‌شود، برای همین قبل از آن a می‌آوریم.",
+        "order": 18,
         "language": "fa",
         "voiceId": 0
       }

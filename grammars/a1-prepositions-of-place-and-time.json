@@ -4,150 +4,174 @@
     "levelId": 1,
     "order": 10,
     "estimatedTimeMinutes": 3,
-    "description": "کاربرد at، on و in برای گفتن مکان و زمان",
+    "description": "انتخاب at، on و in برای گفتن زمان کلاس و جای چیزها",
     "parentGrammarId": 0,
     "lessons": [
       {
-        "title": "حروف اضافهٔ مکان و زمان",
+        "title": "حروف اضافهٔ زمان و مکان",
         "htmlTag": 1,
-        "content": "حروف اضافهٔ مکان و زمان",
+        "content": "حروف اضافهٔ زمان و مکان",
         "order": 1,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "حروف اضافهٔ مکان و زمان",
+        "title": "حروف اضافهٔ زمان و مکان",
         "htmlTag": 0,
-        "content": "در مکالمهٔ سَم، at home به مکان و at nine به ساعت شروع کلاس اشاره می‌کند.",
+        "content": "It’s nine.\nClass starts at nine.",
         "order": 2,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد at برای مکان و ساعت دقیق",
-        "htmlTag": 2,
-        "content": "کاربرد at برای مکان و ساعت دقیق",
+        "title": "حروف اضافهٔ زمان و مکان",
+        "htmlTag": 0,
+        "content": "«ساعت نُهه.»\n«کلاس ساعت نُه شروع می‌شه.»",
         "order": 3,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد at برای مکان و ساعت دقیق",
+        "title": "حروف اضافهٔ زمان و مکان",
         "htmlTag": 0,
-        "content": "برای گفتن ساعت دقیق و اشاره به مکان‌هایی مثل خانه یا ایستگاه اتوبوس از at استفاده می‌کنیم.",
+        "content": "برای گفتن ساعت از it استفاده می‌کنیم. اگر بخواهیم بگوییم کاری در چه ساعتی انجام می‌شود، قبل از ساعت at می‌آوریم.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد at برای مکان و ساعت دقیق",
-        "htmlTag": 0,
-        "content": "Sam, are you at home?\nClass starts at nine.",
+        "title": "ساعت، روز یا بخشی از روز؟",
+        "htmlTag": 2,
+        "content": "ساعت، روز یا بخشی از روز؟",
         "order": 5,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد at برای مکان و ساعت دقیق",
-        "htmlTag": 0,
-        "content": "«سَم، خونه‌ای؟»\n«کلاس ساعت نُه شروع می‌شه.»",
-        "order": 6,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد on برای سطح و روز",
-        "htmlTag": 2,
-        "content": "کاربرد on برای سطح و روز",
+        "title": "ساعت، روز یا بخشی از روز؟",
+        "htmlTag": 0,
+        "content": "We have class at nine.\nWe have class on Monday.\nWe have class in the morning.",
+        "order": 6,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "ساعت، روز یا بخشی از روز؟",
+        "htmlTag": 0,
+        "content": "«ساعت نُه کلاس داریم.»\n«دوشنبه کلاس داریم.»\n«صبح کلاس داریم.»",
         "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد on برای سطح و روز",
+        "title": "ساعت، روز یا بخشی از روز؟",
         "htmlTag": 0,
-        "content": "برای چیزی که روی یک سطح است و برای روزهای هفته و تاریخ‌ها از on استفاده می‌کنیم.",
+        "content": "برای ساعت دقیق از at، برای روزهای هفته از on و برای بخش‌هایی از روز مثل صبح از in استفاده می‌کنیم. برای شب معمولاً می‌گوییم at night.",
         "order": 8,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد on برای سطح و روز",
+        "title": "ساعت، روز یا بخشی از روز؟",
         "htmlTag": 0,
-        "content": "The book is on the table.\nWe have class on Monday.",
+        "content": "I study in the morning.\nI study on Monday morning.",
         "order": 9,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد on برای سطح و روز",
+        "title": "ساعت، روز یا بخشی از روز؟",
         "htmlTag": 0,
-        "content": "«کتاب روی میزه.»\n«دوشنبه کلاس داریم.»",
+        "content": "«صبح‌ها درس می‌خونم.»\n«دوشنبه صبح درس می‌خونم.»",
         "order": 10,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد in برای فضا و زمان",
-        "htmlTag": 2,
-        "content": "کاربرد in برای فضا و زمان",
+        "title": "ساعت، روز یا بخشی از روز؟",
+        "htmlTag": 0,
+        "content": "در جملهٔ دوم روز هم مشخص است، پس قبل از Monday morning حرف اضافهٔ on می‌آید.",
         "order": 11,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد in برای فضا و زمان",
-        "htmlTag": 0,
-        "content": "وقتی چیزی داخل یک فضاست از in استفاده می‌کنیم. برای ماه‌ها، فصل‌ها، سال‌ها و بخش‌هایی از روز مثل صبح هم in می‌آید.",
+        "title": "شروع و پایان کلاس",
+        "htmlTag": 2,
+        "content": "شروع و پایان کلاس",
         "order": 12,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد in برای فضا و زمان",
+        "title": "شروع و پایان کلاس",
         "htmlTag": 0,
-        "content": "The pencil is in the bag.\nSchool starts in the fall.",
+        "content": "We have class from nine to ten.\nWe have class until ten.",
         "order": 13,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد in برای فضا و زمان",
+        "title": "شروع و پایان کلاس",
         "htmlTag": 0,
-        "content": "«مداد توی کیفه.»\n«مدرسه پاییز شروع می‌شه.»",
+        "content": "«از نُه تا ده کلاس داریم.»\n«تا ده کلاس داریم.»",
         "order": 14,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "صبح و شب",
-        "htmlTag": 2,
-        "content": "صبح و شب",
+        "title": "شروع و پایان کلاس",
+        "htmlTag": 0,
+        "content": "با from و to هم شروع و هم پایان کلاس را می‌گوییم. با until فقط زمان پایان را مشخص می‌کنیم.",
         "order": 15,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "صبح و شب",
-        "htmlTag": 0,
-        "content": "برای صبح معمولاً می‌گوییم in the morning و برای شب at night. اگر روز را هم مشخص کنیم، مثل صبح دوشنبه، از on استفاده می‌کنیم.",
+        "title": "گفتن مکان",
+        "htmlTag": 2,
+        "content": "گفتن مکان",
         "order": 16,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "صبح و شب",
+        "title": "گفتن مکان",
         "htmlTag": 0,
-        "content": "I study in the morning.\nI study at night.\nWe have class on Monday morning.",
+        "content": "Sam, are you at home?",
         "order": 17,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "صبح و شب",
+        "title": "گفتن مکان",
         "htmlTag": 0,
-        "content": "«صبح‌ها درس می‌خونم.»\n«شب‌ها درس می‌خونم.»\n«دوشنبه صبح کلاس داریم.»",
+        "content": "«سَم، خونه‌ای؟»",
         "order": 18,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "گفتن مکان",
+        "htmlTag": 0,
+        "content": "برای گفتن اینکه کسی خانه است، از at home استفاده می‌کنیم. برای چیزی که روی یک سطح است on و برای چیزی که داخل یک فضاست in می‌آوریم.",
+        "order": 19,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "گفتن مکان",
+        "htmlTag": 0,
+        "content": "The pencil is on the bag.\nThe pencil is in the bag.",
+        "order": 20,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "گفتن مکان",
+        "htmlTag": 0,
+        "content": "«مداد روی کیفه.»\n«مداد توی کیفه.»",
+        "order": 21,
         "language": "fa",
         "voiceId": 0
       }

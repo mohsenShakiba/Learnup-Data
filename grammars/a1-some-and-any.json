@@ -3,8 +3,8 @@
     "name": "Some and any",
     "levelId": 1,
     "order": 28,
-    "estimatedTimeMinutes": 2,
-    "description": "انتخاب some یا any در جمله‌های مثبت، منفی و پرسشی",
+    "estimatedTimeMinutes": 3,
+    "description": "کاربرد some و any در جمله‌های مثبت و منفی، سؤال و درخواست",
     "parentGrammarId": 0,
     "lessons": [
       {
@@ -100,6 +100,38 @@
         "htmlTag": 0,
         "content": "آب سیب را با مقدارش بیان می‌کنیم، ولی خودِ سیب‌ها را می‌شماریم. برای تعداد نامشخص، بعد از some یا any اسم قابل‌شمارش را جمع می‌آوریم. در فارسی گاهی برای any کلمهٔ جداگانه‌ای نمی‌گوییم.",
         "order": 12,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست با some",
+        "htmlTag": 2,
+        "content": "درخواست با some",
+        "order": 13,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست با some",
+        "htmlTag": 0,
+        "content": "Do we have any apple juice?\nCan I have some apple juice?",
+        "order": 14,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست با some",
+        "htmlTag": 0,
+        "content": "«آب سیب داریم؟»\n«می‌شه یه کم آب سیب بهم بدی؟»",
+        "order": 15,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست با some",
+        "htmlTag": 0,
+        "content": "در سؤال اول می‌خواهیم بدانیم آب سیب هست یا نه. در سؤال دوم مقداری آب سیب می‌خواهیم. برای چنین درخواستی معمولاً از some استفاده می‌کنیم، حتی وقتی جمله پرسشی است.",
+        "order": 16,
         "language": "fa",
         "voiceId": 0
       }

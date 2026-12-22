@@ -3,175 +3,151 @@
     "name": "Possessive 's",
     "levelId": 1,
     "order": 9,
-    "estimatedTimeMinutes": 7,
-    "description": "نشان دادن مالکیت با افزودن s و آپاستروف.",
+    "estimatedTimeMinutes": 2,
+    "description": "نشان دادن مالکیت با آپاستروف و تشخیص تفاوت آن با شکل کوتاه is",
     "parentGrammarId": 0,
     "lessons": [
       {
-        "title": "نشان دادن مالکیت با 's",
+        "title": "مالکیت با ’s",
         "htmlTag": 1,
-        "content": "نشان دادن مالکیت با 's",
+        "content": "مالکیت با ’s",
         "order": 1,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نشان دادن مالکیت با 's",
+        "title": "مالکیت با ’s",
         "htmlTag": 0,
-        "content": "در انگلیسی برای گفتن اینکه چیزی به چه کسی تعلق دارد، معمولا به نام شخص یک آپاستروف و s اضافه می‌کنیم. این ساختار جای عبارت‌های طولانی‌تر را می‌گیرد.",
+        "content": "Will you be at Mia’s house for dinner tonight?",
         "order": 2,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
-        "htmlTag": 2,
-        "content": "الگوی سریع",
+        "title": "مالکیت با ’s",
+        "htmlTag": 0,
+        "content": "«امشب برای شام خونهٔ میا هستی؟»",
         "order": 3,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "الگوی سریع",
+        "title": "مالکیت با ’s",
         "htmlTag": 0,
-        "content": "برای مالکیت با انسان‌ها و حیوانات معمولاً نام مالک + ’s + اسم می‌آید؛ برای اشیا، ساختار of اغلب طبیعی‌تر است.",
+        "content": "در فارسی اول «خونه» و بعد «میا» را می‌گوییم. در انگلیسی اول اسم صاحب خانه می‌آید. به آخر اسم Mia یک آپاستروف و حرف s اضافه می‌کنیم و بعد house را می‌آوریم.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: مالکیت برای یک نفر",
-        "htmlTag": 2,
-        "content": "کاربرد 1: مالکیت برای یک نفر",
-        "order": 5,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 1: مالکیت برای یک نفر",
+        "title": "مالکیت با ’s",
         "htmlTag": 0,
-        "content": "This is Sara's book.",
-        "order": 6,
+        "content": "Mia’s house\nSam’s house",
+        "order": 5,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: مالکیت برای یک نفر",
+        "title": "مالکیت با ’s",
         "htmlTag": 0,
-        "content": "با افزودن 's به Sara نشان داده‌ایم که کتاب به سارا تعلق دارد. این کوتاه‌تر از گفتن the book of Sara است.",
+        "content": "«خونهٔ میا»\n«خونهٔ سَم»",
+        "order": 6,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "مالکیت یا شکل کوتاه is؟",
+        "htmlTag": 2,
+        "content": "مالکیت یا شکل کوتاه is؟",
         "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: مالکیت برای یک نفر",
+        "title": "مالکیت یا شکل کوتاه is؟",
         "htmlTag": 0,
-        "content": "My brother's car is new.",
+        "content": "Mia’s house is near here.\nMia’s at home.",
         "order": 8,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 1: مالکیت برای یک نفر",
+        "title": "مالکیت یا شکل کوتاه is؟",
         "htmlTag": 0,
-        "content": "اینجا 's روی brother آمده و مالکیت ماشین را مشخص می‌کند.",
+        "content": "«خونهٔ میا همین نزدیکی‌هاست.»\n«میا خونه‌ست.»",
         "order": 9,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: مالکیت برای جمع",
-        "htmlTag": 2,
-        "content": "کاربرد 2: مالکیت برای جمع",
+        "title": "مالکیت یا شکل کوتاه is؟",
+        "htmlTag": 0,
+        "content": "در جملهٔ اول، Mia’s می‌گوید خانه مال کیست. در جملهٔ دوم می‌توانیم به جای ’s کلمهٔ is بگذاریم و معنی جمله عوض نمی‌شود.",
         "order": 10,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: مالکیت برای جمع",
+        "title": "مالکیت یا شکل کوتاه is؟",
         "htmlTag": 0,
-        "content": "The students' room is upstairs.",
+        "content": "Mia is at home.\nMia’s at home.",
         "order": 11,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: مالکیت برای جمع",
+        "title": "مالکیت یا شکل کوتاه is؟",
         "htmlTag": 0,
-        "content": "وقتی اسم جمع به s ختم می‌شود، فقط یک آپاستروف بعد از s می‌گذاریم و دیگر s اضافه نمی‌کنیم.",
+        "content": "«میا خونه‌ست.»",
         "order": 12,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کاربرد 2: مالکیت برای جمع",
-        "htmlTag": 0,
-        "content": "The children's toys are here.",
+        "title": "وقتی چند نفر صاحب چیزی هستند",
+        "htmlTag": 2,
+        "content": "وقتی چند نفر صاحب چیزی هستند",
         "order": 13,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "کاربرد 2: مالکیت برای جمع",
-        "htmlTag": 0,
-        "content": "children جمع بی‌قاعده است و به s ختم نمی‌شود، پس مثل حالت مفرد 's می‌گیرد.",
-        "order": 14,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
-        "htmlTag": 2,
-        "content": "نکته مهم",
+        "title": "وقتی چند نفر صاحب چیزی هستند",
+        "htmlTag": 0,
+        "content": "the student’s room\nthe students’ room",
+        "order": 14,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "وقتی چند نفر صاحب چیزی هستند",
+        "htmlTag": 0,
+        "content": "«اتاق دانش‌آموز»\n«اتاق دانش‌آموزها»",
         "order": 15,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "نکته مهم",
+        "title": "وقتی چند نفر صاحب چیزی هستند",
         "htmlTag": 0,
-        "content": "برای اشخاص و موجودات زنده معمولا از 's استفاده می‌کنیم، اما برای اشیا بیشتر ساختار of طبیعی‌تر است، مثل the door of the car.",
+        "content": "اگر اسم جمع خودش به s ختم شود، فقط بعد از آن آپاستروف می‌گذاریم. اگر شکل جمع به s ختم نشود، مثل children، باز هم ’s می‌آوریم.",
         "order": 16,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 2,
-        "content": "مثال‌های بیشتر",
+        "title": "وقتی چند نفر صاحب چیزی هستند",
+        "htmlTag": 0,
+        "content": "the children’s books",
         "order": 17,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "مثال‌های بیشتر",
+        "title": "وقتی چند نفر صاحب چیزی هستند",
         "htmlTag": 0,
-        "content": "Tom's phone is on the desk.",
+        "content": "«کتاب‌های بچه‌ها»",
         "order": 18,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "'s روی نام Tom مالکیت تلفن را نشان می‌دهد.",
-        "order": 19,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "It is my friend's idea.",
-        "order": 20,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مثال‌های بیشتر",
-        "htmlTag": 0,
-        "content": "اینجا 's مشخص می‌کند که ایده متعلق به دوست گوینده است.",
-        "order": 21,
         "language": "fa",
         "voiceId": 0
       }
