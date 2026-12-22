@@ -1,0 +1,140 @@
+{
+  "grammar": {
+    "name": "Countable and uncountable nouns",
+    "levelId": 1,
+    "order": 25,
+    "estimatedTimeMinutes": 2,
+    "description": "شمردن اسم‌ها، بیان مقدار با یک واحد و کاربرد the برای چیزی مشخص",
+    "parentGrammarId": 0,
+    "lessons": [
+      {
+        "title": "اسم‌های قابل‌شمارش و غیرقابل‌شمارش",
+        "htmlTag": 1,
+        "content": "اسم‌های قابل‌شمارش و غیرقابل‌شمارش",
+        "order": 1,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "اسم‌های قابل‌شمارش و غیرقابل‌شمارش",
+        "htmlTag": 0,
+        "content": "a plant\ntwo plants",
+        "order": 2,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "اسم‌های قابل‌شمارش و غیرقابل‌شمارش",
+        "htmlTag": 0,
+        "content": "«یه گیاه»\n«دو تا گیاه»",
+        "order": 3,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "اسم‌های قابل‌شمارش و غیرقابل‌شمارش",
+        "htmlTag": 0,
+        "content": "گیاه‌ها را می‌توانیم یکی‌یکی بشماریم، پس plant یک اسم قابل‌شمارش است. برای اشاره به یک گیاه می‌گوییم a plant. بعد از عددهای بزرگ‌تر از یک، اسم را به شکل جمع می‌آوریم.",
+        "order": 4,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "وقتی مقدار مهم است",
+        "htmlTag": 2,
+        "content": "وقتی مقدار مهم است",
+        "order": 5,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "وقتی مقدار مهم است",
+        "htmlTag": 0,
+        "content": "The plant needs water.\nThe plants need water.",
+        "order": 6,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "وقتی مقدار مهم است",
+        "htmlTag": 0,
+        "content": "«گیاه آب لازم داره.»\n«گیاه‌ها آب لازم دارن.»",
+        "order": 7,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "وقتی مقدار مهم است",
+        "htmlTag": 0,
+        "content": "تعداد گیاه‌ها عوض شد، ولی water در هر دو جمله یک شکل دارد. آب را مثل گیاه‌ها دانه‌دانه نمی‌شماریم. اینجا water غیرقابل‌شمارش است و بدون a و بدون علامت جمع می‌آید.",
+        "order": 8,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شمردن با یک واحد",
+        "htmlTag": 2,
+        "content": "شمردن با یک واحد",
+        "order": 9,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شمردن با یک واحد",
+        "htmlTag": 0,
+        "content": "a glass of water\ntwo glasses of water",
+        "order": 10,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "شمردن با یک واحد",
+        "htmlTag": 0,
+        "content": "«یه لیوان آب»\n«دو لیوان آب»",
+        "order": 11,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شمردن با یک واحد",
+        "htmlTag": 0,
+        "content": "اینجا لیوان‌ها را می‌شماریم. بعد از two، کلمهٔ glass جمع می‌شود و water به همان شکل می‌ماند.",
+        "order": 12,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "آب به طور کلی یا آب مشخص؟",
+        "htmlTag": 2,
+        "content": "آب به طور کلی یا آب مشخص؟",
+        "order": 13,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "آب به طور کلی یا آب مشخص؟",
+        "htmlTag": 0,
+        "content": "Water is important.\nThe water in the glass is cold.",
+        "order": 14,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "آب به طور کلی یا آب مشخص؟",
+        "htmlTag": 0,
+        "content": "«آب مهمه.»\n«آب توی لیوان سرده.»",
+        "order": 15,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "آب به طور کلی یا آب مشخص؟",
+        "htmlTag": 0,
+        "content": "وقتی دربارهٔ آب به طور کلی حرف می‌زنیم، water به‌تنهایی می‌آید. وقتی معلوم است کدام آب را می‌گوییم، قبل از آن the می‌آوریم. فعل هر دو جمله مفرد است.",
+        "order": 16,
+        "language": "fa",
+        "voiceId": 0
+      }
+    ]
+  }
+}

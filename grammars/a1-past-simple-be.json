@@ -1,0 +1,204 @@
+{
+  "grammar": {
+    "name": "Past simple of be",
+    "levelId": 1,
+    "order": 27,
+    "estimatedTimeMinutes": 3,
+    "description": "انتخاب was و were برای توصیف گذشته و ساختن سؤال و جواب کوتاه",
+    "parentGrammarId": 0,
+    "lessons": [
+      {
+        "title": "گذشتهٔ فعل be",
+        "htmlTag": 1,
+        "content": "گذشتهٔ فعل be",
+        "order": 1,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "گذشتهٔ فعل be",
+        "htmlTag": 0,
+        "content": "The table is free.\nThe table was free.",
+        "order": 2,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "گذشتهٔ فعل be",
+        "htmlTag": 0,
+        "content": "«میز خالیه.»\n«میز خالی بود.»",
+        "order": 3,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "گذشتهٔ فعل be",
+        "htmlTag": 0,
+        "content": "در رستوران وقتی می‌گوییم میزی free است، یعنی میز خالی است. برای گفتن اینکه میز آن موقع خالی بود، به جای is از was استفاده می‌کنیم.",
+        "order": 4,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "انتخاب بین was و were",
+        "htmlTag": 2,
+        "content": "انتخاب بین was و were",
+        "order": 5,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "انتخاب بین was و were",
+        "htmlTag": 0,
+        "content": "The table was free.\nThe tables were free.",
+        "order": 6,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "انتخاب بین was و were",
+        "htmlTag": 0,
+        "content": "«میز خالی بود.»\n«میزها خالی بودن.»",
+        "order": 7,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "انتخاب بین was و were",
+        "htmlTag": 0,
+        "content": "برای I، he، she، it یا یک اسم مفرد از was استفاده می‌کنیم. برای you، we، they یا اسم جمع از were استفاده می‌کنیم.",
+        "order": 8,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "انتخاب بین was و were",
+        "htmlTag": 0,
+        "content": "I was hungry.\nWe were hungry.",
+        "order": 9,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "انتخاب بین was و were",
+        "htmlTag": 0,
+        "content": "«گرسنه بودم.»\n«گرسنه بودیم.»",
+        "order": 10,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل منفی",
+        "htmlTag": 2,
+        "content": "شکل منفی",
+        "order": 11,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل منفی",
+        "htmlTag": 0,
+        "content": "بعد از was یا were کلمهٔ not می‌آید. در گفت‌وگو معمولاً was not را به شکل wasn’t و were not را به شکل weren’t می‌گوییم.",
+        "order": 12,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل منفی",
+        "htmlTag": 0,
+        "content": "The table wasn’t free.\nThe tables weren’t free.",
+        "order": 13,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل منفی",
+        "htmlTag": 0,
+        "content": "«میز خالی نبود.»\n«میزها خالی نبودن.»",
+        "order": 14,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 2,
+        "content": "سؤال و جواب کوتاه",
+        "order": 15,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "برای سؤال، خودِ was یا were را قبل از فاعل می‌آوریم. اینجا به did نیازی نداریم. در جواب کوتاه هم از همان فعل استفاده می‌کنیم.",
+        "order": 16,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "Was the table free?",
+        "order": 17,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "«میز خالی بود؟»",
+        "order": 18,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "Yes, it was.\nNo, it wasn’t.",
+        "order": 19,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "«آره، خالی بود.»\n«نه، خالی نبود.»",
+        "order": 20,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "Were the tables free?",
+        "order": 21,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "«میزها خالی بودن؟»",
+        "order": 22,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "Yes, they were.\nNo, they weren’t.",
+        "order": 23,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "«آره، خالی بودن.»\n«نه، خالی نبودن.»",
+        "order": 24,
+        "language": "fa",
+        "voiceId": 0
+      }
+    ]
+  }
+}

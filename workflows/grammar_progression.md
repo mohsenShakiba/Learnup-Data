@@ -81,23 +81,26 @@ These two consecutive entries from [Articles](../grammars/a1-articles.json) prod
 | Introduced in lesson | Grammar available from that lesson onward |
 | --- | --- |
 | 1 | To be (am, is, are) and شکل‌های کوتاه در گفت‌وگو (contractions) |
-| 2 | Articles |
-| 3 | Present simple |
-| 4 | Prepositions of place and time |
+| 2 | Articles, Singular and plural nouns, Basic adjectives |
+| 3 | Basic sentence order, Present simple |
+| 4 | Prepositions of place and time, Want to and need to |
 | 5 | Basic negatives and questions |
 | 6 | There is / There are |
-| 7 | Adverbs of frequency |
+| 7 | Adverbs of frequency, Object pronouns |
 | 8 | Question words (wh-) |
-| 9 | Basic sentence order |
-| 10 | Should for advice |
+| 9 | Countable and uncountable nouns |
+| 10 | Should for advice, Basic conjunctions |
 | 11 | Past simple |
+| 12 | Past simple of be |
 | 13 | Possessive adjectives |
-| 14 | Demonstratives; Future will |
+| 14 | Demonstratives, Future will |
 | 15 | Possessive 's |
 | 16 | Can / cannot |
-| 17 | Singular and plural nouns |
 | 18 | Present continuous |
 | 19 | Imperatives |
+| 20 | Some and any |
+| 28 | How much, how many, and a lot of |
+| 34 | Like, love, and hate + -ing |
 
 The following rows have no introduction lesson and therefore cannot be used yet:
 

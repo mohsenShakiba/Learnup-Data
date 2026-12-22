@@ -1,0 +1,196 @@
+{
+  "grammar": {
+    "name": "Can / cannot",
+    "levelId": 1,
+    "order": 20,
+    "estimatedTimeMinutes": 3,
+    "description": "بیان توانایی، درخواست کمک و اجازه گرفتن با can",
+    "parentGrammarId": 0,
+    "lessons": [
+      {
+        "title": "توانستن با can",
+        "htmlTag": 1,
+        "content": "توانستن با can",
+        "order": 1,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "توانستن با can",
+        "htmlTag": 0,
+        "content": "I can hear it, but I can’t see it.",
+        "order": 2,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "توانستن با can",
+        "htmlTag": 0,
+        "content": "«صداش رو می‌شنوم، ولی خودش رو نمی‌بینم.»",
+        "order": 3,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "توانستن با can",
+        "htmlTag": 0,
+        "content": "سارا صدای گوشی را می‌شنود ولی گوشی را نمی‌بیند. برای گفتن اینکه چه کاری از کسی برمی‌آید، از can و شکل سادهٔ فعل استفاده می‌کنیم.",
+        "order": 4,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "توانستن با can",
+        "htmlTag": 0,
+        "content": "I can see it.\nShe can see it.",
+        "order": 5,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "توانستن با can",
+        "htmlTag": 0,
+        "content": "«می‌تونم ببینمش.»\n«اون می‌تونه ببینتش.»",
+        "order": 6,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "توانستن با can",
+        "htmlTag": 0,
+        "content": "با عوض شدن فاعل، هم can و هم فعل بعد از آن به همان شکل می‌مانند.",
+        "order": 7,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل منفی با can’t",
+        "htmlTag": 2,
+        "content": "شکل منفی با can’t",
+        "order": 8,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل منفی با can’t",
+        "htmlTag": 0,
+        "content": "I cannot see it.\nI can’t see it.",
+        "order": 9,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل منفی با can’t",
+        "htmlTag": 0,
+        "content": "«نمی‌تونم ببینمش.»",
+        "order": 10,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل منفی با can’t",
+        "htmlTag": 0,
+        "content": "شکل منفی کامل را معمولاً یک‌کلمه‌ای می‌نویسیم، یعنی cannot. در گفت‌وگو بیشتر از can’t استفاده می‌کنیم.",
+        "order": 11,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست کمک از دیگری",
+        "htmlTag": 2,
+        "content": "درخواست کمک از دیگری",
+        "order": 12,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست کمک از دیگری",
+        "htmlTag": 0,
+        "content": "برای سؤال، can را قبل از فاعل می‌آوریم. سارا با Can you از میا می‌خواهد کاری برایش انجام بدهد.",
+        "order": 13,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست کمک از دیگری",
+        "htmlTag": 0,
+        "content": "Can you help me?",
+        "order": 14,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست کمک از دیگری",
+        "htmlTag": 0,
+        "content": "«می‌تونی کمکم کنی؟»",
+        "order": 15,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست کمک از دیگری",
+        "htmlTag": 0,
+        "content": "Yes, I can.\nSorry, I can’t.",
+        "order": 16,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست کمک از دیگری",
+        "htmlTag": 0,
+        "content": "«آره، می‌تونم.»\n«ببخشید، نمی‌تونم.»",
+        "order": 17,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "اجازه گرفتن برای خودمان",
+        "htmlTag": 2,
+        "content": "اجازه گرفتن برای خودمان",
+        "order": 18,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "اجازه گرفتن برای خودمان",
+        "htmlTag": 0,
+        "content": "Can I use your phone?",
+        "order": 19,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "اجازه گرفتن برای خودمان",
+        "htmlTag": 0,
+        "content": "«می‌تونم از گوشیت استفاده کنم؟»",
+        "order": 20,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "اجازه گرفتن برای خودمان",
+        "htmlTag": 0,
+        "content": "Yes, you can.\nNo, you can’t.",
+        "order": 21,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "اجازه گرفتن برای خودمان",
+        "htmlTag": 0,
+        "content": "«آره، می‌تونی.»\n«نه، نمی‌تونی.»",
+        "order": 22,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "اجازه گرفتن برای خودمان",
+        "htmlTag": 0,
+        "content": "اینجا خودِ سارا می‌خواهد از گوشی استفاده کند، برای همین با Can I اجازه می‌گیرد. میا در جواب، سارا را با you خطاب می‌کند.",
+        "order": 23,
+        "language": "fa",
+        "voiceId": 0
+      }
+    ]
+  }
+}

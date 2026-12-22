@@ -1,0 +1,188 @@
+{
+  "grammar": {
+    "name": "Future will",
+    "levelId": 1,
+    "order": 19,
+    "estimatedTimeMinutes": 3,
+    "description": "گفتن تصمیم و پیشنهاد کمک با will و ساختن جملهٔ منفی و پرسشی",
+    "parentGrammarId": 0,
+    "lessons": [
+      {
+        "title": "تصمیم گرفتن با will",
+        "htmlTag": 1,
+        "content": "تصمیم گرفتن با will",
+        "order": 1,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "تصمیم گرفتن با will",
+        "htmlTag": 0,
+        "content": "I will come after work.\nI’ll come after work.",
+        "order": 2,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "تصمیم گرفتن با will",
+        "htmlTag": 0,
+        "content": "«بعد از کار میام.»",
+        "order": 3,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "تصمیم گرفتن با will",
+        "htmlTag": 0,
+        "content": "سارا همسایه‌اش را به مهمانی دعوت می‌کند. همسایه همان لحظه تصمیم می‌گیرد بیاید. برای گفتن چنین تصمیمی از will استفاده می‌کنیم. در گفت‌وگو I will معمولاً کوتاه می‌شود و می‌گوییم I’ll.",
+        "order": 4,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل فعل بعد از will",
+        "htmlTag": 2,
+        "content": "شکل فعل بعد از will",
+        "order": 5,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل فعل بعد از will",
+        "htmlTag": 0,
+        "content": "I’ll come tonight.\nShe’ll come tonight.",
+        "order": 6,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل فعل بعد از will",
+        "htmlTag": 0,
+        "content": "«امشب میام.»\n«اون امشب میاد.»",
+        "order": 7,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل فعل بعد از will",
+        "htmlTag": 0,
+        "content": "برای همهٔ فاعل‌ها بعد از will شکل سادهٔ فعل می‌آید. حتی با she هم می‌گوییم come. شکل کوتاه she will می‌شود she’ll.",
+        "order": 8,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد کمک",
+        "htmlTag": 2,
+        "content": "پیشنهاد کمک",
+        "order": 9,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد کمک",
+        "htmlTag": 0,
+        "content": "اگر جعبه سنگین باشد، همسایه می‌تواند با I’ll به سارا پیشنهاد کمک بدهد.",
+        "order": 10,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد کمک",
+        "htmlTag": 0,
+        "content": "I’ll help you.",
+        "order": 11,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد کمک",
+        "htmlTag": 0,
+        "content": "«کمکت می‌کنم.»",
+        "order": 12,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل منفی با won’t",
+        "htmlTag": 2,
+        "content": "شکل منفی با won’t",
+        "order": 13,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل منفی با won’t",
+        "htmlTag": 0,
+        "content": "I will not come tonight.\nI won’t come tonight.",
+        "order": 14,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل منفی با won’t",
+        "htmlTag": 0,
+        "content": "«امشب نمیام.»",
+        "order": 15,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شکل منفی با won’t",
+        "htmlTag": 0,
+        "content": "شکل کوتاه will not می‌شود won’t. بعد از آن هم فعل به شکل ساده می‌آید.",
+        "order": 16,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 2,
+        "content": "سؤال و جواب کوتاه",
+        "order": 17,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "برای سؤال، will را قبل از فاعل می‌آوریم. در جواب کوتاه مثبت، will را کامل می‌گوییم.",
+        "order": 18,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "Will you come tonight?",
+        "order": 19,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "«امشب میای؟»",
+        "order": 20,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "Yes, I will.\nNo, I won’t.",
+        "order": 21,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه",
+        "htmlTag": 0,
+        "content": "«آره، میام.»\n«نه، نمیام.»",
+        "order": 22,
+        "language": "fa",
+        "voiceId": 0
+      }
+    ]
+  }
+}

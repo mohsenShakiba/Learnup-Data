@@ -1,0 +1,196 @@
+{
+  "grammar": {
+    "name": "How much, how many, and a lot of",
+    "levelId": 1,
+    "order": 29,
+    "estimatedTimeMinutes": 3,
+    "description": "پرسیدن تعداد، مقدار و قیمت و بیان تعداد یا مقدار زیاد",
+    "parentGrammarId": 0,
+    "lessons": [
+      {
+        "title": "پرسیدن تعداد با how many",
+        "htmlTag": 1,
+        "content": "پرسیدن تعداد با how many",
+        "order": 1,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن تعداد با how many",
+        "htmlTag": 0,
+        "content": "برای درست کردن سس، اول باید بدانیم چند گوجه‌فرنگی لازم داریم.",
+        "order": 2,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن تعداد با how many",
+        "htmlTag": 0,
+        "content": "How many tomatoes do we need?",
+        "order": 3,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن تعداد با how many",
+        "htmlTag": 0,
+        "content": "«چند تا گوجه‌فرنگی لازم داریم؟»",
+        "order": 4,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن تعداد با how many",
+        "htmlTag": 0,
+        "content": "We need six tomatoes.",
+        "order": 5,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن تعداد با how many",
+        "htmlTag": 0,
+        "content": "«شیش تا گوجه‌فرنگی لازم داریم.»",
+        "order": 6,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن تعداد با how many",
+        "htmlTag": 0,
+        "content": "گوجه‌فرنگی‌ها را می‌توانیم یکی‌یکی بشماریم. برای پرسیدن تعداد از how many و اسم جمع استفاده می‌کنیم.",
+        "order": 7,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن مقدار با how much",
+        "htmlTag": 2,
+        "content": "پرسیدن مقدار با how much",
+        "order": 8,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن مقدار با how much",
+        "htmlTag": 0,
+        "content": "How much coffee do we need?",
+        "order": 9,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن مقدار با how much",
+        "htmlTag": 0,
+        "content": "«چقدر قهوه لازم داریم؟»",
+        "order": 10,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن مقدار با how much",
+        "htmlTag": 0,
+        "content": "اینجا دربارهٔ مقدار قهوه می‌پرسیم. قبل از اسم غیرقابل‌شمارش از how much استفاده می‌کنیم. اگر تعداد فنجان‌ها را بخواهیم، دوباره از how many استفاده می‌کنیم.",
+        "order": 11,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن مقدار با how much",
+        "htmlTag": 0,
+        "content": "How many cups of coffee do we need?",
+        "order": 12,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن مقدار با how much",
+        "htmlTag": 0,
+        "content": "«چند فنجون قهوه لازم داریم؟»",
+        "order": 13,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "تعداد یا مقدار زیاد با a lot of",
+        "htmlTag": 2,
+        "content": "تعداد یا مقدار زیاد با a lot of",
+        "order": 14,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "تعداد یا مقدار زیاد با a lot of",
+        "htmlTag": 0,
+        "content": "We need a lot of tomatoes.\nWe need a lot of coffee.",
+        "order": 15,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "تعداد یا مقدار زیاد با a lot of",
+        "htmlTag": 0,
+        "content": "«کلی گوجه‌فرنگی لازم داریم.»\n«کلی قهوه لازم داریم.»",
+        "order": 16,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "تعداد یا مقدار زیاد با a lot of",
+        "htmlTag": 0,
+        "content": "برای هر دو معنی از a lot of استفاده می‌کنیم. بعد از آن tomatoes جمع است و coffee به همان شکل می‌ماند.",
+        "order": 17,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن قیمت",
+        "htmlTag": 2,
+        "content": "پرسیدن قیمت",
+        "order": 18,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن قیمت",
+        "htmlTag": 0,
+        "content": "How much is a small plant?",
+        "order": 19,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن قیمت",
+        "htmlTag": 0,
+        "content": "«یه گیاه کوچیک چنده؟»",
+        "order": 20,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن قیمت",
+        "htmlTag": 0,
+        "content": "Five dollars.",
+        "order": 21,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن قیمت",
+        "htmlTag": 0,
+        "content": "«پنج دلار.»",
+        "order": 22,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن قیمت",
+        "htmlTag": 0,
+        "content": "در گفت‌وگوی مربوط به گیاه، طرف مقابل با «پنج دلار» جواب می‌دهد. حتی برای چیزی که می‌توانیم بشماریم، قیمت را با how much می‌پرسیم.",
+        "order": 23,
+        "language": "fa",
+        "voiceId": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "grammar": {
+    "name": "Like, love, and hate + -ing",
+    "levelId": 1,
+    "order": 30,
+    "estimatedTimeMinutes": 2,
+    "description": "گفتن علاقه به یک فعالیت و تشخیص تفاوت آن با کاری که الان در جریان است",
+    "parentGrammarId": 0,
+    "lessons": [
+      {
+        "title": "حرف زدن دربارهٔ علاقه‌ها",
+        "htmlTag": 1,
+        "content": "حرف زدن دربارهٔ علاقه‌ها",
+        "order": 1,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "حرف زدن دربارهٔ علاقه‌ها",
+        "htmlTag": 0,
+        "content": "I like playing with LEGO.",
+        "order": 2,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "حرف زدن دربارهٔ علاقه‌ها",
+        "htmlTag": 0,
+        "content": "«لگو بازی کردن رو دوست دارم.»",
+        "order": 3,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "حرف زدن دربارهٔ علاقه‌ها",
+        "htmlTag": 0,
+        "content": "گوینده از سرگرمی‌اش حرف می‌زند. برای گفتن اینکه چه کاری را دوست داریم، می‌توانیم بعد از like فعل را با ing بیاوریم. مثلاً play می‌شود playing.",
+        "order": 4,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "از علاقه تا تنفر",
+        "htmlTag": 2,
+        "content": "از علاقه تا تنفر",
+        "order": 5,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "از علاقه تا تنفر",
+        "htmlTag": 0,
+        "content": "I like playing games.\nI love playing games.\nI hate playing games.",
+        "order": 6,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "از علاقه تا تنفر",
+        "htmlTag": 0,
+        "content": "«بازی کردن رو دوست دارم.»\n«عاشق بازی کردنم.»\n«از بازی کردن متنفرم.»",
+        "order": 7,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "از علاقه تا تنفر",
+        "htmlTag": 0,
+        "content": "فعالیت در هر سه جمله یکی است. با تغییر فعل اول می‌گوییم چه حسی به آن داریم. اینجا love علاقهٔ بیشتری از like نشان می‌دهد.",
+        "order": 8,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "علاقه یا کاری که الان در جریان است؟",
+        "htmlTag": 2,
+        "content": "علاقه یا کاری که الان در جریان است؟",
+        "order": 9,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "علاقه یا کاری که الان در جریان است؟",
+        "htmlTag": 0,
+        "content": "I like playing games.\nI’m playing a game.",
+        "order": 10,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "علاقه یا کاری که الان در جریان است؟",
+        "htmlTag": 0,
+        "content": "«بازی کردن رو دوست دارم.»\n«دارم بازی می‌کنم.»",
+        "order": 11,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "علاقه یا کاری که الان در جریان است؟",
+        "htmlTag": 0,
+        "content": "در جملهٔ اول playing بعد از like می‌آید و می‌گوید چه کاری را دوست دارم. در جملهٔ دوم، am و playing با هم حال استمراری می‌سازند. یعنی همین حالا مشغول بازی هستم.",
+        "order": 12,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن دربارهٔ علاقه",
+        "htmlTag": 2,
+        "content": "پرسیدن دربارهٔ علاقه",
+        "order": 13,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن دربارهٔ علاقه",
+        "htmlTag": 0,
+        "content": "Do you like playing games?",
+        "order": 14,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن دربارهٔ علاقه",
+        "htmlTag": 0,
+        "content": "«بازی کردن رو دوست داری؟»",
+        "order": 15,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن دربارهٔ علاقه",
+        "htmlTag": 0,
+        "content": "Yes, I do.\nNo, I don’t.",
+        "order": 16,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن دربارهٔ علاقه",
+        "htmlTag": 0,
+        "content": "«آره، دوست دارم.»\n«نه، دوست ندارم.»",
+        "order": 17,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پرسیدن دربارهٔ علاقه",
+        "htmlTag": 0,
+        "content": "فعل اصلی این سؤال like است. در حال ساده با فاعل you سؤال را با do می‌سازیم و در جواب کوتاه از do یا don’t استفاده می‌کنیم.",
+        "order": 18,
+        "language": "fa",
+        "voiceId": 0
+      }
+    ]
+  }
+}

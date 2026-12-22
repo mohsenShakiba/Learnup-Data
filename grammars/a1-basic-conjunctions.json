@@ -1,0 +1,140 @@
+{
+  "grammar": {
+    "name": "Basic conjunctions",
+    "levelId": 1,
+    "order": 26,
+    "estimatedTimeMinutes": 2,
+    "description": "وصل کردن کلمه‌ها و جمله‌ها با and، but، or و because",
+    "parentGrammarId": 0,
+    "lessons": [
+      {
+        "title": "وصل کردن دو کار با and",
+        "htmlTag": 1,
+        "content": "وصل کردن دو کار با and",
+        "order": 1,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "وصل کردن دو کار با and",
+        "htmlTag": 0,
+        "content": "You should stay home and rest.",
+        "order": 2,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "وصل کردن دو کار با and",
+        "htmlTag": 0,
+        "content": "«بهتره خونه بمونی و استراحت کنی.»",
+        "order": 3,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "وصل کردن دو کار با and",
+        "htmlTag": 0,
+        "content": "پزشک هر دو کار را توصیه می‌کند. and یعنی «و». اینجا should برای هر دو فعلِ stay و rest به کار می‌رود و یک بار گفتنش کافی است.",
+        "order": 4,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "نشان دادن تفاوت با but",
+        "htmlTag": 2,
+        "content": "نشان دادن تفاوت با but",
+        "order": 5,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "نشان دادن تفاوت با but",
+        "htmlTag": 0,
+        "content": "I want to go to school, but I’m sick.",
+        "order": 6,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "نشان دادن تفاوت با but",
+        "htmlTag": 0,
+        "content": "«می‌خوام برم مدرسه، ولی مریضم.»",
+        "order": 7,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "نشان دادن تفاوت با but",
+        "htmlTag": 0,
+        "content": "دانش‌آموز دلش می‌خواهد به مدرسه برود، ولی مریض است. برای نشان دادن این تضاد از but به معنی «ولی» استفاده می‌کنیم.",
+        "order": 8,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "انتخاب با or",
+        "htmlTag": 2,
+        "content": "انتخاب با or",
+        "order": 9,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "انتخاب با or",
+        "htmlTag": 0,
+        "content": "Should I go to school or stay home?",
+        "order": 10,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "انتخاب با or",
+        "htmlTag": 0,
+        "content": "«برم مدرسه یا خونه بمونم؟»",
+        "order": 11,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "انتخاب با or",
+        "htmlTag": 0,
+        "content": "وقتی قرار است بین دو کار یکی را انتخاب کنیم، بین آن‌ها or به معنی «یا» می‌گذاریم.",
+        "order": 12,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "گفتن دلیل با because",
+        "htmlTag": 2,
+        "content": "گفتن دلیل با because",
+        "order": 13,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "گفتن دلیل با because",
+        "htmlTag": 0,
+        "content": "I should stay home because I’m sick.",
+        "order": 14,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "گفتن دلیل با because",
+        "htmlTag": 0,
+        "content": "«بهتره خونه بمونم چون مریضم.»",
+        "order": 15,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "گفتن دلیل با because",
+        "htmlTag": 0,
+        "content": "بعد از because به معنی «چون»، دلیل را در یک جمله می‌گوییم. اینجا I’m sick توضیح می‌دهد چرا بهتر است گوینده در خانه بماند.",
+        "order": 16,
+        "language": "fa",
+        "voiceId": 0
+      }
+    ]
+  }
+}
