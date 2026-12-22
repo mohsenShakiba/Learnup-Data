@@ -4,7 +4,7 @@
     "levelId": 1,
     "order": 22,
     "estimatedTimeMinutes": 2,
-    "description": "جای صفت در کنار اسم و بعد از فعل be",
+    "description": "جای صفت و فرق very و really با too",
     "parentGrammarId": 0,
     "lessons": [
       {
@@ -34,7 +34,7 @@
       {
         "title": "جای صفت در انگلیسی",
         "htmlTag": 0,
-        "content": "الکس با کلمهٔ new می‌گوید منظورش کدام معلم است. کلمه‌هایی مثل new و good که ویژگی کسی یا چیزی را نشان می‌دهند، صفت‌اند.",
+        "content": "کلمهٔ new ویژگی معلم را می‌گوید. به چنین کلمه‌ای صفت می‌گوییم.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
@@ -66,24 +66,8 @@
       {
         "title": "صفت قبل از اسم",
         "htmlTag": 0,
-        "content": "در فارسی اول «کتاب» را می‌گوییم و بعد «جدید» را. در انگلیسی صفتِ new قبل از book می‌آید. اگر قبل از اسم a، an یا the بیاید، صفت بین آن و اسم قرار می‌گیرد.",
+        "content": "در فارسی می‌گوییم «کتاب جدید». در انگلیسی اول صفت و بعد اسم می‌آید. اگر a، an یا the داشته باشیم، آن را قبل از صفت می‌آوریم.",
         "order": 8,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "صفت قبل از اسم",
-        "htmlTag": 0,
-        "content": "a new teacher\nthe new teacher",
-        "order": 9,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "صفت قبل از اسم",
-        "htmlTag": 0,
-        "content": "«یه معلم جدید»\n«اون معلم جدید»",
-        "order": 10,
         "language": "fa",
         "voiceId": 0
       },
@@ -91,7 +75,7 @@
         "title": "صفت بعد از فعل be",
         "htmlTag": 2,
         "content": "صفت بعد از فعل be",
-        "order": 11,
+        "order": 9,
         "language": "fa",
         "voiceId": 0
       },
@@ -99,7 +83,7 @@
         "title": "صفت بعد از فعل be",
         "htmlTag": 0,
         "content": "The book is new.\nThe books are new.",
-        "order": 12,
+        "order": 10,
         "language": "en",
         "voiceId": 0
       },
@@ -107,39 +91,71 @@
         "title": "صفت بعد از فعل be",
         "htmlTag": 0,
         "content": "«کتاب جدیده.»\n«کتاب‌ها جدیدن.»",
+        "order": 11,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "صفت بعد از فعل be",
+        "htmlTag": 0,
+        "content": "با جمع شدن book، فعل از is به are تغییر می‌کند. صفت new همان شکل را دارد.",
+        "order": 12,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "چقدر خوب؟",
+        "htmlTag": 2,
+        "content": "چقدر خوب؟",
         "order": 13,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "صفت بعد از فعل be",
+        "title": "چقدر خوب؟",
         "htmlTag": 0,
-        "content": "وقتی با یک جمله دربارهٔ کتاب توضیح می‌دهیم، صفت بعد از فعل be می‌آید. با جمع شدن book، فعل از is به are تغییر می‌کند و صفت همان new می‌ماند.",
+        "content": "Your books are good.\nYour books are very good.\nYour books are really good.",
         "order": 14,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "صفت بعد از فعل be",
-        "htmlTag": 0,
-        "content": "They’re really good.",
-        "order": 15,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "صفت بعد از فعل be",
+        "title": "چقدر خوب؟",
         "htmlTag": 0,
-        "content": "«واقعاً خوبن.»",
+        "content": "«کتاب‌هات خوبن.»\n«کتاب‌هات خیلی خوبن.»\n«کتاب‌هات واقعاً خوبن.»",
+        "order": 15,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "چقدر خوب؟",
+        "htmlTag": 0,
+        "content": "برای تأکید بیشتر، very یا really را درست قبل از صفت می‌آوریم.",
         "order": 16,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "صفت بعد از فعل be",
+        "title": "چقدر خوب؟",
         "htmlTag": 0,
-        "content": "میا با they به کتاب‌های الکس اشاره می‌کند. در این جمله هم صفت good بعد از فعل آمده است. فعل are در they’re کوتاه شده است.",
+        "content": "The book is very small.\nThe book is too small.",
         "order": 17,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "چقدر خوب؟",
+        "htmlTag": 0,
+        "content": "«کتاب خیلی کوچیکه.»\n«کتاب زیادی کوچیکه.»",
+        "order": 18,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "چقدر خوب؟",
+        "htmlTag": 0,
+        "content": "اینجا too یعنی «زیادی». کتاب برای کاری که می‌خواهیم انجام بدهیم خیلی کوچک است.",
+        "order": 19,
         "language": "fa",
         "voiceId": 0
       }

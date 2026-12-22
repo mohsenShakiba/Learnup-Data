@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 3,
+    "Question": "There ___ a museum near the park.",
+    "Options": [
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "am", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "dinner",
+    "Options": [
+      {"Text": "چتر", "IsCorrect": false},
+      {"Text": "شام", "IsCorrect": true},
+      {"Text": "صورت‌حساب", "IsCorrect": false},
+      {"Text": "خودکار", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "This is the ___ cake in town.",
+    "Options": [
+      {"Text": "more good", "IsCorrect": false},
+      {"Text": "better than", "IsCorrect": false},
+      {"Text": "goodest", "IsCorrect": false},
+      {"Text": "best", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "trip",
+    "Options": [
+      {"Text": "کلاس", "IsCorrect": false},
+      {"Text": "زمان", "IsCorrect": false},
+      {"Text": "سفر", "IsCorrect": true},
+      {"Text": "تلفن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "قطار",
+    "Options": [
+      {"Text": "age", "IsCorrect": false},
+      {"Text": "train", "IsCorrect": true},
+      {"Text": "camera", "IsCorrect": false},
+      {"Text": "song", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "museum",
+    "Options": [
+      {"Text": "نویسنده", "IsCorrect": false},
+      {"Text": "در", "IsCorrect": false},
+      {"Text": "ناهار", "IsCorrect": false},
+      {"Text": "موزه", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "She’s going to ___ her aunt.",
+    "Options": [
+      {"Text": "visits", "IsCorrect": false},
+      {"Text": "visit", "IsCorrect": true},
+      {"Text": "visited", "IsCorrect": false},
+      {"Text": "visiting", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We’re going ___ the train.",
+    "Options": [
+      {"Text": "takes", "IsCorrect": false},
+      {"Text": "to taking", "IsCorrect": false},
+      {"Text": "took", "IsCorrect": false},
+      {"Text": "to take", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you going to drive?",
+    "Options": [
+      {"Text": "Are", "IsCorrect": true},
+      {"Text": "Do", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "بزرگسال",
+    "Options": [
+      {"Text": "adult", "IsCorrect": true},
+      {"Text": "sofa", "IsCorrect": false},
+      {"Text": "window", "IsCorrect": false},
+      {"Text": "lunch", "IsCorrect": false}
+    ]
+  }
+]

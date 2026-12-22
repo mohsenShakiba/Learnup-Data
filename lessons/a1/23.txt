@@ -11,8 +11,10 @@ B: OK. Let me take a look.
 A: Hey, it’s working now!
 B: Great! Wait… where’s the chocolate?
 A: Sorry. I was hungry.
-B: You ate it all in a few seconds?
-A: No, look! I left you one piece.
+B: Were you that hungry?
+A: I still am!
+B: I’ll get some more. This time, it’s for me!
+A: I’d like some, too!
 
 A: سَم، نمی‌دونم کدوم یکی از این دو تا فیلم رو انتخاب کنم.
 B: بیا اون فیلم خنده‌دار رو ببینیم. از فیلم ترسناک متنفرم.
@@ -23,8 +25,10 @@ B: باشه، بذار یه نگاه بندازم.
 A: اِ، درست شد!
 B: عالیه! صبر کن ببینم… شکلات کجاست؟
 A: ببخشید، گرسنه‌م بود.
-B: توی چند ثانیه همه‌ش رو خوردی؟
-A: نه، ببین! یه تیکه برات گذاشتم.
+B: این‌قدر گرسنه بودی؟
+A: هنوزم گرسنمه!
+B: یه کم دیگه میارم. این دفعه مال خودمه!
+A: منم یه کم می‌خوام!
 
-Vocabulary: all, between, choose, few, funny, look, movie, scary, screen, second, TV, watch
-Core Vocabs: choose, between, movie, watch, funny, scary, screen, TV, on, off, look, chocolate, few, second, all, piece
+Vocabulary: between, choose, funny, look, movie, scary, screen, TV, watch
+Core Vocabs: choose, between, movie, watch, funny, scary, screen, TV, on, off, look, chocolate, hungry, still, get, some, more, time, I'd like, too

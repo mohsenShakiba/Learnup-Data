@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 3,
+    "Question": "I’d ___ a card, please.",
+    "Options": [
+      {"Text": "liked", "IsCorrect": false},
+      {"Text": "like", "IsCorrect": true},
+      {"Text": "liking", "IsCorrect": false},
+      {"Text": "likes", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "گل",
+    "Options": [
+      {"Text": "plant", "IsCorrect": false},
+      {"Text": "flower", "IsCorrect": true},
+      {"Text": "house", "IsCorrect": false},
+      {"Text": "meeting", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The flowers are for my wife. Please give them to ___.",
+    "Options": [
+      {"Text": "her", "IsCorrect": true},
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "she", "IsCorrect": false},
+      {"Text": "they", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’d like ___ send some flowers.",
+    "Options": [
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "to", "IsCorrect": true},
+      {"Text": "of", "IsCorrect": false},
+      {"Text": "for", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you like anything else?",
+    "Options": [
+      {"Text": "Would", "IsCorrect": true},
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کیک",
+    "Options": [
+      {"Text": "park", "IsCorrect": false},
+      {"Text": "water", "IsCorrect": false},
+      {"Text": "plant", "IsCorrect": false},
+      {"Text": "cake", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "sweater",
+    "Options": [
+      {"Text": "باران", "IsCorrect": false},
+      {"Text": "در", "IsCorrect": false},
+      {"Text": "اسم", "IsCorrect": false},
+      {"Text": "پلیور", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "card",
+    "Options": [
+      {"Text": "شام", "IsCorrect": false},
+      {"Text": "باغچه", "IsCorrect": false},
+      {"Text": "کارت", "IsCorrect": true},
+      {"Text": "پنجره", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "She ___ at the cafe every day.",
+    "Options": [
+      {"Text": "work", "IsCorrect": false},
+      {"Text": "working", "IsCorrect": false},
+      {"Text": "works", "IsCorrect": true},
+      {"Text": "to work", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "فرستادن",
+    "Options": [
+      {"Text": "help", "IsCorrect": false},
+      {"Text": "find", "IsCorrect": false},
+      {"Text": "send", "IsCorrect": true},
+      {"Text": "start", "IsCorrect": false}
+    ]
+  }
+]

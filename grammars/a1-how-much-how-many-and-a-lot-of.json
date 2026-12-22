@@ -3,111 +3,87 @@
     "name": "How much, how many, and a lot of",
     "levelId": 1,
     "order": 29,
-    "estimatedTimeMinutes": 3,
+    "estimatedTimeMinutes": 2,
     "description": "پرسیدن تعداد، مقدار و قیمت و بیان تعداد یا مقدار زیاد",
     "parentGrammarId": 0,
     "lessons": [
       {
-        "title": "پرسیدن تعداد با how many",
+        "title": "چند تا؟",
         "htmlTag": 1,
-        "content": "پرسیدن تعداد با how many",
+        "content": "چند تا؟",
         "order": 1,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن تعداد با how many",
-        "htmlTag": 0,
-        "content": "برای درست کردن سس، اول باید بدانیم چند گوجه‌فرنگی لازم داریم.",
-        "order": 2,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن تعداد با how many",
+        "title": "چند تا؟",
         "htmlTag": 0,
         "content": "How many tomatoes do we need?",
-        "order": 3,
+        "order": 2,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن تعداد با how many",
+        "title": "چند تا؟",
         "htmlTag": 0,
         "content": "«چند تا گوجه‌فرنگی لازم داریم؟»",
-        "order": 4,
+        "order": 3,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن تعداد با how many",
+        "title": "چند تا؟",
         "htmlTag": 0,
         "content": "We need six tomatoes.",
-        "order": 5,
+        "order": 4,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن تعداد با how many",
+        "title": "چند تا؟",
         "htmlTag": 0,
         "content": "«شیش تا گوجه‌فرنگی لازم داریم.»",
+        "order": 5,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "چند تا؟",
+        "htmlTag": 0,
+        "content": "برای تعداد از how many و اسم جمع استفاده می‌کنیم. جمع tomato می‌شود tomatoes.",
         "order": 6,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن تعداد با how many",
-        "htmlTag": 0,
-        "content": "گوجه‌فرنگی‌ها را می‌توانیم یکی‌یکی بشماریم. برای پرسیدن تعداد از how many و اسم جمع استفاده می‌کنیم.",
+        "title": "چقدر؟",
+        "htmlTag": 2,
+        "content": "چقدر؟",
         "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن مقدار با how much",
-        "htmlTag": 2,
-        "content": "پرسیدن مقدار با how much",
+        "title": "چقدر؟",
+        "htmlTag": 0,
+        "content": "How much water do we need?\nHow many glasses of water do we need?",
         "order": 8,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن مقدار با how much",
+        "title": "چقدر؟",
         "htmlTag": 0,
-        "content": "How much coffee do we need?",
+        "content": "«چقدر آب لازم داریم؟»\n«چند لیوان آب لازم داریم؟»",
         "order": 9,
-        "language": "en",
+        "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن مقدار با how much",
+        "title": "چقدر؟",
         "htmlTag": 0,
-        "content": "«چقدر قهوه لازم داریم؟»",
+        "content": "برای مقدار آب از how much استفاده می‌کنیم. لیوان را می‌شماریم، پس برای تعداد لیوان‌ها how many می‌آوریم.",
         "order": 10,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن مقدار با how much",
-        "htmlTag": 0,
-        "content": "اینجا دربارهٔ مقدار قهوه می‌پرسیم. قبل از اسم غیرقابل‌شمارش از how much استفاده می‌کنیم. اگر تعداد فنجان‌ها را بخواهیم، دوباره از how many استفاده می‌کنیم.",
-        "order": 11,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن مقدار با how much",
-        "htmlTag": 0,
-        "content": "How many cups of coffee do we need?",
-        "order": 12,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن مقدار با how much",
-        "htmlTag": 0,
-        "content": "«چند فنجون قهوه لازم داریم؟»",
-        "order": 13,
         "language": "fa",
         "voiceId": 0
       },
@@ -115,79 +91,63 @@
         "title": "تعداد یا مقدار زیاد با a lot of",
         "htmlTag": 2,
         "content": "تعداد یا مقدار زیاد با a lot of",
+        "order": 11,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "تعداد یا مقدار زیاد با a lot of",
+        "htmlTag": 0,
+        "content": "We need a lot of tomatoes.\nWe need a lot of water.",
+        "order": 12,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "تعداد یا مقدار زیاد با a lot of",
+        "htmlTag": 0,
+        "content": "«کلی گوجه‌فرنگی لازم داریم.»\n«کلی آب لازم داریم.»",
+        "order": 13,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "تعداد یا مقدار زیاد با a lot of",
+        "htmlTag": 0,
+        "content": "بعد از a lot of یعنی «کلی»، اسم قابل‌شمارش مثل tomatoes جمع می‌آید. اسم غیرقابل‌شمارش مثل water تغییر نمی‌کند.",
         "order": 14,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "تعداد یا مقدار زیاد با a lot of",
-        "htmlTag": 0,
-        "content": "We need a lot of tomatoes.\nWe need a lot of coffee.",
+        "title": "قیمت یکی یا چند تا",
+        "htmlTag": 2,
+        "content": "قیمت یکی یا چند تا",
         "order": 15,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "تعداد یا مقدار زیاد با a lot of",
-        "htmlTag": 0,
-        "content": "«کلی گوجه‌فرنگی لازم داریم.»\n«کلی قهوه لازم داریم.»",
-        "order": 16,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "تعداد یا مقدار زیاد با a lot of",
+        "title": "قیمت یکی یا چند تا",
         "htmlTag": 0,
-        "content": "برای هر دو معنی از a lot of استفاده می‌کنیم. بعد از آن tomatoes جمع است و coffee به همان شکل می‌ماند.",
+        "content": "How much is the pizza?\nHow much are the pizzas?",
+        "order": 16,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "قیمت یکی یا چند تا",
+        "htmlTag": 0,
+        "content": "«پیتزا چنده؟»\n«پیتزاها چندن؟»",
         "order": 17,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن قیمت",
-        "htmlTag": 2,
-        "content": "پرسیدن قیمت",
+        "title": "قیمت یکی یا چند تا",
+        "htmlTag": 0,
+        "content": "برای پرسیدن قیمت با how much، برای یک پیتزا is و برای چند پیتزا are می‌آید.",
         "order": 18,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن قیمت",
-        "htmlTag": 0,
-        "content": "How much is a small plant?",
-        "order": 19,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن قیمت",
-        "htmlTag": 0,
-        "content": "«یه گیاه کوچیک چنده؟»",
-        "order": 20,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن قیمت",
-        "htmlTag": 0,
-        "content": "Five dollars.",
-        "order": 21,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن قیمت",
-        "htmlTag": 0,
-        "content": "«پنج دلار.»",
-        "order": 22,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن قیمت",
-        "htmlTag": 0,
-        "content": "در گفت‌وگوی مربوط به گیاه، طرف مقابل با «پنج دلار» جواب می‌دهد. حتی برای چیزی که می‌توانیم بشماریم، قیمت را با how much می‌پرسیم.",
-        "order": 23,
         "language": "fa",
         "voiceId": 0
       }

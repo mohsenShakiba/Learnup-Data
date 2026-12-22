@@ -3,9 +3,9 @@
 ## Natural Dialogue Workflow
 
 1. **Choose a scene.** Give the speakers an everyday reason to talk. Check lessons at this level and below for the same problem and resolution. Reserve specialized scenarios for explicit requests.
-2. **Choose the language.** Consult [Grammar Progression](grammar_progression.md) for permitted constructions. Using [Vocabulary Tracking](vocab_tracking.md), select **at least 10 distinct, unused lemmas** from the level’s CSV that fit the scene. Check the actual dialogue of earlier active lessons for prior use, including words omitted from their `Vocabulary:` lines.
+2. **Choose the language.** Consult [Grammar Progression](grammar_progression.md) for permitted constructions. Choose words that fit the scene using [Vocabulary Tracking](vocab_tracking.md). A1 has no minimum. For A2–C2, select **at least 10 distinct, unused lemmas** from the level’s CSV. Check the actual dialogue of earlier active lessons for prior use, including words omitted from their `Vocabulary:` lines.
 3. **Set the scene in the first one or two turns.** A request, observation, or plan should make the current setting, activity, and reason for speaking clear without the title. Familiar, permitted words are enough for the opening.
-4. **Follow the speakers’ needs.** Give each reply a reason and end when the speakers have a next step or a reason to stop. If a target word feels forced, use it where it serves the exchange or choose another unused lemma that fits.
+4. **Follow the speakers’ needs.** Give each reply a reason and end when the speakers have a next step or a reason to stop. If a target word feels forced, leave it out or choose a word that fits.
 
 ## T1: Natural and Believable Dialogue Test
 
@@ -39,7 +39,7 @@ When calibrating multiple reviewers, independently assess the same sample, inclu
 
 ## Before approving an edited lesson
 
-- Verify that the dialogue itself uses at least 10 new canonical lemmas. Count inflections and B1 aliases in `vocabs/b1_word_forms.json` under their lemma (`annoy` and `annoyed` earn one credit). Check that each word’s intended sense fits the level.
+- Count new canonical lemmas in the dialogue. The minimum of 10 applies only to A2–C2. Count inflections and B1 aliases in `vocabs/b1_word_forms.json` under their lemma (`annoy` and `annoyed` earn one credit). Check that each word’s intended sense fits the level.
 - Update `Vocabulary:` and the used/missing trackers. Return a removed lemma to missing only if no active lesson still uses it.
 - Run `scripts/level_check.py` for each edited lesson. Inspect flagged words and inflections, check the title separately, and verify grammar manually against the progression.
 - Reread the complete exchange after all edits. Approve only when T1, T2, vocabulary, and grammar checks all pass.

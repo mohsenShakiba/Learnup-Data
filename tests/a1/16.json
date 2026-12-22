@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 1,
+    "Question": "تلفن",
+    "Options": [
+      {"Text": "phone", "IsCorrect": true},
+      {"Text": "cake", "IsCorrect": false},
+      {"Text": "camera", "IsCorrect": false},
+      {"Text": "cafe", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "معلم",
+    "Options": [
+      {"Text": "cake", "IsCorrect": false},
+      {"Text": "door", "IsCorrect": false},
+      {"Text": "teacher", "IsCorrect": true},
+      {"Text": "writer", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کف اتاق",
+    "Options": [
+      {"Text": "job", "IsCorrect": false},
+      {"Text": "floor", "IsCorrect": true},
+      {"Text": "pencil", "IsCorrect": false},
+      {"Text": "cake", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "library",
+    "Options": [
+      {"Text": "شام", "IsCorrect": false},
+      {"Text": "چتر", "IsCorrect": false},
+      {"Text": "کتابخانه", "IsCorrect": true},
+      {"Text": "دقیقه", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I have your number. I’ll call ___.",
+    "Options": [
+      {"Text": "your", "IsCorrect": false},
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "I", "IsCorrect": false},
+      {"Text": "you", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Can I use your phone? Yes, you ___.",
+    "Options": [
+      {"Text": "can", "IsCorrect": true},
+      {"Text": "did", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "find",
+    "Options": [
+      {"Text": "پیدا کردن", "IsCorrect": true},
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "خوابیدن", "IsCorrect": false},
+      {"Text": "شروع شدن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "When did you last ___ it?",
+    "Options": [
+      {"Text": "saw", "IsCorrect": false},
+      {"Text": "see", "IsCorrect": true},
+      {"Text": "sees", "IsCorrect": false},
+      {"Text": "to see", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "She can’t ___ her phone.",
+    "Options": [
+      {"Text": "to find", "IsCorrect": false},
+      {"Text": "finds", "IsCorrect": false},
+      {"Text": "find", "IsCorrect": true},
+      {"Text": "has", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Can you ___ me?",
+    "Options": [
+      {"Text": "helped", "IsCorrect": false},
+      {"Text": "to help", "IsCorrect": false},
+      {"Text": "helps", "IsCorrect": false},
+      {"Text": "help", "IsCorrect": true}
+    ]
+  }
+]

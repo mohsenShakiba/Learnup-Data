@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 3,
+    "Question": "Let’s ___ home.",
+    "Options": [
+      {"Text": "goes", "IsCorrect": false},
+      {"Text": "go", "IsCorrect": true},
+      {"Text": "went", "IsCorrect": false},
+      {"Text": "to go", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "He’s ___ by the door.",
+    "Options": [
+      {"Text": "to stand", "IsCorrect": false},
+      {"Text": "stands", "IsCorrect": false},
+      {"Text": "standing", "IsCorrect": true},
+      {"Text": "stand", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "دوست",
+    "Options": [
+      {"Text": "friend", "IsCorrect": true},
+      {"Text": "movie", "IsCorrect": false},
+      {"Text": "flower", "IsCorrect": false},
+      {"Text": "cafe", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "They ___ talking about school.",
+    "Options": [
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "draw",
+    "Options": [
+      {"Text": "کمک کردن", "IsCorrect": false},
+      {"Text": "استراحت کردن", "IsCorrect": false},
+      {"Text": "خوابیدن", "IsCorrect": false},
+      {"Text": "طراحی کردن", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "stand",
+    "Options": [
+      {"Text": "زنگ زدن", "IsCorrect": false},
+      {"Text": "ایستادن", "IsCorrect": true},
+      {"Text": "شروع شدن", "IsCorrect": false},
+      {"Text": "داشتن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "ناراحت",
+    "Options": [
+      {"Text": "sad", "IsCorrect": true},
+      {"Text": "wet", "IsCorrect": false},
+      {"Text": "new", "IsCorrect": false},
+      {"Text": "early", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Who ___ that boy?",
+    "Options": [
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "do", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "ساعت",
+    "Options": [
+      {"Text": "river", "IsCorrect": false},
+      {"Text": "soup", "IsCorrect": false},
+      {"Text": "hour", "IsCorrect": true},
+      {"Text": "juice", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How old ___ your friend?",
+    "Options": [
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true}
+    ]
+  }
+]

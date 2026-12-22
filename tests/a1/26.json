@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 2,
+    "Question": "sugar",
+    "Options": [
+      {"Text": "اسم", "IsCorrect": false},
+      {"Text": "تولد", "IsCorrect": false},
+      {"Text": "شکر", "IsCorrect": true},
+      {"Text": "آشپزخانه", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "lunch",
+    "Options": [
+      {"Text": "ناهار", "IsCorrect": true},
+      {"Text": "تولد", "IsCorrect": false},
+      {"Text": "خواهر", "IsCorrect": false},
+      {"Text": "پارک", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Why ___ your cup say “Star”?",
+    "Options": [
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "does", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "فنجان",
+    "Options": [
+      {"Text": "plant", "IsCorrect": false},
+      {"Text": "key", "IsCorrect": false},
+      {"Text": "cup", "IsCorrect": true},
+      {"Text": "umbrella", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "There ___ three people here.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "شیر (نوشیدنی)",
+    "Options": [
+      {"Text": "sister", "IsCorrect": false},
+      {"Text": "milk", "IsCorrect": true},
+      {"Text": "phone", "IsCorrect": false},
+      {"Text": "sweater", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My ___ name is Alex.",
+    "Options": [
+      {"Text": "brothers", "IsCorrect": false},
+      {"Text": "brother", "IsCorrect": false},
+      {"Text": "brother is", "IsCorrect": false},
+      {"Text": "brother’s", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "پیراهن",
+    "Options": [
+      {"Text": "mistake", "IsCorrect": false},
+      {"Text": "shirt", "IsCorrect": true},
+      {"Text": "desk", "IsCorrect": false},
+      {"Text": "hour", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The coffee ___ very strong yesterday.",
+    "Options": [
+      {"Text": "was", "IsCorrect": true},
+      {"Text": "did", "IsCorrect": false},
+      {"Text": "were", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’d like ___ cup of coffee, please.",
+    "Options": [
+      {"Text": "a", "IsCorrect": true},
+      {"Text": "it", "IsCorrect": false},
+      {"Text": "two", "IsCorrect": false},
+      {"Text": "an", "IsCorrect": false}
+    ]
+  }
+]

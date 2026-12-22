@@ -3,7 +3,7 @@
     "name": "Adverbs of frequency",
     "levelId": 1,
     "order": 12,
-    "estimatedTimeMinutes": 3,
+    "estimatedTimeMinutes": 2,
     "description": "بیان میزان تکرار یک کار و جای قید تکرار در جمله",
     "parentGrammarId": 0,
     "lessons": [
@@ -34,7 +34,7 @@
       {
         "title": "قیدهای تکرار",
         "htmlTag": 0,
-        "content": "دوست مایا با usually می‌گوید مایا بیشتر روزها چه ساعتی بیدار می‌شود. قید تکرار نشان می‌دهد یک کار چقدر تکرار می‌شود.",
+        "content": "با usually می‌گوییم مایا بیشتر روزها چه ساعتی بیدار می‌شود.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
@@ -50,7 +50,7 @@
       {
         "title": "از همیشه تا هیچ‌وقت",
         "htmlTag": 0,
-        "content": "برای کاری که هر بار انجام می‌شود از always یعنی «همیشه» استفاده می‌کنیم. با کمتر شدن تکرار، به ترتیب به usually «معمولاً»، often «اغلب»، sometimes «گاهی» و never «هیچ‌وقت» می‌رسیم.",
+        "content": "از بیشترین تا کمترین تکرار، always یعنی «همیشه»، usually «معمولاً»، often «اغلب»، sometimes «گاهی» و never «هیچ‌وقت».",
         "order": 6,
         "language": "fa",
         "voiceId": 0
@@ -106,7 +106,7 @@
       {
         "title": "جای قید در جمله",
         "htmlTag": 0,
-        "content": "قید تکرار معمولاً قبل از فعل اصلی مثل gets up می‌آید. اگر فعل جمله am، is یا are باشد، قید را بعد از آن می‌آوریم. در جملهٔ دوم، she’s همان she is است.",
+        "content": "قید معمولاً قبل از فعل اصلی مثل gets up می‌آید. با am، is یا are آن را بعد از فعل می‌آوریم. اینجا she’s یعنی she is.",
         "order": 13,
         "language": "fa",
         "voiceId": 0
@@ -130,7 +130,7 @@
       {
         "title": "جای قید در جمله",
         "htmlTag": 0,
-        "content": "اینجا always تکرار را نشان می‌دهد و until ten می‌گوید خواب تا چه ساعتی ادامه دارد.",
+        "content": "اینجا always تکرار را نشان می‌دهد و until ten زمان پایان خواب را.",
         "order": 16,
         "language": "fa",
         "voiceId": 0

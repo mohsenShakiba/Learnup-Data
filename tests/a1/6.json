@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 3,
+    "Question": "Let’s ___ to the cafe.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "to go", "IsCorrect": false},
+      {"Text": "go", "IsCorrect": true},
+      {"Text": "goes", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "There ___ two cafes near here.",
+    "Options": [
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "park",
+    "Options": [
+      {"Text": "کیف", "IsCorrect": false},
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "مداد", "IsCorrect": false},
+      {"Text": "پارک", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Are there two books on the table? Yes, ___.",
+    "Options": [
+      {"Text": "it is", "IsCorrect": false},
+      {"Text": "there are", "IsCorrect": true},
+      {"Text": "there do", "IsCorrect": false},
+      {"Text": "there is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ there a school near the park?",
+    "Options": [
+      {"Text": "Does", "IsCorrect": false},
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": true},
+      {"Text": "Do", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "نزدیک",
+    "Options": [
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "good", "IsCorrect": false},
+      {"Text": "near", "IsCorrect": true},
+      {"Text": "new", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "معلم",
+    "Options": [
+      {"Text": "teacher", "IsCorrect": true},
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "book", "IsCorrect": false},
+      {"Text": "bag", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "green",
+    "Options": [
+      {"Text": "خوب", "IsCorrect": false},
+      {"Text": "سبز", "IsCorrect": true},
+      {"Text": "دیر", "IsCorrect": false},
+      {"Text": "جدید", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کافه",
+    "Options": [
+      {"Text": "cafe", "IsCorrect": true},
+      {"Text": "book", "IsCorrect": false},
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "pencil", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ Maya need a pencil?",
+    "Options": [
+      {"Text": "Does", "IsCorrect": true},
+      {"Text": "Is", "IsCorrect": false},
+      {"Text": "Has", "IsCorrect": false},
+      {"Text": "Are", "IsCorrect": false}
+    ]
+  }
+]

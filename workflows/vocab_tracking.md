@@ -48,7 +48,7 @@ It updates only positions and rolls back the batch if verification fails.
 
 ## Vocabulary Selection
 
-- Every conversation must introduce **at least 10 distinct new lemmas** from its level's canonical vocabulary CSV. Each must occur in the actual dialogue; a title or `Vocabulary:` entry alone does not satisfy the minimum.
+- A1 conversations have **no minimum** number of new words. A2–C2 conversations must introduce **at least 10 distinct new lemmas** each. At every level, count only words from the level's canonical CSV that occur in the dialogue.
 - Each lesson's `Vocabulary:` line lists only **new lemmas from that lesson's CEFR vocabulary file, introduced for the first time at that level**.
 - Count only active lesson files whose names begin with a numeric lesson ID, such as `40_talking_about_hobbies.txt`. Files beginning with `_` are inactive drafts and do not affect the trackers.
 - Do not list words already introduced in earlier lessons at the same level, even if they appear again.
@@ -60,7 +60,7 @@ It updates only positions and rolls back the batch if verification fails.
 - Do not infer irregular relationships by removing letters. Use an explicitly reviewed alias when one is provided, such as `frozen` -> `freeze`. Other advanced/irregular forms still need manual review; `bought` must not automatically introduce `buy`. Word-family counting does not unlock grammar or senses that are above the lesson's level.
 - Do not track names, speaker labels, countries, punctuation, or basic function forms not in the level's vocabulary CSV.
 - If a useful conversation word is not in the vocabulary available at that level or below, either replace it or add it to the appropriate vocabulary CSV and classify it.
-- Follow [Natural Dialogue](dialog.md#natural-dialogue-workflow) when selecting and using target words. If a word forces awkward dialogue, choose another unused word or expand a relevant part of the scene while retaining at least 10 new lemmas. Do not add words to the canonical CSV merely to reach the minimum.
+- Follow [Natural Dialogue](dialog.md#natural-dialogue-workflow) when selecting and using target words. If a word feels forced, omit it or choose a word that fits. In A2–C2, keep the minimum in mind and expand a relevant part of the scene if needed. Never add words to the canonical CSV just to reach a count.
 
 ## Tracker Rules
 
@@ -73,9 +73,9 @@ It updates only positions and rolls back the batch if verification fails.
 
 ## After Editing Lessons
 
-1. Identify the lesson's newly introduced lemmas from its level vocabulary CSV. Confirm at least 10 distinct new lemmas in the dialogue against earlier active lessons, not only their vocabulary lines.
+1. Check new lemmas against the level's vocabulary CSV and the dialogue in earlier active lessons. Record the actual count for A1. For A2–C2, confirm at least 10 distinct new lemmas.
 2. Update that lesson's `Vocabulary:` line with only those new lemmas.
-   - When consolidating duplicate forms, update affected earlier lessons too. A form may stay in the dialogue, but list and count only its canonical representative. Replace lost new-word credits with genuinely unused vocabulary that fits the scene.
+   - When consolidating duplicate forms, update affected earlier lessons too. A form may stay in the dialogue, but list and count only its canonical representative. Only for A2–C2, replace lost new-word credits with unused vocabulary that fits the scene.
 3. Move newly introduced lemmas from that level's missing tracker to its used tracker.
 4. Move removed lemmas back to missing only when no active conversation at that level still uses them.
 5. Remove covered words from `need_attention.csv`; add unresolved words there if needed.

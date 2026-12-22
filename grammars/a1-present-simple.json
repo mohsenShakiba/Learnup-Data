@@ -4,7 +4,7 @@
     "levelId": 1,
     "order": 11,
     "estimatedTimeMinutes": 3,
-    "description": "گفتن عادت‌ها و نیازها، انتخاب have یا has و پرسیدن با Do you have",
+    "description": "حال ساده، تغییر فعل با فاعل و پرسیدن با Do you",
     "parentGrammarId": 0,
     "lessons": [
       {
@@ -34,7 +34,7 @@
       {
         "title": "حال ساده",
         "htmlTag": 0,
-        "content": "از حال ساده برای گفتن نیازها، عادت‌ها و واقعیت‌ها استفاده می‌کنیم. با I، you، we و they شکل سادهٔ فعل می‌آید. با he، she، it یا اسم یک نفر معمولاً به آخر فعل s اضافه می‌کنیم.",
+        "content": "حال ساده برای عادت‌ها، نیازها، واقعیت‌ها و برنامه‌های ثابت است. با I، you، we و they فعل ساده است. با he، she، it یا اسم مفرد معمولاً s می‌گیرد.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
@@ -66,8 +66,32 @@
       {
         "title": "یک عادت با دو فاعل",
         "htmlTag": 0,
-        "content": "گاهی به آخر فعل es اضافه می‌کنیم، مثل watch که می‌شود watches. در study به جای y حروف ies می‌آید و می‌نویسیم studies. شکل سوم شخص go و do هم goes و does است.",
+        "content": "معمولاً بعد از ch حروف es می‌آید، مثل watches. شکل سوم شخص go و do هم goes و does است.",
         "order": 8,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "یک عادت با دو فاعل",
+        "htmlTag": 0,
+        "content": "She studies.\nShe plays.",
+        "order": 9,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "یک عادت با دو فاعل",
+        "htmlTag": 0,
+        "content": "«اون درس می‌خونه.»\n«اون بازی می‌کنه.»",
+        "order": 10,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "یک عادت با دو فاعل",
+        "htmlTag": 0,
+        "content": "قبل از y در study حرف بی‌صداست، پس y به ies تبدیل می‌شود. در play حرف صدادار است و فقط s اضافه می‌کنیم.",
+        "order": 11,
         "language": "fa",
         "voiceId": 0
       },
@@ -75,7 +99,7 @@
         "title": "انتخاب بین have و has",
         "htmlTag": 2,
         "content": "انتخاب بین have و has",
-        "order": 9,
+        "order": 12,
         "language": "fa",
         "voiceId": 0
       },
@@ -83,7 +107,7 @@
         "title": "انتخاب بین have و has",
         "htmlTag": 0,
         "content": "I have a pencil.\nSara has a pencil.",
-        "order": 10,
+        "order": 13,
         "language": "en",
         "voiceId": 0
       },
@@ -91,103 +115,111 @@
         "title": "انتخاب بین have و has",
         "htmlTag": 0,
         "content": "«من یه مداد دارم.»\n«سارا یه مداد داره.»",
-        "order": 11,
+        "order": 14,
         "language": "fa",
         "voiceId": 0
       },
       {
         "title": "انتخاب بین have و has",
         "htmlTag": 0,
-        "content": "با he، she، it یا اسم یک نفر، have به has تبدیل می‌شود.",
-        "order": 12,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن با Do you have",
-        "htmlTag": 2,
-        "content": "پرسیدن با Do you have",
-        "order": 13,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن با Do you have",
-        "htmlTag": 0,
-        "content": "You have a pen.\nDo you have a pen?",
-        "order": 14,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن با Do you have",
-        "htmlTag": 0,
-        "content": "«تو یه خودکار داری.»\n«خودکار داری؟»",
+        "content": "با he، she و it به جای have می‌گوییم has.",
         "order": 15,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن با Do you have",
-        "htmlTag": 0,
-        "content": "برای پرسیدن اینکه کسی چیزی دارد یا نه، قبل از you فعل کمکی do می‌آوریم. در جواب کوتاه هم از do یا don’t استفاده می‌کنیم.",
+        "title": "سؤال با Do you",
+        "htmlTag": 2,
+        "content": "سؤال با Do you",
         "order": 16,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن با Do you have",
+        "title": "سؤال با Do you",
         "htmlTag": 0,
-        "content": "Yes, I do.\nNo, I don’t.",
+        "content": "You have a pen.\nDo you have a pen?",
         "order": 17,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن با Do you have",
+        "title": "سؤال با Do you",
         "htmlTag": 0,
-        "content": "«آره، دارم.»\n«نه، ندارم.»",
+        "content": "«تو یه خودکار داری.»\n«خودکار داری؟»",
         "order": 18,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن با Do you have",
+        "title": "سؤال با Do you",
         "htmlTag": 0,
-        "content": "هم‌کلاسی سارا قبلاً از خودکار حرف زده است. برای همین به جای تکرار a pen از one استفاده می‌کند.",
+        "content": "برای سؤال، do قبل از you می‌آید. پاسخ کوتاه با do یا don’t است.",
         "order": 19,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن با Do you have",
+        "title": "سؤال با Do you",
         "htmlTag": 0,
-        "content": "Do you have one?",
+        "content": "Yes, I do.\nNo, I don’t.",
         "order": 20,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن با Do you have",
+        "title": "سؤال با Do you",
         "htmlTag": 0,
-        "content": "«تو داری؟»",
+        "content": "«آره، دارم.»\n«نه، ندارم.»",
         "order": 21,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن با Do you have",
-        "htmlTag": 0,
-        "content": "Sorry, I don’t.",
+        "title": "یک خودکار یا همان مداد؟",
+        "htmlTag": 2,
+        "content": "یک خودکار یا همان مداد؟",
         "order": 22,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "یک خودکار یا همان مداد؟",
+        "htmlTag": 0,
+        "content": "Do you have one?",
+        "order": 23,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن با Do you have",
+        "title": "یک خودکار یا همان مداد؟",
         "htmlTag": 0,
-        "content": "«ببخشید، ندارم.»",
-        "order": 23,
+        "content": "«یه خودکار داری؟»",
+        "order": 24,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "یک خودکار یا همان مداد؟",
+        "htmlTag": 0,
+        "content": "Do you need it?",
+        "order": 25,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "یک خودکار یا همان مداد؟",
+        "htmlTag": 0,
+        "content": "«لازمش داری؟»",
+        "order": 26,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "یک خودکار یا همان مداد؟",
+        "htmlTag": 0,
+        "content": "اینجا one یعنی یک خودکار، هر خودکاری. ضمیر it به همان مداد سارا اشاره می‌کند.",
+        "order": 27,
         "language": "fa",
         "voiceId": 0
       }

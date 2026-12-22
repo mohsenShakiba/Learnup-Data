@@ -1,13 +1,13 @@
 # A1 grammar lessons added
 
-All 12 lessons below have a JSON file and an assignment in the [A1 grammar map](a1_grammar_to_lessons.csv). The [A1 sequence](improve_grammar.md#a1-sequence) now includes 29 core topics. The checked items record the lesson content and suggested follow-up practice. The [A2 review](#review-a2-after-the-a1-revisions) is still open.
+These notes cover the first 12 additions. The [current sequence](improve_grammar.md#a1-sequence) includes five more topics, bringing the [A1 grammar map](a1_grammar_to_lessons.csv) to 34 assigned topics. The [A2 review](#review-a2-after-the-a1-revisions) is still open.
 
 Follow the [grammar writing guide](../workflows/grammar_progression.md#writing-a-grammar-lesson) for revisions. Keep each lesson to 2–3 minutes, pair each English example with a natural Persian translation, and save practice questions for the tests.
 
 ## The past simple in two lessons
 
 - [x] **[Past simple of be](a1-past-simple-be.json)** · [A1/12](../lessons/a1/12.txt)\
-  [Past simple](a1-past-simple.json) at A1/11 covers ordinary verbs and *did*. A1/12 introduces *was* and *were*. Start with the restaurant scene and look back at an earlier visit. Compare *The table was free* with *The tables were free*. Group *I/he/she/it* with *was* and *you/we/they* with *were*. Show *wasn’t / weren’t*, then move the verb to the front in *Was the table free?* and *Were the tables free?* Include short answers. In [A1/13](../lessons/a1/13.txt), compare “Did you see my umbrella?” with “Where was it?”
+  [Past simple](a1-past-simple.json) at A1/11 covers ordinary verbs and *did*. A1/12 introduces *was* and *were*. Start with the restaurant scene and look back at an earlier visit. Compare *The table was free* with *The tables were free*. Group *I/he/she/it* with *was* and *you/we/they* with *were*. Show *wasn’t / weren’t*, then move the verb to the front in *Was the restaurant open last night?* and *Were the tables free?* Include short answers. In [A1/13](../lessons/a1/13.txt), compare “Did you see my umbrella?” with “Where was it?”
 
 ## Three previously mapped lessons
 
@@ -29,7 +29,7 @@ The groups reflect the original writing priorities. Conversation numbers show wh
 - [x] **[Object pronouns](a1-object-pronouns.json)** · [A1/7](../lessons/a1/7.txt)\
   Pair “She usually gets up at nine!” with “I need to call her at six.” Both pronouns refer to Maya. Show *I → me, you → you, he → him, she → her, it → it, we → us, they → them*. Include an example after a preposition. The [A1 vocabulary notes](../vocabs/a1-c1-translated.csv) explain individual forms. Focus on how learners choose between them in a sentence.
 - [x] **[Countable and uncountable nouns](a1-countable-and-uncountable-nouns.json)** · [A1/9](../lessons/a1/9.txt)\
-  Compare *a plant*, *two plants*, and *water*. Show how a unit lets us count *two glasses of water*. Revisit articles with *water / the water*. In the dialogue, “How much is a small one?” asks about price. Check *a lot of water* against the [early exposure proposal](improve_grammar.md#when-to-teach-and-test-a-form). Save the quantity comparison for A1/28.
+  Compare *a plant*, *two plants*, and *water*. Show how a unit lets us count *two glasses of water*. Revisit articles with *water / the water*. In the dialogue, “How much is a small one?” asks about price. Introduce *a lot of water* and contrast general *plants* with specific *the plants*. Save the quantity comparison for A1/28.
 - [x] **[Some and any](a1-some-and-any.json)** · [A1/20](../lessons/a1/20.txt)\
   Build on “We have some apple juice.” Compare *We don’t have any apple juice.* and *Do we have any apple juice?* Repeat with a plural noun. Present this as the usual pattern so learners can later recognize offers with *some*.
 
@@ -40,7 +40,7 @@ The groups reflect the original writing priorities. Conversation numbers show wh
 - [x] **[Basic conjunctions](a1-basic-conjunctions.json)** · [A1/10](../lessons/a1/10.txt)\
   Start with “You should stay home and rest.” Use the same situation to show how *and* adds information, *but* introduces a contrast, *or* offers a choice, and *because* gives a reason.
 - [x] **[How much, how many, and a lot of](a1-how-much-how-many-and-a-lot-of.json)** · [A1/28](../lessons/a1/28_twenty_tomatoes.txt)\
-  Ask *How many tomatoes do we need?* and *How much coffee do we need?* Answer with *a lot of tomatoes* and *a lot of coffee*. Compare these quantities with the price question from A1/9. Learners can now choose *much* or *many* in a test.
+  Ask *How many tomatoes do we need?* and *How much water do we need?* Answer with *a lot of tomatoes* and *a lot of water*. Compare these quantities with the price question from A1/9. Learners can now choose *much* or *many* in a test.
 
 ### Recommended
 
@@ -65,8 +65,10 @@ Check the [A2 map](a2_grammar_to_lessons.csv) against the finished A1 lessons. S
 | --- | --- | --- |
 | [1 · Present continuous](a2-present-continuous.json) | Actions happening now | Temporary situations and changes over time |
 | [2 · Past simple](a2-past-simple.json) | *Did* and *was/were* | Tell a short story combining events and past states |
-| [4 · Future with will](a2-future-will.json) | Decisions and offers | Predictions and their reasons |
+| [4 · Future with will](a2-future-will.json) | Decisions, offers and simple predictions | Give reasons for predictions |
+| [5 · Going to](a2-going-to.json) | Plans | Predict an event based on what you see |
 | [6 · Object pronouns](a2-object-pronouns.json) | Subject and object forms, including after prepositions | Use a pronoun for the recipient in *She gave us the tickets* |
 | [9 · Countable and uncountable nouns](a2-countable-and-uncountable-nouns.json) | Everyday nouns and units | Abstract nouns such as *information* and *a piece of advice* |
 | [10 · Quantifiers](a2-quantifiers-basic.json) | Basic *some/any*, quantity questions, and *a lot of* | Offers with *some* and negatives with *much/many* |
+| [12 · Comparisons](a2-comparatives-and-superlatives.json) | Short and long adjectives, *better* and *best* | More spelling patterns, irregular forms and comparisons of equals |
 | [17 · Basic modal verbs](a2-basic-modals.json) | Ability, permission, requests, and advice | Compare advice with obligations and prohibitions using *must* and *mustn’t* |

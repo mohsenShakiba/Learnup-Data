@@ -1,32 +1,24 @@
 A Family Visit
 
-مایا تازه فهمیده که خانواده‌ش امشب میان خونه‌شون و داره آشپزخونه رو تمیز می‌کنه.
+مایا و دوستش می‌خوان برای خانواده‌ی مایا سالاد میوه درست کنن.
 
-A: Maya, why are you cleaning the kitchen?
-B: My family’s coming to visit tonight.
-A: Tonight? You didn’t tell me!
-B: They just called.
-A: Who’s coming?
-B: My mom and dad. My grandma and grandpa, too.
-A: What time will they arrive?
-B: Around seven.
-A: Do we have anything to eat?
-B: No, but we have some apple juice.
-A: OK. I’ll get some fruit.
-B: Great! Can you get a cake, too?
+A: Maya, when will your family arrive?
+B: Around seven. Why?
+A: I want to make a fruit salad. Do we have any fruit?
+B: We have some apples, but we don’t have any bananas.
+A: But I bought some yesterday!
+B: I know. They were really good!
+A: You ate them all?
+B: You only bought two!
 
-A: مایا، چرا داری آشپزخونه رو تمیز می‌کنی؟
-B: خانواده‌م امشب میان اینجا.
-A: امشب؟ به من نگفتی!
-B: همین الان زنگ زدن.
-A: کیا میان؟
-B: مامان و بابام. مادربزرگ و پدربزرگم هم میان.
-A: چه ساعتی می‌رسن؟
-B: حدود هفت.
-A: چیزی برای خوردن داریم؟
-B: نه، ولی یه کم آب سیب داریم.
-A: باشه، من می‌رم میوه می‌گیرم.
-B: چه خوب! می‌تونی یه کیک هم بگیری؟
+A: مایا، خانواده‌ت کِی می‌رسن؟
+B: حدود هفت. چرا؟
+A: می‌خوام سالاد میوه درست کنم. میوه داریم؟
+B: چند تا سیب داریم، ولی موز نداریم.
+A: ولی من دیروز چند تا خریدم!
+B: می‌دونم. خیلی خوشمزه بودن!
+A: همه‌شون رو خوردی؟
+B: آخه تو فقط دو تا خریدی!
 
-Vocabulary: anything, apple, around, arrive, clean, dad, family, fruit, grandma, grandpa, juice, just, tell, visit, who
-Core Vocabs: family, visit, tell, just, grandma, grandpa, arrive, around, anything, apple, juice, fruit, too
+Vocabulary: all, any, apple, around, arrive, banana, family, fruit, some
+Core Vocabs: family, arrive, around, any, some, fruit, salad, apple, banana, buy, yesterday, eat, all, only

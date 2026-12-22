@@ -4,310 +4,278 @@
     "levelId": 1,
     "order": 14,
     "estimatedTimeMinutes": 3,
-    "description": "انتخاب کلمهٔ پرسشی و ساختن سؤال با be یا do و does",
+    "description": "کلمه‌های پرسشی و تفاوت سؤال با be و do",
     "parentGrammarId": 0,
     "lessons": [
       {
-        "title": "کلمه‌های پرسشی",
+        "title": "چه چیزی و چه نوعی؟",
         "htmlTag": 1,
-        "content": "کلمه‌های پرسشی",
+        "content": "چه چیزی و چه نوعی؟",
         "order": 1,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کلمه‌های پرسشی",
+        "title": "چه چیزی و چه نوعی؟",
         "htmlTag": 0,
-        "content": "مشتری کیک تولد می‌خواهد. فروشنده برای پرسیدن نوع کیک، سؤال کوتاهی می‌پرسد.",
+        "content": "What do you want on the cake?",
         "order": 2,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "کلمه‌های پرسشی",
-        "htmlTag": 0,
-        "content": "What kind?",
-        "order": 3,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کلمه‌های پرسشی",
+        "title": "چه چیزی و چه نوعی؟",
         "htmlTag": 0,
-        "content": "«چه جور کیکی؟»",
+        "content": "«روی کیک چی می‌خواین؟»",
+        "order": 3,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "چه چیزی و چه نوعی؟",
+        "htmlTag": 0,
+        "content": "با what دربارهٔ یک چیز و با what kind دربارهٔ نوع آن می‌پرسیم.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کلمه‌های پرسشی",
+        "title": "چه چیزی و چه نوعی؟",
         "htmlTag": 0,
-        "content": "Chocolate, please.",
+        "content": "What kind?",
         "order": 5,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "کلمه‌های پرسشی",
+        "title": "چه چیزی و چه نوعی؟",
         "htmlTag": 0,
-        "content": "«شکلاتی، لطفاً.»",
+        "content": "«چه جور کیکی؟»",
         "order": 6,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "کلمه‌های پرسشی",
+        "title": "چه چیزی و چه نوعی؟",
         "htmlTag": 0,
-        "content": "با what دربارهٔ یک چیز و با what kind دربارهٔ نوع آن می‌پرسیم.",
+        "content": "Chocolate, please.",
         "order": 7,
-        "language": "fa",
+        "language": "en",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن زمان و ساعت",
-        "htmlTag": 2,
-        "content": "پرسیدن زمان و ساعت",
+        "title": "چه چیزی و چه نوعی؟",
+        "htmlTag": 0,
+        "content": "«شکلاتی، لطفاً.»",
         "order": 8,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن زمان و ساعت",
+        "title": "زمان، مدت یا تعداد دفعات؟",
+        "htmlTag": 2,
+        "content": "زمان، مدت یا تعداد دفعات؟",
+        "order": 9,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "زمان، مدت یا تعداد دفعات؟",
         "htmlTag": 0,
         "content": "When do you need it?",
-        "order": 9,
+        "order": 10,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن زمان و ساعت",
+        "title": "زمان، مدت یا تعداد دفعات؟",
         "htmlTag": 0,
         "content": "«کِی لازمش دارین؟»",
-        "order": 10,
+        "order": 11,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن زمان و ساعت",
+        "title": "زمان، مدت یا تعداد دفعات؟",
         "htmlTag": 0,
         "content": "At five today.",
-        "order": 11,
+        "order": 12,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن زمان و ساعت",
+        "title": "زمان، مدت یا تعداد دفعات؟",
         "htmlTag": 0,
         "content": "«امروز ساعت پنج.»",
-        "order": 12,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن زمان و ساعت",
-        "htmlTag": 0,
-        "content": "با when زمان را می‌پرسیم. اگر بخواهیم ساعت را بدانیم، از what time استفاده می‌کنیم.",
         "order": 13,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن زمان و ساعت",
+        "title": "زمان، مدت یا تعداد دفعات؟",
         "htmlTag": 0,
-        "content": "What time is the party?\nWhat time does the party start?",
+        "content": "با when زمان و با what time ساعت را می‌پرسیم.",
         "order": 14,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "پرسیدن زمان و ساعت",
-        "htmlTag": 0,
-        "content": "«مهمونی ساعت چنده؟»\n«مهمونی ساعت چند شروع می‌شه؟»",
-        "order": 15,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن زمان و ساعت",
+        "title": "زمان، مدت یا تعداد دفعات؟",
         "htmlTag": 0,
-        "content": "At six.",
-        "order": 16,
+        "content": "How long does it take?\nHow often do you go to the cafe?",
+        "order": 15,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن زمان و ساعت",
+        "title": "زمان، مدت یا تعداد دفعات؟",
         "htmlTag": 0,
-        "content": "«ساعت شیش.»",
+        "content": "«چقدر طول می‌کشه؟»\n«هر چند وقت یه بار می‌ری کافه؟»",
+        "order": 16,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "زمان، مدت یا تعداد دفعات؟",
+        "htmlTag": 0,
+        "content": "با how long مدت را می‌پرسیم، مثلاً an hour یعنی «یک ساعت». با how often تعداد دفعات را می‌پرسیم، مثلاً once a week یعنی «هفته‌ای یک بار».",
         "order": 17,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "پرسیدن زمان و ساعت",
-        "htmlTag": 0,
-        "content": "در سؤال اول، is قبل از فاعل می‌آید. در دومی، does قبل از فاعل می‌آید و start به شکل ساده می‌ماند. با you از do استفاده می‌کنیم.",
+        "title": "جای فعل در سؤال",
+        "htmlTag": 2,
+        "content": "جای فعل در سؤال",
         "order": 18,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مدت زمان یا تعداد دفعات؟",
-        "htmlTag": 2,
-        "content": "مدت زمان یا تعداد دفعات؟",
-        "order": 19,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مدت زمان یا تعداد دفعات؟",
+        "title": "جای فعل در سؤال",
         "htmlTag": 0,
-        "content": "How long does it take?",
-        "order": 20,
+        "content": "What time is the party?\nWhat time does the party start?",
+        "order": 19,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "مدت زمان یا تعداد دفعات؟",
+        "title": "جای فعل در سؤال",
         "htmlTag": 0,
-        "content": "«چقدر طول می‌کشه؟»",
+        "content": "«مهمونی ساعت چنده؟»\n«مهمونی ساعت چند شروع می‌شه؟»",
+        "order": 20,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "جای فعل در سؤال",
+        "htmlTag": 0,
+        "content": "در اولی is قبل از فاعل می‌آید. با فعل‌هایی مثل start از do یا does و شکل سادهٔ فعل استفاده می‌کنیم.",
         "order": 21,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مدت زمان یا تعداد دفعات؟",
+        "title": "جای فعل در سؤال",
         "htmlTag": 0,
-        "content": "An hour.",
+        "content": "Where are you from?\nWhere do you live?",
         "order": 22,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "مدت زمان یا تعداد دفعات؟",
+        "title": "جای فعل در سؤال",
         "htmlTag": 0,
-        "content": "«یه ساعت.»",
+        "content": "«اهل کجایی؟»\n«کجا زندگی می‌کنی؟»",
         "order": 23,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مدت زمان یا تعداد دفعات؟",
+        "title": "جای فعل در سؤال",
         "htmlTag": 0,
-        "content": "با how long دربارهٔ مدت درست کردن کیک می‌پرسیم. برای اینکه بدانیم کاری هر چند وقت یک بار انجام می‌شود، از how often استفاده می‌کنیم.",
+        "content": "با where دربارهٔ مکان می‌پرسیم.",
         "order": 24,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "مدت زمان یا تعداد دفعات؟",
-        "htmlTag": 0,
-        "content": "How often do you go to the cafe?",
-        "order": 25,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مدت زمان یا تعداد دفعات؟",
-        "htmlTag": 0,
-        "content": "«هر چند وقت یه بار می‌ری کافه؟»",
-        "order": 26,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "مدت زمان یا تعداد دفعات؟",
-        "htmlTag": 0,
-        "content": "Once a week.",
-        "order": 27,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "مدت زمان یا تعداد دفعات؟",
-        "htmlTag": 0,
-        "content": "«هفته‌ای یه بار.»",
-        "order": 28,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "شخص، مکان و دلیل",
+        "title": "شخص، دلیل و سن",
         "htmlTag": 2,
-        "content": "شخص، مکان و دلیل",
+        "content": "شخص، دلیل و سن",
+        "order": 25,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شخص، دلیل و سن",
+        "htmlTag": 0,
+        "content": "Who is the cake for?",
+        "order": 26,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "شخص، دلیل و سن",
+        "htmlTag": 0,
+        "content": "«کیک برای کیه؟»",
+        "order": 27,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شخص، دلیل و سن",
+        "htmlTag": 0,
+        "content": "Why is Sara happy?",
+        "order": 28,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "شخص، دلیل و سن",
+        "htmlTag": 0,
+        "content": "«چرا سارا خوشحاله؟»",
         "order": 29,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "شخص، مکان و دلیل",
+        "title": "شخص، دلیل و سن",
         "htmlTag": 0,
-        "content": "با who دربارهٔ شخص، با where دربارهٔ مکان و با why دربارهٔ دلیل می‌پرسیم.",
+        "content": "با who دربارهٔ شخص و با why دربارهٔ دلیل می‌پرسیم. برای سن از how old و فعل be استفاده می‌کنیم.",
         "order": 30,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "شخص، مکان و دلیل",
+        "title": "شخص، دلیل و سن",
         "htmlTag": 0,
-        "content": "Who is the cake for?",
+        "content": "How old are you?",
         "order": 31,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "شخص، مکان و دلیل",
+        "title": "شخص، دلیل و سن",
         "htmlTag": 0,
-        "content": "«کیک برای کیه؟»",
+        "content": "«چند سالته؟»",
         "order": 32,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "شخص، مکان و دلیل",
+        "title": "شخص، دلیل و سن",
         "htmlTag": 0,
-        "content": "For Sara.",
+        "content": "I’m seventeen.",
         "order": 33,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "شخص، مکان و دلیل",
+        "title": "شخص، دلیل و سن",
         "htmlTag": 0,
-        "content": "«برای سارا.»",
+        "content": "«هفده سالمه.»",
         "order": 34,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "شخص، مکان و دلیل",
-        "htmlTag": 0,
-        "content": "Where is the party?",
-        "order": 35,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "شخص، مکان و دلیل",
-        "htmlTag": 0,
-        "content": "«مهمونی کجاست؟»",
-        "order": 36,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "شخص، مکان و دلیل",
-        "htmlTag": 0,
-        "content": "At home.",
-        "order": 37,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "شخص، مکان و دلیل",
-        "htmlTag": 0,
-        "content": "«خونه.»",
-        "order": 38,
         "language": "fa",
         "voiceId": 0
       }

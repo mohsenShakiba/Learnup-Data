@@ -3,8 +3,8 @@
     "name": "Countable and uncountable nouns",
     "levelId": 1,
     "order": 25,
-    "estimatedTimeMinutes": 2,
-    "description": "شمردن اسم‌ها، بیان مقدار با یک واحد و کاربرد the برای چیزی مشخص",
+    "estimatedTimeMinutes": 3,
+    "description": "شمردن، گفتن مقدار و پرسیدن قیمت با how much",
     "parentGrammarId": 0,
     "lessons": [
       {
@@ -34,39 +34,39 @@
       {
         "title": "اسم‌های قابل‌شمارش و غیرقابل‌شمارش",
         "htmlTag": 0,
-        "content": "گیاه‌ها را می‌توانیم یکی‌یکی بشماریم، پس plant یک اسم قابل‌شمارش است. برای اشاره به یک گیاه می‌گوییم a plant. بعد از عددهای بزرگ‌تر از یک، اسم را به شکل جمع می‌آوریم.",
+        "content": "گیاه را می‌توانیم بشماریم. برای یکی می‌گوییم a plant و بعد از عددهای بزرگ‌تر از یک، اسم را جمع می‌آوریم.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "وقتی مقدار مهم است",
+        "title": "مقدار آب",
         "htmlTag": 2,
-        "content": "وقتی مقدار مهم است",
+        "content": "مقدار آب",
         "order": 5,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "وقتی مقدار مهم است",
+        "title": "مقدار آب",
         "htmlTag": 0,
-        "content": "The plant needs water.\nThe plants need water.",
+        "content": "Does it need a lot of water?",
         "order": 6,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "وقتی مقدار مهم است",
+        "title": "مقدار آب",
         "htmlTag": 0,
-        "content": "«گیاه آب لازم داره.»\n«گیاه‌ها آب لازم دارن.»",
+        "content": "«خیلی آب لازم داره؟»",
         "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "وقتی مقدار مهم است",
+        "title": "مقدار آب",
         "htmlTag": 0,
-        "content": "تعداد گیاه‌ها عوض شد، ولی water در هر دو جمله یک شکل دارد. آب را مثل گیاه‌ها دانه‌دانه نمی‌شماریم. اینجا water غیرقابل‌شمارش است و بدون a و بدون علامت جمع می‌آید.",
+        "content": "آب را دانه‌دانه نمی‌شماریم. اینجا water بدون a می‌آید و جمع نمی‌شود. برای مقدار زیاد، قبل از آن a lot of می‌آوریم.",
         "order": 8,
         "language": "fa",
         "voiceId": 0
@@ -98,40 +98,104 @@
       {
         "title": "شمردن با یک واحد",
         "htmlTag": 0,
-        "content": "اینجا لیوان‌ها را می‌شماریم. بعد از two، کلمهٔ glass جمع می‌شود و water به همان شکل می‌ماند.",
+        "content": "لیوان‌ها را می‌شماریم، پس glass جمع می‌شود. کلمهٔ water تغییر نمی‌کند. در کافه هم a coffee یعنی «یک فنجان قهوه».",
         "order": 12,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "آب به طور کلی یا آب مشخص؟",
+        "title": "به طور کلی یا مشخص؟",
         "htmlTag": 2,
-        "content": "آب به طور کلی یا آب مشخص؟",
+        "content": "به طور کلی یا مشخص؟",
         "order": 13,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "آب به طور کلی یا آب مشخص؟",
+        "title": "به طور کلی یا مشخص؟",
         "htmlTag": 0,
-        "content": "Water is important.\nThe water in the glass is cold.",
+        "content": "Plants need water.\nThe plants need water.",
         "order": 14,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "آب به طور کلی یا آب مشخص؟",
+        "title": "به طور کلی یا مشخص؟",
         "htmlTag": 0,
-        "content": "«آب مهمه.»\n«آب توی لیوان سرده.»",
+        "content": "«گیاه‌ها آب لازم دارن.»\n«این گیاه‌ها آب لازم دارن.»",
         "order": 15,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "آب به طور کلی یا آب مشخص؟",
+        "title": "به طور کلی یا مشخص؟",
         "htmlTag": 0,
-        "content": "وقتی دربارهٔ آب به طور کلی حرف می‌زنیم، water به‌تنهایی می‌آید. وقتی معلوم است کدام آب را می‌گوییم، قبل از آن the می‌آوریم. فعل هر دو جمله مفرد است.",
+        "content": "Water is important.\nThe water in the glass is cold.",
         "order": 16,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "به طور کلی یا مشخص؟",
+        "htmlTag": 0,
+        "content": "«آب مهمه.»\n«آب توی لیوان سرده.»",
+        "order": 17,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "به طور کلی یا مشخص؟",
+        "htmlTag": 0,
+        "content": "برای اسم جمع یا غیرقابل‌شمارش به طور کلی، حرف تعریف نمی‌آوریم. برای گیاه‌ها یا آب مشخص از the استفاده می‌کنیم. با water فعل مفرد می‌آید.",
+        "order": 18,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "قیمت یک گیاه",
+        "htmlTag": 2,
+        "content": "قیمت یک گیاه",
+        "order": 19,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "قیمت یک گیاه",
+        "htmlTag": 0,
+        "content": "How much is a small one?",
+        "order": 20,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "قیمت یک گیاه",
+        "htmlTag": 0,
+        "content": "«کوچیکش چنده؟»",
+        "order": 21,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "قیمت یک گیاه",
+        "htmlTag": 0,
+        "content": "Five dollars.",
+        "order": 22,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "قیمت یک گیاه",
+        "htmlTag": 0,
+        "content": "«پنج دلار.»",
+        "order": 23,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "قیمت یک گیاه",
+        "htmlTag": 0,
+        "content": "اینجا one یعنی یک گیاه. برای پرسیدن قیمت از how much استفاده می‌کنیم.",
+        "order": 24,
         "language": "fa",
         "voiceId": 0
       }

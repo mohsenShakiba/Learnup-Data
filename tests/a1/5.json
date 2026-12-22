@@ -61,12 +61,12 @@
   },
   {
     "Type": 3,
-    "Question": "We have English class ___ ten.",
+    "Question": "Let me ___ you.",
     "Options": [
-      {"Text": "in", "IsCorrect": false},
-      {"Text": "on", "IsCorrect": false},
-      {"Text": "at", "IsCorrect": true},
-      {"Text": "to", "IsCorrect": false}
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "to help", "IsCorrect": false},
+      {"Text": "help", "IsCorrect": true},
+      {"Text": "helps", "IsCorrect": false}
     ]
   },
   {

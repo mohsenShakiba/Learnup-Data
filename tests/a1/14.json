@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 3,
+    "Question": "Mia has a sister. ___ sister is a teacher.",
+    "Options": [
+      {"Text": "It", "IsCorrect": false},
+      {"Text": "Her", "IsCorrect": true},
+      {"Text": "She", "IsCorrect": false},
+      {"Text": "We", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We ___ at the party last night.",
+    "Options": [
+      {"Text": "were", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "was", "IsCorrect": false},
+      {"Text": "did", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "door",
+    "Options": [
+      {"Text": "باغچه", "IsCorrect": false},
+      {"Text": "کافه", "IsCorrect": false},
+      {"Text": "در", "IsCorrect": true},
+      {"Text": "معلم", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "desk",
+    "Options": [
+      {"Text": "ساعت", "IsCorrect": false},
+      {"Text": "اسم", "IsCorrect": false},
+      {"Text": "میز تحریر", "IsCorrect": true},
+      {"Text": "کتاب", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "زمان",
+    "Options": [
+      {"Text": "time", "IsCorrect": true},
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "teacher", "IsCorrect": false},
+      {"Text": "umbrella", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ boxes are for Sara.",
+    "Options": [
+      {"Text": "It", "IsCorrect": false},
+      {"Text": "These", "IsCorrect": true},
+      {"Text": "That", "IsCorrect": false},
+      {"Text": "This", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "دوربین",
+    "Options": [
+      {"Text": "window", "IsCorrect": false},
+      {"Text": "mistake", "IsCorrect": false},
+      {"Text": "camera", "IsCorrect": true},
+      {"Text": "garden", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Will you come tonight? Yes, I ___.",
+    "Options": [
+      {"Text": "was", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "will", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’ll ___ you after work.",
+    "Options": [
+      {"Text": "call", "IsCorrect": true},
+      {"Text": "called", "IsCorrect": false},
+      {"Text": "to call", "IsCorrect": false},
+      {"Text": "calls", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خواهر",
+    "Options": [
+      {"Text": "table", "IsCorrect": false},
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "job", "IsCorrect": false},
+      {"Text": "sister", "IsCorrect": true}
+    ]
+  }
+]

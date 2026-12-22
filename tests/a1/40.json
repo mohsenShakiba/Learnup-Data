@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 1,
+    "Question": "نان",
+    "Options": [
+      {"Text": "key", "IsCorrect": false},
+      {"Text": "bread", "IsCorrect": true},
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "museum", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I love ___ short stories.",
+    "Options": [
+      {"Text": "reading", "IsCorrect": true},
+      {"Text": "reads", "IsCorrect": false},
+      {"Text": "to reading", "IsCorrect": false},
+      {"Text": "am reading", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "شغل",
+    "Options": [
+      {"Text": "paper", "IsCorrect": false},
+      {"Text": "job", "IsCorrect": true},
+      {"Text": "desk", "IsCorrect": false},
+      {"Text": "family", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We’re going to ___ bread on Sunday.",
+    "Options": [
+      {"Text": "making", "IsCorrect": false},
+      {"Text": "made", "IsCorrect": false},
+      {"Text": "makes", "IsCorrect": false},
+      {"Text": "make", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خواندن",
+    "Options": [
+      {"Text": "pay", "IsCorrect": false},
+      {"Text": "read", "IsCorrect": true},
+      {"Text": "sleep", "IsCorrect": false},
+      {"Text": "have", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How ___ do you watch movies? Once a week.",
+    "Options": [
+      {"Text": "many", "IsCorrect": false},
+      {"Text": "long", "IsCorrect": false},
+      {"Text": "often", "IsCorrect": true},
+      {"Text": "old", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Let’s ___ together!",
+    "Options": [
+      {"Text": "to cook", "IsCorrect": false},
+      {"Text": "cooked", "IsCorrect": false},
+      {"Text": "cook", "IsCorrect": true},
+      {"Text": "cooks", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "story",
+    "Options": [
+      {"Text": "داستان", "IsCorrect": true},
+      {"Text": "معلم", "IsCorrect": false},
+      {"Text": "تلفن", "IsCorrect": false},
+      {"Text": "ساندویچ", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "scientist",
+    "Options": [
+      {"Text": "سن", "IsCorrect": false},
+      {"Text": "خودکار", "IsCorrect": false},
+      {"Text": "شکر", "IsCorrect": false},
+      {"Text": "دانشمند", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you like cooking?",
+    "Options": [
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": false},
+      {"Text": "Do", "IsCorrect": true},
+      {"Text": "Does", "IsCorrect": false}
+    ]
+  }
+]

@@ -41,12 +41,12 @@
   },
   {
     "Type": 3,
-    "Question": "It’s ___ good idea.",
+    "Question": "I need ___ the teacher.",
     "Options": [
-      {"Text": "a", "IsCorrect": true},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "an", "IsCorrect": false}
+      {"Text": "to call", "IsCorrect": true},
+      {"Text": "calls", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": false}
     ]
   },
   {

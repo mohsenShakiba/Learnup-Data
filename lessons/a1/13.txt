@@ -20,5 +20,5 @@ B: بذار یه قهوه برات بخرم.
 A: فقط یه قهوه؟ هم کیفت رو آوردم، هم چترت رو!
 B: باشه، یه قهوه و یه تیکه کیک!
 
-Vocabulary: black, bring, buy, desk, OK, piece, see, thanks, umbrella, under, yesterday
+Vocabulary: black, bring, buy, desk, OK, piece, see, umbrella, under, yesterday
 Core Vocabs: my, your, leave, desk, yesterday, today, umbrella, black, under, Here you go, bring, buy, piece

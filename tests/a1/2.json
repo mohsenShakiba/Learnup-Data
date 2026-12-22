@@ -1,10 +1,10 @@
 [
   {
     "Type": 2,
-    "Question": "writer",
+    "Question": "teacher",
     "Options": [
-      {"Text": "معلم", "IsCorrect": false},
-      {"Text": "نویسنده", "IsCorrect": true},
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "معلم", "IsCorrect": true},
       {"Text": "دانش‌آموز", "IsCorrect": false},
       {"Text": "نام", "IsCorrect": false}
     ]
@@ -46,12 +46,12 @@
       {"Text": "اسم", "IsCorrect": true},
       {"Text": "کتاب", "IsCorrect": false},
       {"Text": "معلم", "IsCorrect": false},
-      {"Text": "نویسنده", "IsCorrect": false}
+      {"Text": "دانش‌آموز", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I’m ___ writer.",
+    "Question": "I’m ___ student.",
     "Options": [
       {"Text": "a", "IsCorrect": true},
       {"Text": "an", "IsCorrect": false},
@@ -91,12 +91,12 @@
   },
   {
     "Type": 3,
-    "Question": "Hi, ___ Mia.",
+    "Question": "Your books ___ here.",
     "Options": [
-      {"Text": "My", "IsCorrect": false},
-      {"Text": "I’m", "IsCorrect": true},
-      {"Text": "I", "IsCorrect": false},
-      {"Text": "Am", "IsCorrect": false}
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false}
     ]
   }
 ]

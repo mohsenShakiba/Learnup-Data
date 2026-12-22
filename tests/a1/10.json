@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 1,
+    "Question": "داشتن",
+    "Options": [
+      {"Text": "have", "IsCorrect": true},
+      {"Text": "call", "IsCorrect": false},
+      {"Text": "help", "IsCorrect": false},
+      {"Text": "start", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Should I rest? Yes, you ___.",
+    "Options": [
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "should", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "have", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "You should ___ home today.",
+    "Options": [
+      {"Text": "stay", "IsCorrect": true},
+      {"Text": "to stay", "IsCorrect": false},
+      {"Text": "stays", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The plants ___ water.",
+    "Options": [
+      {"Text": "to need", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "need", "IsCorrect": true},
+      {"Text": "needs", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "rest",
+    "Options": [
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "زنگ زدن", "IsCorrect": false},
+      {"Text": "خوابیدن", "IsCorrect": false},
+      {"Text": "استراحت کردن", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "پزشک",
+    "Options": [
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "plant", "IsCorrect": false},
+      {"Text": "doctor", "IsCorrect": true},
+      {"Text": "idea", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خسته",
+    "Options": [
+      {"Text": "early", "IsCorrect": false},
+      {"Text": "new", "IsCorrect": false},
+      {"Text": "tired", "IsCorrect": true},
+      {"Text": "good", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "water",
+    "Options": [
+      {"Text": "ایده", "IsCorrect": false},
+      {"Text": "آب", "IsCorrect": true},
+      {"Text": "خانه", "IsCorrect": false},
+      {"Text": "شغل", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How often ___ you go to the cafe?",
+    "Options": [
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Why should I stay home? ___ you need to rest.",
+    "Options": [
+      {"Text": "But", "IsCorrect": false},
+      {"Text": "And", "IsCorrect": false},
+      {"Text": "Or", "IsCorrect": false},
+      {"Text": "Because", "IsCorrect": true}
+    ]
+  }
+]

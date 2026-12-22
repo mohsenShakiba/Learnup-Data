@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 1,
+    "Question": "نزدیک",
+    "Options": [
+      {"Text": "new", "IsCorrect": false},
+      {"Text": "near", "IsCorrect": true},
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "good", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "name",
+    "Options": [
+      {"Text": "اسم", "IsCorrect": true},
+      {"Text": "کافه", "IsCorrect": false},
+      {"Text": "پارک", "IsCorrect": false},
+      {"Text": "کلاس", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "early",
+    "Options": [
+      {"Text": "خوب", "IsCorrect": false},
+      {"Text": "جدید", "IsCorrect": false},
+      {"Text": "زود", "IsCorrect": true},
+      {"Text": "دیر", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Maya needs ___ early.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "gets up", "IsCorrect": false},
+      {"Text": "to get up", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Maya usually ___ up at nine.",
+    "Options": [
+      {"Text": "to get", "IsCorrect": false},
+      {"Text": "get", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "gets", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "شغل",
+    "Options": [
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "writer", "IsCorrect": false},
+      {"Text": "job", "IsCorrect": true},
+      {"Text": "time", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "sleep",
+    "Options": [
+      {"Text": "کمک کردن", "IsCorrect": false},
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "خوابیدن", "IsCorrect": true},
+      {"Text": "زنگ زدن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We’re here. Do you need ___?",
+    "Options": [
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "us", "IsCorrect": true},
+      {"Text": "they", "IsCorrect": false},
+      {"Text": "I", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Maya’s at home. I need to call ___.",
+    "Options": [
+      {"Text": "her", "IsCorrect": true},
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "he", "IsCorrect": false},
+      {"Text": "she", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "There ___ a book in my bag.",
+    "Options": [
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true}
+    ]
+  }
+]

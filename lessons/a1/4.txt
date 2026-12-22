@@ -18,5 +18,5 @@ A: نه، ساعت نُه شروع می‌شه!
 B: وای، دیرم شد! باید به معلم زنگ بزنم.
 A: فکر خوبیه.
 
-Vocabulary: at, but, call, first, home, idea, late, nine, start, time, what
+Vocabulary: at, but, call, first, good, home, idea, late, nine, start, time
 Core Vocabs: home, time, start, finish, early, late, call, idea

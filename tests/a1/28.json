@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 1,
+    "Question": "کثیف",
+    "Options": [
+      {"Text": "green", "IsCorrect": false},
+      {"Text": "tired", "IsCorrect": false},
+      {"Text": "dirty", "IsCorrect": true},
+      {"Text": "good", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How ___ tomatoes do we need?",
+    "Options": [
+      {"Text": "many", "IsCorrect": true},
+      {"Text": "old", "IsCorrect": false},
+      {"Text": "much", "IsCorrect": false},
+      {"Text": "long", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "There ___ six tomatoes in the box.",
+    "Options": [
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How ___ water do we need?",
+    "Options": [
+      {"Text": "many", "IsCorrect": false},
+      {"Text": "often", "IsCorrect": false},
+      {"Text": "much", "IsCorrect": true},
+      {"Text": "old", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We have a lot ___ tomatoes.",
+    "Options": [
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "on", "IsCorrect": false},
+      {"Text": "of", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Could you ___ the tomatoes, please?",
+    "Options": [
+      {"Text": "washed", "IsCorrect": false},
+      {"Text": "washes", "IsCorrect": false},
+      {"Text": "wash", "IsCorrect": true},
+      {"Text": "to wash", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "گوجه‌فرنگی",
+    "Options": [
+      {"Text": "tomato", "IsCorrect": true},
+      {"Text": "fruit", "IsCorrect": false},
+      {"Text": "sugar", "IsCorrect": false},
+      {"Text": "library", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "نمک",
+    "Options": [
+      {"Text": "cup", "IsCorrect": false},
+      {"Text": "screen", "IsCorrect": false},
+      {"Text": "garden", "IsCorrect": false},
+      {"Text": "salt", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "soup",
+    "Options": [
+      {"Text": "سوپ", "IsCorrect": true},
+      {"Text": "باغچه", "IsCorrect": false},
+      {"Text": "فنجان", "IsCorrect": false},
+      {"Text": "کیک", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "tall",
+    "Options": [
+      {"Text": "زود", "IsCorrect": false},
+      {"Text": "بلند (قد یا ارتفاع)", "IsCorrect": true},
+      {"Text": "خیس", "IsCorrect": false},
+      {"Text": "نزدیک", "IsCorrect": false}
+    ]
+  }
+]

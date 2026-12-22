@@ -1,0 +1,108 @@
+{
+  "grammar": {
+    "name": "Let me and let's",
+    "levelId": 1,
+    "order": 31,
+    "estimatedTimeMinutes": 2,
+    "description": "پیشنهاد کمک با Let me و پیشنهاد انجام کار با هم با Let’s",
+    "parentGrammarId": 0,
+    "lessons": [
+      {
+        "title": "پیشنهاد کمک با Let me",
+        "htmlTag": 1,
+        "content": "پیشنهاد کمک با Let me",
+        "order": 1,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد کمک با Let me",
+        "htmlTag": 0,
+        "content": "Let me help you.",
+        "order": 2,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد کمک با Let me",
+        "htmlTag": 0,
+        "content": "«بذار کمکت کنم.»",
+        "order": 3,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد کمک با Let me",
+        "htmlTag": 0,
+        "content": "مایا می‌خواهد خودش کمک کند. با Let me و شکل سادهٔ فعل می‌گوییم چه کاری می‌خواهیم انجام بدهیم. اینجا me یعنی «من» و you کسی است که به او کمک می‌کنیم.",
+        "order": 4,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد کمک با Let me",
+        "htmlTag": 0,
+        "content": "Let me call the teacher.",
+        "order": 5,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد کمک با Let me",
+        "htmlTag": 0,
+        "content": "«بذار من به معلم زنگ بزنم.»",
+        "order": 6,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد یک کار مشترک",
+        "htmlTag": 2,
+        "content": "پیشنهاد یک کار مشترک",
+        "order": 7,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد یک کار مشترک",
+        "htmlTag": 0,
+        "content": "Let’s call the teacher.",
+        "order": 8,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد یک کار مشترک",
+        "htmlTag": 0,
+        "content": "«بیا با هم به معلم زنگ بزنیم.»",
+        "order": 9,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد یک کار مشترک",
+        "htmlTag": 0,
+        "content": "با Let’s پیشنهاد می‌دهیم کاری را با هم انجام بدهیم. گوینده هم در این کار شرکت می‌کند. بعد از Let’s فعل به شکل ساده می‌آید.",
+        "order": 10,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد یک کار مشترک",
+        "htmlTag": 0,
+        "content": "Let’s go!",
+        "order": 11,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد یک کار مشترک",
+        "htmlTag": 0,
+        "content": "«بریم!»",
+        "order": 12,
+        "language": "fa",
+        "voiceId": 0
+      }
+    ]
+  }
+}

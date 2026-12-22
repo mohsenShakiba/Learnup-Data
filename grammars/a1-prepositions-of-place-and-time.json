@@ -18,7 +18,7 @@
       {
         "title": "حروف اضافهٔ زمان و مکان",
         "htmlTag": 0,
-        "content": "It’s nine.\nClass starts at nine.",
+        "content": "What time is it?",
         "order": 2,
         "language": "en",
         "voiceId": 0
@@ -26,7 +26,7 @@
       {
         "title": "حروف اضافهٔ زمان و مکان",
         "htmlTag": 0,
-        "content": "«ساعت نُهه.»\n«کلاس ساعت نُه شروع می‌شه.»",
+        "content": "«ساعت چنده؟»",
         "order": 3,
         "language": "fa",
         "voiceId": 0
@@ -34,8 +34,24 @@
       {
         "title": "حروف اضافهٔ زمان و مکان",
         "htmlTag": 0,
-        "content": "برای گفتن ساعت از it استفاده می‌کنیم. اگر بخواهیم بگوییم کاری در چه ساعتی انجام می‌شود، قبل از ساعت at می‌آوریم.",
+        "content": "It’s nine.\nClass starts at nine.",
         "order": 4,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "حروف اضافهٔ زمان و مکان",
+        "htmlTag": 0,
+        "content": "«ساعت نُهه.»\n«کلاس ساعت نُه شروع می‌شه.»",
+        "order": 5,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "حروف اضافهٔ زمان و مکان",
+        "htmlTag": 0,
+        "content": "برای ساعت از it استفاده می‌کنیم. قبل از زمان شروع کلاس at می‌آید.",
+        "order": 6,
         "language": "fa",
         "voiceId": 0
       },
@@ -43,22 +59,6 @@
         "title": "ساعت، روز یا بخشی از روز؟",
         "htmlTag": 2,
         "content": "ساعت، روز یا بخشی از روز؟",
-        "order": 5,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "ساعت، روز یا بخشی از روز؟",
-        "htmlTag": 0,
-        "content": "We have class at nine.\nWe have class on Monday.\nWe have class in the morning.",
-        "order": 6,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "ساعت، روز یا بخشی از روز؟",
-        "htmlTag": 0,
-        "content": "«ساعت نُه کلاس داریم.»\n«دوشنبه کلاس داریم.»\n«صبح کلاس داریم.»",
         "order": 7,
         "language": "fa",
         "voiceId": 0
@@ -66,23 +66,23 @@
       {
         "title": "ساعت، روز یا بخشی از روز؟",
         "htmlTag": 0,
-        "content": "برای ساعت دقیق از at، برای روزهای هفته از on و برای بخش‌هایی از روز مثل صبح از in استفاده می‌کنیم. برای شب معمولاً می‌گوییم at night.",
+        "content": "We have class at nine.\nWe have class on Monday.\nWe have class in the morning.",
         "order": 8,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "ساعت، روز یا بخشی از روز؟",
-        "htmlTag": 0,
-        "content": "I study in the morning.\nI study on Monday morning.",
-        "order": 9,
         "language": "en",
         "voiceId": 0
       },
       {
         "title": "ساعت، روز یا بخشی از روز؟",
         "htmlTag": 0,
-        "content": "«صبح‌ها درس می‌خونم.»\n«دوشنبه صبح درس می‌خونم.»",
+        "content": "«ساعت نُه کلاس داریم.»\n«دوشنبه کلاس داریم.»\n«صبح کلاس داریم.»",
+        "order": 9,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "ساعت، روز یا بخشی از روز؟",
+        "htmlTag": 0,
+        "content": "برای روز هفته on و برای بخش‌هایی از روز مثل صبح in می‌آوریم. برای شب معمولاً می‌گوییم at night.",
         "order": 10,
         "language": "fa",
         "voiceId": 0
@@ -90,8 +90,24 @@
       {
         "title": "ساعت، روز یا بخشی از روز؟",
         "htmlTag": 0,
-        "content": "در جملهٔ دوم روز هم مشخص است، پس قبل از Monday morning حرف اضافهٔ on می‌آید.",
+        "content": "I study in the morning.\nI study on Monday morning.",
         "order": 11,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "ساعت، روز یا بخشی از روز؟",
+        "htmlTag": 0,
+        "content": "«صبح‌ها درس می‌خونم.»\n«دوشنبه صبح درس می‌خونم.»",
+        "order": 12,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "ساعت، روز یا بخشی از روز؟",
+        "htmlTag": 0,
+        "content": "وقتی روز را هم می‌گوییم، از on استفاده می‌کنیم.",
+        "order": 13,
         "language": "fa",
         "voiceId": 0
       },
@@ -99,22 +115,6 @@
         "title": "شروع و پایان کلاس",
         "htmlTag": 2,
         "content": "شروع و پایان کلاس",
-        "order": 12,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "شروع و پایان کلاس",
-        "htmlTag": 0,
-        "content": "We have class from nine to ten.\nWe have class until ten.",
-        "order": 13,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "شروع و پایان کلاس",
-        "htmlTag": 0,
-        "content": "«از نُه تا ده کلاس داریم.»\n«تا ده کلاس داریم.»",
         "order": 14,
         "language": "fa",
         "voiceId": 0
@@ -122,8 +122,24 @@
       {
         "title": "شروع و پایان کلاس",
         "htmlTag": 0,
-        "content": "با from و to هم شروع و هم پایان کلاس را می‌گوییم. با until فقط زمان پایان را مشخص می‌کنیم.",
+        "content": "We have class from nine to ten.\nWe have class until ten.",
         "order": 15,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "شروع و پایان کلاس",
+        "htmlTag": 0,
+        "content": "«از نُه تا ده کلاس داریم.»\n«تا ده کلاس داریم.»",
+        "order": 16,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "شروع و پایان کلاس",
+        "htmlTag": 0,
+        "content": "با from و to شروع و پایان را می‌گوییم. با until فقط پایان را مشخص می‌کنیم.",
+        "order": 17,
         "language": "fa",
         "voiceId": 0
       },
@@ -131,22 +147,6 @@
         "title": "گفتن مکان",
         "htmlTag": 2,
         "content": "گفتن مکان",
-        "order": 16,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "گفتن مکان",
-        "htmlTag": 0,
-        "content": "Sam, are you at home?",
-        "order": 17,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "گفتن مکان",
-        "htmlTag": 0,
-        "content": "«سَم، خونه‌ای؟»",
         "order": 18,
         "language": "fa",
         "voiceId": 0
@@ -154,8 +154,40 @@
       {
         "title": "گفتن مکان",
         "htmlTag": 0,
-        "content": "برای گفتن اینکه کسی خانه است، از at home استفاده می‌کنیم. برای چیزی که روی یک سطح است on و برای چیزی که داخل یک فضاست in می‌آوریم.",
+        "content": "Sam, are you at home?",
         "order": 19,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "گفتن مکان",
+        "htmlTag": 0,
+        "content": "«سَم، خونه‌ای؟»",
+        "order": 20,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "گفتن مکان",
+        "htmlTag": 0,
+        "content": "برای «در خانه» می‌گوییم at home. با where مکان را می‌پرسیم. برای «روی» از on و برای «داخل» از in استفاده می‌کنیم.",
+        "order": 21,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "گفتن مکان",
+        "htmlTag": 0,
+        "content": "Where is my pencil?\nWhere’s my pencil?",
+        "order": 22,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "گفتن مکان",
+        "htmlTag": 0,
+        "content": "«مدادم کجاست؟»",
+        "order": 23,
         "language": "fa",
         "voiceId": 0
       },
@@ -163,7 +195,7 @@
         "title": "گفتن مکان",
         "htmlTag": 0,
         "content": "The pencil is on the bag.\nThe pencil is in the bag.",
-        "order": 20,
+        "order": 24,
         "language": "en",
         "voiceId": 0
       },
@@ -171,7 +203,7 @@
         "title": "گفتن مکان",
         "htmlTag": 0,
         "content": "«مداد روی کیفه.»\n«مداد توی کیفه.»",
-        "order": 21,
+        "order": 25,
         "language": "fa",
         "voiceId": 0
       }

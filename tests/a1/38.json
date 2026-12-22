@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 1,
+    "Question": "دانشمند",
+    "Options": [
+      {"Text": "scientist", "IsCorrect": true},
+      {"Text": "pen", "IsCorrect": false},
+      {"Text": "bus", "IsCorrect": false},
+      {"Text": "park", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "پرداخت کردن",
+    "Options": [
+      {"Text": "rest", "IsCorrect": false},
+      {"Text": "pay", "IsCorrect": true},
+      {"Text": "draw", "IsCorrect": false},
+      {"Text": "wash", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Does she ___ like her mother?",
+    "Options": [
+      {"Text": "looked", "IsCorrect": false},
+      {"Text": "looking", "IsCorrect": false},
+      {"Text": "looks", "IsCorrect": false},
+      {"Text": "look", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "فرزند دختر",
+    "Options": [
+      {"Text": "daughter", "IsCorrect": true},
+      {"Text": "phone", "IsCorrect": false},
+      {"Text": "hour", "IsCorrect": false},
+      {"Text": "coat", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "They’re looking at ___ now.",
+    "Options": [
+      {"Text": "they", "IsCorrect": false},
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "us", "IsCorrect": true},
+      {"Text": "our", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "dress",
+    "Options": [
+      {"Text": "مبل", "IsCorrect": false},
+      {"Text": "دوربین", "IsCorrect": false},
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "پیراهن زنانه", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Who ___ the woman in pink?",
+    "Options": [
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "does", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Their daughter ___ an actor.",
+    "Options": [
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "does", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The man next to ___ is a scientist.",
+    "Options": [
+      {"Text": "she", "IsCorrect": false},
+      {"Text": "her", "IsCorrect": true},
+      {"Text": "they", "IsCorrect": false},
+      {"Text": "he", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "beach",
+    "Options": [
+      {"Text": "سوپ", "IsCorrect": false},
+      {"Text": "ساحل", "IsCorrect": true},
+      {"Text": "آب", "IsCorrect": false},
+      {"Text": "میز تحریر", "IsCorrect": false}
+    ]
+  }
+]

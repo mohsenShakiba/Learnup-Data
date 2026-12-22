@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 2,
+    "Question": "chair",
+    "Options": [
+      {"Text": "اشتباه", "IsCorrect": false},
+      {"Text": "صندلی", "IsCorrect": true},
+      {"Text": "اتوبوس", "IsCorrect": false},
+      {"Text": "گیاه", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Your clothes ___ getting wet.",
+    "Options": [
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ skirt is dry.",
+    "Options": [
+      {"Text": "They", "IsCorrect": false},
+      {"Text": "These", "IsCorrect": false},
+      {"Text": "This", "IsCorrect": true},
+      {"Text": "Those", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خیس",
+    "Options": [
+      {"Text": "new", "IsCorrect": false},
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "wet", "IsCorrect": true},
+      {"Text": "green", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "ساعت",
+    "Options": [
+      {"Text": "cafe", "IsCorrect": false},
+      {"Text": "hour", "IsCorrect": true},
+      {"Text": "home", "IsCorrect": false},
+      {"Text": "class", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "باران",
+    "Options": [
+      {"Text": "pen", "IsCorrect": false},
+      {"Text": "cake", "IsCorrect": false},
+      {"Text": "phone", "IsCorrect": false},
+      {"Text": "rain", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Is it raining? No, it ___.",
+    "Options": [
+      {"Text": "didn’t", "IsCorrect": false},
+      {"Text": "isn’t", "IsCorrect": true},
+      {"Text": "aren’t", "IsCorrect": false},
+      {"Text": "doesn’t", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "find",
+    "Options": [
+      {"Text": "زنگ زدن", "IsCorrect": false},
+      {"Text": "خوابیدن", "IsCorrect": false},
+      {"Text": "داشتن", "IsCorrect": false},
+      {"Text": "پیدا کردن", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Can you ___ these shirts on the chair?",
+    "Options": [
+      {"Text": "put", "IsCorrect": true},
+      {"Text": "puts", "IsCorrect": false},
+      {"Text": "putting", "IsCorrect": false},
+      {"Text": "to put", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My shirt is ___ wet.",
+    "Options": [
+      {"Text": "to get", "IsCorrect": false},
+      {"Text": "gets", "IsCorrect": false},
+      {"Text": "get", "IsCorrect": false},
+      {"Text": "getting", "IsCorrect": true}
+    ]
+  }
+]

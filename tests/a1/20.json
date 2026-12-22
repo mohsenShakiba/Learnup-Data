@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 1,
+    "Question": "موز",
+    "Options": [
+      {"Text": "plant", "IsCorrect": false},
+      {"Text": "banana", "IsCorrect": true},
+      {"Text": "bag", "IsCorrect": false},
+      {"Text": "class", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "اتوبوس",
+    "Options": [
+      {"Text": "home", "IsCorrect": false},
+      {"Text": "plant", "IsCorrect": false},
+      {"Text": "bus", "IsCorrect": true},
+      {"Text": "door", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Do we have ___ bananas?",
+    "Options": [
+      {"Text": "a", "IsCorrect": false},
+      {"Text": "any", "IsCorrect": true},
+      {"Text": "an", "IsCorrect": false},
+      {"Text": "it", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "fruit",
+    "Options": [
+      {"Text": "اشتباه", "IsCorrect": false},
+      {"Text": "خودکار", "IsCorrect": false},
+      {"Text": "میوه", "IsCorrect": true},
+      {"Text": "نویسنده", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We have ___ apples.",
+    "Options": [
+      {"Text": "it", "IsCorrect": false},
+      {"Text": "some", "IsCorrect": true},
+      {"Text": "an", "IsCorrect": false},
+      {"Text": "a", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We don’t have ___ apples.",
+    "Options": [
+      {"Text": "an", "IsCorrect": false},
+      {"Text": "a", "IsCorrect": false},
+      {"Text": "it", "IsCorrect": false},
+      {"Text": "any", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "rain",
+    "Options": [
+      {"Text": "پارک", "IsCorrect": false},
+      {"Text": "کف اتاق", "IsCorrect": false},
+      {"Text": "آب", "IsCorrect": false},
+      {"Text": "باران", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خانواده",
+    "Options": [
+      {"Text": "family", "IsCorrect": true},
+      {"Text": "hour", "IsCorrect": false},
+      {"Text": "book", "IsCorrect": false},
+      {"Text": "bill", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "What time will they ___?",
+    "Options": [
+      {"Text": "arrive", "IsCorrect": true},
+      {"Text": "arrives", "IsCorrect": false},
+      {"Text": "to arrive", "IsCorrect": false},
+      {"Text": "arrived", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Can I have ___ water, please?",
+    "Options": [
+      {"Text": "some", "IsCorrect": true},
+      {"Text": "three", "IsCorrect": false},
+      {"Text": "an", "IsCorrect": false},
+      {"Text": "a", "IsCorrect": false}
+    ]
+  }
+]

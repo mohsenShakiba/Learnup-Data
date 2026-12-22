@@ -34,72 +34,56 @@
       {
         "title": "جمله‌های پرسشی و منفی",
         "htmlTag": 0,
-        "content": "برای منفی کردن بعد از am، is یا are کلمهٔ not می‌آید. برای سؤال بله یا خیر، خود فعل را قبل از فاعل می‌آوریم.",
+        "content": "برای منفی کردن، not بعد از فعل be می‌آید. برای سؤال، فعل را قبل از فاعل می‌آوریم.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "جمله‌های پرسشی و منفی",
-        "htmlTag": 0,
-        "content": "Yes, it is.\nNo, it isn’t.",
+        "title": "جواب کوتاه با be",
+        "htmlTag": 2,
+        "content": "جواب کوتاه با be",
         "order": 5,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "جمله‌های پرسشی و منفی",
-        "htmlTag": 0,
-        "content": "«آره، اینجاست.»\n«نه، اینجا نیست.»",
-        "order": 6,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "دو جواب منفی در مکالمه",
-        "htmlTag": 2,
-        "content": "دو جواب منفی در مکالمه",
+        "title": "جواب کوتاه با be",
+        "htmlTag": 0,
+        "content": "Is it on the table?",
+        "order": 6,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "جواب کوتاه با be",
+        "htmlTag": 0,
+        "content": "«روی میزه؟»",
         "order": 7,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "دو جواب منفی در مکالمه",
+        "title": "جواب کوتاه با be",
         "htmlTag": 0,
-        "content": "Is it on the table?",
+        "content": "Yes, it is.\nNo, it isn’t.\nNo, it’s not.",
         "order": 8,
         "language": "en",
         "voiceId": 0
       },
       {
-        "title": "دو جواب منفی در مکالمه",
+        "title": "جواب کوتاه با be",
         "htmlTag": 0,
-        "content": "«روی میزه؟»",
+        "content": "«آره، هست.»\n«نه، نیست.»\n«نه، نیست.»",
         "order": 9,
         "language": "fa",
         "voiceId": 0
       },
       {
-        "title": "دو جواب منفی در مکالمه",
+        "title": "جواب کوتاه با be",
         "htmlTag": 0,
-        "content": "No, it isn’t.\nNo, it’s not.",
+        "content": "دو جواب منفی یک معنی دارند. در یکی is not می‌شود isn’t و در دیگری it is می‌شود it’s. شکل کوتاه are not هم aren’t است.",
         "order": 10,
-        "language": "en",
-        "voiceId": 0
-      },
-      {
-        "title": "دو جواب منفی در مکالمه",
-        "htmlTag": 0,
-        "content": "«نه، نیست.»\n«نه، نیست.»",
-        "order": 11,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "دو جواب منفی در مکالمه",
-        "htmlTag": 0,
-        "content": "هر دو جواب درست‌اند. در اولی is not به isn’t و در دومی it is به it’s تبدیل شده است. شکل کوتاه are not هم aren’t است.",
-        "order": 12,
         "language": "fa",
         "voiceId": 0
       },
@@ -107,15 +91,15 @@
         "title": "سؤال با do و does",
         "htmlTag": 2,
         "content": "سؤال با do و does",
-        "order": 13,
+        "order": 11,
         "language": "fa",
         "voiceId": 0
       },
       {
         "title": "سؤال با do و does",
         "htmlTag": 0,
-        "content": "برای سؤال با فعل‌هایی مثل have و need، قبل از I، you، we و they از do و قبل از he، she، it یا اسم یک نفر از does استفاده می‌کنیم.",
-        "order": 14,
+        "content": "برای سؤال با فعل‌هایی مثل have، قبل از I، you، we و they از do و قبل از he، she، it یا اسم مفرد از does استفاده می‌کنیم.",
+        "order": 12,
         "language": "fa",
         "voiceId": 0
       },
@@ -123,7 +107,7 @@
         "title": "سؤال با do و does",
         "htmlTag": 0,
         "content": "Maya has the book.\nDoes Maya have the book?",
-        "order": 15,
+        "order": 13,
         "language": "en",
         "voiceId": 0
       },
@@ -131,15 +115,15 @@
         "title": "سؤال با do و does",
         "htmlTag": 0,
         "content": "«کتاب دست مایاست.»\n«کتاب دست مایاست؟»",
-        "order": 16,
+        "order": 14,
         "language": "fa",
         "voiceId": 0
       },
       {
         "title": "سؤال با do و does",
         "htmlTag": 0,
-        "content": "در سؤال، does خودش نشان می‌دهد فاعل سوم شخص مفرد است. پس has به شکل سادهٔ have برمی‌گردد.",
-        "order": 17,
+        "content": "وقتی does داریم، فعل اصلی ساده می‌شود. پس به جای has می‌گوییم have.",
+        "order": 15,
         "language": "fa",
         "voiceId": 0
       },
@@ -147,7 +131,7 @@
         "title": "سؤال با do و does",
         "htmlTag": 0,
         "content": "Yes, she does.\nNo, she doesn’t.",
-        "order": 18,
+        "order": 16,
         "language": "en",
         "voiceId": 0
       },
@@ -155,7 +139,7 @@
         "title": "سؤال با do و does",
         "htmlTag": 0,
         "content": "«آره، دست اونه.»\n«نه، دست اون نیست.»",
-        "order": 19,
+        "order": 17,
         "language": "fa",
         "voiceId": 0
       },
@@ -163,7 +147,7 @@
         "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 2,
         "content": "منفی کردن با don’t و doesn’t",
-        "order": 20,
+        "order": 18,
         "language": "fa",
         "voiceId": 0
       },
@@ -171,7 +155,7 @@
         "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
         "content": "I don’t have the book.\nMaya doesn’t have the book.",
-        "order": 21,
+        "order": 19,
         "language": "en",
         "voiceId": 0
       },
@@ -179,15 +163,15 @@
         "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
         "content": "«کتاب دست من نیست.»\n«کتاب دست مایا نیست.»",
-        "order": 22,
+        "order": 20,
         "language": "fa",
         "voiceId": 0
       },
       {
         "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
-        "content": "شکل کوتاه do not می‌شود don’t و شکل کوتاه does not می‌شود doesn’t. بعد از هر دو، فعل اصلی به شکل ساده می‌آید.",
-        "order": 23,
+        "content": "شکل کوتاه do not می‌شود don’t و does not می‌شود doesn’t. بعد از هر دو فعل ساده می‌آید.",
+        "order": 21,
         "language": "fa",
         "voiceId": 0
       },
@@ -195,7 +179,7 @@
         "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
         "content": "Do you need the book?",
-        "order": 24,
+        "order": 22,
         "language": "en",
         "voiceId": 0
       },
@@ -203,7 +187,7 @@
         "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
         "content": "«کتاب رو لازم داری؟»",
-        "order": 25,
+        "order": 23,
         "language": "fa",
         "voiceId": 0
       },
@@ -211,7 +195,7 @@
         "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
         "content": "Yes, I do.\nNo, I don’t.",
-        "order": 26,
+        "order": 24,
         "language": "en",
         "voiceId": 0
       },
@@ -219,7 +203,7 @@
         "title": "منفی کردن با don’t و doesn’t",
         "htmlTag": 0,
         "content": "«آره، لازم دارم.»\n«نه، لازم ندارم.»",
-        "order": 27,
+        "order": 25,
         "language": "fa",
         "voiceId": 0
       }

@@ -16,5 +16,5 @@ B: نه، بیا. (بفرمایید)
 A: ممنون!
 B: خواهش می‌کنم.
 
-Vocabulary: class, do, for, go, have, here, it, need, not, pen, pencil, sorry, welcome
+Vocabulary: class, do, for, go, have, here, it, need, no, not, pen, pencil, sorry, thank
 Core Vocabs: pen, pencil, class, have, need, sorry, Here you go, You're welcome

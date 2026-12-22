@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 1,
+    "Question": "بلیت",
+    "Options": [
+      {"Text": "train", "IsCorrect": false},
+      {"Text": "flower", "IsCorrect": false},
+      {"Text": "ticket", "IsCorrect": true},
+      {"Text": "umbrella", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خوابیدن",
+    "Options": [
+      {"Text": "start", "IsCorrect": false},
+      {"Text": "help", "IsCorrect": false},
+      {"Text": "sleep", "IsCorrect": true},
+      {"Text": "draw", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’m ___ a small town now.",
+    "Options": [
+      {"Text": "builds", "IsCorrect": false},
+      {"Text": "built", "IsCorrect": false},
+      {"Text": "build", "IsCorrect": false},
+      {"Text": "building", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I like ___ games.",
+    "Options": [
+      {"Text": "plays", "IsCorrect": false},
+      {"Text": "play", "IsCorrect": false},
+      {"Text": "played", "IsCorrect": false},
+      {"Text": "playing", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you like playing games?",
+    "Options": [
+      {"Text": "Do", "IsCorrect": true},
+      {"Text": "Is", "IsCorrect": false},
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "سرگرمی",
+    "Options": [
+      {"Text": "midnight", "IsCorrect": false},
+      {"Text": "hobby", "IsCorrect": true},
+      {"Text": "pair", "IsCorrect": false},
+      {"Text": "key", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Are you going to visit the museum? Yes, I ___.",
+    "Options": [
+      {"Text": "was", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "build",
+    "Options": [
+      {"Text": "ساختن", "IsCorrect": true},
+      {"Text": "شستن", "IsCorrect": false},
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "کمک کردن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "trip",
+    "Options": [
+      {"Text": "کتابخانه", "IsCorrect": false},
+      {"Text": "بزرگسال", "IsCorrect": false},
+      {"Text": "سفر", "IsCorrect": true},
+      {"Text": "در", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "He loves ___ with LEGO.",
+    "Options": [
+      {"Text": "play", "IsCorrect": false},
+      {"Text": "playing", "IsCorrect": true},
+      {"Text": "plays", "IsCorrect": false},
+      {"Text": "played", "IsCorrect": false}
+    ]
+  }
+]

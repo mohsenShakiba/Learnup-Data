@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 3,
+    "Question": "We’re going to ___ at the hotel.",
+    "Options": [
+      {"Text": "ate", "IsCorrect": false},
+      {"Text": "eats", "IsCorrect": false},
+      {"Text": "eating", "IsCorrect": false},
+      {"Text": "eat", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The water is warmer ___ the water at home.",
+    "Options": [
+      {"Text": "that", "IsCorrect": false},
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "then", "IsCorrect": false},
+      {"Text": "than", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The kids ___ swimming now.",
+    "Options": [
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "do", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "plane",
+    "Options": [
+      {"Text": "پارک", "IsCorrect": false},
+      {"Text": "خانه", "IsCorrect": false},
+      {"Text": "هواپیما", "IsCorrect": true},
+      {"Text": "جلسه", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you like swimming?",
+    "Options": [
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": false},
+      {"Text": "Do", "IsCorrect": true},
+      {"Text": "Does", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Will the plane ___ soon?",
+    "Options": [
+      {"Text": "landing", "IsCorrect": false},
+      {"Text": "lands", "IsCorrect": false},
+      {"Text": "landed", "IsCorrect": false},
+      {"Text": "land", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "beach",
+    "Options": [
+      {"Text": "خانه", "IsCorrect": false},
+      {"Text": "ساحل", "IsCorrect": true},
+      {"Text": "کفش", "IsCorrect": false},
+      {"Text": "سالاد", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "name",
+    "Options": [
+      {"Text": "اسم", "IsCorrect": true},
+      {"Text": "موزه", "IsCorrect": false},
+      {"Text": "صورت‌حساب", "IsCorrect": false},
+      {"Text": "کیف", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "شنا کردن",
+    "Options": [
+      {"Text": "build", "IsCorrect": false},
+      {"Text": "swim", "IsCorrect": true},
+      {"Text": "stand", "IsCorrect": false},
+      {"Text": "need", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کلاه",
+    "Options": [
+      {"Text": "hat", "IsCorrect": true},
+      {"Text": "movie", "IsCorrect": false},
+      {"Text": "cup", "IsCorrect": false},
+      {"Text": "milk", "IsCorrect": false}
+    ]
+  }
+]

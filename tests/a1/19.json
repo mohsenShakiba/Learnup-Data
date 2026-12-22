@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 1,
+    "Question": "کثیف",
+    "Options": [
+      {"Text": "dirty", "IsCorrect": true},
+      {"Text": "wet", "IsCorrect": false},
+      {"Text": "new", "IsCorrect": false},
+      {"Text": "hungry", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "bill",
+    "Options": [
+      {"Text": "میز", "IsCorrect": false},
+      {"Text": "دقیقه", "IsCorrect": false},
+      {"Text": "صورت‌حساب", "IsCorrect": true},
+      {"Text": "خانه", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Don’t ___ late.",
+    "Options": [
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": true},
+      {"Text": "to be", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The dishes are dirty. I’ll wash ___.",
+    "Options": [
+      {"Text": "they", "IsCorrect": false},
+      {"Text": "their", "IsCorrect": false},
+      {"Text": "them", "IsCorrect": true},
+      {"Text": "we", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "باران",
+    "Options": [
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "pen", "IsCorrect": false},
+      {"Text": "hour", "IsCorrect": false},
+      {"Text": "rain", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The customer is ___ for his food.",
+    "Options": [
+      {"Text": "waiting", "IsCorrect": true},
+      {"Text": "waits", "IsCorrect": false},
+      {"Text": "waited", "IsCorrect": false},
+      {"Text": "wait", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "wash",
+    "Options": [
+      {"Text": "داشتن", "IsCorrect": false},
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "شروع شدن", "IsCorrect": false},
+      {"Text": "شستن", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Please ___ the bill to table two.",
+    "Options": [
+      {"Text": "take", "IsCorrect": true},
+      {"Text": "taking", "IsCorrect": false},
+      {"Text": "to take", "IsCorrect": false},
+      {"Text": "takes", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "cafe",
+    "Options": [
+      {"Text": "ایده", "IsCorrect": false},
+      {"Text": "کافه", "IsCorrect": true},
+      {"Text": "دوربین", "IsCorrect": false},
+      {"Text": "پنجره", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Let’s ___ the dishes.",
+    "Options": [
+      {"Text": "washes", "IsCorrect": false},
+      {"Text": "washed", "IsCorrect": false},
+      {"Text": "to wash", "IsCorrect": false},
+      {"Text": "wash", "IsCorrect": true}
+    ]
+  }
+]

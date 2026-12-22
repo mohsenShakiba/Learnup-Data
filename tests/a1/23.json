@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 3,
+    "Question": "Let’s ___ a funny movie.",
+    "Options": [
+      {"Text": "watches", "IsCorrect": false},
+      {"Text": "to watch", "IsCorrect": false},
+      {"Text": "watched", "IsCorrect": false},
+      {"Text": "watch", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Did you ___ the chocolate?",
+    "Options": [
+      {"Text": "ate", "IsCorrect": false},
+      {"Text": "eat", "IsCorrect": true},
+      {"Text": "eats", "IsCorrect": false},
+      {"Text": "eating", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "movie",
+    "Options": [
+      {"Text": "باغچه", "IsCorrect": false},
+      {"Text": "مبل", "IsCorrect": false},
+      {"Text": "فیلم", "IsCorrect": true},
+      {"Text": "میز", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "screen",
+    "Options": [
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "دوربین", "IsCorrect": false},
+      {"Text": "صفحهٔ نمایش", "IsCorrect": true},
+      {"Text": "کلید", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "job",
+    "Options": [
+      {"Text": "شغل", "IsCorrect": true},
+      {"Text": "کف اتاق", "IsCorrect": false},
+      {"Text": "اشتباه", "IsCorrect": false},
+      {"Text": "تلفن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خنده‌دار",
+    "Options": [
+      {"Text": "dirty", "IsCorrect": false},
+      {"Text": "funny", "IsCorrect": true},
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "good", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کارت",
+    "Options": [
+      {"Text": "sweater", "IsCorrect": false},
+      {"Text": "card", "IsCorrect": true},
+      {"Text": "flower", "IsCorrect": false},
+      {"Text": "house", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’d like to ___ the movie.",
+    "Options": [
+      {"Text": "watch", "IsCorrect": true},
+      {"Text": "watching", "IsCorrect": false},
+      {"Text": "watches", "IsCorrect": false},
+      {"Text": "watched", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The TV is ___ now.",
+    "Options": [
+      {"Text": "working", "IsCorrect": true},
+      {"Text": "works", "IsCorrect": false},
+      {"Text": "work", "IsCorrect": false},
+      {"Text": "worked", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you hungry after the movie last night?",
+    "Options": [
+      {"Text": "Did", "IsCorrect": false},
+      {"Text": "Was", "IsCorrect": false},
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Were", "IsCorrect": true}
+    ]
+  }
+]

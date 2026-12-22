@@ -34,7 +34,7 @@
       {
         "title": "گذشتهٔ ساده",
         "htmlTag": 0,
-        "content": "سارا و سَم به اتوبوس نرسیدند. برای کاری که در گذشته اتفاق افتاده و تمام شده، از گذشتهٔ ساده استفاده می‌کنیم. برای همهٔ فاعل‌ها شکل گذشتهٔ فعل miss می‌شود missed.",
+        "content": "سارا و سَم به اتوبوس نرسیدند. برای کاری که در گذشته تمام شده از گذشتهٔ ساده استفاده می‌کنیم. شکل گذشتهٔ miss برای همهٔ فاعل‌ها missed است.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
@@ -50,7 +50,7 @@
       {
         "title": "فعل‌های باقاعده و بی‌قاعده",
         "htmlTag": 0,
-        "content": "برای ساختن گذشتهٔ فعل‌های باقاعده معمولاً به آخر فعل ed اضافه می‌کنیم. بعضی فعل‌ها شکل گذشتهٔ مخصوصی دارند. مثلاً leave می‌شود left و make می‌شود made.",
+        "content": "به آخر فعل باقاعده معمولاً ed اضافه می‌کنیم. اگر فعل به e ختم شود، مثل live، فقط d می‌آید و می‌شود lived.",
         "order": 6,
         "language": "fa",
         "voiceId": 0
@@ -58,8 +58,16 @@
       {
         "title": "فعل‌های باقاعده و بی‌قاعده",
         "htmlTag": 0,
-        "content": "The bus left five minutes ago.",
+        "content": "بعضی فعل‌ها شکل ویژه‌ای دارند. مثلاً leave می‌شود left، فعل say می‌شود said و make می‌شود made.",
         "order": 7,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "فعل‌های باقاعده و بی‌قاعده",
+        "htmlTag": 0,
+        "content": "The bus left five minutes ago.",
+        "order": 8,
         "language": "en",
         "voiceId": 0
       },
@@ -67,14 +75,6 @@
         "title": "فعل‌های باقاعده و بی‌قاعده",
         "htmlTag": 0,
         "content": "«اتوبوس پنج دقیقه پیش رفت.»",
-        "order": 8,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "فعل‌های باقاعده و بی‌قاعده",
-        "htmlTag": 0,
-        "content": "کلمهٔ ago بعد از مدت زمان می‌آید و یعنی «پیش».",
         "order": 9,
         "language": "fa",
         "voiceId": 0
@@ -82,8 +82,16 @@
       {
         "title": "فعل‌های باقاعده و بی‌قاعده",
         "htmlTag": 0,
-        "content": "I made a mistake.",
+        "content": "کلمهٔ ago بعد از مدت زمان می‌آید و یعنی «پیش».",
         "order": 10,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "فعل‌های باقاعده و بی‌قاعده",
+        "htmlTag": 0,
+        "content": "I made a mistake.",
+        "order": 11,
         "language": "en",
         "voiceId": 0
       },
@@ -91,7 +99,7 @@
         "title": "فعل‌های باقاعده و بی‌قاعده",
         "htmlTag": 0,
         "content": "«اشتباه کردم.»",
-        "order": 11,
+        "order": 12,
         "language": "fa",
         "voiceId": 0
       },
@@ -99,7 +107,7 @@
         "title": "منفی کردن با didn’t",
         "htmlTag": 2,
         "content": "منفی کردن با didn’t",
-        "order": 12,
+        "order": 13,
         "language": "fa",
         "voiceId": 0
       },
@@ -107,7 +115,7 @@
         "title": "منفی کردن با didn’t",
         "htmlTag": 0,
         "content": "We missed the bus.\nWe didn’t miss the bus.",
-        "order": 13,
+        "order": 14,
         "language": "en",
         "voiceId": 0
       },
@@ -115,14 +123,6 @@
         "title": "منفی کردن با didn’t",
         "htmlTag": 0,
         "content": "«از اتوبوس جا موندیم.»\n«از اتوبوس جا نموندیم.»",
-        "order": 14,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "منفی کردن با didn’t",
-        "htmlTag": 0,
-        "content": "برای منفی کردن از did not یا شکل کوتاهش didn’t استفاده می‌کنیم. خودِ did زمان گذشته را نشان می‌دهد، پس فعل اصلی به شکل ساده برمی‌گردد. مثلاً made بعد از didn’t به شکل make برمی‌گردد.",
         "order": 15,
         "language": "fa",
         "voiceId": 0
@@ -130,8 +130,16 @@
       {
         "title": "منفی کردن با didn’t",
         "htmlTag": 0,
-        "content": "I didn’t make a mistake.",
+        "content": "برای منفی کردن از did not یا شکل کوتاهش didn’t استفاده می‌کنیم. خودِ did گذشته را نشان می‌دهد، پس فعل اصلی به شکل ساده برمی‌گردد.",
         "order": 16,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "منفی کردن با didn’t",
+        "htmlTag": 0,
+        "content": "I didn’t make a mistake.",
+        "order": 17,
         "language": "en",
         "voiceId": 0
       },
@@ -139,7 +147,7 @@
         "title": "منفی کردن با didn’t",
         "htmlTag": 0,
         "content": "«اشتباه نکردم.»",
-        "order": 17,
+        "order": 18,
         "language": "fa",
         "voiceId": 0
       },
@@ -147,14 +155,6 @@
         "title": "سؤال و جواب کوتاه با did",
         "htmlTag": 2,
         "content": "سؤال و جواب کوتاه با did",
-        "order": 18,
-        "language": "fa",
-        "voiceId": 0
-      },
-      {
-        "title": "سؤال و جواب کوتاه با did",
-        "htmlTag": 0,
-        "content": "برای پرسیدن سؤال بله یا خیر، did را قبل از فاعل می‌آوریم. فعل اصلی باز هم به شکل ساده می‌آید.",
         "order": 19,
         "language": "fa",
         "voiceId": 0
@@ -162,8 +162,16 @@
       {
         "title": "سؤال و جواب کوتاه با did",
         "htmlTag": 0,
-        "content": "Did we miss the bus?",
+        "content": "برای پرسیدن سؤال بله یا خیر، did را قبل از فاعل می‌آوریم. فعل اصلی باز هم به شکل ساده می‌آید.",
         "order": 20,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "سؤال و جواب کوتاه با did",
+        "htmlTag": 0,
+        "content": "Did we miss the bus?",
+        "order": 21,
         "language": "en",
         "voiceId": 0
       },
@@ -171,7 +179,7 @@
         "title": "سؤال و جواب کوتاه با did",
         "htmlTag": 0,
         "content": "«از اتوبوس جا موندیم؟»",
-        "order": 21,
+        "order": 22,
         "language": "fa",
         "voiceId": 0
       },
@@ -179,7 +187,7 @@
         "title": "سؤال و جواب کوتاه با did",
         "htmlTag": 0,
         "content": "Yes, we did.\nNo, we didn’t.",
-        "order": 22,
+        "order": 23,
         "language": "en",
         "voiceId": 0
       },
@@ -187,7 +195,7 @@
         "title": "سؤال و جواب کوتاه با did",
         "htmlTag": 0,
         "content": "«آره، جا موندیم.»\n«نه، جا نموندیم.»",
-        "order": 23,
+        "order": 24,
         "language": "fa",
         "voiceId": 0
       }

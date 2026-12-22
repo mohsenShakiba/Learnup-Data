@@ -71,12 +71,12 @@
   },
   {
     "Type": 1,
-    "Question": "آشنا شدن با",
+    "Question": "اسم",
     "Options": [
-      {"Text": "say", "IsCorrect": false},
-      {"Text": "meet", "IsCorrect": true},
-      {"Text": "call", "IsCorrect": false},
-      {"Text": "ask", "IsCorrect": false}
+      {"Text": "hello", "IsCorrect": false},
+      {"Text": "name", "IsCorrect": true},
+      {"Text": "from", "IsCorrect": false},
+      {"Text": "yes", "IsCorrect": false}
     ]
   },
   {

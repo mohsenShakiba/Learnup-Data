@@ -9,7 +9,7 @@ B: Does your mom have a key?
 A: Yes, but she’s at work until nine.
 B: It’s cold outside. Do you want to wait at my house?
 A: Yes, please. I’m really cold.
-B: I’ll make some hot tea.
+B: I’ll make you a cup of tea.
 
 A: سَم، خونه‌ای؟ نمی‌تونم برم توی خونه‌مون.
 B: چی شده؟
@@ -18,7 +18,7 @@ B: مامانت کلید داره؟
 A: آره، ولی تا ساعت نُه سر کاره.
 B: بیرون سرده. می‌خوای بیای خونه‌ی من منتظر بمونی؟
 A: آره، ممنون. خیلی سردمه.
-B: یه کم چای داغ درست می‌کنم.
+B: برات یه فنجون چای درست می‌کنم.
 
-Vocabulary: happen, hot, into, key, kitchen, mom, outside, some, tea, them, through, wait
-Core Vocabs: happen, key, keys, kitchen, through, window, work, outside, wait, hot, cold, tea
+Vocabulary: cup, happen, into, key, kitchen, mom, outside, tea, them, through, wait
+Core Vocabs: happen, key, keys, kitchen, through, window, work, outside, wait, hot, cold, cup, tea

@@ -84,7 +84,7 @@ These two consecutive entries from [Articles](../grammars/a1-articles.json) prod
 | 2 | Articles, Singular and plural nouns, Basic adjectives |
 | 3 | Basic sentence order, Present simple |
 | 4 | Prepositions of place and time, Want to and need to |
-| 5 | Basic negatives and questions |
+| 5 | Basic negatives and questions, Let me and let's |
 | 6 | There is / There are |
 | 7 | Adverbs of frequency, Object pronouns |
 | 8 | Question words (wh-) |
@@ -99,12 +99,29 @@ These two consecutive entries from [Articles](../grammars/a1-articles.json) prod
 | 18 | Present continuous |
 | 19 | Imperatives |
 | 20 | Some and any |
+| 22 | I'd like |
+| 25 | Basic comparisons |
+| 27 | Could and couldn't |
 | 28 | How much, how many, and a lot of |
+| 33 | Going to for plans |
 | 34 | Like, love, and hate + -ing |
 
-The following rows have no introduction lesson and therefore cannot be used yet:
+*Have got* is optional and has no assigned lesson.
 
-- Have got
+### A1 topics introduced in stages
+
+A topic in the map includes the uses taught in its grammar file. When two topics overlap, the earlier lesson covers only the forms it explains.
+
+| First lesson and topic | Available from that lesson | Later development |
+| --- | --- | --- |
+| 1 · To be and contractions | *my/your* before a noun, *What’s your name?*, *Where are you from?*, short returns like *And you?* | 8 builds new questions and 13 teaches the other possessive adjectives. |
+| 2 · Basic adjectives | *very* and *really* for emphasis, *too* for excess | 25 introduces comparisons. A2 covers *too … to* and *enough*. |
+| 3 · Present simple | *Do you …?*, *one* for an item of the same kind and *it* for an identified object | 5 contrasts *do/does* and 7 covers the full object pronoun set. |
+| 4 · Prepositions of place and time | *What time is it?* and location with *Where is …?* | 8 compares questions with *be* and ordinary verbs. |
+| 5 · Let me and let's | *Let me help you*, *Let’s go* | 19 contrasts a joint suggestion with a command. |
+| 9 · Countable and uncountable nouns | *a lot of water*, *How much is …?* for prices | 28 compares prices, amounts and numbers, including *a lot of* with plurals. |
+| 22 · I'd like | Polite requests with *I’d like* followed by a noun or *to* and a verb, plus offers with *Would you like …?* and short replies | Other uses of *would* remain outside A1. |
+| 33 · Going to for plans | Personal plans | A2 adds predictions based on evidence. |
 
 ## Current A2 Introduction Order
 
@@ -189,7 +206,7 @@ Basic forms of these constructions already introduced at A1, A2, B1, or B2 remai
 
 ## Authoring and Review Checklist
 
-For grammar files, follow [Writing a Grammar Lesson](#writing-a-grammar-lesson). For conversations, use this checklist together with [Natural Dialogue](dialog.md#natural-dialogue-workflow) and [Vocabulary Tracking](vocab_tracking.md). Each conversation must also introduce at least 10 new vocabulary lemmas. Grammar compliance alone does not establish that an exchange sounds natural.
+For grammar files, follow [Writing a Grammar Lesson](#writing-a-grammar-lesson). For conversations, use this checklist together with [Natural Dialogue](dialog.md#natural-dialogue-workflow) and [Vocabulary Tracking](vocab_tracking.md). A1 conversations have no minimum number of new words. A2–C2 conversations must each introduce at least 10 new lemmas. Grammar compliance alone does not establish that an exchange sounds natural.
 
 Before finalizing a lesson:
 

@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 3,
+    "Question": "This is the ___ of the three boxes.",
+    "Options": [
+      {"Text": "more small", "IsCorrect": false},
+      {"Text": "smaller than", "IsCorrect": false},
+      {"Text": "small", "IsCorrect": false},
+      {"Text": "smallest", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How much ___ this pair?",
+    "Options": [
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "pair",
+    "Options": [
+      {"Text": "خودکار", "IsCorrect": false},
+      {"Text": "اشتباه", "IsCorrect": false},
+      {"Text": "جفت", "IsCorrect": true},
+      {"Text": "خانه", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "This bag is ___ beautiful than that one.",
+    "Options": [
+      {"Text": "more", "IsCorrect": true},
+      {"Text": "than", "IsCorrect": false},
+      {"Text": "most", "IsCorrect": false},
+      {"Text": "the most", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "shoe",
+    "Options": [
+      {"Text": "فیلم", "IsCorrect": false},
+      {"Text": "کفش", "IsCorrect": true},
+      {"Text": "پنجره", "IsCorrect": false},
+      {"Text": "آب", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "قهوه‌ای",
+    "Options": [
+      {"Text": "good", "IsCorrect": false},
+      {"Text": "wet", "IsCorrect": false},
+      {"Text": "early", "IsCorrect": false},
+      {"Text": "brown", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "These shoes are smaller ___ the first pair.",
+    "Options": [
+      {"Text": "than", "IsCorrect": true},
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "that", "IsCorrect": false},
+      {"Text": "then", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "minute",
+    "Options": [
+      {"Text": "خانواده", "IsCorrect": false},
+      {"Text": "میوه", "IsCorrect": false},
+      {"Text": "دقیقه", "IsCorrect": true},
+      {"Text": "کافه", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Please ___ these shoes.",
+    "Options": [
+      {"Text": "tried", "IsCorrect": false},
+      {"Text": "trying", "IsCorrect": false},
+      {"Text": "tries", "IsCorrect": false},
+      {"Text": "try", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خنده‌دار",
+    "Options": [
+      {"Text": "hungry", "IsCorrect": false},
+      {"Text": "funny", "IsCorrect": true},
+      {"Text": "good", "IsCorrect": false},
+      {"Text": "wet", "IsCorrect": false}
+    ]
+  }
+]

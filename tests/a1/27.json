@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 1,
+    "Question": "شیر (نوشیدنی)",
+    "Options": [
+      {"Text": "bag", "IsCorrect": false},
+      {"Text": "milk", "IsCorrect": true},
+      {"Text": "time", "IsCorrect": false},
+      {"Text": "hour", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The mountain ___ behind me.",
+    "Options": [
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "does", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "river",
+    "Options": [
+      {"Text": "خانواده", "IsCorrect": false},
+      {"Text": "رودخانه", "IsCorrect": true},
+      {"Text": "دقیقه", "IsCorrect": false},
+      {"Text": "کیف", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "sleep",
+    "Options": [
+      {"Text": "خوابیدن", "IsCorrect": true},
+      {"Text": "فرستادن", "IsCorrect": false},
+      {"Text": "داشتن", "IsCorrect": false},
+      {"Text": "استراحت کردن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "عکس",
+    "Options": [
+      {"Text": "umbrella", "IsCorrect": false},
+      {"Text": "door", "IsCorrect": false},
+      {"Text": "photo", "IsCorrect": true},
+      {"Text": "minute", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I couldn’t ___ the river.",
+    "Options": [
+      {"Text": "sees", "IsCorrect": false},
+      {"Text": "see", "IsCorrect": true},
+      {"Text": "saw", "IsCorrect": false},
+      {"Text": "seeing", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "tall",
+    "Options": [
+      {"Text": "زود", "IsCorrect": false},
+      {"Text": "جدید", "IsCorrect": false},
+      {"Text": "بلند (قد یا ارتفاع)", "IsCorrect": true},
+      {"Text": "خوب", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Could you ___ a photo of me?",
+    "Options": [
+      {"Text": "take", "IsCorrect": true},
+      {"Text": "to take", "IsCorrect": false},
+      {"Text": "takes", "IsCorrect": false},
+      {"Text": "took", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "This tree is taller ___ that one.",
+    "Options": [
+      {"Text": "that", "IsCorrect": false},
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "then", "IsCorrect": false},
+      {"Text": "than", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Could you see the tree yesterday? Yes, I ___.",
+    "Options": [
+      {"Text": "was", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "can", "IsCorrect": false},
+      {"Text": "could", "IsCorrect": true}
+    ]
+  }
+]

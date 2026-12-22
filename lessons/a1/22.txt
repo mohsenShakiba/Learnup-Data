@@ -2,27 +2,31 @@ Flowers and a Card
 
 یه آقا از گل‌فروش می‌خواد چند شاخه گل بفرسته محل کار همسرش.
 
-A: Hi. Can I send some flowers to my wife at work?
-B: Yes. What time do you want them there?
+A: Hi. I’d like to send some flowers to my wife at work.
+B: What time do you want them there?
 A: Around three, please. She leaves at three thirty.
 B: What address should I use?
 A: She works at the cafe across from the old hospital.
-B: What should I write on the card?
+B: Would you like anything else?
+A: Yes, I’d like a card, too.
+B: What should I write on it?
 A: “Happy birthday, Anna!”
 B: Wait, I think I know her! She makes my coffee sometimes.
 A: Really?
 B: Yes! I’ll put in one more flower. This one’s from me.
 
-A: سلام. می‌تونم چند شاخه گل بفرستم محل کار همسرم؟
-B: بله. می‌خواین ساعت چند به دستش برسه؟
+A: سلام. می‌خوام چند شاخه گل بفرستم محل کار همسرم.
+B: می‌خواین ساعت چند به دستش برسه؟
 A: حدود ساعت سه، لطفاً. سه و نیم می‌ره.
 B: به چه آدرسی بفرستم؟
 A: همسرم توی کافه‌ی روبه‌روی بیمارستان قدیمی کار می‌کنه.
-B: روی کارت چی بنویسم؟
+B: چیز دیگه‌ای هم می‌خواین؟
+A: بله، یه کارت هم می‌خوام.
+B: روش چی بنویسم؟
 A: «آنا، تولدت مبارک!»
 B: اِ، فکر کنم می‌شناسمش! بعضی وقتا برام قهوه درست می‌کنه.
 A: جدی؟
 B: آره! یه شاخه گل دیگه هم می‌ذارم. این یکی از طرف من!
 
-Vocabulary: across, address, card, flower, hospital, more, old, send, sometimes, use, wife, write
-Core Vocabs: send, flower, wife, husband, around, leave, address, use, across, old, new, hospital, write, card, birthday, coffee, sometimes, more
+Vocabulary: across, address, anything, card, flower, hospital, more, old, send, sometimes, use, wife, write
+Core Vocabs: I'd like, Would you like, send, flower, wife, husband, around, leave, address, use, across, old, new, hospital, anything, else, write, card, birthday, coffee, sometimes, more

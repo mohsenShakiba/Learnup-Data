@@ -20,7 +20,7 @@ For a specific lesson, replace “the next A1 conversation” with its ID, such 
 | --- | --- | --- |
 | Sam | سَم | A student from France |
 | Sara | سارا | Sam’s friend and classmate |
-| Alex Lee | الکس لی | A writer |
+| Alex Lee | الکس لی | A teacher at Mia’s school |
 | Mia | میا | The new English teacher |
 
 Reuse these characters when the role fits. Keep a supporting character when the scene needs one. Maya (مایا) helps look for the book in A1/5. Keep her distinct from Mia. Avoid introducing a similar spelling such as Mya by accident. Leave unnamed speakers unnamed unless the scene needs an introduction.
@@ -49,8 +49,8 @@ Translate the complete exchange in a second block. Match every English turn to o
 | `Core Vocabs:` | Individual words and expressions that pass the Persian meaning test below, in a useful learning order. |
 
 - Follow [Vocabulary Tracking](vocab_tracking.md). Check earlier **English turns** in both filename formats against [the A1 list](../vocabs/a1.csv). Exclude titles, summaries, Persian lines, speaker labels, names, and both vocabulary lists. Normalize forms such as *books → book*, *starts → start*, and *don’t → do + not*. Count each eligible lemma once.
-- The course target is at least 10 new lemmas. Choose words that fit the scene. If a user-approved version falls short, preserve it and report the actual count. Never pad the dialogue or count an absent word.
-- When a first use moves, adjust the affected `Vocabulary:` lines. Introducing *maybe* in A1/5 moved its credit from A1/23. When removing a word, find its next actual use and assign credit there. Leave other conversations and their core lists intact. Check the counts of affected lessons and flag shortfalls.
+- A1 conversations have no minimum number of new words. Choose words that fit the scene and report the actual count. Never add a line just to increase the count.
+- When a first use moves, adjust the affected `Vocabulary:` lines. Introducing *maybe* in A1/5 moved its credit from A1/23. When removing a word, find its next actual use and assign credit there. Leave other conversations and their core lists intact. Verify the first uses in all affected lessons.
 - Update the [used](../lessons/a1_used_vocabs.csv) and [missing](../lessons/a1_missing_vocabs.csv) trackers only when coverage across the whole level changes. Moving a first use between lessons leaves both trackers unchanged.
 
 ### Decide whether a phrase qualifies as an expression

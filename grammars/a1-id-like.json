@@ -1,0 +1,220 @@
+{
+  "grammar": {
+    "name": "I'd like",
+    "levelId": 1,
+    "order": 32,
+    "estimatedTimeMinutes": 2,
+    "description": "درخواست مؤدبانه با I’d like و پیشنهاد مؤدبانه با Would you like …?",
+    "parentGrammarId": 0,
+    "lessons": [
+      {
+        "title": "درخواست مؤدبانه",
+        "htmlTag": 1,
+        "content": "درخواست مؤدبانه",
+        "order": 1,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست مؤدبانه",
+        "htmlTag": 0,
+        "content": "I’d like to send some flowers.",
+        "order": 2,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست مؤدبانه",
+        "htmlTag": 0,
+        "content": "«می‌خوام چند شاخه گل بفرستم.»",
+        "order": 3,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست مؤدبانه",
+        "htmlTag": 0,
+        "content": "برای درخواست مؤدبانه از I’d like استفاده می‌کنیم.",
+        "order": 4,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست مؤدبانه",
+        "htmlTag": 0,
+        "content": "I would like a coffee, please.\nI’d like a coffee, please.",
+        "order": 5,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست مؤدبانه",
+        "htmlTag": 0,
+        "content": "«لطفاً یه قهوه می‌خوام.»",
+        "order": 6,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست مؤدبانه",
+        "htmlTag": 0,
+        "content": "در گفت‌وگو معمولاً به جای I would می‌گوییم I’d.",
+        "order": 7,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "یک چیز یا یک کار؟",
+        "htmlTag": 2,
+        "content": "یک چیز یا یک کار؟",
+        "order": 8,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "یک چیز یا یک کار؟",
+        "htmlTag": 0,
+        "content": "I’d like a card.\nI’d like to write a card.",
+        "order": 9,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "یک چیز یا یک کار؟",
+        "htmlTag": 0,
+        "content": "«یه کارت می‌خوام.»\n«می‌خوام یه کارت بنویسم.»",
+        "order": 10,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "یک چیز یا یک کار؟",
+        "htmlTag": 0,
+        "content": "برای چیزی که می‌خواهیم، بعد از I’d like اسم می‌آید. برای انجام یک کار، to و شکل سادهٔ فعل را می‌آوریم.",
+        "order": 11,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "علاقه یا درخواست؟",
+        "htmlTag": 2,
+        "content": "علاقه یا درخواست؟",
+        "order": 12,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "علاقه یا درخواست؟",
+        "htmlTag": 0,
+        "content": "I like coffee.\nI’d like a coffee.",
+        "order": 13,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "علاقه یا درخواست؟",
+        "htmlTag": 0,
+        "content": "«قهوه دوست دارم.»\n«یه قهوه می‌خوام.»",
+        "order": 14,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "علاقه یا درخواست؟",
+        "htmlTag": 0,
+        "content": "اولی دربارهٔ سلیقه است. در دومی یک فنجان قهوه می‌خواهیم.",
+        "order": 15,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد مؤدبانه",
+        "htmlTag": 2,
+        "content": "پیشنهاد مؤدبانه",
+        "order": 16,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد مؤدبانه",
+        "htmlTag": 0,
+        "content": "برای پیشنهاد دادن، سؤال را با Would you like شروع می‌کنیم.",
+        "order": 17,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد مؤدبانه",
+        "htmlTag": 0,
+        "content": "Would you like some coffee?",
+        "order": 18,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد مؤدبانه",
+        "htmlTag": 0,
+        "content": "«قهوه می‌خواین؟»",
+        "order": 19,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد مؤدبانه",
+        "htmlTag": 0,
+        "content": "Yes, please.\nNo, thank you.",
+        "order": 20,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد مؤدبانه",
+        "htmlTag": 0,
+        "content": "«بله، لطفاً.»\n«نه، ممنون.»",
+        "order": 21,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد مؤدبانه",
+        "htmlTag": 0,
+        "content": "در سؤال گل‌فروش، anything else یعنی «چیز دیگه‌ای».",
+        "order": 22,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد مؤدبانه",
+        "htmlTag": 0,
+        "content": "Would you like anything else?",
+        "order": 23,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد مؤدبانه",
+        "htmlTag": 0,
+        "content": "«چیز دیگه‌ای هم می‌خواین؟»",
+        "order": 24,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد مؤدبانه",
+        "htmlTag": 0,
+        "content": "Yes, I’d like a card, too.",
+        "order": 25,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "پیشنهاد مؤدبانه",
+        "htmlTag": 0,
+        "content": "«بله، یه کارت هم می‌خوام.»",
+        "order": 26,
+        "language": "fa",
+        "voiceId": 0
+      }
+    ]
+  }
+}

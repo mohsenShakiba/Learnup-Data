@@ -1,0 +1,156 @@
+{
+  "grammar": {
+    "name": "Could and couldn't",
+    "levelId": 1,
+    "order": 34,
+    "estimatedTimeMinutes": 2,
+    "description": "درخواست مؤدبانه و گفتن توانایی در گذشته با could",
+    "parentGrammarId": 0,
+    "lessons": [
+      {
+        "title": "درخواست مؤدبانه",
+        "htmlTag": 1,
+        "content": "درخواست مؤدبانه",
+        "order": 1,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست مؤدبانه",
+        "htmlTag": 0,
+        "content": "Can you take a photo of me?\nCould you take a photo of me?",
+        "order": 2,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست مؤدبانه",
+        "htmlTag": 0,
+        "content": "«می‌تونی ازم عکس بگیری؟»\n«می‌شه ازم عکس بگیرین؟»",
+        "order": 3,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست مؤدبانه",
+        "htmlTag": 0,
+        "content": "هر دو سؤال دربارهٔ همین الان‌اند. با Could you کمی مؤدبانه‌تر درخواست می‌کنیم. بعد از you شکل سادهٔ فعل می‌آید.",
+        "order": 4,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست مؤدبانه",
+        "htmlTag": 0,
+        "content": "Could you say that again, please?",
+        "order": 5,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "درخواست مؤدبانه",
+        "htmlTag": 0,
+        "content": "«می‌شه لطفاً دوباره بگین؟»",
+        "order": 6,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "توانایی در گذشته",
+        "htmlTag": 2,
+        "content": "توانایی در گذشته",
+        "order": 7,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "توانایی در گذشته",
+        "htmlTag": 0,
+        "content": "I can see the river now.\nI could see the river yesterday.",
+        "order": 8,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "توانایی در گذشته",
+        "htmlTag": 0,
+        "content": "«الان رودخونه رو می‌بینم.»\n«دیروز می‌تونستم رودخونه رو ببینم.»",
+        "order": 9,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "توانایی در گذشته",
+        "htmlTag": 0,
+        "content": "برای گفتن اینکه در گذشته چه کاری از ما برمی‌آمد از could استفاده می‌کنیم. شکل فعل بعد از آن عوض نمی‌شود.",
+        "order": 10,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "وقتی کاری ممکن نبود",
+        "htmlTag": 2,
+        "content": "وقتی کاری ممکن نبود",
+        "order": 11,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "وقتی کاری ممکن نبود",
+        "htmlTag": 0,
+        "content": "I couldn’t see the river.",
+        "order": 12,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "وقتی کاری ممکن نبود",
+        "htmlTag": 0,
+        "content": "«نمی‌تونستم رودخونه رو ببینم.»",
+        "order": 13,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "وقتی کاری ممکن نبود",
+        "htmlTag": 0,
+        "content": "شکل کوتاه could not می‌شود couldn’t. برای پرسیدن، could را قبل از فاعل می‌آوریم.",
+        "order": 14,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "وقتی کاری ممکن نبود",
+        "htmlTag": 0,
+        "content": "Could you see the river?",
+        "order": 15,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "وقتی کاری ممکن نبود",
+        "htmlTag": 0,
+        "content": "«می‌تونستی رودخونه رو ببینی؟»",
+        "order": 16,
+        "language": "fa",
+        "voiceId": 0
+      },
+      {
+        "title": "وقتی کاری ممکن نبود",
+        "htmlTag": 0,
+        "content": "Yes, I could.\nNo, I couldn’t.",
+        "order": 17,
+        "language": "en",
+        "voiceId": 0
+      },
+      {
+        "title": "وقتی کاری ممکن نبود",
+        "htmlTag": 0,
+        "content": "«آره، می‌تونستم.»\n«نه، نمی‌تونستم.»",
+        "order": 18,
+        "language": "fa",
+        "voiceId": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 2,
+    "Question": "busy",
+    "Options": [
+      {"Text": "زود", "IsCorrect": false},
+      {"Text": "کثیف", "IsCorrect": false},
+      {"Text": "نزدیک", "IsCorrect": false},
+      {"Text": "شلوغ", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The gym is open ___ Saturday.",
+    "Options": [
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "on", "IsCorrect": true},
+      {"Text": "in", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خنده‌دار",
+    "Options": [
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "funny", "IsCorrect": true},
+      {"Text": "early", "IsCorrect": false},
+      {"Text": "green", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "باشگاه",
+    "Options": [
+      {"Text": "river", "IsCorrect": false},
+      {"Text": "shirt", "IsCorrect": false},
+      {"Text": "teacher", "IsCorrect": false},
+      {"Text": "gym", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We exercise ___ the morning.",
+    "Options": [
+      {"Text": "in", "IsCorrect": true},
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "on", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How ___ do you exercise? Once a week.",
+    "Options": [
+      {"Text": "often", "IsCorrect": true},
+      {"Text": "many", "IsCorrect": false},
+      {"Text": "old", "IsCorrect": false},
+      {"Text": "long", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ the gym open now?",
+    "Options": [
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Do", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "soup",
+    "Options": [
+      {"Text": "تلفن", "IsCorrect": false},
+      {"Text": "ایده", "IsCorrect": false},
+      {"Text": "سوپ", "IsCorrect": true},
+      {"Text": "آشپزخانه", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The gym is open from six ___ ten.",
+    "Options": [
+      {"Text": "on", "IsCorrect": false},
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "to", "IsCorrect": true},
+      {"Text": "in", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "آخر هفته",
+    "Options": [
+      {"Text": "hour", "IsCorrect": false},
+      {"Text": "weekend", "IsCorrect": true},
+      {"Text": "park", "IsCorrect": false},
+      {"Text": "photo", "IsCorrect": false}
+    ]
+  }
+]

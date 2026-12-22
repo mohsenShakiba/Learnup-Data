@@ -1,0 +1,102 @@
+[
+  {
+    "Type": 1,
+    "Question": "آشپزخانه",
+    "Options": [
+      {"Text": "mistake", "IsCorrect": false},
+      {"Text": "kitchen", "IsCorrect": true},
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "time", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’ll ___ you a cup of tea.",
+    "Options": [
+      {"Text": "to make", "IsCorrect": false},
+      {"Text": "makes", "IsCorrect": false},
+      {"Text": "make", "IsCorrect": true},
+      {"Text": "made", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "tea",
+    "Options": [
+      {"Text": "ساعت", "IsCorrect": false},
+      {"Text": "مداد", "IsCorrect": false},
+      {"Text": "دقیقه", "IsCorrect": false},
+      {"Text": "چای", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خانه",
+    "Options": [
+      {"Text": "water", "IsCorrect": false},
+      {"Text": "mistake", "IsCorrect": false},
+      {"Text": "bag", "IsCorrect": false},
+      {"Text": "house", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "rest",
+    "Options": [
+      {"Text": "استراحت کردن", "IsCorrect": true},
+      {"Text": "زنگ زدن", "IsCorrect": false},
+      {"Text": "داشتن", "IsCorrect": false},
+      {"Text": "خوابیدن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Can I ___ at your house?",
+    "Options": [
+      {"Text": "wait", "IsCorrect": true},
+      {"Text": "waits", "IsCorrect": false},
+      {"Text": "to wait", "IsCorrect": false},
+      {"Text": "waited", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "She ___ her keys at home yesterday.",
+    "Options": [
+      {"Text": "to leave", "IsCorrect": false},
+      {"Text": "leave", "IsCorrect": false},
+      {"Text": "leaves", "IsCorrect": false},
+      {"Text": "left", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "key",
+    "Options": [
+      {"Text": "در", "IsCorrect": false},
+      {"Text": "تولد", "IsCorrect": false},
+      {"Text": "کلید", "IsCorrect": true},
+      {"Text": "دوربین", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My keys ___ on the kitchen table.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "be", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Does your mom ___ a key?",
+    "Options": [
+      {"Text": "to have", "IsCorrect": false},
+      {"Text": "have", "IsCorrect": true},
+      {"Text": "had", "IsCorrect": false},
+      {"Text": "has", "IsCorrect": false}
+    ]
+  }
+]

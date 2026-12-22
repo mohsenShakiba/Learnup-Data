@@ -3,7 +3,7 @@
     "name": "Past simple of be",
     "levelId": 1,
     "order": 27,
-    "estimatedTimeMinutes": 3,
+    "estimatedTimeMinutes": 2,
     "description": "انتخاب was و were برای توصیف گذشته و ساختن سؤال و جواب کوتاه",
     "parentGrammarId": 0,
     "lessons": [
@@ -18,7 +18,7 @@
       {
         "title": "گذشتهٔ فعل be",
         "htmlTag": 0,
-        "content": "The table is free.\nThe table was free.",
+        "content": "The restaurant is open.\nThe restaurant was open.",
         "order": 2,
         "language": "en",
         "voiceId": 0
@@ -26,7 +26,7 @@
       {
         "title": "گذشتهٔ فعل be",
         "htmlTag": 0,
-        "content": "«میز خالیه.»\n«میز خالی بود.»",
+        "content": "«رستوران بازه.»\n«رستوران باز بود.»",
         "order": 3,
         "language": "fa",
         "voiceId": 0
@@ -34,7 +34,7 @@
       {
         "title": "گذشتهٔ فعل be",
         "htmlTag": 0,
-        "content": "در رستوران وقتی می‌گوییم میزی free است، یعنی میز خالی است. برای گفتن اینکه میز آن موقع خالی بود، به جای is از was استفاده می‌کنیم.",
+        "content": "برای گفتن وضعیت رستوران در گذشته، به جای is از was استفاده می‌کنیم.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
@@ -66,7 +66,7 @@
       {
         "title": "انتخاب بین was و were",
         "htmlTag": 0,
-        "content": "برای I، he، she، it یا یک اسم مفرد از was استفاده می‌کنیم. برای you، we، they یا اسم جمع از were استفاده می‌کنیم.",
+        "content": "با I، he، she، it یا اسم مفرد از was و با you، we، they یا اسم جمع از were استفاده می‌کنیم. اینجا free یعنی «خالی».",
         "order": 8,
         "language": "fa",
         "voiceId": 0
@@ -98,7 +98,7 @@
       {
         "title": "شکل منفی",
         "htmlTag": 0,
-        "content": "بعد از was یا were کلمهٔ not می‌آید. در گفت‌وگو معمولاً was not را به شکل wasn’t و were not را به شکل weren’t می‌گوییم.",
+        "content": "بعد از was یا were کلمهٔ not می‌آید. در گفت‌وگو معمولاً می‌گوییم wasn’t یا weren’t.",
         "order": 12,
         "language": "fa",
         "voiceId": 0
@@ -130,7 +130,7 @@
       {
         "title": "سؤال و جواب کوتاه",
         "htmlTag": 0,
-        "content": "برای سؤال، خودِ was یا were را قبل از فاعل می‌آوریم. اینجا به did نیازی نداریم. در جواب کوتاه هم از همان فعل استفاده می‌کنیم.",
+        "content": "برای سؤال، was یا were را قبل از فاعل می‌آوریم. به did نیازی نداریم.",
         "order": 16,
         "language": "fa",
         "voiceId": 0
@@ -138,7 +138,7 @@
       {
         "title": "سؤال و جواب کوتاه",
         "htmlTag": 0,
-        "content": "Was the table free?",
+        "content": "Was the restaurant open last night?",
         "order": 17,
         "language": "en",
         "voiceId": 0
@@ -146,7 +146,7 @@
       {
         "title": "سؤال و جواب کوتاه",
         "htmlTag": 0,
-        "content": "«میز خالی بود؟»",
+        "content": "«رستوران دیشب باز بود؟»",
         "order": 18,
         "language": "fa",
         "voiceId": 0
@@ -162,7 +162,7 @@
       {
         "title": "سؤال و جواب کوتاه",
         "htmlTag": 0,
-        "content": "«آره، خالی بود.»\n«نه، خالی نبود.»",
+        "content": "«آره، باز بود.»\n«نه، باز نبود.»",
         "order": 20,
         "language": "fa",
         "voiceId": 0

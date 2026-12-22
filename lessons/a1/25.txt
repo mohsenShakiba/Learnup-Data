@@ -9,7 +9,7 @@ A: No. Where’s the right shoe? These are both for my left foot!
 B: Oh, I’m sorry! I’ll get another pair.
 A: Thanks.
 B: Here you go. Try these.
-A: This one’s a seven. I need a nine.
+A: These are smaller than the first pair! I need a nine.
 B: You’re right. I got the wrong box. How about these?
 A: These are brown. I wanted black!
 B: I’ll get another pair.
@@ -22,11 +22,11 @@ A: نه، لنگه‌ی راستش کجاست؟ اینا هر دو برای پا
 B: وای، ببخشید! یه جفت دیگه میارم.
 A: ممنون.
 B: بفرمایید. اینا رو امتحان کنید.
-A: این یکی سایز هَفته. من سایز نُه می‌پوشم.
+A: اینا از جفت اول هم کوچیک‌ترن! من سایز نُه می‌پوشم.
 B: حق با شماست. جعبه رو اشتباهی آوردم. اینا چطورن؟
 A: اینا قهوه‌ای‌ان. من مشکی می‌خواستم!
 B: یه جفت دیگه میارم.
 A: خواهش می‌کنم دیگه نیارین! می‌رم یه مغازه‌ی دیگه.
 
-Vocabulary: both, brown, everything, foot, left, pair, problem, right, shoe, shop, try, wrong
-Core Vocabs: problem, shoe, both, left, right, foot, another, pair, Here you go, try, wrong, brown, black, shop
+Vocabulary: both, brown, everything, foot, left, pair, problem, right, shoe, shop, than, try, wrong
+Core Vocabs: problem, shoe, both, left, right, foot, another, pair, small, than, Here you go, try, wrong, brown, black, shop

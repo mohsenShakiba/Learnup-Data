@@ -6,7 +6,7 @@ A: Hi. Do you have a small birthday cake?
 B: What kind?
 A: Chocolate, please.
 B: Sorry, I don’t have one ready.
-A: How long does it take to make one?
+A: How long does it take?
 B: An hour. When do you need it?
 A: At five today. The party starts at six.
 B: Five is fine. What do you want on the cake?
@@ -16,11 +16,11 @@ A: سلام، کیک تولد کوچیک دارین؟
 B: چه جور کیکی؟
 A: شکلاتی، لطفاً.
 B: ببخشید، الان کیک شکلاتی آماده ندارم.
-A: درست کردنش چقدر طول می‌کشه؟
+A: چقدر طول می‌کشه؟
 B: یه ساعت. کِی لازمش دارین؟
 A: امروز ساعت پنج. مهمونی ساعت شیش شروع می‌شه.
 B: پنج خوبه. روی کیک چی بنویسم؟
 A: لطفاً بنویسین «سارا، تولدت مبارک».
 
-Vocabulary: birthday, cake, chocolate, fine, happy, hour, how, kind, long, make, party, please, ready, small, take, today, when
+Vocabulary: birthday, cake, chocolate, fine, happy, hour, how, kind, long, party, please, ready, small, take, today, when
 Core Vocabs: birthday, cake, small, big, chocolate, kind, ready, long, hour, when
