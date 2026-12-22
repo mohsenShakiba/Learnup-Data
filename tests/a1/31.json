@@ -61,7 +61,7 @@
   },
   {
     "Type": 3,
-    "Question": "Can I ___ a picture?",
+    "Question": "Can I ___ a pencil?",
     "Options": [
       {"Text": "bring", "IsCorrect": true},
       {"Text": "brought", "IsCorrect": false},

@@ -96,7 +96,7 @@
       {"Text": "hour", "IsCorrect": false},
       {"Text": "weekend", "IsCorrect": true},
       {"Text": "park", "IsCorrect": false},
-      {"Text": "photo", "IsCorrect": false}
+      {"Text": "key", "IsCorrect": false}
     ]
   }
 ]

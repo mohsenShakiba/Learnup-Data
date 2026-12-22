@@ -91,10 +91,10 @@
   },
   {
     "Type": 2,
-    "Question": "tall",
+    "Question": "same",
     "Options": [
       {"Text": "زود", "IsCorrect": false},
-      {"Text": "بلند (قد یا ارتفاع)", "IsCorrect": true},
+      {"Text": "یکسان", "IsCorrect": true},
       {"Text": "خیس", "IsCorrect": false},
       {"Text": "نزدیک", "IsCorrect": false}
     ]
