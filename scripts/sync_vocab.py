@@ -11,9 +11,6 @@ import os
 from pathlib import Path
 import sys
 
-import psycopg
-from dotenv import load_dotenv
-
 if __package__:
     from .translate_vocab import LEVELS, load_completed, load_vocabulary
 else:
@@ -21,8 +18,14 @@ else:
 
 
 ROOT = Path(__file__).resolve().parents[1]
-TYPES = {"noun": 1, "proper noun": 1, "verb": 2, "modal verb": 2, "auxiliary verb": 2,
-         "phrasal verb": 2, "adjective": 3, "adverb": 4}
+# Keep these persisted IDs in sync with Learnup.Domain's VocabType.
+TYPES = {
+    "noun": 1, "verb": 2, "adjective": 3, "adverb": 4,
+    "pronoun": 5, "determiner": 6, "article": 7, "preposition": 8,
+    "conjunction": 9, "interjection": 10, "auxiliary verb": 11,
+    "modal verb": 12, "numeral": 13, "particle": 14, "phrasal verb": 15,
+    "phrase": 16, "proper noun": 17,
+}
 
 
 def read_entries():
@@ -37,12 +40,8 @@ def read_entries():
         senses = []
         for sense in entry["senses"]:
             pos = sense["part_of_speech"]
-            description = sense["definition_en"]
-            # Learnup displays only the four basic parts of speech as badges.
-            if pos not in {"noun", "verb", "adjective", "adverb"}:
-                description = f"({pos}) {description}"
-            senses.append((sense["translation_fa"], description, sense["example_en"],
-                           sense["example_fa"], TYPES.get(pos, 0)))
+            senses.append((sense["translation_fa"], sense["definition_en"], sense["example_en"],
+                           sense["example_fa"], TYPES[pos]))
         summary = "، ".join(dict.fromkeys(t.strip() for s in senses for t in s[0].split("،") if t.strip()))
         result[word] = (LEVELS.index(level) + 1, summary, senses)
     return result
@@ -141,21 +140,24 @@ def sync(db, entries, apply):
 
 
 def main():
+    import psycopg
+    from dotenv import load_dotenv
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--apply", action="store_true", help="Commit verified changes.")
     args = parser.parse_args()
-    load_dotenv(ROOT / ".env")
-    entries = read_entries()
-    with psycopg.connect(os.getenv("DATABASE_URL", ""), connect_timeout=10) as db:
-        db.isolation_level = psycopg.IsolationLevel.REPEATABLE_READ
-        db.read_only = not args.apply
-        print(f"Database {db.info.dbname} on {db.info.host}")
-        sync(db, entries, args.apply)
+    try:
+        load_dotenv(ROOT / ".env")
+        entries = read_entries()
+        with psycopg.connect(os.getenv("DATABASE_URL", ""), connect_timeout=10) as db:
+            db.isolation_level = psycopg.IsolationLevel.REPEATABLE_READ
+            db.read_only = not args.apply
+            print(f"Database {db.info.dbname} on {db.info.host}")
+            sync(db, entries, args.apply)
+    except (OSError, ValueError, psycopg.Error) as exc:
+        sys.exit(f"Vocabulary sync failed: {exc}")
     print("Verified and committed." if args.apply else "Preview only. No changes written.")
 
 
 if __name__ == "__main__":
-    try:
-        main()
-    except (OSError, ValueError, psycopg.Error) as exc:
-        sys.exit(f"Vocabulary sync failed: {exc}")
+    main()

@@ -27,7 +27,7 @@ REPLY_MS = 920
 ANSWER_MS = 1040
 MODEL = "eleven_v4"
 VOICES = {
-    "Sam": "bIHbv24MWmeRgasZH58o",  # Will
+    "Sam": "l7kNoIfnJKPg7779LI2t",  # Eddie
     "Sara": "cgSgspJ2msm6clMCkdW9",  # Jessica
     "Alex": "cjVigY5qzO86Huf0OWal",  # Eric
     "Mia": "EXAVITQu4vr4xnSDxMaL",  # Sarah

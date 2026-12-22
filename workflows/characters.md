@@ -4,7 +4,7 @@ Use these four characters for course conversations. Each keeps the same English 
 
 | Character | Persian | ElevenLabs voice | Replaces in earlier A1 drafts |
 | --- | --- | --- | --- |
-| Sam | سَم | Will | — |
+| Sam | سَم | Eddie | — |
 | Alex | الکس | Eric | Ben (بِن) |
 | Sara | سارا | Jessica | Anna (آنا) and Maya (مایا) |
 | Mia | میا | Sarah | Leila (لیلا) |
