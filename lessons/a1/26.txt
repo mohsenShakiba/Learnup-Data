@@ -1,0 +1,31 @@
+Sam’s New House
+
+میا برای اولین بار رفته خونه‌ی جدید سَم.
+
+A: Sam, I love your new house! When did you move in?
+B: Yesterday. Come upstairs. I’ll show you my bedroom.
+A: There’s nothing in here!
+B: Hey, there’s a pillow!
+A: Did you sleep on the sofa last night?
+B: I don’t have a sofa. I slept on the floor.
+A: Why didn’t you buy a bed?
+B: I needed the money for something more important.
+A: More important than a bed?
+B: Come downstairs. Let me show you.
+A: Sam! That TV’s bigger than my bed!
+
+A: سَم، عاشق خونه‌ی جدیدتم! کِی اسباب‌کشی کردی؟
+B: دیروز. بیا بالا، اتاق خوابم رو نشونت بدم.
+A: اینجا که هیچی نیست!
+B: یه بالش که هست!
+A: دیشب روی مبل خوابیدی؟
+B: مبل ندارم. روی زمین خوابیدم.
+A: چرا تخت نخریدی؟
+B: پولش رو برای یه چیز مهم‌تر لازم داشتم.
+A: مهم‌تر از تخت؟
+B: بیا پایین. بذار نشونت بدم.
+A: سَم! اون تلویزیون از تخت منم بزرگ‌تره!
+
+Vocabulary: bed, bedroom, downstairs, important, love, money, move, nothing, pillow, show, something, upstairs
+Core Vocabs: house, move, upstairs, downstairs, show, bedroom, bed, pillow, nothing, everything, sleep, sofa, floor, buy, money, something, important, TV
+Speakers: A=Mia, B=Sam
