@@ -1,7 +1,7 @@
 [
   {
     "Type": 3,
-    "Question": "Look at the animal. ___ legs are long.",
+    "Question": "Look at the spider. ___ legs are long.",
     "Options": [
       {"Text": "They", "IsCorrect": false},
       {"Text": "It", "IsCorrect": false},
@@ -51,7 +51,7 @@
   },
   {
     "Type": 3,
-    "Question": "There ___ a little animal on the wall.",
+    "Question": "There ___ a photo on the wall.",
     "Options": [
       {"Text": "is", "IsCorrect": true},
       {"Text": "be", "IsCorrect": false},
