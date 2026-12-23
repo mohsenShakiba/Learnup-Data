@@ -41,12 +41,12 @@
   },
   {
     "Type": 2,
-    "Question": "draw",
+    "Question": "coat",
     "Options": [
-      {"Text": "کمک کردن", "IsCorrect": false},
-      {"Text": "استراحت کردن", "IsCorrect": false},
-      {"Text": "خوابیدن", "IsCorrect": false},
-      {"Text": "طراحی کردن", "IsCorrect": true}
+      {"Text": "شلوارک", "IsCorrect": false},
+      {"Text": "کفش", "IsCorrect": false},
+      {"Text": "پیراهن", "IsCorrect": false},
+      {"Text": "پالتو", "IsCorrect": true}
     ]
   },
   {
@@ -61,10 +61,10 @@
   },
   {
     "Type": 1,
-    "Question": "ناراحت",
+    "Question": "حوصله‌سربر",
     "Options": [
-      {"Text": "sad", "IsCorrect": true},
-      {"Text": "wet", "IsCorrect": false},
+      {"Text": "boring", "IsCorrect": true},
+      {"Text": "bored", "IsCorrect": false},
       {"Text": "new", "IsCorrect": false},
       {"Text": "early", "IsCorrect": false}
     ]
@@ -81,22 +81,22 @@
   },
   {
     "Type": 1,
-    "Question": "ساعت",
+    "Question": "ساعت (مدت زمان)",
     "Options": [
       {"Text": "river", "IsCorrect": false},
       {"Text": "soup", "IsCorrect": false},
       {"Text": "hour", "IsCorrect": true},
-      {"Text": "juice", "IsCorrect": false}
+      {"Text": "shirt", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "How old ___ your friend?",
+    "Question": "I ___ a little bored.",
     "Options": [
-      {"Text": "does", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false},
       {"Text": "are", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": true}
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": true}
     ]
   }
 ]
