@@ -1,72 +1,72 @@
 [
   {
     "Type": 1,
-    "Question": "بزرگسال",
+    "Question": "ساحل",
     "Options": [
       {"Text": "rain", "IsCorrect": false},
-      {"Text": "adult", "IsCorrect": true},
-      {"Text": "writer", "IsCorrect": false},
-      {"Text": "job", "IsCorrect": false}
+      {"Text": "beach", "IsCorrect": true},
+      {"Text": "river", "IsCorrect": false},
+      {"Text": "park", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "How many ___ are in the class?",
+    "Question": "How many ___ are in the photo?",
     "Options": [
-      {"Text": "student’s", "IsCorrect": false},
-      {"Text": "a student", "IsCorrect": false},
-      {"Text": "students", "IsCorrect": true},
-      {"Text": "student", "IsCorrect": false}
+      {"Text": "girl’s", "IsCorrect": false},
+      {"Text": "a girl", "IsCorrect": false},
+      {"Text": "girls", "IsCorrect": true},
+      {"Text": "girl", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "How ___ are you? I’m seventeen.",
+    "Question": "How ___ do you go to the gym? Twice a week.",
     "Options": [
       {"Text": "much", "IsCorrect": false},
-      {"Text": "long", "IsCorrect": false},
-      {"Text": "old", "IsCorrect": true},
-      {"Text": "often", "IsCorrect": false}
+      {"Text": "many", "IsCorrect": false},
+      {"Text": "often", "IsCorrect": true},
+      {"Text": "old", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "When ___ the art class begin?",
+    "Question": "What ___ you wearing?",
     "Options": [
       {"Text": "is", "IsCorrect": false},
       {"Text": "do", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "does", "IsCorrect": true}
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true}
     ]
   },
   {
     "Type": 2,
-    "Question": "draw",
+    "Question": "weather",
     "Options": [
-      {"Text": "طراحی کردن", "IsCorrect": true},
-      {"Text": "پیدا کردن", "IsCorrect": false},
-      {"Text": "پرداخت کردن", "IsCorrect": false},
-      {"Text": "لازم داشتن", "IsCorrect": false}
+      {"Text": "آب‌وهوا", "IsCorrect": true},
+      {"Text": "رودخونه", "IsCorrect": false},
+      {"Text": "پنجره", "IsCorrect": false},
+      {"Text": "بعدازظهر", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "age",
+    "Question": "shorts",
     "Options": [
-      {"Text": "چای", "IsCorrect": false},
-      {"Text": "آب", "IsCorrect": false},
-      {"Text": "فیلم", "IsCorrect": false},
-      {"Text": "سن", "IsCorrect": true}
+      {"Text": "پالتو", "IsCorrect": false},
+      {"Text": "پلیور", "IsCorrect": false},
+      {"Text": "پیراهن", "IsCorrect": false},
+      {"Text": "شلوارک", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "Can I ___ a pencil?",
+    "Question": "Look! It’s ___ outside.",
     "Options": [
-      {"Text": "bring", "IsCorrect": true},
-      {"Text": "brought", "IsCorrect": false},
-      {"Text": "to bring", "IsCorrect": false},
-      {"Text": "brings", "IsCorrect": false}
+      {"Text": "snowing", "IsCorrect": true},
+      {"Text": "snow", "IsCorrect": false},
+      {"Text": "snows", "IsCorrect": false},
+      {"Text": "snowed", "IsCorrect": false}
     ]
   },
   {
@@ -81,9 +81,9 @@
   },
   {
     "Type": 1,
-    "Question": "آهنگ",
+    "Question": "باشگاه",
     "Options": [
-      {"Text": "song", "IsCorrect": true},
+      {"Text": "gym", "IsCorrect": true},
       {"Text": "sister", "IsCorrect": false},
       {"Text": "rain", "IsCorrect": false},
       {"Text": "floor", "IsCorrect": false}
