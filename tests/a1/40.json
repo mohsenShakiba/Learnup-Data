@@ -11,7 +11,7 @@
   },
   {
     "Type": 3,
-    "Question": "I love ___ short stories.",
+    "Question": "I love ___ books.",
     "Options": [
       {"Text": "reading", "IsCorrect": true},
       {"Text": "reads", "IsCorrect": false},
@@ -31,7 +31,7 @@
   },
   {
     "Type": 3,
-    "Question": "We’re going to ___ bread on Sunday.",
+    "Question": "I’m going to ___ banana bread on Sunday.",
     "Options": [
       {"Text": "making", "IsCorrect": false},
       {"Text": "made", "IsCorrect": false},
@@ -51,7 +51,7 @@
   },
   {
     "Type": 3,
-    "Question": "How ___ do you watch movies? Once a week.",
+    "Question": "How ___ do you watch movies? Every night.",
     "Options": [
       {"Text": "many", "IsCorrect": false},
       {"Text": "long", "IsCorrect": false},
@@ -71,9 +71,9 @@
   },
   {
     "Type": 2,
-    "Question": "story",
+    "Question": "hobby",
     "Options": [
-      {"Text": "داستان", "IsCorrect": true},
+      {"Text": "سرگرمی", "IsCorrect": true},
       {"Text": "معلم", "IsCorrect": false},
       {"Text": "تلفن", "IsCorrect": false},
       {"Text": "ساندویچ", "IsCorrect": false}

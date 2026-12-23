@@ -96,12 +96,12 @@ Six new topics appear after lesson 20. The entries for conversations 26–40 are
 
 | First use | Later practice |
 | --- | --- |
-| [8 · Question words](a1-question-words.json) | [15](../lessons/a1/15.txt) asks where someone lives. Use [31](../lessons/a1/31_the_art_class.txt) to ask about age and [40](../lessons/a1/40_talking_about_hobbies.txt) to ask how often someone watches movies. |
+| [8 · Question words](a1-question-words.json) | [15](../lessons/a1/15.txt) asks where someone lives. Use [31](../lessons/a1/31_the_art_class.txt) to ask about age and [40](../lessons/a1/40.txt) to ask how often someone watches movies. |
 | [11 · Ordinary past verbs](a1-past-simple.json) and [12 · Was and were](a1-past-simple-be.json) | [23](../lessons/a1/23.txt) pairs *I was hungry* with *Were you that hungry?* [24](../lessons/a1/24.txt) reviews *left* and *ate*. |
 | [16 · Requests](a1-can-cannot.json) | [18](../lessons/a1/18.txt) reviews *Can you bring them in?* In [27](../lessons/a1/27_a_photo_or_a_video.txt) and [39](../lessons/a1/39.txt), practice *Could you…?* |
 | [20 · Some and any](a1-some-and-any.json) | [22](../lessons/a1/22.txt) requests some flowers. Use [28](../lessons/a1/28_twenty_tomatoes.txt) to ask about quantities. |
 | [22 · I’d like](a1-id-like.json) | In [23](../lessons/a1/23.txt), Sara asks for more chocolate with *I’d like some, too!* Try a dinner order in [36](../lessons/a1/36_a_hot_dish.txt). |
 | [25 · Comparisons](a1-basic-comparisons.json) | Try *the best* in [33](../lessons/a1/33_a_city_holiday_plan.txt) and compare water temperatures in [37](../lessons/a1/37_first_day_on_vacation.txt). |
-| [33 · Plans](a1-going-to-for-plans.json) and [34 · Interests](a1-like-love-hate-ing.json) | [34](../lessons/a1/34_a_school_game.txt) contrasts building a town now with visiting a show later. Revisit activities people enjoy in [40](../lessons/a1/40_talking_about_hobbies.txt). |
+| [33 · Plans](a1-going-to-for-plans.json) and [34 · Interests](a1-like-love-hate-ing.json) | [34](../lessons/a1/34_a_school_game.txt) contrasts building a town now with visiting a show later. Revisit activities people enjoy in [40](../lessons/a1/40.txt). |
 
 See the [A2 review notes](missing_grammar.md#review-a2-after-the-a1-revisions) for how to build on these topics.
