@@ -114,7 +114,7 @@
       {
         "title": "سؤال و جواب کوتاه",
         "htmlTag": 0,
-        "content": "Are you going to visit the museum?",
+        "content": "Are you going to visit the gardens?",
         "order": 14,
         "language": "en",
         "voiceId": 0
@@ -122,7 +122,7 @@
       {
         "title": "سؤال و جواب کوتاه",
         "htmlTag": 0,
-        "content": "«قراره بری موزه؟»",
+        "content": "«قراره بری باغ‌ها رو ببینی؟»",
         "order": 15,
         "language": "fa",
         "voiceId": 0

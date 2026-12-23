@@ -1,7 +1,7 @@
 [
   {
     "Type": 3,
-    "Question": "There ___ a museum near the park.",
+    "Question": "There ___ a restaurant by the river.",
     "Options": [
       {"Text": "are", "IsCorrect": false},
       {"Text": "be", "IsCorrect": false},
@@ -21,7 +21,7 @@
   },
   {
     "Type": 3,
-    "Question": "This is the ___ cake in town.",
+    "Question": "This is the ___ restaurant in town.",
     "Options": [
       {"Text": "more good", "IsCorrect": false},
       {"Text": "better than", "IsCorrect": false},
@@ -43,25 +43,25 @@
     "Type": 1,
     "Question": "قطار",
     "Options": [
-      {"Text": "age", "IsCorrect": false},
+      {"Text": "coat", "IsCorrect": false},
       {"Text": "train", "IsCorrect": true},
       {"Text": "camera", "IsCorrect": false},
-      {"Text": "song", "IsCorrect": false}
+      {"Text": "friend", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "museum",
+    "Question": "boat",
     "Options": [
-      {"Text": "نویسنده", "IsCorrect": false},
+      {"Text": "ساحل", "IsCorrect": false},
       {"Text": "در", "IsCorrect": false},
       {"Text": "ناهار", "IsCorrect": false},
-      {"Text": "موزه", "IsCorrect": true}
+      {"Text": "قایق", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "She’s going to ___ her aunt.",
+    "Question": "She’s going to ___ her grandmother.",
     "Options": [
       {"Text": "visits", "IsCorrect": false},
       {"Text": "visit", "IsCorrect": true},
@@ -91,9 +91,9 @@
   },
   {
     "Type": 1,
-    "Question": "بزرگسال",
+    "Question": "دوست",
     "Options": [
-      {"Text": "adult", "IsCorrect": true},
+      {"Text": "friend", "IsCorrect": true},
       {"Text": "sofa", "IsCorrect": false},
       {"Text": "window", "IsCorrect": false},
       {"Text": "lunch", "IsCorrect": false}
