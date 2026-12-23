@@ -71,7 +71,7 @@
   },
   {
     "Type": 3,
-    "Question": "Their daughter ___ an actor.",
+    "Question": "Their daughter ___ wearing a pink dress.",
     "Options": [
       {"Text": "are", "IsCorrect": false},
       {"Text": "am", "IsCorrect": false},
@@ -81,10 +81,10 @@
   },
   {
     "Type": 3,
-    "Question": "The man next to ___ is a scientist.",
+    "Question": "The woman next to ___ is his wife.",
     "Options": [
       {"Text": "she", "IsCorrect": false},
-      {"Text": "her", "IsCorrect": true},
+      {"Text": "him", "IsCorrect": true},
       {"Text": "they", "IsCorrect": false},
       {"Text": "he", "IsCorrect": false}
     ]
