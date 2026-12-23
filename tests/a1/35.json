@@ -21,37 +21,37 @@
   },
   {
     "Type": 3,
-    "Question": "I can’t find my boots. Do you see ___?",
+    "Question": "Sara, can you help ___?",
     "Options": [
-      {"Text": "them", "IsCorrect": true},
-      {"Text": "we", "IsCorrect": false},
-      {"Text": "they", "IsCorrect": false},
-      {"Text": "their", "IsCorrect": false}
+      {"Text": "me", "IsCorrect": true},
+      {"Text": "I", "IsCorrect": false},
+      {"Text": "my", "IsCorrect": false},
+      {"Text": "we", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I ___ your hat yesterday.",
+    "Question": "Let’s ___ together.",
     "Options": [
-      {"Text": "washes", "IsCorrect": false},
-      {"Text": "wash", "IsCorrect": false},
-      {"Text": "washed", "IsCorrect": true},
-      {"Text": "washing", "IsCorrect": false}
+      {"Text": "practices", "IsCorrect": false},
+      {"Text": "practicing", "IsCorrect": false},
+      {"Text": "practice", "IsCorrect": true},
+      {"Text": "practiced", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "پالتو",
+    "Question": "شغل",
     "Options": [
-      {"Text": "cafe", "IsCorrect": false},
-      {"Text": "bus", "IsCorrect": false},
-      {"Text": "coat", "IsCorrect": true},
-      {"Text": "shoe", "IsCorrect": false}
+      {"Text": "trip", "IsCorrect": false},
+      {"Text": "money", "IsCorrect": false},
+      {"Text": "job", "IsCorrect": true},
+      {"Text": "home", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "My coat is longer ___ my jacket.",
+    "Question": "My room is bigger ___ your room.",
     "Options": [
       {"Text": "that", "IsCorrect": false},
       {"Text": "than", "IsCorrect": true},
@@ -61,42 +61,42 @@
   },
   {
     "Type": 2,
-    "Question": "hat",
+    "Question": "true",
     "Options": [
-      {"Text": "خودکار", "IsCorrect": false},
-      {"Text": "کلاه", "IsCorrect": true},
-      {"Text": "نیمه‌شب", "IsCorrect": false},
-      {"Text": "گل", "IsCorrect": false}
+      {"Text": "دور", "IsCorrect": false},
+      {"Text": "درست", "IsCorrect": true},
+      {"Text": "گرسنه", "IsCorrect": false},
+      {"Text": "مشغول", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Where ___ my jeans?",
+    "Question": "___ do you want this job? Because I need money.",
     "Options": [
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "be", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": false}
+      {"Text": "Why", "IsCorrect": true},
+      {"Text": "When", "IsCorrect": false},
+      {"Text": "Where", "IsCorrect": false},
+      {"Text": "Who", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "bedroom",
+    "Question": "free lunch",
     "Options": [
-      {"Text": "ایده", "IsCorrect": false},
-      {"Text": "اتاق خواب", "IsCorrect": true},
-      {"Text": "کف اتاق", "IsCorrect": false},
-      {"Text": "سوپ", "IsCorrect": false}
+      {"Text": "شام زودهنگام", "IsCorrect": false},
+      {"Text": "ناهار رایگان", "IsCorrect": true},
+      {"Text": "صبحانه‌ی گرم", "IsCorrect": false},
+      {"Text": "شام خانوادگی", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "___ those your boots?",
+    "Question": "Alex loves ___ for his friends.",
     "Options": [
-      {"Text": "Are", "IsCorrect": true},
-      {"Text": "Does", "IsCorrect": false},
-      {"Text": "Do", "IsCorrect": false},
-      {"Text": "Is", "IsCorrect": false}
+      {"Text": "cook", "IsCorrect": false},
+      {"Text": "cooks", "IsCorrect": false},
+      {"Text": "cooked", "IsCorrect": false},
+      {"Text": "cooking", "IsCorrect": true}
     ]
   }
 ]

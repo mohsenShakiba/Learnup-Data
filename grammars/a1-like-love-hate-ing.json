@@ -18,7 +18,7 @@
       {
         "title": "حرف زدن دربارهٔ علاقه‌ها",
         "htmlTag": 0,
-        "content": "I like playing with LEGO.",
+        "content": "I like cooking.",
         "order": 2,
         "language": "en",
         "voiceId": 0
@@ -26,7 +26,7 @@
       {
         "title": "حرف زدن دربارهٔ علاقه‌ها",
         "htmlTag": 0,
-        "content": "«لگو بازی کردن رو دوست دارم.»",
+        "content": "«آشپزی کردن رو دوست دارم.»",
         "order": 3,
         "language": "fa",
         "voiceId": 0
@@ -34,7 +34,7 @@
       {
         "title": "حرف زدن دربارهٔ علاقه‌ها",
         "htmlTag": 0,
-        "content": "گوینده از سرگرمی‌اش حرف می‌زند. برای گفتن اینکه چه کاری را دوست داریم، می‌توانیم بعد از like فعل را با ing بیاوریم. مثلاً play می‌شود playing.",
+        "content": "برای گفتن اینکه چه کاری را دوست داریم، می‌توانیم بعد از like فعل را با ing بیاوریم. مثلاً cook می‌شود cooking.",
         "order": 4,
         "language": "fa",
         "voiceId": 0
@@ -50,7 +50,7 @@
       {
         "title": "از علاقه تا تنفر",
         "htmlTag": 0,
-        "content": "I like playing games.\nI love playing games.\nI hate playing games.",
+        "content": "I like cooking.\nI love cooking.\nI hate cooking.",
         "order": 6,
         "language": "en",
         "voiceId": 0
@@ -58,7 +58,7 @@
       {
         "title": "از علاقه تا تنفر",
         "htmlTag": 0,
-        "content": "«بازی کردن رو دوست دارم.»\n«عاشق بازی کردنم.»\n«از بازی کردن متنفرم.»",
+        "content": "«آشپزی کردن رو دوست دارم.»\n«عاشق آشپزی‌ام.»\n«از آشپزی متنفرم.»",
         "order": 7,
         "language": "fa",
         "voiceId": 0
@@ -82,7 +82,7 @@
       {
         "title": "علاقه یا کاری که الان در جریان است؟",
         "htmlTag": 0,
-        "content": "I like playing games.\nI’m playing a game.",
+        "content": "I like cooking.\nI’m cooking.",
         "order": 10,
         "language": "en",
         "voiceId": 0
@@ -90,7 +90,7 @@
       {
         "title": "علاقه یا کاری که الان در جریان است؟",
         "htmlTag": 0,
-        "content": "«بازی کردن رو دوست دارم.»\n«دارم بازی می‌کنم.»",
+        "content": "«آشپزی کردن رو دوست دارم.»\n«دارم آشپزی می‌کنم.»",
         "order": 11,
         "language": "fa",
         "voiceId": 0
@@ -98,7 +98,7 @@
       {
         "title": "علاقه یا کاری که الان در جریان است؟",
         "htmlTag": 0,
-        "content": "در جملهٔ اول playing بعد از like می‌آید و می‌گوید چه کاری را دوست دارم. در جملهٔ دوم، am و playing با هم حال استمراری می‌سازند. یعنی همین حالا مشغول بازی هستم.",
+        "content": "در جملهٔ اول cooking بعد از like می‌آید و می‌گوید چه کاری را دوست دارم. در جملهٔ دوم، am و cooking با هم حال استمراری می‌سازند. یعنی همین حالا مشغول آشپزی کردن هستم.",
         "order": 12,
         "language": "fa",
         "voiceId": 0
@@ -114,7 +114,7 @@
       {
         "title": "پرسیدن دربارهٔ علاقه",
         "htmlTag": 0,
-        "content": "Do you like playing games?",
+        "content": "Do you like cooking?",
         "order": 14,
         "language": "en",
         "voiceId": 0
@@ -122,7 +122,7 @@
       {
         "title": "پرسیدن دربارهٔ علاقه",
         "htmlTag": 0,
-        "content": "«بازی کردن رو دوست داری؟»",
+        "content": "«آشپزی کردن رو دوست داری؟»",
         "order": 15,
         "language": "fa",
         "voiceId": 0

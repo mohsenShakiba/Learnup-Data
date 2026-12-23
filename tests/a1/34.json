@@ -1,12 +1,12 @@
 [
   {
     "Type": 1,
-    "Question": "بلیت",
+    "Question": "گوشت مرغ",
     "Options": [
-      {"Text": "train", "IsCorrect": false},
-      {"Text": "flower", "IsCorrect": false},
-      {"Text": "ticket", "IsCorrect": true},
-      {"Text": "umbrella", "IsCorrect": false}
+      {"Text": "cheese", "IsCorrect": false},
+      {"Text": "cake", "IsCorrect": false},
+      {"Text": "chicken", "IsCorrect": true},
+      {"Text": "soup", "IsCorrect": false}
     ]
   },
   {
@@ -16,32 +16,32 @@
       {"Text": "start", "IsCorrect": false},
       {"Text": "help", "IsCorrect": false},
       {"Text": "sleep", "IsCorrect": true},
-      {"Text": "draw", "IsCorrect": false}
+      {"Text": "walk", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I’m ___ a small town now.",
+    "Question": "What are you going to ___ for dinner?",
     "Options": [
-      {"Text": "builds", "IsCorrect": false},
-      {"Text": "built", "IsCorrect": false},
-      {"Text": "build", "IsCorrect": false},
-      {"Text": "building", "IsCorrect": true}
+      {"Text": "makes", "IsCorrect": false},
+      {"Text": "made", "IsCorrect": false},
+      {"Text": "making", "IsCorrect": false},
+      {"Text": "make", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "I like ___ games.",
+    "Question": "I hate ___ the dishes.",
     "Options": [
-      {"Text": "plays", "IsCorrect": false},
-      {"Text": "play", "IsCorrect": false},
-      {"Text": "played", "IsCorrect": false},
-      {"Text": "playing", "IsCorrect": true}
+      {"Text": "washed", "IsCorrect": false},
+      {"Text": "wash", "IsCorrect": false},
+      {"Text": "washes", "IsCorrect": false},
+      {"Text": "washing", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "___ you like playing games?",
+    "Question": "___ you like cooking?",
     "Options": [
       {"Text": "Do", "IsCorrect": true},
       {"Text": "Is", "IsCorrect": false},
@@ -51,17 +51,17 @@
   },
   {
     "Type": 1,
-    "Question": "سرگرمی",
+    "Question": "زود",
     "Options": [
-      {"Text": "midnight", "IsCorrect": false},
-      {"Text": "hobby", "IsCorrect": true},
-      {"Text": "pair", "IsCorrect": false},
-      {"Text": "key", "IsCorrect": false}
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "early", "IsCorrect": true},
+      {"Text": "often", "IsCorrect": false},
+      {"Text": "always", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Are you going to visit the museum? Yes, I ___.",
+    "Question": "Are you going to take the train? Yes, I ___.",
     "Options": [
       {"Text": "was", "IsCorrect": false},
       {"Text": "am", "IsCorrect": true},
@@ -71,32 +71,32 @@
   },
   {
     "Type": 2,
-    "Question": "build",
+    "Question": "have someone over",
     "Options": [
-      {"Text": "ساختن", "IsCorrect": true},
-      {"Text": "شستن", "IsCorrect": false},
-      {"Text": "لازم داشتن", "IsCorrect": false},
-      {"Text": "کمک کردن", "IsCorrect": false}
+      {"Text": "کسی رو به خونه دعوت کردن", "IsCorrect": true},
+      {"Text": "به کسی زنگ زدن", "IsCorrect": false},
+      {"Text": "از کسی کمک خواستن", "IsCorrect": false},
+      {"Text": "با کسی حرف زدن", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
     "Question": "trip",
     "Options": [
-      {"Text": "کتابخانه", "IsCorrect": false},
-      {"Text": "بزرگسال", "IsCorrect": false},
+      {"Text": "کتابخونه", "IsCorrect": false},
+      {"Text": "قطار", "IsCorrect": false},
       {"Text": "سفر", "IsCorrect": true},
       {"Text": "در", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "He loves ___ with LEGO.",
+    "Question": "Alex loves ___ for his friends.",
     "Options": [
-      {"Text": "play", "IsCorrect": false},
-      {"Text": "playing", "IsCorrect": true},
-      {"Text": "plays", "IsCorrect": false},
-      {"Text": "played", "IsCorrect": false}
+      {"Text": "cook", "IsCorrect": false},
+      {"Text": "cooking", "IsCorrect": true},
+      {"Text": "cooks", "IsCorrect": false},
+      {"Text": "cooked", "IsCorrect": false}
     ]
   }
 ]
