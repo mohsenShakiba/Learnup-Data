@@ -11,17 +11,17 @@
   },
   {
     "Type": 3,
-    "Question": "The water is warmer ___ the water at home.",
+    "Question": "When are you ___ back?",
     "Options": [
-      {"Text": "that", "IsCorrect": false},
-      {"Text": "to", "IsCorrect": false},
-      {"Text": "then", "IsCorrect": false},
-      {"Text": "than", "IsCorrect": true}
+      {"Text": "coming", "IsCorrect": true},
+      {"Text": "come", "IsCorrect": false},
+      {"Text": "came", "IsCorrect": false},
+      {"Text": "comes", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "The kids ___ swimming now.",
+    "Question": "The kids ___ staying with my parents.",
     "Options": [
       {"Text": "am", "IsCorrect": false},
       {"Text": "is", "IsCorrect": false},
@@ -44,14 +44,14 @@
     "Question": "___ you like swimming?",
     "Options": [
       {"Text": "Are", "IsCorrect": false},
-      {"Text": "Is", "IsCorrect": false},
       {"Text": "Do", "IsCorrect": true},
+      {"Text": "Is", "IsCorrect": false},
       {"Text": "Does", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Will the plane ___ soon?",
+    "Question": "What time did the plane ___?",
     "Options": [
       {"Text": "landing", "IsCorrect": false},
       {"Text": "lands", "IsCorrect": false},
@@ -71,10 +71,10 @@
   },
   {
     "Type": 2,
-    "Question": "name",
+    "Question": "message",
     "Options": [
-      {"Text": "اسم", "IsCorrect": true},
-      {"Text": "موزه", "IsCorrect": false},
+      {"Text": "پیام", "IsCorrect": true},
+      {"Text": "عکس", "IsCorrect": false},
       {"Text": "صورت‌حساب", "IsCorrect": false},
       {"Text": "کیف", "IsCorrect": false}
     ]
@@ -83,7 +83,7 @@
     "Type": 1,
     "Question": "شنا کردن",
     "Options": [
-      {"Text": "build", "IsCorrect": false},
+      {"Text": "drive", "IsCorrect": false},
       {"Text": "swim", "IsCorrect": true},
       {"Text": "stand", "IsCorrect": false},
       {"Text": "need", "IsCorrect": false}
@@ -91,12 +91,12 @@
   },
   {
     "Type": 1,
-    "Question": "کلاه",
+    "Question": "فرودگاه",
     "Options": [
-      {"Text": "hat", "IsCorrect": true},
-      {"Text": "movie", "IsCorrect": false},
-      {"Text": "cup", "IsCorrect": false},
-      {"Text": "milk", "IsCorrect": false}
+      {"Text": "apartment", "IsCorrect": false},
+      {"Text": "hotel", "IsCorrect": false},
+      {"Text": "airport", "IsCorrect": true},
+      {"Text": "restaurant", "IsCorrect": false}
     ]
   }
 ]
