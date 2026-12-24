@@ -15,7 +15,7 @@ B: We cook them with a little water and salt.
 A: How much time does it take?
 B: About four hours.
 A: But that’s a lot of tomatoes! It’ll take all night!
-B: Think about all the soup you can have for breakfast!
+B: Well, we can have soup for breakfast!
 A: Oh no!
 
 A: سَم، برای سالاد چند تا گوجه‌فرنگی لازم داری؟
@@ -31,7 +31,7 @@ B: با یه کم آب و نمک می‌پزیمشون.
 A: چقدر طول می‌کشه؟
 B: حدود چهار ساعت.
 A: ولی گوجه‌ها خیلی زیادن! تا صبح طول می‌کشه!
-B: فکر کن برای صبحونه چقدر سوپ می‌تونی بخوری!
+B: خب، می‌تونیم برای صبحونه سوپ بخوریم!
 A: وای نه!
 
 Vocabulary: breakfast, cook, cut, hard, large, many, salt, soup, supermarket, tomato
