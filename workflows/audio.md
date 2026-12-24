@@ -39,8 +39,8 @@ Each new take uses one request and can consume paid credits.
 
 The original audio and timing data are cached in `audio/.elevenlabs/` and
 excluded from Git. The cache is keyed by the English lines, voices, model,
-and sample rate. The approved lesson 1 take includes its hand-timed pauses.
-Keep the cache to reproduce those recordings. A different `--output`
+and sample rate. Keep the cache to reproduce approved recordings, including
+any hand-timed pauses. A different `--output`
 directory has its own cache.
 
 - Use `--reprocess` to rebuild from the cache offline. A missing take stops

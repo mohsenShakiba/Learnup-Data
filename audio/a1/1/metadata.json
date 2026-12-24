@@ -11,52 +11,52 @@
     {
       "speaker": "A",
       "voice": "bIHbv24MWmeRgasZH58o",
-      "text": "Hi. My name is Sam.",
+      "text": "Hi! My name is Sam. What’s your name?",
       "file": "01.mp3",
       "start_ms": 0,
-      "end_ms": 2145
+      "end_ms": 3373
     },
     {
       "speaker": "B",
       "voice": "cgSgspJ2msm6clMCkdW9",
-      "text": "Hello, Sam. Nice to meet you.",
+      "text": "Hello, Sam. I’m Sara. Nice to meet you.",
       "file": "02.mp3",
-      "start_ms": 2761,
-      "end_ms": 5341
+      "start_ms": 4096,
+      "end_ms": 7684
     },
     {
       "speaker": "A",
       "voice": "bIHbv24MWmeRgasZH58o",
       "text": "Nice to meet you too.",
       "file": "03.mp3",
-      "start_ms": 5960,
-      "end_ms": 7373
+      "start_ms": 8393,
+      "end_ms": 9828
     },
     {
       "speaker": "B",
       "voice": "cgSgspJ2msm6clMCkdW9",
       "text": "Where are you from?",
       "file": "04.mp3",
-      "start_ms": 7984,
-      "end_ms": 9240
+      "start_ms": 10403,
+      "end_ms": 11663
     },
     {
       "speaker": "A",
       "voice": "bIHbv24MWmeRgasZH58o",
       "text": "I’m from France. And you?",
       "file": "05.mp3",
-      "start_ms": 10025,
-      "end_ms": 12225
+      "start_ms": 12369,
+      "end_ms": 14643
     },
     {
       "speaker": "B",
       "voice": "cgSgspJ2msm6clMCkdW9",
       "text": "I’m from Italy.",
       "file": "06.mp3",
-      "start_ms": 12927,
-      "end_ms": 14295
+      "start_ms": 15344,
+      "end_ms": 16744
     }
   ],
-  "fingerprint": "f9f15fdd6088e68820d7a2330edf676367834a2f179c05026de206ebad0dbe6a",
-  "duration_ms": 14295
+  "fingerprint": "c9cded7be9963a3c4e4793b2dbf8a6e84fb950124c35d6531f34580d4f7fddde",
+  "duration_ms": 16744
 }

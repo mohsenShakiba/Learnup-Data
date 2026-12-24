@@ -1,0 +1,62 @@
+{
+  "level": "a1",
+  "lesson": 7,
+  "title": "A New Job",
+  "provider": "elevenlabs",
+  "model": "eleven_v4",
+  "sample_rate_hz": 24000,
+  "tempo": 0.9,
+  "conversation": "conversation.mp3",
+  "turns": [
+    {
+      "speaker": "A",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "Sara starts a new job tomorrow.",
+      "file": "01.mp3",
+      "start_ms": 0,
+      "end_ms": 2481
+    },
+    {
+      "speaker": "B",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "At the cafe near the park?",
+      "file": "02.mp3",
+      "start_ms": 2951,
+      "end_ms": 4846
+    },
+    {
+      "speaker": "A",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "Yes. She starts early, at seven every morning.",
+      "file": "03.mp3",
+      "start_ms": 5553,
+      "end_ms": 9539
+    },
+    {
+      "speaker": "B",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "Seven? She usually gets up at nine!",
+      "file": "04.mp3",
+      "start_ms": 10186,
+      "end_ms": 13366
+    },
+    {
+      "speaker": "A",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "I know. I need to call her at six.",
+      "file": "05.mp3",
+      "start_ms": 14058,
+      "end_ms": 17277
+    },
+    {
+      "speaker": "B",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "You? You always sleep until ten!",
+      "file": "06.mp3",
+      "start_ms": 17963,
+      "end_ms": 21203
+    }
+  ],
+  "fingerprint": "9d530aaf901facee6c690c8373ae58c5b04967649f30699a8f43581d1753e2bc",
+  "duration_ms": 21203
+}

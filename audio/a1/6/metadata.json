@@ -1,0 +1,62 @@
+{
+  "level": "a1",
+  "lesson": 6,
+  "title": "A Cafe Near Here",
+  "provider": "elevenlabs",
+  "model": "eleven_v4",
+  "sample_rate_hz": 24000,
+  "tempo": 0.9,
+  "conversation": "conversation.mp3",
+  "turns": [
+    {
+      "speaker": "A",
+      "voice": "EXAVITQu4vr4xnSDxMaL",
+      "text": "Sara, is there a cafe near here?",
+      "file": "01.mp3",
+      "start_ms": 0,
+      "end_ms": 2626
+    },
+    {
+      "speaker": "B",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "text": "There are two. There’s one near the park and one next to the school.",
+      "file": "02.mp3",
+      "start_ms": 3332,
+      "end_ms": 7888
+    },
+    {
+      "speaker": "A",
+      "voice": "EXAVITQu4vr4xnSDxMaL",
+      "text": "Is the one near the park open now?",
+      "file": "03.mp3",
+      "start_ms": 8546,
+      "end_ms": 10739
+    },
+    {
+      "speaker": "B",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "text": "No, but the one next to the school is open.",
+      "file": "04.mp3",
+      "start_ms": 11479,
+      "end_ms": 14520
+    },
+    {
+      "speaker": "A",
+      "voice": "EXAVITQu4vr4xnSDxMaL",
+      "text": "Great! I really want a coffee.",
+      "file": "05.mp3",
+      "start_ms": 15223,
+      "end_ms": 18168
+    },
+    {
+      "speaker": "B",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "text": "Me too. Let’s go!",
+      "file": "06.mp3",
+      "start_ms": 18882,
+      "end_ms": 21339
+    }
+  ],
+  "fingerprint": "20362c5f8327f2e600caaabdb4bf15031eb6b00cb0edf1684a6520a4847dd48a",
+  "duration_ms": 21339
+}
