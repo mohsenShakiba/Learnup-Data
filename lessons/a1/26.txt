@@ -27,5 +27,5 @@ B: بیا پایین. بذار نشونت بدم.
 A: سَم! اون تلویزیون از تخت منم بزرگ‌تره!
 
 Vocabulary: bed, bedroom, downstairs, important, love, money, move, nothing, pillow, show, something, upstairs
-Core Vocabs: house, move, upstairs, downstairs, show, bedroom, bed, pillow, nothing, everything, sleep, sofa, floor, buy, money, something, important, TV
+Core Vocabs: move, build, show, bedroom, stairs, upstairs, downstairs, up, down, furniture, bed, pillow, nothing, something, everything, important
 Speakers: A=Mia, B=Sam

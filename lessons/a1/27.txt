@@ -25,5 +25,5 @@ A: عالیه، همون رو می‌گیرم.
 B: بفرمایین، اینم کلید اتاق جدیدتون. امیدوارم امشب بهتر بخوابین.
 
 Vocabulary: also, back, better, car, could, course, hotel, little, mountain, price, river, road, room, same, sound
-Core Vocabs: room, move, another, could, Of course, sleep, hear, car, road, hotel, front, back, mountain, river, sound, same, price, little, better
+Core Vocabs: hotel, room, could, Of course, quiet, noisy, sound, car, road, front, back, mountain, river, same, different, little, better
 Speakers: A=Alex, B=Sara

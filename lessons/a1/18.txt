@@ -17,5 +17,5 @@ A: نه، خشکه. امروز صبح آوردمش تو.
 B: آخیش! می‌خوام برای مهمونی امشب بپوشمش.
 
 Vocabulary: chair, clothes, dry, purple, put, rain, shirt, skirt, these, wear, wet
-Core Vocabs: rain, clothes, wet, dry, bring, shirt, put, chair, purple, skirt, wear
+Core Vocabs: clothes, wear, put, chair, shirt, t-shirt, sweater, pants, jeans, skirt, dress, jacket, coat, hat, boot, rain, wet, dry
 Speakers: A=Sam, B=Mia

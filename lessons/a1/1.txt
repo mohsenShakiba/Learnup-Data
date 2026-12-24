@@ -17,5 +17,5 @@ A: من اهل فرانسه‌ام. تو چطور؟
 B: من اهل ایتالیا هستم.
 
 Vocabulary: and, from, hello, hi, meet, my, name, nice, to, too, what, where, you, your
-Core Vocabs: hi, bye, hello, goodbye, yes, no, I, you, name, my, your, where, meet, Nice to meet you
+Core Vocabs: hi, bye, hello, goodbye, yes, no, I, you, name, where, meet, Nice to meet you
 Speakers: A=Sam, B=Sara

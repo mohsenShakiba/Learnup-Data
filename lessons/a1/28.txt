@@ -35,5 +35,5 @@ B: خب، می‌تونیم برای صبحونه سوپ بخوریم!
 A: وای نه!
 
 Vocabulary: breakfast, cook, cut, hard, large, many, salt, soup, supermarket, tomato
-Core Vocabs: many, much, lot, tomato, salad, supermarket, box, small, large, soup, easy, hard, wash, cut, water, salt, cook, time, take, hour, breakfast
+Core Vocabs: supermarket, tomato, salt, pepper, soup, many, few, lot, pound, less, most, fill, full, empty, cut, about
 Speakers: A=Mia, B=Sam

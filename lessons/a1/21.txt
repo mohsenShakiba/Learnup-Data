@@ -23,5 +23,5 @@ B: چهار دقیقه وقت داری.
 A: باشه، همون پیراهن زرد رو بده بهم.
 
 Vocabulary: another, change, clean, give, hate, meeting, over, red, short, sweater, white, yellow
-Core Vocabs: shirt, white, change, meeting, another, sweater, red, over, short, long, yellow, love, hate
+Core Vocabs: change, meeting, white, black, yellow, orange, purple, pink, brown, light, dark, too, short, long
 Speakers: A=Sam, B=Alex

@@ -23,5 +23,5 @@ B: پنج خوبه. روی کیک چی بنویسم؟
 A: لطفاً بنویسین «سارا، تولدت مبارک».
 
 Vocabulary: birthday, cake, chocolate, fine, happy, hour, how, kind, long, party, please, ready, small, take, today, when
-Core Vocabs: birthday, cake, small, big, chocolate, kind, ready, long, hour, when
+Core Vocabs: birthday, party, happy, sad, date, month, year, cake, chocolate, kind, small, big, what, which, when, how, ready, take, hour
 Speakers: A=Alex, B=Mia

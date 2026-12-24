@@ -29,5 +29,5 @@ B: یه جفت دیگه میارم.
 A: خواهش می‌کنم دیگه نیارین! می‌رم یه مغازه‌ی دیگه.
 
 Vocabulary: both, brown, everything, foot, left, pair, problem, right, shoe, shop, than, try, wrong
-Core Vocabs: problem, shoe, both, left, right, foot, another, pair, small, than, Here you go, try, wrong, brown, black, shop
+Core Vocabs: shop, shoe, sock, pair, try, left, right, wrong, both, another, other, size, large, than, problem, OK
 Speakers: A=Sara, B=Alex

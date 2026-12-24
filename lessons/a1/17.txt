@@ -21,5 +21,5 @@ A: آره، ممنون. خیلی سردمه.
 B: برات یه فنجون چای درست می‌کنم.
 
 Vocabulary: cup, happen, into, key, kitchen, mom, outside, tea, them, through, wait
-Core Vocabs: happen, key, keys, kitchen, through, window, work, outside, wait, hot, cold, cup, tea
+Core Vocabs: happen, key, get, kitchen, in, out, inside, outside, into, through, mom, dad, wait
 Speakers: A=Mia, B=Sam

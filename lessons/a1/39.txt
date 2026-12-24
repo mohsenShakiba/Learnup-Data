@@ -33,5 +33,5 @@ A: روی پاته.
 B: وای! از روم برش دار! تو رو خدا!
 
 Vocabulary: above, afraid, bathroom, leg, paper, thing, toilet, wall
-Core Vocabs: upstairs, downstairs, big, little, bathroom, wall, above, below, toilet, afraid, thing, take, outside, cup, piece, paper, Here you go, move, leg, Get it off me, please
+Core Vocabs: bathroom, toilet, bath, shower, wall, paper, above, below, body, head, face, eye, ear, nose, mouth, tooth, arm, hand, leg, foot, afraid, thing, Get it off me
 Speakers: A=Alex, B=Sam

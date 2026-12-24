@@ -29,5 +29,5 @@ A: چیه؟
 B: می‌شه درباره‌ی یه چیز دیگه حرف بزنیم؟
 
 Vocabulary: afternoon, beach, city, coat, shorts, snow, swim, t-shirt, talk, walk, warm, weather
-Core Vocabs: weather, snow, cold, warm, hot, city, wear, shorts, t-shirt, sweater, coat, walk, beach, afternoon, miss, swim, talk
+Core Vocabs: weather, sun, snow, spring, summer, fall, winter, cold, cool, warm, hot, shorts, beach, sea, walk, swim, swimming, pool
 Speakers: A=Sara, B=Sam

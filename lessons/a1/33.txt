@@ -29,5 +29,5 @@ A: داری عکس‌های شهر رو نگاه می‌کنی؟
 B: نه، دارم منوی رستوران رو نگاه می‌کنم!
 
 Vocabulary: boat, drive, menu, north, ride, town, train, trip, visit
-Core Vocabs: trip, weekend, town, north, south, drive, train, hour, visit, garden, boat, ride, river, eat, restaurant, mountain, menu
+Core Vocabs: trip, town, city, country, map, north, south, east, west, drive, train, boat, ride, mile, fast, slow, visit, museum, island
 Speakers: A=Sam, B=Alex

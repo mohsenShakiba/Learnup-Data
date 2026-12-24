@@ -25,5 +25,5 @@ A: می‌خوای کل روز رو استراحت کنی؟
 B: آره. کل آخر هفته رو!
 
 Vocabulary: apartment, day, off, plan
-Core Vocabs: work, rest, Saturday, first, Day off, week, weekend, nothing, something, move, apartment, help, busy, free, plan, all
+Core Vocabs: Day off, first, next, then, soon, later, begin, end, during, plan, apartment, space
 Speakers: A=Sara, B=Alex

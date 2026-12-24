@@ -33,5 +33,5 @@ A: می‌رم باهاش حرف بزنم.
 B: صبر کن! وایسا!
 
 Vocabulary: blue, daughter, dress, mother, pink, scientist, their, uncle, woman, young
-Core Vocabs: uncle, aunt, scientist, look, woman, man, blue, dress, wife, husband, beautiful, young, old, pink, daughter, son, mother, father, meet, tell, like, talk, wait, stop
+Core Vocabs: uncle, aunt, daughter, son, mother, father, person, people, woman, man, young, old, scientist, look, beautiful, tall, talk, tell
 Speakers: A=Sam, B=Mia

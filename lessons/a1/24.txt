@@ -31,5 +31,5 @@ B: عالیه. یکی واسه تو، یکی واسه من.
 A: اِ، تو هم یکی می‌خوای؟
 
 Vocabulary: away, drink, each, far, lunch, pay, sandwich, with
-Core Vocabs: lunch, leave, near, far, across, street, pizza, sandwich, hungry, again, each, drink, pay, too
+Core Vocabs: sandwich, pizza, burger, meat, fish, each, price, cheap, expensive, money, pay, street, across, way, turn, away
 Speakers: A=Mia, B=Alex

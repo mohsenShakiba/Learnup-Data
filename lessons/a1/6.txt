@@ -17,5 +17,5 @@ A: چه خوب! خیلی دلم یه قهوه می‌خواد.
 B: منم همین‌طور. بریم!
 
 Vocabulary: cafe, coffee, great, near, next, next to, now, open, park, really, there, us, want
-Core Vocabs: cafe, coffee, near, far, park, school, open, closed
+Core Vocabs: cafe, coffee, tea, milk, juice, cup, spoon, sugar, near, far, park, open, closed, now, want, go
 Speakers: A=Mia, B=Sara

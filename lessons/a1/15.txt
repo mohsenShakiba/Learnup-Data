@@ -27,5 +27,5 @@ B: بیا ساعت پنج با هم درس بخونیم.
 A: عالیه! پس همون موقع می‌بینمت.
 
 Vocabulary: be, close, dinner, house, lesson, library, live, practice, street, study, then, together
-Core Vocabs: house, live, dinner, lesson, practice, study, together, library, open, close, then
+Core Vocabs: lesson, study, group, partner, together, library, close, book, word, sentence, write, spell, history, art, house, live
 Speakers: A=Alex, B=Sam
