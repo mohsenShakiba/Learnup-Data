@@ -11,7 +11,7 @@ B: Sorry, I’m busy.
 A: Busy? You just said “nothing”!
 B: I know. That’s the plan.
 A: You’re going to rest all day?
-B: Exactly. All weekend!
+B: Yes. All weekend!
 
 A: الکس، این شنبه کار می‌کنی؟
 B: نه، بعد از دو هفته بالاخره یه روز تعطیلم.
@@ -22,7 +22,7 @@ B: ببخش، سرم شلوغه.
 A: سرت شلوغه؟ همین الان گفتی «هیچی»!
 B: می‌دونم. برنامه‌م همینه.
 A: می‌خوای کل روز رو استراحت کنی؟
-B: دقیقاً. کل آخر هفته رو!
+B: آره. کل آخر هفته رو!
 
 Vocabulary: apartment, day, off, plan
 Core Vocabs: work, rest, Saturday, first, Day off, week, weekend, nothing, something, move, apartment, help, busy, free, plan, all

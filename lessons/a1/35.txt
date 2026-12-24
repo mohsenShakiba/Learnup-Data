@@ -9,8 +9,8 @@ B: Why do you want this job?
 A: Because I need money.
 B: Alex, you can’t say that!
 A: But it’s true!
-B: Try again. What do you like about this company?
-A: Well, it’s very close to my house.
+B: Try again. What do you like about this job?
+A: Well, the office is very close to my house.
 B: Anything else?
 A: They have free lunch.
 
@@ -21,11 +21,11 @@ B: چرا این شغل رو می‌خوای؟
 A: چون پول لازم دارم.
 B: الکس، اینو که نمی‌تونی بگی!
 A: آخه راست می‌گم!
-B: یه بار دیگه امتحان کن. از چیِ این شرکت خوشت میاد؟
-A: خب، خیلی به خونه‌م نزدیکه.
+B: یه بار دیگه امتحان کن. از چیِ این شغل خوشت میاد؟
+A: خب، دفتر کارشون خیلی به خونه‌م نزدیکه.
 B: دیگه چی؟
 A: ناهار مجانی می‌دن.
 
-Vocabulary: true
-Core Vocabs: job, tomorrow, Of course, practice, ask, want, need, money, say, true, false, try, again, close, far, free, lunch
+Vocabulary: interview, office, true
+Core Vocabs: job, interview, tomorrow, Of course, practice, ask, want, need, money, say, true, false, try, again, office, close, far, free, lunch
 Speakers: A=Alex, B=Sara

@@ -9,8 +9,8 @@ B: That sounds nice. What are you going to make?
 A: Well, I hate cooking.
 B: I know.
 A: But everyone loves your cooking.
-B: Wait. Are you just inviting me to cook for your guests?
-A: Of course not! I’m inviting you over for dinner.
+B: Wait. Do you want me to cook for everyone?
+A: Of course not! Just come over for dinner.
 B: OK, I’ll come.
 A: Great! Come early. You’re making the chicken.
 B: What?!
@@ -23,8 +23,8 @@ B: چه خوب! چی می‌خوای درست کنی؟
 A: خب، من از آشپزی متنفرم.
 B: می‌دونم.
 A: ولی همه عاشق آشپزیتن!
-B: صبر کن ببینم. فقط واسه این دعوتم می‌کنی که برای مهمونات غذا درست کنم؟
-A: معلومه که نه! دارم برای شام دعوتت می‌کنم خونه‌م.
+B: صبر کن ببینم. می‌خوای من برای همه غذا درست کنم؟
+A: معلومه که نه! فقط برای شام بیا خونه‌م.
 B: باشه، میام.
 A: عالیه! زود بیا. مرغ رو تو درست می‌کنی.
 B: چی؟!

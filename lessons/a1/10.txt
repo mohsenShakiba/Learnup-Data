@@ -8,7 +8,7 @@ A: Not very well. I’m really tired.
 B: You should stay home and rest.
 A: Great!
 B: Why are you so happy?
-A: Because we have a math test today!
+A: Because we have a test today!
 
 A: دکتر، سرما خوردم. امروز برم مدرسه؟
 B: حالت چطوره؟
@@ -16,8 +16,8 @@ A: زیاد خوب نیستم. خیلی خسته‌ام.
 B: بهتره خونه بمونی و استراحت کنی.
 A: عالیه!
 B: چرا این‌قدر خوشحالی؟
-A: چون امروز امتحان ریاضی داریم!
+A: چون امروز امتحان داریم!
 
 Vocabulary: because, cold, doctor, feel, rest, should, stay, tired, very, we, well, why
-Core Vocabs: doctor, cold, feel, well, tired, why, because, should, stay, rest, so, happy, sad, math, test
+Core Vocabs: doctor, cold, feel, well, tired, why, because, should, stay, rest, so, happy, sad, test
 Speakers: A=Mia, B=Alex

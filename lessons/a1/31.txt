@@ -6,7 +6,7 @@ A: Sam, how’s the weather?
 B: It’s snowing here!
 A: Are you cold?
 B: A little. How’s the weather in your city?
-A: It’s perfect! I’m wearing shorts and a T-shirt.
+A: It’s nice and warm! I’m wearing shorts and a T-shirt.
 B: Shorts? I’m wearing two sweaters and a coat!
 A: I’m going for a walk on the beach this afternoon.
 B: I miss the beach so much!
@@ -19,7 +19,7 @@ A: سَم، هوا چطوره؟
 B: اینجا داره برف میاد!
 A: سردته؟
 B: یه کم. هوای شهر شما چطوره؟
-A: عالیه! من شلوارک و تی‌شرت پوشیدم.
+A: هوا خیلی خوب و گرمه! من شلوارک و تی‌شرت پوشیدم.
 B: شلوارک؟ من دو تا پلیور و یه پالتو پوشیدم!
 A: امروز بعدازظهر می‌رم لب ساحل قدم بزنم.
 B: خیلی دلم برای ساحل تنگ شده!
@@ -28,6 +28,6 @@ B: سارا، تو رو خدا!
 A: چیه؟
 B: می‌شه درباره‌ی یه چیز دیگه حرف بزنیم؟
 
-Vocabulary: afternoon, beach, city, coat, shorts, snow, swim, t-shirt, talk, walk, weather
-Core Vocabs: weather, snow, cold, hot, city, wear, shorts, t-shirt, sweater, coat, walk, beach, afternoon, miss, swim, talk
+Vocabulary: afternoon, beach, city, coat, shorts, snow, swim, t-shirt, talk, walk, warm, weather
+Core Vocabs: weather, snow, cold, warm, hot, city, wear, shorts, t-shirt, sweater, coat, walk, beach, afternoon, miss, swim, talk
 Speakers: A=Sara, B=Sam
