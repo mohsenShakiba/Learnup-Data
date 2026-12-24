@@ -27,5 +27,5 @@ B: دیگه چی؟
 A: ناهار مجانی می‌دن.
 
 Vocabulary: interview, office, true
-Core Vocabs: interview, office, practice, ask, question, answer, say, speak, true, false, lie, free
+Core Vocabs: interview, office, practice, ask, question, answer, good, bad, say, speak, listen, true, false, lie, free
 Speakers: A=Alex, B=Sara
