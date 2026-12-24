@@ -7,20 +7,25 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin
 from urllib.request import Request, urlopen
 
+if __package__:
+    from .grammar_markdown import LEVELS, load_markdown
+else:
+    from grammar_markdown import LEVELS, load_markdown
+
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Import all JSON grammar files in a directory through the Learnup API."
+        description="Validate and import Markdown and JSON grammar lessons through the LearnUp API."
     )
     parser.add_argument(
         "directory",
         type=Path,
-        help="Directory containing grammar .json files.",
+        help="Directory containing grammar lessons and their level CSVs.",
     )
     parser.add_argument(
         "--base-url",
         default="http://localhost:5050",
-        help="Learnup API base URL. Default: http://localhost:5000",
+        help="LearnUp API base URL. Default: http://localhost:5050",
     )
     parser.add_argument(
         "--token",
@@ -29,19 +34,55 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--recursive",
         action="store_true",
-        help="Read .json files recursively.",
+        help="Read grammar files recursively.",
+    )
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="Build and validate the payloads locally without contacting LearnUp.",
     )
     return parser.parse_args()
 
 
 def load_payload(path: Path) -> dict:
+    if path.suffix == ".md":
+        return load_markdown(path)
     with path.open("r", encoding="utf-8-sig") as file:
-        data = json.load(file)
+        try:
+            data = json.load(file)
+        except json.JSONDecodeError as exc:
+            raise ValueError(f"{path}:{exc.lineno}: {exc.msg}") from exc
 
     if not isinstance(data, dict):
-        raise ValueError("top-level JSON value must be an object")
+        raise ValueError(f"{path}:1: top-level JSON value must be an object")
 
     return data if "grammar" in data else {"grammar": data}
+
+
+def load_directory(directory: Path, recursive: bool = False) -> dict[Path, dict]:
+    """Check the entire batch before posting any lessons."""
+    paths = directory.rglob("*") if recursive else directory.iterdir()
+    payloads = {}
+    seen = {}
+    for path in sorted(paths):
+        level, _, topic = path.stem.partition("-")
+        is_lesson = path.suffix == ".md" and level in LEVELS and bool(topic)
+        if not path.is_file() or (path.suffix != ".json" and not is_lesson):
+            continue
+        if is_lesson and path.with_suffix(".json").exists():
+            raise ValueError(f"{path}:1: both Markdown and JSON exist for this topic")
+        payload = load_payload(path)
+        grammar = payload["grammar"]
+        if (not isinstance(grammar, dict) or not isinstance(grammar.get("name"), str)
+                or type(grammar.get("levelId")) is not int or type(grammar.get("order")) is not int):
+            raise ValueError(f"{path}:1: expected a grammar name, numeric levelId and order")
+        for field in ("name", "order"):
+            key = (grammar["levelId"], field, grammar[field])
+            if key in seen:
+                raise ValueError(f"{path}:1: duplicate {field} {grammar[field]!r} also in {seen[key]}")
+            seen[key] = path
+        payloads[path] = payload
+    return payloads
 
 
 def post_json(url: str, payload: dict, token: str | None) -> str:
@@ -68,27 +109,25 @@ def main() -> int:
         print(f"Directory not found: {directory}", file=sys.stderr)
         return 1
 
-    pattern = "**/*.json" if args.recursive else "*.json"
-    files = sorted(directory.glob(pattern))
-
-    if not files:
-        print(f"No JSON files found in {directory}", file=sys.stderr)
+    try:
+        payloads = load_directory(directory, args.recursive)
+    except (ValueError, OSError) as exc:
+        print(f"FAILED {exc}", file=sys.stderr)
         return 1
+    if not payloads:
+        print(f"No grammar files found in {directory}", file=sys.stderr)
+        return 1
+    if args.check:
+        print(f"Validated {len(payloads)} grammar payloads. No requests sent.")
+        return 0
 
     endpoint = urljoin(args.base_url.rstrip("/") + "/", "Admin/Import/grammars")
     failed = 0
 
-    for path in files:
+    for path, payload in payloads.items():
         try:
-            payload = load_payload(path)
             response = post_json(endpoint, payload, args.token)
             print(f"OK     {path.name}: grammar id {response}")
-        except json.JSONDecodeError as exception:
-            failed += 1
-            print(f"FAILED {path.name}: invalid JSON: {exception}", file=sys.stderr)
-        except ValueError as exception:
-            failed += 1
-            print(f"FAILED {path.name}: {exception}", file=sys.stderr)
         except HTTPError as exception:
             failed += 1
             details = exception.read().decode("utf-8", errors="replace")
@@ -100,8 +139,8 @@ def main() -> int:
             failed += 1
             print(f"FAILED {path.name}: request failed: {exception.reason}", file=sys.stderr)
 
-    imported = len(files) - failed
-    print(f"Imported {imported}/{len(files)} grammar file(s).")
+    imported = len(payloads) - failed
+    print(f"Imported {imported}/{len(payloads)} grammar file(s).")
 
     return 0 if failed == 0 else 1
 

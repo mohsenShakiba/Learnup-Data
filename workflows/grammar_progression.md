@@ -24,56 +24,54 @@ Use the compact LearnUp format for new and revised grammar lessons at every leve
 
 ### Choose what to teach
 
-1. **Give each topic its own file.** A conversation can introduce more than one topic. A1/1 links to [To be](../grammars/a1-verb-be.json) and [شکل‌های کوتاه در گفت‌وگو](../grammars/a1-contractions.json) separately. Keep the situation, such as meeting someone, as context for the examples.
-2. **Start with a useful example or a short rule in Persian.** Reuse a line from the conversation when it illustrates the point. In [Articles](../grammars/a1-articles.json), comparing “Are you a teacher?” with “Are you the new teacher?” makes the difference between a job and a specific person clear.
+1. **Give each topic its own file.** A conversation can introduce more than one topic. A1/1 links to [To be](../grammars/a1-verb-be.md) and [شکل‌های کوتاه در گفت‌وگو](../grammars/a1-contractions.md) separately. Keep the situation, such as meeting someone, as context for the examples.
+2. **Start A1 lessons with a short rule in Persian, then show examples.** At higher levels, a useful example can also open the lesson. Reuse a line from the conversation when it illustrates the point. In [Articles](../grammars/a1-articles.md), comparing “Is it a book?” with “Is it the book?” shows how the listener’s knowledge changes the article.
 3. **Cover the essential forms.** Give each use a short, descriptive Persian heading. Show what changes with the subject, word order, or meaning. Include important exceptions and short answers where relevant. For example, show all three subjects in the *he is / she is / it is* group. Cut repeated explanations, extra reviews, and examples that add no new information.
 4. **Keep it brief.** Aim for 2–3 minutes at A1. Use simple Persian explanations, natural American English examples, and Persian translations that match the speaker and situation. Leave exercises, quizzes, and practice prompts out of grammar files.
 
-### Build the JSON
+### Tone and closing reminders for A1 grammar
 
-Save UTF-8 JSON in `grammars/<level>-<topic>.json`. Use [Present simple](../grammars/a1-present-simple.json) as a complete example.
+Write the Persian explanation as if you’re helping one learner in a friendly conversation. Use everyday Iranian Persian, short sentences and familiar words. For example, «اگه می‌خوای بپرسی کجاست، از where استفاده کن» gives the learner a reason to use the word. Keep the same voice in the short description, headings, rules, examples and reminders. In translations, let the relationship guide the choice between «تو» and «شما». A guest can make a warm, polite request at a hotel.
+
+Give each English example a situation when it helps explain the choice. Keep the form being taught visible. If the lesson compares full forms and contractions, keep both forms and give their shared meaning once.
+
+End with a brief reminder only when it helps learners make a tricky choice or takes pressure off memorizing exceptions. Reuse a familiar example and give one specific takeaway. In [Articles](../grammars/a1-articles.md), the wrapped gift helps learners choose between *a book* and *the book*. In [Past simple](../grammars/a1-past-simple.md), *made* and *didn’t make* give learners a manageable starting point for irregular verbs.
+
+Skip the recap when the last example already makes the point. Avoid a repeated sign-off, a new rule or a promise that everything will be easy. These reminders belong in A1 grammar lessons only.
+
+### Write A1 in Markdown
+
+Use [the Markdown contract](grammar_markdown.md) for every A1 topic. Save one UTF-8 file in `grammars/a1-<topic>.md`. See the [A1 index](../grammars/a1.md) and [Present simple](../grammars/a1-present-simple.md). The importer builds the LearnUp payload in memory. Keep only the Markdown source for each A1 lesson.
+
+Put a blank line between cards. Write each example and translation together. This single card from [Articles](../grammars/a1-articles.md) illustrates the format.
+
+```markdown
+> - EN: Is it a book?
+> - FA: یه کتابه؟
+```
+
+### Build the JSON for A2 and higher
+
+Save UTF-8 JSON in `grammars/<level>-<topic>.json`. The following rules also describe the generated payload for A1.
 
 - In the top-level `grammar` object, match `name` to the CSV, set `levelId` and `order` for the grammar library, and write a short Persian `description`. Estimate `estimatedTimeMinutes` from the finished text. Use `parentGrammarId: 0` for a standalone topic. The CSV's `conversation_id` determines when the topic is introduced.
 - In `grammar.lessons`, number `order` consecutively from 1 across the whole file. Each entry needs `title`, `htmlTag`, `content`, `order`, `language`, and `voiceId`. Use `voiceId: 0` for entries without audio.
 - Use one Persian heading with `htmlTag: 1` at the start. Start each later section with `htmlTag: 2`. Set the heading's `content` and `title` to the same text and repeat that exact `title` on every entry in the section.
 - Use `htmlTag: 0` for paragraphs. Set `language` to `fa` for headings, explanations, and translations, and `en` for example cards. Keep the content plain text. LearnUp handles styling and reading direction.
 
-### Group examples into cards
+### Group examples into cards in JSON
 
 | Content | How to write it |
 | --- | --- |
 | One example | Follow one English paragraph with its Persian translation in «…». A brief note can follow the translation. |
 | Related forms or a useful contrast | Put the English sentences in one paragraph separated by `\n`. Follow it immediately with **one** Persian paragraph under the same title. Use one translation per line in the same sequence. LearnUp pairs the lines when the counts match. |
 | Full form and contraction | Put both forms in one English paragraph, full form first. In `I am from France.\nI’m from France.` only the verb form changes. Give the shared Persian meaning once on one line. LearnUp highlights matching *am*, *is*, and *are* pairs automatically. |
-| Dialogue or unrelated examples | Give each turn or independent example its own card and translation. Alternative replies to the same question can share a card, as in [Basic negatives and questions](../grammars/a1-basic-negatives-and-questions.json). |
-
-These two consecutive entries from [Articles](../grammars/a1-articles.json) produce one card with two translated examples. When copying them into `grammar.lessons`, use the section's title and the next two order numbers.
-
-```json
-[
-  {
-    "title": "حروف تعریف a، an و the",
-    "htmlTag": 0,
-    "content": "Are you a teacher?\nAre you the new teacher?",
-    "order": 2,
-    "language": "en",
-    "voiceId": 0
-  },
-  {
-    "title": "حروف تعریف a، an و the",
-    "htmlTag": 0,
-    "content": "«معلمی؟»\n«تو همون معلم جدیدی؟»",
-    "order": 3,
-    "language": "fa",
-    "voiceId": 0
-  }
-]
-```
+| Dialogue or unrelated examples | Give each turn or independent example its own card and translation. Alternative replies to the same question can share a card, as in [Basic negatives and questions](../grammars/a1-basic-negatives-and-questions.md). |
 
 ### Review the grammar file
 
 - Check the examples against the mapped lesson, the level vocabulary, and the conversation. Read each English line alongside its Persian translation.
-- Parse the JSON and check the section titles, entry order, and language tags. Check for blank lines or an explanation inserted between a grouped example and its translations.
+- Run `python3 scripts/import_grammars.py grammars --check` to prepare all payloads locally without publishing. Check the section titles, entry order, and language tags. Check for blank lines or an explanation inserted between a grouped example and its translations.
 - Check the cards in LearnUp when previewing or publishing. Verify the translation order, full and short forms, and separate dialogue turns on a narrow screen. When updating a published topic, preserve its existing lesson links and verify the saved content against the file.
 
 ## Current A1 Introduction Order
@@ -85,7 +83,7 @@ These two consecutive entries from [Articles](../grammars/a1-articles.json) prod
 | 3 | Basic sentence order, Present simple |
 | 4 | Prepositions of place and time, Want to and need to |
 | 5 | Basic negatives and questions, Let me and let's |
-| 6 | There is / There are |
+| 6 | There is / There are and [Very, really and too](../grammars/a1-very-really-and-too.md) |
 | 7 | Adverbs of frequency, Object pronouns |
 | 8 | Question words (wh-) |
 | 9 | Countable and uncountable nouns |
@@ -115,10 +113,11 @@ A topic in the map includes the uses taught in its grammar file. When two topics
 | First lesson and topic | Available from that lesson | Later development |
 | --- | --- | --- |
 | 1 · To be and contractions | *my/your* before a noun, *What’s your name?*, *Where are you from?*, short returns like *And you?* | 8 builds new questions and 13 teaches the other possessive adjectives. |
-| 2 · Basic adjectives | *very* and *really* for emphasis, *too* for excess | 25 introduces comparisons. A2 covers *too … to* and *enough*. |
+| 2 · Basic adjectives | Adjectives before a noun and after *be* | 6 introduces degree and 25 introduces comparisons. |
 | 3 · Present simple | *Do you …?*, *one* for an item of the same kind and *it* for an identified object | 5 contrasts *do/does* and 7 covers the full object pronoun set. |
 | 4 · Prepositions of place and time | *What time is it?* and location with *Where is …?* | 8 compares questions with *be* and ordinary verbs. |
 | 5 · Let me and let's | *Let me help you*, *Let’s go* | 19 contrasts a joint suggestion with a command. |
+| 6 · [Very, really and too](../grammars/a1-very-really-and-too.md) | *very* and *really* before adjectives, *really want*, and *too* for excess. Earlier *too* in “Nice to meet you too” means “also.” | A2 covers *too … to* and *enough*. |
 | 9 · Countable and uncountable nouns | *a lot of water*, *How much is …?* for prices | 28 compares prices, amounts and numbers, including *a lot of* with plurals. |
 | 22 · I'd like | Polite requests with *I’d like* followed by a noun or *to* and a verb, plus offers with *Would you like …?* and short replies | Other uses of *would* remain outside A1. |
 | 33 · Going to for plans | Personal plans | A2 adds predictions based on evidence. |
