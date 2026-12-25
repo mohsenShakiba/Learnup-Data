@@ -117,11 +117,12 @@ class GrammarMarkdownTests(unittest.TestCase):
                 post.assert_not_called()
 
     def test_a1_catalog(self):
-        with (GRAMMARS / "a1_grammar_to_lessons.csv").open(encoding="utf-8-sig") as source:
+        folder = GRAMMARS / "a1"
+        with (folder / "a1_grammar_to_lessons.csv").open(encoding="utf-8-sig") as source:
             names = [row["grammar_name"] for row in csv.DictReader(source)]
-        sources = sorted(GRAMMARS.glob("a1-*.md"))
-        self.assertFalse(list(GRAMMARS.glob("a1-*.json")))
+        sources = sorted(p for p in folder.glob("*.md") if p.name != "README.md")
+        self.assertFalse(list(folder.glob("*.json")))
         self.assertCountEqual([load_markdown(p)["grammar"]["name"] for p in sources], names)
-        index = (GRAMMARS / "a1.md").read_text(encoding="utf-8")
+        index = (folder / "README.md").read_text(encoding="utf-8")
         for path in sources:
             self.assertIn(f"]({path.name})", index)

@@ -1,6 +1,6 @@
 # Grammar Markdown contract v1
 
-A1 uses Markdown as the editable source. Browse the [A1 index](../grammars/a1.md) or read the [complete Articles example](../grammars/a1-articles.md). The [importer](../scripts/import_grammars.py) converts Markdown to JSON in memory and continues to accept the existing JSON files for A2 and higher.
+A1 uses Markdown as the editable source. Browse the [A1 index](../grammars/a1/README.md) or read the [complete Articles example](../grammars/a1/02-articles-02.md). The [importer](../scripts/import_grammars.py) converts Markdown to JSON in memory and continues to accept the existing JSON files for A2 and higher.
 
 Run this local check from the repository root after editing. It prepares the entire batch without sending any requests.
 
@@ -10,7 +10,7 @@ python3 scripts/import_grammars.py grammars --check
 
 ## Writing a lesson
 
-Use one UTF-8 file per topic. Save the lesson as `grammars/a1-<topic>.md` alongside `a1_grammar_to_lessons.csv`. Put the library details at the top, then write the lesson in reading order.
+Use one UTF-8 file per topic. Save the lesson as `grammars/a1/<lesson>-<topic>-<lesson>.md` alongside `a1_grammar_to_lessons.csv`. Put the library details at the top, then write the lesson in reading order.
 
 ```markdown
 ---

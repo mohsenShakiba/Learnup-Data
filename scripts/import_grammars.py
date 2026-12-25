@@ -61,12 +61,20 @@ def load_payload(path: Path) -> dict:
 
 def load_directory(directory: Path, recursive: bool = False) -> dict[Path, dict]:
     """Check the entire batch before posting any lessons."""
-    paths = directory.rglob("*") if recursive else directory.iterdir()
+    has_course_folders = any((directory / level).is_dir() for level in LEVELS)
+    paths = directory.rglob("*") if recursive or has_course_folders else directory.iterdir()
     payloads = {}
     seen = {}
-    for path in sorted(paths):
+    def lesson_sort_key(path: Path) -> tuple:
+        import re
+        match = re.match(r"^(\d+)-", path.stem)
+        level = path.parent.name if path.parent.name in LEVELS else path.stem.partition("-")[0]
+        return (LEVELS.get(level, 99), int(match.group(1)) if match else float("inf"), str(path))
+
+    for path in sorted(paths, key=lesson_sort_key):
         level, _, topic = path.stem.partition("-")
-        is_lesson = path.suffix == ".md" and level in LEVELS and bool(topic)
+        is_course_lesson = path.parent.name in LEVELS and path.stem != "README"
+        is_lesson = path.suffix == ".md" and (is_course_lesson or (level in LEVELS and bool(topic)))
         if not path.is_file() or (path.suffix != ".json" and not is_lesson):
             continue
         if is_lesson and path.with_suffix(".json").exists():

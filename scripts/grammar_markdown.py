@@ -39,9 +39,12 @@ def read_header(path: Path, lines: list[str]) -> tuple[dict, int]:
     missing = REQUIRED - fields.keys()
     if missing:
         raise ValueError(f"{path}:{n}: missing {', '.join(sorted(missing))}")
-    level, _, topic = path.stem.partition("-")
-    if level not in LEVELS or not topic:
-        raise ValueError(f"{path}:1: expected <level>-<topic>.md")
+    if path.parent.name in LEVELS:
+        level = path.parent.name
+    else:
+        level, _, topic = path.stem.partition("-")
+        if level not in LEVELS or not topic:
+            raise ValueError(f"{path}:1: expected a course folder or <level>-<topic>.md")
     mapping = path.with_name(f"{level}_grammar_to_lessons.csv")
     with mapping.open(encoding="utf-8-sig", newline="") as source:
         if not any(row.get("grammar_name") == fields["name"] for row in csv.DictReader(source)):

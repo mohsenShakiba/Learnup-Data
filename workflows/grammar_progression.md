@@ -4,14 +4,14 @@
 
 Every lesson may use only grammar inherited from lower levels or introduced in that lesson or an earlier lesson at the same level. This applies to all learner-facing text, including dialogue, titles, instructions, examples, and exercises.
 
-`grammars/<level>_grammar_to_lessons.csv` is the source of truth for when a grammar point becomes available at that level. A grammar point with no `conversation_id` is **not available** in that level's lessons until the CSV assigns it an introduction lesson. A2 lessons may also use grammar already available by the end of A1. B1 lessons inherit the grammar available by the end of A1 and A2. B2 lessons inherit the grammar available by the end of A1, A2, and B1. C1 lessons inherit the grammar available by the end of A1, A2, B1, and B2.
+`grammars/<level>/<level>_grammar_to_lessons.csv` is the source of truth for when a grammar point becomes available at that level. A grammar point with no `conversation_id` is **not available** in that level's lessons until the CSV assigns it an introduction lesson. A2 lessons may also use grammar already available by the end of A1. B1 lessons inherit the grammar available by the end of A1 and A2. B2 lessons inherit the grammar available by the end of A1, A2, and B1. C1 lessons inherit the grammar available by the end of A1, A2, B1, and B2.
 
 A lesson after the latest mapped introduction is a review lesson unless the mapping is extended first. A higher lesson number does not unlock additional grammar by itself.
 
 ## Determine a Lesson's Grammar Scope
 
 1. Get the level and lesson number from its path and filename. For example, `lessons/a1/10_at_the_doctor.txt` is A1 lesson 10 and `lessons/a2/02_the_lost_phone.txt` is A2 lesson 2.
-2. Read the mapping for the lesson's level, such as `grammars/a1_grammar_to_lessons.csv`, `grammars/a2_grammar_to_lessons.csv`, `grammars/b1_grammar_to_lessons.csv`, `grammars/b2_grammar_to_lessons.csv`, or `grammars/c1_grammar_to_lessons.csv`.
+2. Read the mapping for the lesson's level, such as `grammars/a1/a1_grammar_to_lessons.csv`, `grammars/a2/a2_grammar_to_lessons.csv`, `grammars/b1/b1_grammar_to_lessons.csv`, `grammars/b2/b2_grammar_to_lessons.csv`, or `grammars/c1/c1_grammar_to_lessons.csv`.
 3. Include every row whose numeric `conversation_id` is less than or equal to the lesson number.
 4. Treat the resulting grammar points as the lesson's permitted grammar inventory.
 5. Do not use a grammar point whose introduction lesson is later than the lesson being written or edited. Rewrite the relevant wording so it uses only the permitted inventory.
@@ -20,12 +20,19 @@ Grammar that is not listed in the CSV is also out of scope unless its use is exp
 
 ## Writing a Grammar Lesson
 
+Keep each course in its own folder under `grammars/`. Use the CSV's
+`conversation_id` for the zero-padded number at both ends of the filename,
+such as `02-articles-02.md`. Topics introduced in the same lesson share the
+number and sort by topic. Use `zz-<topic>` for topics without an assigned
+lesson so they appear last. The importer processes courses and lessons in
+number order.
+
 Use the compact LearnUp format for new and revised grammar lessons at every level. [Check the lesson's grammar scope](#determine-a-lessons-grammar-scope) and read the conversation that introduces the topic.
 
 ### Choose what to teach
 
-1. **Give each topic its own file.** A conversation can introduce more than one topic. A1/1 links to [To be](../grammars/a1-verb-be.md) and [شکل‌های کوتاه در گفت‌وگو](../grammars/a1-contractions.md) separately. Keep the situation, such as meeting someone, as context for the examples.
-2. **Start A1 lessons with a short rule in Persian, then show examples.** At higher levels, a useful example can also open the lesson. Reuse a line from the conversation when it illustrates the point. In [Articles](../grammars/a1-articles.md), comparing “Is it a book?” with “Is it the book?” shows how the listener’s knowledge changes the article.
+1. **Give each topic its own file.** A conversation can introduce more than one topic. A1/1 links to [To be](../grammars/a1/01-verb-be-01.md) and [شکل‌های کوتاه در گفت‌وگو](../grammars/a1/01-contractions-01.md) separately. Keep the situation, such as meeting someone, as context for the examples.
+2. **Start A1 lessons with a short rule in Persian, then show examples.** At higher levels, a useful example can also open the lesson. Reuse a line from the conversation when it illustrates the point. In [Articles](../grammars/a1/02-articles-02.md), comparing “Is it a book?” with “Is it the book?” shows how the listener’s knowledge changes the article.
 3. **Cover the essential forms.** Give each use a short, descriptive Persian heading. Show what changes with the subject, word order, or meaning. Include important exceptions and short answers where relevant. For example, show all three subjects in the *he is / she is / it is* group. Cut repeated explanations, extra reviews, and examples that add no new information.
 4. **Keep it brief.** Aim for 2–3 minutes at A1. Use simple Persian explanations, natural American English examples, and Persian translations that match the speaker and situation. Leave exercises, quizzes, and practice prompts out of grammar files.
 
@@ -35,15 +42,15 @@ Write the Persian explanation as if you’re helping one learner in a friendly c
 
 Give each English example a situation when it helps explain the choice. Keep the form being taught visible. If the lesson compares full forms and contractions, keep both forms and give their shared meaning once.
 
-End with a brief reminder only when it helps learners make a tricky choice or takes pressure off memorizing exceptions. Reuse a familiar example and give one specific takeaway. In [Articles](../grammars/a1-articles.md), the wrapped gift helps learners choose between *a book* and *the book*. In [Past simple](../grammars/a1-past-simple.md), *made* and *didn’t make* give learners a manageable starting point for irregular verbs.
+End with a brief reminder only when it helps learners make a tricky choice or takes pressure off memorizing exceptions. Reuse a familiar example and give one specific takeaway. In [Articles](../grammars/a1/02-articles-02.md), the wrapped gift helps learners choose between *a book* and *the book*. In [Past simple](../grammars/a1/11-past-simple-11.md), *made* and *didn’t make* give learners a manageable starting point for irregular verbs.
 
 Skip the recap when the last example already makes the point. Avoid a repeated sign-off, a new rule or a promise that everything will be easy. These reminders belong in A1 grammar lessons only.
 
 ### Write A1 in Markdown
 
-Use [the Markdown contract](grammar_markdown.md) for every A1 topic. Save one UTF-8 file in `grammars/a1-<topic>.md`. See the [A1 index](../grammars/a1.md) and [Present simple](../grammars/a1-present-simple.md). The importer builds the LearnUp payload in memory. Keep only the Markdown source for each A1 lesson.
+Use [the Markdown contract](grammar_markdown.md) for every A1 topic. Save one UTF-8 file in `grammars/a1/<lesson>-<topic>-<lesson>.md`. See the [A1 index](../grammars/a1/README.md) and [Present simple](../grammars/a1/03-present-simple-03.md). The importer builds the LearnUp payload in memory. Keep only the Markdown source for each A1 lesson.
 
-Put a blank line between cards. Write each example and translation together. This single card from [Articles](../grammars/a1-articles.md) illustrates the format.
+Put a blank line between cards. Write each example and translation together. This single card from [Articles](../grammars/a1/02-articles-02.md) illustrates the format.
 
 ```markdown
 > - EN: Is it a book?
@@ -52,7 +59,7 @@ Put a blank line between cards. Write each example and translation together. Thi
 
 ### Build the JSON for A2 and higher
 
-Save UTF-8 JSON in `grammars/<level>-<topic>.json`. The following rules also describe the generated payload for A1.
+Save UTF-8 JSON in `grammars/<level>/<lesson>-<topic>-<lesson>.json`. The following rules also describe the generated payload for A1.
 
 - In the top-level `grammar` object, match `name` to the CSV, set `levelId` and `order` for the grammar library, and write a short Persian `description`. Estimate `estimatedTimeMinutes` from the finished text. Use `parentGrammarId: 0` for a standalone topic. The CSV's `conversation_id` determines when the topic is introduced.
 - In `grammar.lessons`, number `order` consecutively from 1 across the whole file. Each entry needs `title`, `htmlTag`, `content`, `order`, `language`, and `voiceId`. Use `voiceId: 0` for entries without audio.
@@ -66,7 +73,7 @@ Save UTF-8 JSON in `grammars/<level>-<topic>.json`. The following rules also des
 | One example | Follow one English paragraph with its Persian translation in «…». A brief note can follow the translation. |
 | Related forms or a useful contrast | Put the English sentences in one paragraph separated by `\n`. Follow it immediately with **one** Persian paragraph under the same title. Use one translation per line in the same sequence. LearnUp pairs the lines when the counts match. |
 | Full form and contraction | Put both forms in one English paragraph, full form first. In `I am from France.\nI’m from France.` only the verb form changes. Give the shared Persian meaning once on one line. LearnUp highlights matching *am*, *is*, and *are* pairs automatically. |
-| Dialogue or unrelated examples | Give each turn or independent example its own card and translation. Alternative replies to the same question can share a card, as in [Basic negatives and questions](../grammars/a1-basic-negatives-and-questions.md). |
+| Dialogue or unrelated examples | Give each turn or independent example its own card and translation. Alternative replies to the same question can share a card, as in [Basic negatives and questions](../grammars/a1/05-basic-negatives-and-questions-05.md). |
 
 ### Review the grammar file
 
@@ -83,7 +90,7 @@ Save UTF-8 JSON in `grammars/<level>-<topic>.json`. The following rules also des
 | 3 | Basic sentence order, Present simple |
 | 4 | Prepositions of place and time, Want to and need to |
 | 5 | Basic negatives and questions, Let me and let's |
-| 6 | There is / There are and [Very, really and too](../grammars/a1-very-really-and-too.md) |
+| 6 | There is / There are and [Very, really and too](../grammars/a1/06-very-really-and-too-06.md) |
 | 7 | Adverbs of frequency, Object pronouns |
 | 8 | Question words (wh-) |
 | 9 | Countable and uncountable nouns |
@@ -117,7 +124,7 @@ A topic in the map includes the uses taught in its grammar file. When two topics
 | 3 · Present simple | *Do you …?*, *one* for an item of the same kind and *it* for an identified object | 5 contrasts *do/does* and 7 covers the full object pronoun set. |
 | 4 · Prepositions of place and time | *What time is it?* and location with *Where is …?* | 8 compares questions with *be* and ordinary verbs. |
 | 5 · Let me and let's | *Let me help you*, *Let’s go* | 19 contrasts a joint suggestion with a command. |
-| 6 · [Very, really and too](../grammars/a1-very-really-and-too.md) | *very* and *really* before adjectives, *really want*, and *too* for excess. Earlier *too* in “Nice to meet you too” means “also.” | A2 covers *too … to* and *enough*. |
+| 6 · [Very, really and too](../grammars/a1/06-very-really-and-too-06.md) | *very* and *really* before adjectives, *really want*, and *too* for excess. Earlier *too* in “Nice to meet you too” means “also.” | A2 covers *too … to* and *enough*. |
 | 9 · Countable and uncountable nouns | *a lot of water*, *How much is …?* for prices | 28 compares prices, amounts and numbers, including *a lot of* with plurals. |
 | 22 · I'd like | Polite requests with *I’d like* followed by a noun or *to* and a verb, plus offers with *Would you like …?* and short replies | Other uses of *would* remain outside A1. |
 | 33 · Going to for plans | Personal plans | A2 adds predictions based on evidence. |
@@ -199,7 +206,7 @@ Basic forms of these constructions already introduced at A1, A2, or B1 remain av
 | --- | --- |
 | 1 | Word formation |
 
-Lesson 1 illustrates word formation with the prefix `mis-` in `misleading` and the suffix `-ly` in `frankly`. The remaining C1 topics have no introduction lesson assigned in `grammars/c1_grammar_to_lessons.csv`.
+Lesson 1 illustrates word formation with the prefix `mis-` in `misleading` and the suffix `-ly` in `frankly`. The remaining C1 topics have no introduction lesson assigned in `grammars/c1/c1_grammar_to_lessons.csv`.
 
 Basic forms of these constructions already introduced at A1, A2, B1, or B2 remain available through inheritance; their additional C1 uses need a mapped introduction.
 
@@ -229,7 +236,7 @@ Run this from the repository root to see the grammar permitted for a lesson. Cha
 $lessonNumber = 9
 $level = 'a2'
 
-Import-Csv "grammars/${level}_grammar_to_lessons.csv" |
+Import-Csv "grammars/${level}/${level}_grammar_to_lessons.csv" |
     Where-Object {
         $_.conversation_id -match '^\d+(\.\d+)?$' -and
         [decimal] $_.conversation_id -le $lessonNumber

@@ -21,7 +21,7 @@ Follow [Characters and voices](characters.md). Assign two different speakers fro
 ## 3. Revise the English
 
 1. Identify the situation, what each person knows, and what changes by the end. Keep the original purpose. Give the speakers a reason to talk in the opening turns and a natural place to stop.
-2. Look up the lesson number in the [A1 grammar map](../grammars/a1_grammar_to_lessons.csv). Follow [Grammar Progression](grammar_progression.md) for the structures learners should produce. Give the current grammar point a natural use, such as *at home* and *at nine* for place and time.
+2. Look up the lesson number in the [A1 grammar map](../grammars/a1/a1_grammar_to_lessons.csv). Follow [Grammar Progression](grammar_progression.md) for the structures learners should produce. Give the current grammar point a natural use, such as *at home* and *at nine* for place and time.
 3. Keep the dialogue easy to say aloud. Use everyday American English, short turns, and natural contractions such as “I’m,” “it’s,” and “you’re.” Keep full forms where speech requires them, as in “Yes, I am.”
 4. A slightly advanced line can work when the situation makes its meaning clear. “Let me help you” works early. “Let me help you find it” adds a third verb. Simplify language that needs several new explanations. Using a line in the dialogue does not qualify it as a core expression or move the formal grammar lesson forward.
 5. Read the exchange aloud without the title or summary. Keep useful repetition and vary mechanical exchanges. In A1/5, “Is it on the table?” followed by “Maybe it’s in your bag” gives Sara two different ways to help. Apply the plausibility and wording checks in [Dialogue](dialog.md).
