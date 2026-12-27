@@ -1,7 +1,7 @@
 {
   "level": "a1",
   "lesson": 9,
-  "title": "A New Plant",
+  "title": "A New Job",
   "provider": "elevenlabs",
   "model": "eleven_v4",
   "sample_rate_hz": 24000,
@@ -11,76 +11,52 @@
     {
       "speaker": "A",
       "voice": "bIHbv24MWmeRgasZH58o",
-      "text": "Mia, the new plant is beautiful!",
+      "text": "Sara starts a new job tomorrow.",
       "file": "01.mp3",
       "start_ms": 0,
-      "end_ms": 2995
+      "end_ms": 2481
     },
     {
       "speaker": "B",
-      "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "Thank you!",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "At the cafe near the park?",
       "file": "02.mp3",
-      "start_ms": 3676,
-      "end_ms": 4762
+      "start_ms": 2951,
+      "end_ms": 4846
     },
     {
       "speaker": "A",
       "voice": "bIHbv24MWmeRgasZH58o",
-      "text": "Does it need a lot of water?",
+      "text": "Yes. She starts early, at seven every morning.",
       "file": "03.mp3",
-      "start_ms": 5337,
-      "end_ms": 6924
+      "start_ms": 5553,
+      "end_ms": 9539
     },
     {
       "speaker": "B",
-      "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "No, it’s easy to take care of. I water it once a week.",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "Seven? She usually gets up at nine!",
       "file": "04.mp3",
-      "start_ms": 7714,
-      "end_ms": 12473
+      "start_ms": 10186,
+      "end_ms": 13366
     },
     {
       "speaker": "A",
       "voice": "bIHbv24MWmeRgasZH58o",
-      "text": "Where’s it from?",
+      "text": "I know. I need to call her at six.",
       "file": "05.mp3",
-      "start_ms": 13110,
-      "end_ms": 14171
+      "start_ms": 14058,
+      "end_ms": 17277
     },
     {
       "speaker": "B",
-      "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "The local market.",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "You? You always sleep until ten!",
       "file": "06.mp3",
-      "start_ms": 15017,
-      "end_ms": 16337
-    },
-    {
-      "speaker": "A",
-      "voice": "bIHbv24MWmeRgasZH58o",
-      "text": "How much is a small one?",
-      "file": "07.mp3",
-      "start_ms": 17024,
-      "end_ms": 18578
-    },
-    {
-      "speaker": "B",
-      "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "Five dollars.",
-      "file": "08.mp3",
-      "start_ms": 19435,
-      "end_ms": 20606
-    },
-    {
-      "speaker": "A",
-      "voice": "bIHbv24MWmeRgasZH58o",
-      "text": "Great! I want one for the garden.",
-      "file": "09.mp3",
-      "start_ms": 21304,
-      "end_ms": 24116
+      "start_ms": 17963,
+      "end_ms": 21203
     }
   ],
-  "fingerprint": "44e3f308488a1acc3865f7ff3024ea946c12abc3c538a4aa640df869fc6bdb15",
-  "duration_ms": 24116
+  "fingerprint": "4c5c429a8a788859d50b1e63f0d40b73a1da2a7d09a6948f4021431a6dd87bb9",
+  "duration_ms": 21203
 }

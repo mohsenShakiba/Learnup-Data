@@ -1,102 +1,112 @@
 [
   {
     "Type": 1,
-    "Question": "نان",
+    "Question": "دانشمند",
+    "Explanation": "به کسی که کار علمی و پژوهشی انجام می‌ده می‌گیم scientist یعنی «دانشمند».",
     "Options": [
-      {"Text": "key", "IsCorrect": false},
-      {"Text": "bread", "IsCorrect": true},
-      {"Text": "class", "IsCorrect": false},
-      {"Text": "museum", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "I love ___ books.",
-    "Options": [
-      {"Text": "reading", "IsCorrect": true},
-      {"Text": "reads", "IsCorrect": false},
-      {"Text": "to reading", "IsCorrect": false},
-      {"Text": "am reading", "IsCorrect": false}
+      {"Text": "scientist", "IsCorrect": true},
+      {"Text": "pen", "IsCorrect": false},
+      {"Text": "bus", "IsCorrect": false},
+      {"Text": "park", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "شغل",
+    "Question": "پرداخت کردن",
+    "Explanation": "فعل pay یعنی «پرداخت کردن». «I’ll pay for lunch» یعنی «پول ناهار رو من می‌دم».",
     "Options": [
-      {"Text": "paper", "IsCorrect": false},
-      {"Text": "job", "IsCorrect": true},
-      {"Text": "desk", "IsCorrect": false},
-      {"Text": "family", "IsCorrect": false}
+      {"Text": "rest", "IsCorrect": false},
+      {"Text": "pay", "IsCorrect": true},
+      {"Text": "draw", "IsCorrect": false},
+      {"Text": "wash", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I’m going to ___ banana bread on Sunday.",
+    "Question": "Does she ___ like her mother?",
+    "Explanation": "وقتی سؤال با Does شروع می‌شه، فعل look ساده می‌مونه. «look like» یعنی «شبیه کسی بودن».",
     "Options": [
-      {"Text": "making", "IsCorrect": false},
-      {"Text": "made", "IsCorrect": false},
-      {"Text": "makes", "IsCorrect": false},
-      {"Text": "make", "IsCorrect": true}
+      {"Text": "looked", "IsCorrect": false},
+      {"Text": "looking", "IsCorrect": false},
+      {"Text": "looks", "IsCorrect": false},
+      {"Text": "look", "IsCorrect": true}
     ]
   },
   {
     "Type": 1,
-    "Question": "خواندن",
+    "Question": "فرزند دختر",
+    "Explanation": "کلمهٔ daughter یعنی «فرزند دختر». «their daughter» یعنی «دخترشون».",
     "Options": [
-      {"Text": "pay", "IsCorrect": false},
-      {"Text": "read", "IsCorrect": true},
-      {"Text": "sleep", "IsCorrect": false},
-      {"Text": "have", "IsCorrect": false}
+      {"Text": "daughter", "IsCorrect": true},
+      {"Text": "phone", "IsCorrect": false},
+      {"Text": "hour", "IsCorrect": false},
+      {"Text": "coat", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "How ___ do you watch movies? Every night.",
+    "Question": "They’re looking at ___ now.",
+    "Explanation": "اون‌ها دارن به ما نگاه می‌کنن. بعد از at برای گفتن «ما» از شکل مفعولی we یعنی us استفاده می‌کنیم.",
     "Options": [
-      {"Text": "many", "IsCorrect": false},
-      {"Text": "long", "IsCorrect": false},
-      {"Text": "often", "IsCorrect": true},
-      {"Text": "old", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Let’s ___ together!",
-    "Options": [
-      {"Text": "to cook", "IsCorrect": false},
-      {"Text": "cooked", "IsCorrect": false},
-      {"Text": "cook", "IsCorrect": true},
-      {"Text": "cooks", "IsCorrect": false}
+      {"Text": "they", "IsCorrect": false},
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "us", "IsCorrect": true},
+      {"Text": "our", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "hobby",
+    "Question": "dress",
+    "Explanation": "کلمهٔ dress اینجا اسم لباسه و یعنی «پیراهن زنانه». «a pink dress» یعنی «یه پیراهن زنانهٔ صورتی».",
     "Options": [
-      {"Text": "سرگرمی", "IsCorrect": true},
-      {"Text": "معلم", "IsCorrect": false},
-      {"Text": "تلفن", "IsCorrect": false},
-      {"Text": "ساندویچ", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "scientist",
-    "Options": [
-      {"Text": "سن", "IsCorrect": false},
-      {"Text": "خودکار", "IsCorrect": false},
-      {"Text": "شکر", "IsCorrect": false},
-      {"Text": "دانشمند", "IsCorrect": true}
+      {"Text": "مبل", "IsCorrect": false},
+      {"Text": "دوربین", "IsCorrect": false},
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "پیراهن زنانه", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "___ you like cooking?",
+    "Question": "Who ___ the woman in pink?",
+    "Explanation": "عبارت «the woman in pink» به یه نفر اشاره می‌کنه. برای پرسیدن اینکه اون خانم کیه، می‌گیم «Who is».",
     "Options": [
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Is", "IsCorrect": false},
-      {"Text": "Do", "IsCorrect": true},
-      {"Text": "Does", "IsCorrect": false}
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "does", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Their daughter ___ wearing a pink dress.",
+    "Explanation": "اینجا فقط یه نفر لباس صورتی پوشیده. چون daughter مفرده، قبل از wearing از is استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "does", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The woman next to ___ is his wife.",
+    "Explanation": "بعد از «next to» شکل مفعولی ضمیر میاد. شکل مفعولی he می‌شه him و «next to him» یعنی «کنار اون».",
+    "Options": [
+      {"Text": "she", "IsCorrect": false},
+      {"Text": "him", "IsCorrect": true},
+      {"Text": "they", "IsCorrect": false},
+      {"Text": "he", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "beach",
+    "Explanation": "کلمهٔ beach یعنی «ساحل». «at the beach» یعنی «کنار دریا».",
+    "Options": [
+      {"Text": "سوپ", "IsCorrect": false},
+      {"Text": "ساحل", "IsCorrect": true},
+      {"Text": "آب", "IsCorrect": false},
+      {"Text": "میز تحریر", "IsCorrect": false}
     ]
   }
 ]

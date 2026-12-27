@@ -1,25 +1,25 @@
-A Bag and an Umbrella
+We Missed the Bus
 
-سارا دیروز کیفش رو روی میز دوستش جا گذاشته.
+سارا و سَم توی ایستگاه اتوبوسن و فقط نیم ساعت تا شروع کلاس وقت دارن.
 
-A: Sara, you left your bag on my desk yesterday.
-B: Thanks! Did you see my umbrella?
-A: The black one?
-B: Yes. Where was it?
-A: Under my desk. Here you go.
-B: Let me buy you a coffee.
-A: Only a coffee? I brought your bag and your umbrella!
-B: OK, a coffee and a piece of cake!
+A: Sam, we missed the bus!
+B: You said four! It’s only three fifty.
+A: I’m sorry. I made a mistake. It left five minutes ago.
+B: When does the next one come?
+A: In an hour.
+B: Class starts in thirty minutes!
+A: Should we take a taxi?
+B: Yes. There’s one near the bus stop.
 
-A: سارا، دیروز کیفت رو روی میزم جا گذاشتی.
-B: ممنون! چترم رو هم دیدی؟
-A: همون مشکیه؟
-B: آره. کجا بود؟
-A: زیر میزم. بیا، اینم چترت.
-B: بذار یه قهوه برات بخرم.
-A: فقط یه قهوه؟ هم کیفت رو آوردم، هم چترت رو!
-B: باشه، یه قهوه و یه تیکه کیک!
+A: سَم، از اتوبوس جا موندیم!
+B: تو گفتی ساعت چهار! الان تازه سه و پنجاه دقیقه‌ست.
+A: ببخشید، اشتباه کردم. پنج دقیقه پیش رفت.
+B: اتوبوس بعدی کِی میاد؟
+A: یه ساعت دیگه.
+B: کلاس نیم ساعت دیگه شروع می‌شه!
+A: تاکسی بگیریم؟
+B: آره، یکی نزدیک ایستگاه اتوبوسه.
 
-Vocabulary: black, bring, buy, desk, OK, piece, see, umbrella, under, yesterday
-Core Vocabs: whose, my, your, his, her, our, their, desk, umbrella, over, under, behind, give, thank, please, piece
-Speakers: A=Alex, B=Sara
+Vocabulary: ago, bus, come, leave, make, minute, miss, mistake, only, say, stop, taxi
+Core Vocabs: bus, stop, line, taxi, ticket, driver, bike, bicycle, miss, arrive, leave, clock, second, minute, ago, mistake, I'm sorry
+Speakers: A=Sara, B=Sam

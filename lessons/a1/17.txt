@@ -1,25 +1,31 @@
-Outside Without a Key
+Dinner at Mia’s House
 
-یکی از دوستای سَم پشت در مونده و بهش زنگ می‌زنه.
+سَم برای شام خونه‌ی میا دعوته، ولی باید برای کلاس فردا هم تمرین کنه.
 
-A: Sam, are you home? I can’t get into my house.
-B: What happened?
-A: I left my keys on the kitchen table. I can see them through the window!
-B: Does your mom have a key?
-A: Yes, but she’s at work until nine.
-B: It’s cold outside. Do you want to wait at my house?
-A: Yes, please. I’m really cold.
-B: I’ll make you a cup of tea.
+A: Sam, will you be at Mia’s house for dinner tonight?
+B: Maybe. I need to practice for tomorrow’s English lesson.
+A: Why don’t we study together first?
+B: Where? The library closes at five.
+A: At my house.
+B: Where do you live?
+A: On Park Street. Mia lives next door.
+B: OK. What time is dinner?
+A: We need to be at Mia’s house at eight.
+B: Let’s study at five.
+A: Great! See you then.
 
-A: سَم، خونه‌ای؟ نمی‌تونم برم توی خونه‌مون.
-B: چی شده؟
-A: کلیدام رو روی میز آشپزخونه جا گذاشتم. از پشت پنجره می‌بینمشون!
-B: مامانت کلید داره؟
-A: آره، ولی تا ساعت نُه سر کاره.
-B: بیرون سرده. می‌خوای بیای خونه‌ی من منتظر بمونی؟
-A: آره، ممنون. خیلی سردمه.
-B: برات یه فنجون چای درست می‌کنم.
+A: سَم، امشب برای شام خونه‌ی میا هستی؟
+B: شاید. باید برای کلاس انگلیسی فردا تمرین کنم.
+A: چطوره اول با هم درس بخونیم؟
+B: کجا؟ کتابخونه ساعت پنج می‌بنده.
+A: خونه‌ی من.
+B: کجا زندگی می‌کنی؟
+A: خیابون پارک. میا همسایه‌ی دیواربه‌دیوارمونه.
+B: باشه. شام ساعت چنده؟
+A: ساعت هشت باید خونه‌ی میا باشیم.
+B: بیا ساعت پنج با هم درس بخونیم.
+A: عالیه! پس همون موقع می‌بینمت.
 
-Vocabulary: cup, happen, into, key, kitchen, mom, outside, tea, them, through, wait
-Core Vocabs: happen, key, get, kitchen, in, out, inside, outside, into, through, mom, dad, wait
-Speakers: A=Mia, B=Sam
+Vocabulary: be, close, dinner, house, lesson, library, live, practice, street, study, then, together
+Core Vocabs: lesson, study, group, partner, together, library, close, book, word, sentence, write, spell, history, art, house, live
+Speakers: A=Alex, B=Sam

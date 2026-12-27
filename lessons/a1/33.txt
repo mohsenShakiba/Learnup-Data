@@ -1,33 +1,33 @@
-A Weekend Trip
+Beach Weather
 
-سَم و میا برای آخر هفته برنامه‌ی سفر دارن و سَم از الکس می‌خواد باهاشون بیاد.
+سارا و سَم تلفنی درباره‌ی هوای شهرهاشون حرف می‌زنن.
 
-A: Alex, Mia and I are going to take a short trip this weekend. Want to come?
-B: Maybe. Where are you going?
-A: To a small town just north of here.
-B: Are you going to drive?
-A: No, we’re going to take the train. It’s only an hour.
-B: What are you going to do there?
-A: We’re going to visit the gardens and take a boat ride on the river.
-B: And where are we going to eat?
-A: There’s a restaurant by the river. You can see the mountains from there.
-B: Great! I’ll come.
-A: Are you looking at photos of the town?
-B: No, I’m looking at the menu!
+A: Sam, how’s the weather?
+B: It’s snowing here!
+A: Are you cold?
+B: A little. How’s the weather in your city?
+A: It’s nice and warm! I’m wearing shorts and a T-shirt.
+B: Shorts? I’m wearing two sweaters and a coat!
+A: I’m going for a walk on the beach this afternoon.
+B: I miss the beach so much!
+A: And then I’ll go for a swim.
+B: Sara, please!
+A: What?
+B: Can we talk about something else?
 
-A: الکس، من و میا قراره این آخر هفته بریم یه سفر کوتاه. تو هم میای؟
-B: شاید. کجا می‌رین؟
-A: یه شهر کوچیک، یه کم شمال‌تر از اینجا.
-B: قراره با ماشین برین؟
-A: نه، قراره با قطار بریم. فقط یه ساعت راهه.
-B: اونجا قراره چی کار کنین؟
-A: قراره بریم باغ‌ها رو ببینیم و بعدش هم روی رودخونه قایق‌سواری کنیم.
-B: خب، کجا قراره غذا بخوریم؟
-A: کنار رودخونه یه رستوران هست. از اونجا می‌تونی کوه‌ها رو ببینی.
-B: عالیه! منم میام.
-A: داری عکس‌های شهر رو نگاه می‌کنی؟
-B: نه، دارم منوی رستوران رو نگاه می‌کنم!
+A: سَم، هوا چطوره؟
+B: اینجا داره برف میاد!
+A: سردته؟
+B: یه کم. هوای شهر شما چطوره؟
+A: هوا خیلی خوب و گرمه! من شلوارک و تی‌شرت پوشیدم.
+B: شلوارک؟ من دو تا پلیور و یه پالتو پوشیدم!
+A: امروز بعدازظهر می‌رم لب ساحل قدم بزنم.
+B: خیلی دلم برای ساحل تنگ شده!
+A: بعدشم می‌رم شنا.
+B: سارا، تو رو خدا!
+A: چیه؟
+B: می‌شه درباره‌ی یه چیز دیگه حرف بزنیم؟
 
-Vocabulary: boat, drive, menu, north, ride, town, train, trip, visit
-Core Vocabs: trip, town, city, country, map, north, south, east, west, drive, train, boat, ride, mile, fast, slow, visit, museum, island
-Speakers: A=Sam, B=Alex
+Vocabulary: afternoon, beach, city, coat, shorts, snow, swim, t-shirt, talk, walk, warm, weather
+Core Vocabs: weather, sun, snow, spring, summer, fall, winter, cold, cool, warm, hot, shorts, beach, sea, walk, swim, swimming, pool
+Speakers: A=Sara, B=Sam

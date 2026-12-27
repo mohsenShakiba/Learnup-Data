@@ -1,102 +1,112 @@
 [
   {
     "Type": 3,
-    "Question": "Look at the spider. ___ legs are long.",
+    "Question": "We’re going to ___ at the hotel.",
+    "Explanation": "برای گفتن برنامهٔ آینده، بعد از «going to» شکل سادهٔ eat رو میاریم.",
     "Options": [
-      {"Text": "They", "IsCorrect": false},
-      {"Text": "It", "IsCorrect": false},
-      {"Text": "Its", "IsCorrect": true},
-      {"Text": "It’s", "IsCorrect": false}
+      {"Text": "ate", "IsCorrect": false},
+      {"Text": "eats", "IsCorrect": false},
+      {"Text": "eating", "IsCorrect": false},
+      {"Text": "eat", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "Please ___ it outside.",
+    "Question": "When are you ___ back?",
+    "Explanation": "برای پرسیدن زمان برگشت، از حال استمراری استفاده می‌کنیم. بعد از «When are you» می‌گیم «coming back».",
     "Options": [
-      {"Text": "to take", "IsCorrect": false},
-      {"Text": "taking", "IsCorrect": false},
-      {"Text": "takes", "IsCorrect": false},
-      {"Text": "take", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "paper",
-    "Options": [
-      {"Text": "ناهار", "IsCorrect": false},
-      {"Text": "اشتباه", "IsCorrect": false},
-      {"Text": "صفحهٔ نمایش", "IsCorrect": false},
-      {"Text": "کاغذ", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "ترسیده",
-    "Options": [
-      {"Text": "afraid", "IsCorrect": true},
-      {"Text": "tired", "IsCorrect": false},
-      {"Text": "dirty", "IsCorrect": false},
-      {"Text": "late", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Can I have a piece ___ paper?",
-    "Options": [
-      {"Text": "on", "IsCorrect": false},
-      {"Text": "of", "IsCorrect": true},
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "to", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "There ___ a photo on the wall.",
-    "Options": [
-      {"Text": "is", "IsCorrect": true},
-      {"Text": "be", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "meeting",
-    "Options": [
-      {"Text": "پیراهن زنانه", "IsCorrect": false},
-      {"Text": "شغل", "IsCorrect": false},
-      {"Text": "جلسه", "IsCorrect": true},
-      {"Text": "بزرگسال", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "wall",
-    "Options": [
-      {"Text": "نویسنده", "IsCorrect": false},
-      {"Text": "زمان", "IsCorrect": false},
-      {"Text": "دیوار", "IsCorrect": true},
-      {"Text": "شام", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Could you ___ upstairs, please?",
-    "Options": [
-      {"Text": "come", "IsCorrect": true},
-      {"Text": "comes", "IsCorrect": false},
+      {"Text": "coming", "IsCorrect": true},
+      {"Text": "come", "IsCorrect": false},
       {"Text": "came", "IsCorrect": false},
-      {"Text": "coming", "IsCorrect": false}
+      {"Text": "comes", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The kids ___ staying with my parents.",
+    "Explanation": "چون kids جمعه، برای ساختن حال استمراری قبل از staying از are استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "do", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "plane",
+    "Explanation": "کلمهٔ plane یعنی «هواپیما». «The plane landed» یعنی «هواپیما فرود اومد».",
+    "Options": [
+      {"Text": "پارک", "IsCorrect": false},
+      {"Text": "خانه", "IsCorrect": false},
+      {"Text": "هواپیما", "IsCorrect": true},
+      {"Text": "جلسه", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you like swimming?",
+    "Explanation": "اینجا دربارهٔ علاقه به شنا می‌پرسیم. برای سؤال حال ساده با you و فعل like سؤال رو با Do شروع می‌کنیم.",
+    "Options": [
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Do", "IsCorrect": true},
+      {"Text": "Is", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "What time did the plane ___?",
+    "Explanation": "چون did گذشته رو نشون می‌ده، بعد از «the plane» شکل سادهٔ land به معنی «فرود اومدن» میاد.",
+    "Options": [
+      {"Text": "landing", "IsCorrect": false},
+      {"Text": "lands", "IsCorrect": false},
+      {"Text": "landed", "IsCorrect": false},
+      {"Text": "land", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "beach",
+    "Explanation": "کلمهٔ beach یعنی «ساحل». «at the beach» یعنی «کنار دریا».",
+    "Options": [
+      {"Text": "خانه", "IsCorrect": false},
+      {"Text": "ساحل", "IsCorrect": true},
+      {"Text": "کفش", "IsCorrect": false},
+      {"Text": "سالاد", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "message",
+    "Explanation": "کلمهٔ message یعنی «پیام». «send a message» یعنی «پیام فرستادن».",
+    "Options": [
+      {"Text": "پیام", "IsCorrect": true},
+      {"Text": "عکس", "IsCorrect": false},
+      {"Text": "صورت‌حساب", "IsCorrect": false},
+      {"Text": "کیف", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "ساحل",
+    "Question": "شنا کردن",
+    "Explanation": "فعل swim یعنی «شنا کردن». «I can swim» یعنی «می‌تونم شنا کنم».",
     "Options": [
-      {"Text": "library", "IsCorrect": false},
-      {"Text": "beach", "IsCorrect": true},
-      {"Text": "sofa", "IsCorrect": false},
-      {"Text": "sweater", "IsCorrect": false}
+      {"Text": "drive", "IsCorrect": false},
+      {"Text": "swim", "IsCorrect": true},
+      {"Text": "stand", "IsCorrect": false},
+      {"Text": "need", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "فرودگاه",
+    "Explanation": "فرودگاه جاییه که هواپیماها بلند می‌شن و فرود میان. «at the airport» یعنی «توی فرودگاه».",
+    "Options": [
+      {"Text": "apartment", "IsCorrect": false},
+      {"Text": "hotel", "IsCorrect": false},
+      {"Text": "airport", "IsCorrect": true},
+      {"Text": "restaurant", "IsCorrect": false}
     ]
   }
 ]

@@ -1,31 +1,39 @@
-Six in the Morning?
+Too Many Tomatoes
 
-سارا می‌خواد با سَم بره باشگاه و ازش می‌پرسه معمولاً کِی می‌ره.
+میا می‌خواد بدونه سَم برای سالاد چند تا گوجه‌فرنگی لازم داره.
 
-A: Sam, how often do you go to the gym?
-B: Twice a week, on Tuesdays and Thursdays.
-A: I need to exercise more. Can I come with you on Tuesday?
-B: Of course! Let’s meet there at six.
-A: Great! I finish work at five.
-B: Sara, I mean six in the morning.
-A: Oh. Is the gym open on weekends?
-B: Yes, from eight to twelve on Saturday and Sunday.
-A: How about Saturday at ten?
-B: OK, but it’s usually busy then.
-A: It’s better than waking up at five!
+A: Sam, how many tomatoes do you need for the salad?
+B: Six. Why?
+A: The supermarket just sent us six large boxes of tomatoes!
+B: Six boxes? Oh no! I only wanted six tomatoes!
+A: What can we do with all these tomatoes?
+B: Let’s make tomato soup.
+A: Is it hard to make?
+B: No, it’s easy. I’ll wash the tomatoes. Can you cut them?
+A: Then what?
+B: We cook them with a little water and salt.
+A: How much time does it take?
+B: About four hours.
+A: But that’s a lot of tomatoes! It’ll take all night!
+B: Well, we can have soup for breakfast!
+A: Oh no!
 
-A: سَم، چند وقت یه بار می‌ری باشگاه؟
-B: هفته‌ای دو بار، سه‌شنبه‌ها و پنج‌شنبه‌ها.
-A: باید بیشتر ورزش کنم. می‌تونم سه‌شنبه باهات بیام؟
-B: حتماً! ساعت شیش اونجا همدیگه رو ببینیم.
-A: عالیه! کارم ساعت پنج تموم می‌شه.
-B: سارا، منظورم شیش صبحه.
-A: اِ! آخر هفته‌ها باشگاه بازه؟
-B: آره، شنبه‌ها و یکشنبه‌ها از هشت تا دوازده.
-A: شنبه ساعت ده چطوره؟
-B: باشه، ولی اون موقع معمولاً شلوغه.
-A: از ساعت پنج بیدار شدن که بهتره!
+A: سَم، برای سالاد چند تا گوجه‌فرنگی لازم داری؟
+B: شیش تا. چطور مگه؟
+A: سوپرمارکت همین الان شیش تا جعبه‌ی بزرگ گوجه‌فرنگی برامون فرستاد!
+B: شیش تا جعبه؟ وای نه! من فقط شیش تا گوجه می‌خواستم!
+A: با این همه گوجه چی کار کنیم؟
+B: بیا سوپ گوجه درست کنیم.
+A: درست کردنش سخته؟
+B: نه، آسونه. من گوجه‌ها رو می‌شورم. تو می‌تونی خردشون کنی؟
+A: بعدش چی؟
+B: با یه کم آب و نمک می‌پزیمشون.
+A: چقدر طول می‌کشه؟
+B: حدود چهار ساعت.
+A: ولی گوجه‌ها خیلی زیادن! تا صبح طول می‌کشه!
+B: خب، می‌تونیم برای صبحونه سوپ بخوریم!
+A: وای نه!
 
-Vocabulary: busy, exercise, gym, mean, often, Saturday, Sunday, Thursday, Tuesday, twice, wake, weekend
-Core Vocabs: gym, exercise, run, sport, strong, weak, week, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, weekend, once, twice, mean, wake, busy
-Speakers: A=Sara, B=Sam
+Vocabulary: breakfast, cook, cut, hard, large, many, salt, soup, supermarket, tomato
+Core Vocabs: supermarket, tomato, salt, pepper, soup, many, few, lot, pound, less, most, fill, full, empty, cut, about
+Speakers: A=Mia, B=Sam

@@ -1,102 +1,112 @@
 [
   {
     "Type": 1,
-    "Question": "دانشمند",
+    "Question": "آپارتمان",
+    "Explanation": "کلمهٔ apartment یعنی «آپارتمان». «a new apartment» یعنی «یه آپارتمان جدید».",
     "Options": [
-      {"Text": "scientist", "IsCorrect": true},
-      {"Text": "pen", "IsCorrect": false},
-      {"Text": "bus", "IsCorrect": false},
-      {"Text": "park", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "پرداخت کردن",
-    "Options": [
-      {"Text": "rest", "IsCorrect": false},
-      {"Text": "pay", "IsCorrect": true},
-      {"Text": "draw", "IsCorrect": false},
-      {"Text": "wash", "IsCorrect": false}
+      {"Text": "house", "IsCorrect": false},
+      {"Text": "street", "IsCorrect": false},
+      {"Text": "restaurant", "IsCorrect": false},
+      {"Text": "apartment", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "Does she ___ like her mother?",
+    "Question": "Do you like cooking? Yes, I ___.",
+    "Explanation": "سؤال با «Do you» شروع شده. برای جواب کوتاه مثبت دربارهٔ خودمون می‌گیم «Yes, I do».",
     "Options": [
-      {"Text": "looked", "IsCorrect": false},
-      {"Text": "looking", "IsCorrect": false},
-      {"Text": "looks", "IsCorrect": false},
-      {"Text": "look", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "فرزند دختر",
-    "Options": [
-      {"Text": "daughter", "IsCorrect": true},
-      {"Text": "phone", "IsCorrect": false},
-      {"Text": "hour", "IsCorrect": false},
-      {"Text": "coat", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "They’re looking at ___ now.",
-    "Options": [
-      {"Text": "they", "IsCorrect": false},
-      {"Text": "we", "IsCorrect": false},
-      {"Text": "us", "IsCorrect": true},
-      {"Text": "our", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "dress",
-    "Options": [
-      {"Text": "مبل", "IsCorrect": false},
-      {"Text": "دوربین", "IsCorrect": false},
-      {"Text": "کتاب", "IsCorrect": false},
-      {"Text": "پیراهن زنانه", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Who ___ the woman in pink?",
-    "Options": [
-      {"Text": "is", "IsCorrect": true},
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "does", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Their daughter ___ wearing a pink dress.",
-    "Options": [
-      {"Text": "are", "IsCorrect": false},
       {"Text": "am", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": true},
+      {"Text": "did", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": true},
       {"Text": "does", "IsCorrect": false}
     ]
   },
   {
-    "Type": 3,
-    "Question": "The woman next to ___ is his wife.",
+    "Type": 1,
+    "Question": "روزی که سر کار نمی‌ری",
+    "Explanation": "عبارت «day off» یعنی روزی که لازم نیست بری سر کار. «Saturday is my day off» یعنی «شنبه روز تعطیلمه».",
     "Options": [
-      {"Text": "she", "IsCorrect": false},
-      {"Text": "him", "IsCorrect": true},
-      {"Text": "they", "IsCorrect": false},
-      {"Text": "he", "IsCorrect": false}
+      {"Text": "job", "IsCorrect": false},
+      {"Text": "week", "IsCorrect": false},
+      {"Text": "day off", "IsCorrect": true},
+      {"Text": "night", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’d ___ the chicken, please.",
+    "Explanation": "برای سفارش مؤدبانه از «I’d like» استفاده می‌کنیم. اینجا یعنی «لطفاً برای من مرغ بیارین».",
+    "Options": [
+      {"Text": "like", "IsCorrect": true},
+      {"Text": "likes", "IsCorrect": false},
+      {"Text": "liking", "IsCorrect": false},
+      {"Text": "liked", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’m ___ to a new apartment.",
+    "Explanation": "اینجا I’m یعنی I am. برای ساختن moving حرف e آخر move رو برمی‌داریم و ing اضافه می‌کنیم.",
+    "Options": [
+      {"Text": "moving", "IsCorrect": true},
+      {"Text": "moves", "IsCorrect": false},
+      {"Text": "move", "IsCorrect": false},
+      {"Text": "moved", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How ___ do you go to the gym? Twice a week.",
+    "Explanation": "جواب «Twice a week» یعنی «هفته‌ای دو بار». برای پرسیدن اینکه هر چند وقت یه بار باشگاه می‌ری، از «How often» استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "old", "IsCorrect": false},
+      {"Text": "many", "IsCorrect": false},
+      {"Text": "long", "IsCorrect": false},
+      {"Text": "often", "IsCorrect": true}
     ]
   },
   {
     "Type": 2,
-    "Question": "beach",
+    "Question": "plan",
+    "Explanation": "کلمهٔ plan اینجا اسمه و یعنی «برنامه». «What’s the plan?» یعنی «برنامه چیه؟»",
     "Options": [
-      {"Text": "سوپ", "IsCorrect": false},
-      {"Text": "ساحل", "IsCorrect": true},
-      {"Text": "آب", "IsCorrect": false},
-      {"Text": "میز تحریر", "IsCorrect": false}
+      {"Text": "سفر", "IsCorrect": false},
+      {"Text": "برنامه", "IsCorrect": true},
+      {"Text": "عکس", "IsCorrect": false},
+      {"Text": "دوربین", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "What are you going to ___ on Saturday?",
+    "Explanation": "بعد از «going to» شکل سادهٔ فعل میاد. «What are you going to do?» یعنی «قراره چی کار کنی؟»",
+    "Options": [
+      {"Text": "doing", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": true},
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "did", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "مبل",
+    "Explanation": "کلمهٔ sofa یعنی «مبل» یا «کاناپه». «on the sofa» یعنی «روی مبل».",
+    "Options": [
+      {"Text": "camera", "IsCorrect": false},
+      {"Text": "sofa", "IsCorrect": true},
+      {"Text": "movie", "IsCorrect": false},
+      {"Text": "desk", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "nothing",
+    "Explanation": "کلمهٔ nothing یعنی «هیچی». «There’s nothing in the box» یعنی «توی جعبه هیچی نیست».",
+    "Options": [
+      {"Text": "همه‌چیز", "IsCorrect": false},
+      {"Text": "همه", "IsCorrect": false},
+      {"Text": "یه چیزی", "IsCorrect": false},
+      {"Text": "هیچی", "IsCorrect": true}
     ]
   }
 ]

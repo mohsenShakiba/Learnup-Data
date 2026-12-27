@@ -1,102 +1,112 @@
 [
   {
-    "Type": 3,
-    "Question": "The water in the glass ___ cold.",
+    "Type": 1,
+    "Question": "نزدیک",
+    "Explanation": "برای گفتن اینکه چیزی به جایی نزدیکه، از near استفاده می‌کنیم. «near here» یعنی «نزدیک اینجا».",
     "Options": [
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": true},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": false}
+      {"Text": "new", "IsCorrect": false},
+      {"Text": "near", "IsCorrect": true},
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "good", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "garden",
+    "Question": "name",
+    "Explanation": "کلمهٔ name یعنی «اسم». برای پرسیدن اسم کسی می‌گی «What’s your name?»",
     "Options": [
-      {"Text": "کیف", "IsCorrect": false},
-      {"Text": "کتاب", "IsCorrect": false},
-      {"Text": "خانه", "IsCorrect": false},
-      {"Text": "باغچه", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "I need two ___ of water.",
-    "Options": [
-      {"Text": "glass", "IsCorrect": false},
-      {"Text": "glasses", "IsCorrect": true},
-      {"Text": "a glass", "IsCorrect": false},
-      {"Text": "water", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "تولد",
-    "Options": [
-      {"Text": "birthday", "IsCorrect": true},
-      {"Text": "table", "IsCorrect": false},
-      {"Text": "book", "IsCorrect": false},
-      {"Text": "job", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "How ___ is a small plant? Five dollars.",
-    "Options": [
-      {"Text": "long", "IsCorrect": false},
-      {"Text": "old", "IsCorrect": false},
-      {"Text": "much", "IsCorrect": true},
-      {"Text": "often", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Where ___ the plants from?",
-    "Options": [
-      {"Text": "does", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "She ___ the plant once a week.",
-    "Options": [
-      {"Text": "waters", "IsCorrect": true},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "to water", "IsCorrect": false},
-      {"Text": "water", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "آب",
-    "Options": [
-      {"Text": "class", "IsCorrect": false},
-      {"Text": "park", "IsCorrect": false},
-      {"Text": "water", "IsCorrect": true},
-      {"Text": "hour", "IsCorrect": false}
+      {"Text": "اسم", "IsCorrect": true},
+      {"Text": "کافه", "IsCorrect": false},
+      {"Text": "پارک", "IsCorrect": false},
+      {"Text": "کلاس", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "good",
+    "Question": "early",
+    "Explanation": "وقتی زود به جایی می‌رسی، می‌تونی بگی «I’m early» یعنی «زود رسیدم».",
     "Options": [
-      {"Text": "سبز", "IsCorrect": false},
-      {"Text": "خوب", "IsCorrect": true},
-      {"Text": "زود", "IsCorrect": false},
+      {"Text": "خوب", "IsCorrect": false},
+      {"Text": "جدید", "IsCorrect": false},
+      {"Text": "زود", "IsCorrect": true},
       {"Text": "دیر", "IsCorrect": false}
     ]
   },
   {
-    "Type": 2,
-    "Question": "plant",
+    "Type": 3,
+    "Question": "Sara needs ___ early.",
+    "Explanation": "بعد از needs برای گفتن کاری که لازمه انجام بشه، to میاد. «needs to get up» یعنی «لازمه از خواب بلند بشه».",
     "Options": [
-      {"Text": "کیف", "IsCorrect": false},
-      {"Text": "پارک", "IsCorrect": false},
-      {"Text": "گیاه", "IsCorrect": true},
-      {"Text": "خودکار", "IsCorrect": false}
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "gets up", "IsCorrect": false},
+      {"Text": "to get up", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sara usually ___ up at nine.",
+    "Explanation": "کلمهٔ usually می‌گه سارا معمولاً این کار رو می‌کنه. برای Sara توی حال ساده، get up می‌شه gets up.",
+    "Options": [
+      {"Text": "to get", "IsCorrect": false},
+      {"Text": "get", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "gets", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "شغل",
+    "Explanation": "کلمهٔ job یعنی «شغل». «a new job» یعنی «یه شغل جدید».",
+    "Options": [
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "writer", "IsCorrect": false},
+      {"Text": "job", "IsCorrect": true},
+      {"Text": "time", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "sleep",
+    "Explanation": "فعل sleep یعنی «خوابیدن». «I need to sleep» یعنی «باید بخوابم».",
+    "Options": [
+      {"Text": "کمک کردن", "IsCorrect": false},
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "خوابیدن", "IsCorrect": true},
+      {"Text": "زنگ زدن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We’re here. Do you need ___?",
+    "Explanation": "توی جملهٔ اول we یعنی «ما». وقتی می‌پرسیم «به ما نیاز داری؟»، بعد از need شکل مفعولی we یعنی us میاد.",
+    "Options": [
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "us", "IsCorrect": true},
+      {"Text": "they", "IsCorrect": false},
+      {"Text": "I", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sara’s at home. I need to call ___.",
+    "Explanation": "کسی که بهش زنگ می‌زنیم ساراست. بعد از call برای اشاره به سارا از her استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "her", "IsCorrect": true},
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "he", "IsCorrect": false},
+      {"Text": "she", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "There ___ a book in my bag.",
+    "Explanation": "توی کیف یه کتاب هست. برای گفتن اینکه یه چیز جایی هست، از «There is» استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true}
     ]
   }
 ]

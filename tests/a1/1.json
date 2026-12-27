@@ -2,6 +2,7 @@
   {
     "Type": 1,
     "Question": "سلام",
+    "Explanation": "برای سلام کردن به کسی می‌گی «Hi!» و وقتی خداحافظی می‌کنی می‌گی «Bye!»",
     "Options": [
       {"Text": "yes", "IsCorrect": false},
       {"Text": "hi", "IsCorrect": true},
@@ -12,6 +13,7 @@
   {
     "Type": 3,
     "Question": "I ___ from Italy.",
+    "Explanation": "برای گفتن اینکه اهل کجایی، با I از am استفاده می‌کنیم. «I am from Italy» یعنی «من اهل ایتالیا هستم».",
     "Options": [
       {"Text": "be", "IsCorrect": false},
       {"Text": "are", "IsCorrect": false},
@@ -22,6 +24,7 @@
   {
     "Type": 3,
     "Question": "My name ___ Sam.",
+    "Explanation": "اینجا دربارهٔ اسم حرف می‌زنیم. چون name مفرده، می‌گیم «My name is».",
     "Options": [
       {"Text": "are", "IsCorrect": false},
       {"Text": "am", "IsCorrect": false},
@@ -32,6 +35,7 @@
   {
     "Type": 3,
     "Question": "Where ___ you from?",
+    "Explanation": "با you از are استفاده می‌کنیم. توی سؤال، are قبل از you میاد.",
     "Options": [
       {"Text": "are", "IsCorrect": true},
       {"Text": "is", "IsCorrect": false},
@@ -42,6 +46,7 @@
   {
     "Type": 2,
     "Question": "from",
+    "Explanation": "کلمهٔ from یعنی «از». وقتی می‌گی «I’m from Italy» یعنی «من اهل ایتالیا هستم».",
     "Options": [
       {"Text": "به", "IsCorrect": false},
       {"Text": "از", "IsCorrect": true},
@@ -52,6 +57,7 @@
   {
     "Type": 3,
     "Question": "They ___ here.",
+    "Explanation": "برای they که یعنی «اون‌ها»، از are استفاده می‌کنیم.",
     "Options": [
       {"Text": "is", "IsCorrect": false},
       {"Text": "be", "IsCorrect": false},
@@ -62,6 +68,7 @@
   {
     "Type": 3,
     "Question": "She ___ from Italy.",
+    "Explanation": "با she از is استفاده می‌کنیم. برای منفی کردن جمله، بعدش not میاد و می‌گیم «She is not from Italy».",
     "Options": [
       {"Text": "not is", "IsCorrect": false},
       {"Text": "are not", "IsCorrect": false},
@@ -72,6 +79,7 @@
   {
     "Type": 1,
     "Question": "اسم",
+    "Explanation": "کلمهٔ name یعنی «اسم». برای پرسیدن اسم کسی می‌گی «What’s your name?»",
     "Options": [
       {"Text": "hello", "IsCorrect": false},
       {"Text": "name", "IsCorrect": true},
@@ -82,6 +90,7 @@
   {
     "Type": 3,
     "Question": "___ you from France?",
+    "Explanation": "برای پرسیدن اینکه طرف مقابل اهل فرانسه‌ست یا نه، جای you و are رو عوض می‌کنیم و می‌گیم «Are you from France?»",
     "Options": [
       {"Text": "Are", "IsCorrect": true},
       {"Text": "Am", "IsCorrect": false},
@@ -92,6 +101,7 @@
   {
     "Type": 3,
     "Question": "Yes, ___.",
+    "Explanation": "آخر جواب کوتاه مثبت، فعل رو کامل می‌گیم. پس اینجا «Yes, I am» درسته و «Yes, I’m» ناقصه.",
     "Options": [
       {"Text": "I is", "IsCorrect": false},
       {"Text": "I’m", "IsCorrect": false},

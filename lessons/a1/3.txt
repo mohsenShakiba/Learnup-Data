@@ -1,21 +1,17 @@
-A Pen for Class
+A New Bike?
 
-یکی از هم‌کلاسی‌های سارا ازش یه خودکار می‌خواد.
+میا فکر می‌کنه سَم یه دوچرخهٔ نو خریده.
 
-A: Sara, I need a pen for class. Do you have one?
-B: Sorry, I don’t. I have a pencil.
-A: Do you need it?
-B: No. Here you go.
-A: Thank you!
-B: You’re welcome.
+A: Nice bike, Sam! Is it new?
+B: No, it’s my old bike.
+A: Your old bike’s brown!
+B: It’s blue, Mia. It’s just clean now!
 
-A: سارا، برای کلاس یه خودکار لازم دارم. تو داری؟
-B: ببخشید، ندارم. یه مداد دارم.
-A: خودت لازمش داری؟
-B: نه، بیا. (بفرمایید)
-A: ممنون!
-B: خواهش می‌کنم.
+A: چه دوچرخهٔ قشنگی، سَم! نوئه؟
+B: نه، همون دوچرخهٔ قدیمیمه.
+A: دوچرخهٔ قبلیت که قهوه‌ایه!
+B: آبیه، میا. فقط الان تمیزه!
 
-Vocabulary: class, do, for, go, have, here, it, need, no, not, pen, pencil, sorry, thank
-Core Vocabs: pen, pencil, class, have, need, sorry, Here you go, You're welcome
-Speakers: A=Sam, B=Sara
+Vocabulary: bike, blue, brown, clean, it, just, new, no, now, old
+Core Vocabs: bike, nice, new, old, brown, blue, clean, dirty, just, now
+Speakers: A=Mia, B=Sam

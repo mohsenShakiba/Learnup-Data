@@ -1,35 +1,27 @@
-Movie Night
+Coffee on a Shirt
 
-سارا و سَم می‌خوان با هم فیلم ببینن، ولی سارا بین دو تا فیلم مونده.
+یکی از همکارا چند دقیقه مونده به جلسه روی پیراهن سفیدش قهوه می‌ریزه.
 
-A: Sam, I can’t choose between these two movies.
-B: Let’s watch the funny one. I hate scary movies.
-A: OK. Hey, why’s the screen black?
-B: Is the TV on?
-A: Yes. I can hear the movie.
-B: OK. Let me take a look.
-A: Hey, it’s working now!
-B: Great! Wait… where’s the chocolate?
-A: Sorry. I was hungry.
-B: Were you that hungry?
-A: I still am!
-B: I’ll get some more. This time, it’s for me!
-A: I’d like some, too!
+A: Oh no! I got coffee on my white shirt!
+B: Do you have time to change?
+A: My meeting starts in five minutes. I don’t have another shirt!
+B: You can wear my red sweater over it.
+A: It’s too short for me.
+B: Well, I have a clean shirt in my bag. It’s yellow.
+A: I hate yellow!
+B: You have four minutes.
+A: OK, give me the yellow shirt.
 
-A: سَم، نمی‌دونم کدوم یکی از این دو تا فیلم رو انتخاب کنم.
-B: بیا اون فیلم خنده‌دار رو ببینیم. از فیلم ترسناک متنفرم.
-A: باشه. اِ، چرا صفحه سیاهه؟
-B: تلویزیون روشنه؟
-A: آره. صدای فیلم رو می‌شنوم.
-B: باشه، بذار یه نگاه بندازم.
-A: اِ، درست شد!
-B: عالیه! صبر کن ببینم… شکلات کجاست؟
-A: ببخشید، گرسنه‌م بود.
-B: این‌قدر گرسنه بودی؟
-A: هنوزم گرسنمه!
-B: یه کم دیگه میارم. این دفعه مال خودمه!
-A: منم یه کم می‌خوام!
+A: وای! روی پیراهن سفیدم قهوه ریختم!
+B: وقت داری لباست رو عوض کنی؟
+A: پنج دقیقه دیگه جلسه‌م شروع می‌شه. پیراهن دیگه‌ای هم ندارم!
+B: می‌تونی پلیور قرمزم رو روش بپوشی.
+A: واسه من زیادی کوتاهه.
+B: خب، یه پیراهن تمیز توی کیفم دارم. زرده.
+A: از زرد متنفرم!
+B: چهار دقیقه وقت داری.
+A: باشه، همون پیراهن زرد رو بده بهم.
 
-Vocabulary: between, choose, funny, look, movie, scary, screen, TV, watch
-Core Vocabs: choose, between, movie, film, cinema, watch, screen, TV, television, on, off, actor, star, famous, story, funny, scary, laugh, cry
-Speakers: A=Sara, B=Sam
+Vocabulary: another, change, give, hate, meeting, over, red, short, sweater, white, yellow
+Core Vocabs: change, meeting, white, black, yellow, orange, purple, pink, brown, light, dark, too, short, long
+Speakers: A=Sam, B=Alex

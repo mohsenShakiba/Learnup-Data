@@ -1,25 +1,21 @@
-A Family Visit
+Clothes in the Rain
 
-سارا و دوستش می‌خوان برای خانواده‌ی سارا سالاد میوه درست کنن.
+بارون گرفته و میا می‌ترسه دامن بنفشش خیس بشه.
 
-A: Sara, when will your family arrive?
-B: Around seven. Why?
-A: I want to make a fruit salad. Do we have any fruit?
-B: We have some apples, but we don’t have any bananas.
-A: But I bought some yesterday!
-B: I know. They were really good!
-A: You ate them all?
-B: You only bought two!
+A: Mia, it’s raining! Your clothes are getting wet.
+B: Oh no! Can you bring them in?
+A: Yes. Where should I put these shirts?
+B: On the chair, please. Is my purple skirt wet, too?
+A: No, it’s dry. I brought it in this morning.
+B: Oh, good! I want to wear it to the party tonight.
 
-A: سارا، خانواده‌ت کِی می‌رسن؟
-B: حدود هفت. چرا؟
-A: می‌خوام سالاد میوه درست کنم. میوه داریم؟
-B: چند تا سیب داریم، ولی موز نداریم.
-A: ولی من دیروز چند تا خریدم!
-B: می‌دونم. خیلی خوشمزه بودن!
-A: همه‌شون رو خوردی؟
-B: آخه تو فقط دو تا خریدی!
+A: میا، داره بارون میاد! لباس‌هات دارن خیس می‌شن.
+B: وای! می‌تونی بیاریشون تو؟
+A: آره. این پیراهن‌ها رو کجا بذارم؟
+B: لطفاً بذارشون روی صندلی. دامن بنفشم هم خیس شده؟
+A: نه، خشکه. امروز صبح آوردمش تو.
+B: آخیش! می‌خوام برای مهمونی امشب بپوشمش.
 
-Vocabulary: all, any, apple, around, arrive, banana, family, fruit, some
-Core Vocabs: family, baby, child, children, adult, cousin, around, fruit, vegetable, apple, banana, some, any, only, all
-Speakers: A=Mia, B=Sara
+Vocabulary: chair, clothes, dry, purple, put, rain, shirt, skirt, these, wear, wet
+Core Vocabs: clothes, wear, put, chair, shirt, t-shirt, sweater, pants, jeans, skirt, dress, jacket, coat, hat, boot, rain, wet, dry
+Speakers: A=Sam, B=Mia

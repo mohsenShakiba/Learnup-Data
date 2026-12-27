@@ -1,21 +1,21 @@
 Meeting Alex and Mia
 
-الکس توی مدرسه با میا، معلم جدید زبان انگلیسی، آشنا می‌شه.
+الکس توی مدرسه با میا آشنا می‌شه.
 
-A: Hi, are you the new English teacher?
-B: Yes, I am. I’m Mia.
-A: I’m Alex. I’m a teacher too.
-B: Nice to meet you.
-A: Nice to meet you too. Welcome to our school!
-B: Thanks, Alex.
+A: Hi! Are you Mia?
+B: Yes, I am. Are you a teacher here?
+A: Yes, I’m Alex. I’m the art teacher.
+B: Nice to meet you, Alex. I’m an English teacher.
+A: Nice to meet you too. Welcome!
+B: Thanks!
 
-A: سلام، شما معلم جدید زبان انگلیسی هستین؟
-B: بله، اسمم میاست.
-A: اسم من الکسه. منم معلمم.
-B: از آشنایی باهاتون خوشحالم.
-A: منم همین‌طور. به مدرسه‌مون خوش اومدین!
-B: ممنون، الکس.
+A: سلام! شما میا هستین؟
+B: بله، خودمم. شما اینجا معلمین؟
+A: بله، من الکسم. معلم هنر اینجام.
+B: خوشبختم، الکس. من معلم زبان انگلیسی‌ام.
+A: منم خوشبختم. خوش اومدین!
+B: ممنون!
 
-Vocabulary: new, our, school, teacher, thanks, welcome, yes
-Core Vocabs: new, teacher, student, English, welcome, school, thanks
+Vocabulary: art, here, teacher, thanks, welcome, yes
+Core Vocabs: teacher, student, art, English, school, here, welcome, thanks
 Speakers: A=Alex, B=Mia

@@ -1,39 +1,31 @@
-Too Many Tomatoes
+Sam’s New House
 
-میا می‌خواد بدونه سَم برای سالاد چند تا گوجه‌فرنگی لازم داره.
+میا برای اولین بار رفته خونه‌ی جدید سَم.
 
-A: Sam, how many tomatoes do you need for the salad?
-B: Six. Why?
-A: The supermarket just sent us six large boxes of tomatoes!
-B: Six boxes? Oh no! I only wanted six tomatoes!
-A: What can we do with all these tomatoes?
-B: Let’s make tomato soup.
-A: Is it hard to make?
-B: No, it’s easy. I’ll wash the tomatoes. Can you cut them?
-A: Then what?
-B: We cook them with a little water and salt.
-A: How much time does it take?
-B: About four hours.
-A: But that’s a lot of tomatoes! It’ll take all night!
-B: Well, we can have soup for breakfast!
-A: Oh no!
+A: Sam, I love your new house! When did you move in?
+B: Yesterday. Come upstairs. I’ll show you my bedroom.
+A: There’s nothing in here!
+B: Hey, there’s a pillow!
+A: Did you sleep on the sofa last night?
+B: I don’t have a sofa. I slept on the floor.
+A: Why didn’t you buy a bed?
+B: I needed the money for something more important.
+A: More important than a bed?
+B: Come downstairs. Let me show you.
+A: Sam! That TV’s bigger than my bed!
 
-A: سَم، برای سالاد چند تا گوجه‌فرنگی لازم داری؟
-B: شیش تا. چطور مگه؟
-A: سوپرمارکت همین الان شیش تا جعبه‌ی بزرگ گوجه‌فرنگی برامون فرستاد!
-B: شیش تا جعبه؟ وای نه! من فقط شیش تا گوجه می‌خواستم!
-A: با این همه گوجه چی کار کنیم؟
-B: بیا سوپ گوجه درست کنیم.
-A: درست کردنش سخته؟
-B: نه، آسونه. من گوجه‌ها رو می‌شورم. تو می‌تونی خردشون کنی؟
-A: بعدش چی؟
-B: با یه کم آب و نمک می‌پزیمشون.
-A: چقدر طول می‌کشه؟
-B: حدود چهار ساعت.
-A: ولی گوجه‌ها خیلی زیادن! تا صبح طول می‌کشه!
-B: خب، می‌تونیم برای صبحونه سوپ بخوریم!
-A: وای نه!
+A: سَم، عاشق خونه‌ی جدیدتم! کِی اسباب‌کشی کردی؟
+B: دیروز. بیا بالا، اتاق خوابم رو نشونت بدم.
+A: اینجا که هیچی نیست!
+B: یه بالش که هست!
+A: دیشب روی مبل خوابیدی؟
+B: مبل ندارم. روی زمین خوابیدم.
+A: چرا تخت نخریدی؟
+B: پولش رو برای یه چیز مهم‌تر لازم داشتم.
+A: مهم‌تر از تخت؟
+B: بیا پایین. بذار نشونت بدم.
+A: سَم! اون تلویزیون از تخت منم بزرگ‌تره!
 
-Vocabulary: breakfast, cook, cut, hard, large, many, salt, soup, supermarket, tomato
-Core Vocabs: supermarket, tomato, salt, pepper, soup, many, few, lot, pound, less, most, fill, full, empty, cut, about
+Vocabulary: bed, bedroom, downstairs, important, love, money, move, nothing, pillow, show, something, upstairs
+Core Vocabs: move, build, show, bedroom, stairs, upstairs, downstairs, up, down, furniture, bed, pillow, nothing, something, everything, important
 Speakers: A=Mia, B=Sam

@@ -1,37 +1,29 @@
-Mia’s Uncle
+Saturday Plans
 
-سَم و میا توی یه مهمونی درباره‌ی عموی میا و خانواده‌ش حرف می‌زنن.
+سارا داره اسباب‌کشی می‌کنه و می‌خواد ببینه الکس آخر هفته وقت داره کمکش کنه یا نه.
 
-A: Mia, is that your uncle?
-B: Yes, he’s a scientist.
-A: He looks really good!
-B: See the woman next to him in the blue dress? That’s his wife.
-A: Wow, she’s beautiful!
-B: And the young woman in the pink dress is their daughter.
-A: Oh! She looks just like her mother!
-B: She does. So, do you want to meet my uncle?
-A: Yes, but… could you tell me about their daughter?
-B: Why? Do you like her?
-A: Of course not! But she’s looking at me.
-B: No, she isn’t.
-A: I’m going to talk to her.
-B: Wait! Stop!
+A: Alex, are you working this Saturday?
+B: No, it’s my first day off in two weeks.
+A: What are you going to do?
+B: Nothing.
+A: Great! I’m moving to a new apartment. Can you help me?
+B: Sorry, I’m busy.
+A: Busy? You just said “nothing”!
+B: I know. That’s the plan.
+A: You’re going to rest all day?
+B: Yes. All weekend!
 
-A: میا، اون عموته؟
-B: آره، دانشمنده.
-A: خیلی خوش‌تیپه!
-B: اون خانومی رو که کنارش وایساده و پیراهن آبی پوشیده می‌بینی؟ همسرشه.
-A: وای، چقدر خوشگله!
-B: اون خانوم جوون هم که پیراهن صورتی پوشیده، دخترشونه.
-A: اِ! عین مامانشه!
-B: آره، واقعاً. خب، می‌خوای با عموم آشنا بشی؟
-A: آره، ولی… می‌شه درباره‌ی دخترشون بهم بگی؟
-B: چرا؟ ازش خوشت اومده؟
-A: معلومه که نه! ولی داره منو نگاه می‌کنه.
-B: نه، تو رو نگاه نمی‌کنه.
-A: می‌رم باهاش حرف بزنم.
-B: صبر کن! وایسا!
+A: الکس، این شنبه کار می‌کنی؟
+B: نه، بعد از دو هفته بالاخره یه روز تعطیلم.
+A: می‌خوای چی کار کنی؟
+B: هیچی.
+A: چه خوب! دارم اسباب می‌کشم به یه آپارتمان جدید. می‌تونی کمکم کنی؟
+B: ببخش، سرم شلوغه.
+A: سرت شلوغه؟ همین الان گفتی «هیچی»!
+B: می‌دونم. برنامه‌م همینه.
+A: می‌خوای کل روز رو استراحت کنی؟
+B: آره. کل آخر هفته رو!
 
-Vocabulary: blue, daughter, dress, mother, pink, scientist, their, uncle, woman, young
-Core Vocabs: uncle, aunt, daughter, son, mother, father, person, people, woman, man, young, old, scientist, look, beautiful, tall, talk, tell
-Speakers: A=Sam, B=Mia
+Vocabulary: apartment, day, off, plan
+Core Vocabs: Day off, relax, first, next, then, soon, later, begin, end, during, plan, do, know, great, apartment, space
+Speakers: A=Sara, B=Alex

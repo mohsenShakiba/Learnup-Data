@@ -1,25 +1,31 @@
-A Box at the Wrong Door
+At the Restaurant
 
-همسایه‌ی سارا یه جعبه جلوی در خونه‌ش پیدا کرده و فکر می‌کنه مال ساراست.
+دو تا دوست یه رستوران باز پیدا می‌کنن و می‌خوان یه چیزی بخورن.
 
-A: Sara, is this box for you? The driver left it at my door.
-B: Yes, that’s for me. Thanks!
-A: What’s in it?
-B: A camera for my sister. It’s her birthday today.
-A: I hope she likes it.
-B: Her party’s at seven tonight. Do you want to come?
-A: Yes! I’ll come after work.
-B: Great! See you tonight.
+A: Hey, the restaurant’s open! It was closed last night.
+B: Great! I’m hungry. Let’s eat here.
+A: Where should we sit?
+B: I think the table near the window is free.
+A: But two people were there a minute ago.
+B: They just left.
+A: What do you want to eat?
+B: A small salad. What about you?
+A: A big cheese pizza.
+B: You know what? I want pizza too.
+A: I knew it!
 
-A: سارا، این جعبه برای توئه؟ راننده گذاشتش جلوی در خونه‌ی من.
-B: آره، مال منه. ممنون!
-A: توش چیه؟
-B: یه دوربین برای خواهرم. امروز تولدشه.
-A: امیدوارم خوشش بیاد.
-B: مهمونیش امشب ساعت هفت شروع می‌شه. دوست داری بیای؟
-A: آره! بعد از کار میام.
-B: چه خوب! امشب می‌بینمت.
+A: ببین، رستوران بازه! دیشب بسته بود.
+B: چه خوب! گرسنمه. بیا همین‌جا غذا بخوریم.
+A: کجا بشینیم؟
+B: فکر کنم میز کنار پنجره خالیه.
+A: ولی یه دقیقه پیش دو نفر اونجا بودن.
+B: همین الان رفتن.
+A: چی می‌خوای بخوری؟
+B: یه سالاد کوچیک. تو چی؟
+A: یه پیتزای بزرگ پنیری.
+B: می‌دونی چیه؟ منم پیتزا می‌خوام.
+A: می‌دونستم!
 
-Vocabulary: after, box, camera, door, driver, hope, like, sister, that, this, tonight, will, work
-Core Vocabs: this, that, these, those, point, box, door, camera, picture, sister, brother, hope, tonight, work
-Speakers: A=Mia, B=Sara
+Vocabulary: about, big, cheese, closed, eat, hey, hungry, last, night, people, pizza, restaurant, salad, sit, think, window
+Core Vocabs: restaurant, menu, breakfast, lunch, dinner, last, just, hungry, thirsty, eat, drink, glass, bottle, sit, window, salad, cheese
+Speakers: A=Sam, B=Alex

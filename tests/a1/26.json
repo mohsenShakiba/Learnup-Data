@@ -1,102 +1,112 @@
 [
   {
-    "Type": 2,
-    "Question": "pillow",
-    "Options": [
-      {"Text": "اسم", "IsCorrect": false},
-      {"Text": "تولد", "IsCorrect": false},
-      {"Text": "بالش", "IsCorrect": true},
-      {"Text": "آشپزخانه", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "lunch",
-    "Options": [
-      {"Text": "ناهار", "IsCorrect": true},
-      {"Text": "تولد", "IsCorrect": false},
-      {"Text": "خواهر", "IsCorrect": false},
-      {"Text": "پارک", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Why didn’t Sam ___ a bed?",
-    "Options": [
-      {"Text": "bought", "IsCorrect": false},
-      {"Text": "buy", "IsCorrect": true},
-      {"Text": "buys", "IsCorrect": false},
-      {"Text": "buying", "IsCorrect": false}
-    ]
-  },
-  {
     "Type": 1,
-    "Question": "فنجان",
+    "Question": "ناهار",
+    "Explanation": "به وعدهٔ غذایی وسط روز می‌گیم lunch. «after lunch» یعنی «بعد از ناهار».",
     "Options": [
-      {"Text": "plant", "IsCorrect": false},
-      {"Text": "key", "IsCorrect": false},
-      {"Text": "cup", "IsCorrect": true},
-      {"Text": "umbrella", "IsCorrect": false}
+      {"Text": "lunch", "IsCorrect": true},
+      {"Text": "shirt", "IsCorrect": false},
+      {"Text": "garden", "IsCorrect": false},
+      {"Text": "dinner", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "movie",
+    "Explanation": "کلمهٔ movie یعنی «فیلم». «watch a movie» یعنی «فیلم دیدن».",
+    "Options": [
+      {"Text": "تلفن", "IsCorrect": false},
+      {"Text": "باغچه", "IsCorrect": false},
+      {"Text": "فیلم", "IsCorrect": true},
+      {"Text": "باران", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "There ___ three people here.",
+    "Question": "How much ___ the pizzas?",
+    "Explanation": "برای پرسیدن قیمت از «How much» استفاده می‌کنیم. چون pizzas جمعه، بعدش are میاد.",
     "Options": [
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
       {"Text": "is", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true}
+      {"Text": "do", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Can we ___ two pizzas?",
+    "Explanation": "برای سفارش دادن، بعد از «Can we» شکل سادهٔ فعل میاد. «Can we get two pizzas?» یعنی «می‌شه دو تا پیتزا بدین؟»",
+    "Options": [
+      {"Text": "gets", "IsCorrect": false},
+      {"Text": "got", "IsCorrect": false},
+      {"Text": "getting", "IsCorrect": false},
+      {"Text": "get", "IsCorrect": true}
     ]
   },
   {
     "Type": 1,
-    "Question": "طبقه‌ی پایین",
+    "Question": "کتاب",
+    "Explanation": "کلمهٔ book یعنی «کتاب». «my English book» یعنی «کتاب انگلیسی من».",
     "Options": [
-      {"Text": "upstairs", "IsCorrect": false},
-      {"Text": "downstairs", "IsCorrect": true},
-      {"Text": "outside", "IsCorrect": false},
-      {"Text": "bedroom", "IsCorrect": false}
+      {"Text": "book", "IsCorrect": true},
+      {"Text": "flower", "IsCorrect": false},
+      {"Text": "minute", "IsCorrect": false},
+      {"Text": "plant", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Is a TV ___ important than a bed?",
+    "Question": "How ___ is a sandwich? Six dollars.",
+    "Explanation": "جواب «Six dollars» قیمته. برای پرسیدن قیمت ساندویچ سؤال رو با «How much» شروع می‌کنیم.",
     "Options": [
-      {"Text": "most", "IsCorrect": false},
-      {"Text": "very", "IsCorrect": false},
-      {"Text": "the most", "IsCorrect": false},
-      {"Text": "more", "IsCorrect": true}
+      {"Text": "long", "IsCorrect": false},
+      {"Text": "much", "IsCorrect": true},
+      {"Text": "old", "IsCorrect": false},
+      {"Text": "often", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "پیراهن",
+    "Question": "ساندویچ",
+    "Explanation": "کلمهٔ sandwich یعنی «ساندویچ». «two sandwiches» یعنی «دو تا ساندویچ».",
     "Options": [
-      {"Text": "mistake", "IsCorrect": false},
-      {"Text": "shirt", "IsCorrect": true},
-      {"Text": "desk", "IsCorrect": false},
-      {"Text": "hour", "IsCorrect": false}
+      {"Text": "screen", "IsCorrect": false},
+      {"Text": "sandwich", "IsCorrect": true},
+      {"Text": "floor", "IsCorrect": false},
+      {"Text": "sister", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "pay",
+    "Explanation": "فعل pay یعنی «پرداخت کردن». «I’ll pay for lunch» یعنی «پول ناهار رو من می‌دم».",
+    "Options": [
+      {"Text": "زنگ زدن", "IsCorrect": false},
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "شروع شدن", "IsCorrect": false},
+      {"Text": "پرداخت کردن", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "That TV is ___ than my bed!",
+    "Question": "Alex ___ his lunch at home yesterday.",
+    "Explanation": "کلمهٔ yesterday یعنی «دیروز»، پس از left که گذشتهٔ leave هست استفاده می‌کنیم. الکس ناهارش رو خونه جا گذاشت.",
     "Options": [
-      {"Text": "bigger", "IsCorrect": true},
-      {"Text": "big", "IsCorrect": false},
-      {"Text": "biggest", "IsCorrect": false},
-      {"Text": "the biggest", "IsCorrect": false}
+      {"Text": "leaving", "IsCorrect": false},
+      {"Text": "leaves", "IsCorrect": false},
+      {"Text": "left", "IsCorrect": true},
+      {"Text": "leave", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I’d like ___ cup of coffee, please.",
+    "Question": "I’ll ___ for lunch.",
+    "Explanation": "شکل کامل I’ll می‌شه I will. بعد از will شکل سادهٔ pay میاد.",
     "Options": [
-      {"Text": "a", "IsCorrect": true},
-      {"Text": "it", "IsCorrect": false},
-      {"Text": "two", "IsCorrect": false},
-      {"Text": "an", "IsCorrect": false}
+      {"Text": "pay", "IsCorrect": true},
+      {"Text": "paid", "IsCorrect": false},
+      {"Text": "pays", "IsCorrect": false},
+      {"Text": "to pay", "IsCorrect": false}
     ]
   }
 ]

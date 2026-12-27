@@ -1,102 +1,112 @@
 [
   {
-    "Type": 1,
-    "Question": "آشپزخانه",
-    "Options": [
-      {"Text": "mistake", "IsCorrect": false},
-      {"Text": "kitchen", "IsCorrect": true},
-      {"Text": "class", "IsCorrect": false},
-      {"Text": "time", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "I’ll ___ you a cup of tea.",
-    "Options": [
-      {"Text": "to make", "IsCorrect": false},
-      {"Text": "makes", "IsCorrect": false},
-      {"Text": "make", "IsCorrect": true},
-      {"Text": "made", "IsCorrect": false}
-    ]
-  },
-  {
     "Type": 2,
-    "Question": "tea",
+    "Question": "house",
+    "Explanation": "کلمهٔ house یعنی «خانه». «at my house» یعنی «توی خونهٔ من».",
     "Options": [
-      {"Text": "ساعت", "IsCorrect": false},
-      {"Text": "مداد", "IsCorrect": false},
-      {"Text": "دقیقه", "IsCorrect": false},
-      {"Text": "چای", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "خانه",
-    "Options": [
-      {"Text": "water", "IsCorrect": false},
-      {"Text": "mistake", "IsCorrect": false},
-      {"Text": "bag", "IsCorrect": false},
-      {"Text": "house", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "rest",
-    "Options": [
-      {"Text": "استراحت کردن", "IsCorrect": true},
-      {"Text": "زنگ زدن", "IsCorrect": false},
-      {"Text": "داشتن", "IsCorrect": false},
-      {"Text": "خوابیدن", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Can I ___ at your house?",
-    "Options": [
-      {"Text": "wait", "IsCorrect": true},
-      {"Text": "waits", "IsCorrect": false},
-      {"Text": "to wait", "IsCorrect": false},
-      {"Text": "waited", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "She ___ her keys at home yesterday.",
-    "Options": [
-      {"Text": "to leave", "IsCorrect": false},
-      {"Text": "leave", "IsCorrect": false},
-      {"Text": "leaves", "IsCorrect": false},
-      {"Text": "left", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "key",
-    "Options": [
-      {"Text": "در", "IsCorrect": false},
       {"Text": "تولد", "IsCorrect": false},
-      {"Text": "کلید", "IsCorrect": true},
-      {"Text": "دوربین", "IsCorrect": false}
+      {"Text": "خانه", "IsCorrect": true},
+      {"Text": "اشتباه", "IsCorrect": false},
+      {"Text": "پنجره", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "My keys ___ on the kitchen table.",
+    "Question": "The books are for the children. They’re the ___ books.",
+    "Explanation": "کلمهٔ children خودش جمعه و آخرش s نداره. برای نشون دادن مالکیت به آخرش ’s اضافه می‌کنیم و می‌گیم «children’s books».",
     "Options": [
-      {"Text": "is", "IsCorrect": false},
+      {"Text": "childrens", "IsCorrect": false},
+      {"Text": "childrens’", "IsCorrect": false},
+      {"Text": "children’s", "IsCorrect": true},
+      {"Text": "children", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "pencil",
+    "Explanation": "کلمهٔ pencil یعنی «مداد». اگه خودکار بخوای، می‌گی pen.",
+    "Options": [
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "پنجره", "IsCorrect": false},
+      {"Text": "میز تحریر", "IsCorrect": false},
+      {"Text": "مداد", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I won’t ___ late for dinner.",
+    "Explanation": "کلمهٔ won’t کوتاه‌شدهٔ will not هست. بعدش شکل سادهٔ فعل میاد، پس می‌گیم «won’t be late».",
+    "Options": [
+      {"Text": "was", "IsCorrect": false},
       {"Text": "am", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "be", "IsCorrect": false}
+      {"Text": "be", "IsCorrect": true},
+      {"Text": "to be", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Does your mom ___ a key?",
+    "Question": "___ do you live? On Park Street.",
+    "Explanation": "جواب «On Park Street» یه مکانه. برای پرسیدن «کجا؟» از Where استفاده می‌کنیم.",
     "Options": [
-      {"Text": "to have", "IsCorrect": false},
-      {"Text": "have", "IsCorrect": true},
-      {"Text": "had", "IsCorrect": false},
-      {"Text": "has", "IsCorrect": false}
+      {"Text": "Who", "IsCorrect": false},
+      {"Text": "Why", "IsCorrect": false},
+      {"Text": "Where", "IsCorrect": true},
+      {"Text": "When", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "library",
+    "Explanation": "به جایی که ازش کتاب امانت می‌گیری می‌گیم library یعنی «کتابخانه».",
+    "Options": [
+      {"Text": "شغل", "IsCorrect": false},
+      {"Text": "کافه", "IsCorrect": false},
+      {"Text": "ساعت", "IsCorrect": false},
+      {"Text": "کتابخانه", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Mia has a house. We’re at ___ house.",
+    "Explanation": "خونه مال میاست. برای نشون دادن مالکیت، به آخر اسم Mia علامت ’s اضافه می‌کنیم و می‌گیم «Mia’s house».",
+    "Options": [
+      {"Text": "Mia is", "IsCorrect": false},
+      {"Text": "Mia’s", "IsCorrect": true},
+      {"Text": "Mias", "IsCorrect": false},
+      {"Text": "Mia", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "شام",
+    "Explanation": "به وعدهٔ غذایی شب می‌گیم dinner. «after dinner» یعنی «بعد از شام».",
+    "Options": [
+      {"Text": "dinner", "IsCorrect": true},
+      {"Text": "umbrella", "IsCorrect": false},
+      {"Text": "pen", "IsCorrect": false},
+      {"Text": "teacher", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "در",
+    "Explanation": "کلمهٔ door یعنی «دَر». «Open the door» یعنی «در رو باز کن».",
+    "Options": [
+      {"Text": "window", "IsCorrect": false},
+      {"Text": "doctor", "IsCorrect": false},
+      {"Text": "bag", "IsCorrect": false},
+      {"Text": "door", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Those ___ my English books.",
+    "Explanation": "کلمهٔ Those یعنی «اون‌ها» و به چند کتاب اشاره می‌کنه، پس باهاش are میاد.",
+    "Options": [
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false}
     ]
   }
 ]

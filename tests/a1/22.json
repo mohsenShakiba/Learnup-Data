@@ -1,102 +1,112 @@
 [
   {
-    "Type": 3,
-    "Question": "I’d ___ a card, please.",
+    "Type": 1,
+    "Question": "موز",
+    "Explanation": "کلمهٔ banana یعنی «موز». برای دو تا موز می‌گیم «two bananas».",
     "Options": [
-      {"Text": "liked", "IsCorrect": false},
-      {"Text": "like", "IsCorrect": true},
-      {"Text": "liking", "IsCorrect": false},
-      {"Text": "likes", "IsCorrect": false}
+      {"Text": "plant", "IsCorrect": false},
+      {"Text": "banana", "IsCorrect": true},
+      {"Text": "bag", "IsCorrect": false},
+      {"Text": "class", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "گل",
+    "Question": "اتوبوس",
+    "Explanation": "کلمهٔ bus یعنی «اتوبوس». «miss the bus» یعنی «از اتوبوس جا موندن».",
     "Options": [
+      {"Text": "home", "IsCorrect": false},
       {"Text": "plant", "IsCorrect": false},
-      {"Text": "flower", "IsCorrect": true},
-      {"Text": "house", "IsCorrect": false},
-      {"Text": "meeting", "IsCorrect": false}
+      {"Text": "bus", "IsCorrect": true},
+      {"Text": "door", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "The flowers are for my wife. Please give them to ___.",
+    "Question": "Do we have ___ bananas?",
+    "Explanation": "وقتی می‌پرسیم اصلاً موز داریم یا نه، قبل از اسم جمع bananas معمولاً از any استفاده می‌کنیم.",
     "Options": [
-      {"Text": "her", "IsCorrect": true},
-      {"Text": "we", "IsCorrect": false},
-      {"Text": "she", "IsCorrect": false},
-      {"Text": "they", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "I’d like ___ send some flowers.",
-    "Options": [
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "to", "IsCorrect": true},
-      {"Text": "of", "IsCorrect": false},
-      {"Text": "for", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ you like anything else?",
-    "Options": [
-      {"Text": "Would", "IsCorrect": true},
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": false},
-      {"Text": "Is", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "کیک",
-    "Options": [
-      {"Text": "park", "IsCorrect": false},
-      {"Text": "water", "IsCorrect": false},
-      {"Text": "plant", "IsCorrect": false},
-      {"Text": "cake", "IsCorrect": true}
+      {"Text": "a", "IsCorrect": false},
+      {"Text": "any", "IsCorrect": true},
+      {"Text": "an", "IsCorrect": false},
+      {"Text": "it", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "sweater",
+    "Question": "fruit",
+    "Explanation": "کلمهٔ fruit یعنی «میوه». سیب و موز هر دو میوه‌ان.",
     "Options": [
-      {"Text": "باران", "IsCorrect": false},
-      {"Text": "در", "IsCorrect": false},
-      {"Text": "اسم", "IsCorrect": false},
-      {"Text": "پلیور", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "card",
-    "Options": [
-      {"Text": "شام", "IsCorrect": false},
-      {"Text": "باغچه", "IsCorrect": false},
-      {"Text": "کارت", "IsCorrect": true},
-      {"Text": "پنجره", "IsCorrect": false}
+      {"Text": "اشتباه", "IsCorrect": false},
+      {"Text": "خودکار", "IsCorrect": false},
+      {"Text": "میوه", "IsCorrect": true},
+      {"Text": "نویسنده", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "She ___ at the cafe every day.",
+    "Question": "We have ___ apples.",
+    "Explanation": "توی این جملهٔ مثبت تعداد دقیق سیب‌ها رو نمی‌گیم. «some apples» یعنی «چند تا سیب».",
     "Options": [
-      {"Text": "work", "IsCorrect": false},
-      {"Text": "working", "IsCorrect": false},
-      {"Text": "works", "IsCorrect": true},
-      {"Text": "to work", "IsCorrect": false}
+      {"Text": "it", "IsCorrect": false},
+      {"Text": "some", "IsCorrect": true},
+      {"Text": "an", "IsCorrect": false},
+      {"Text": "a", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We don’t have ___ apples.",
+    "Explanation": "جمله با don’t منفی شده. «don’t have any apples» یعنی «هیچ سیبی نداریم».",
+    "Options": [
+      {"Text": "an", "IsCorrect": false},
+      {"Text": "a", "IsCorrect": false},
+      {"Text": "it", "IsCorrect": false},
+      {"Text": "any", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "rain",
+    "Explanation": "کلمهٔ rain یعنی «باران». برای گفتن «داره بارون میاد» می‌گیم «It’s raining».",
+    "Options": [
+      {"Text": "پارک", "IsCorrect": false},
+      {"Text": "کف اتاق", "IsCorrect": false},
+      {"Text": "آب", "IsCorrect": false},
+      {"Text": "باران", "IsCorrect": true}
     ]
   },
   {
     "Type": 1,
-    "Question": "فرستادن",
+    "Question": "خانواده",
+    "Explanation": "کلمهٔ family یعنی «خانواده». «my family» یعنی «خانواده‌م».",
     "Options": [
-      {"Text": "help", "IsCorrect": false},
-      {"Text": "find", "IsCorrect": false},
-      {"Text": "send", "IsCorrect": true},
-      {"Text": "start", "IsCorrect": false}
+      {"Text": "family", "IsCorrect": true},
+      {"Text": "hour", "IsCorrect": false},
+      {"Text": "book", "IsCorrect": false},
+      {"Text": "bill", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "What time will they ___?",
+    "Explanation": "برای سؤال دربارهٔ آینده، بعد از will و فاعل they شکل سادهٔ arrive میاد.",
+    "Options": [
+      {"Text": "arrive", "IsCorrect": true},
+      {"Text": "arrives", "IsCorrect": false},
+      {"Text": "to arrive", "IsCorrect": false},
+      {"Text": "arrived", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Can I have ___ water, please?",
+    "Explanation": "وقتی مؤدبانه چیزی می‌خوایم، توی سؤال هم می‌تونیم از some استفاده کنیم. «some water» یعنی «یه کم آب».",
+    "Options": [
+      {"Text": "some", "IsCorrect": true},
+      {"Text": "three", "IsCorrect": false},
+      {"Text": "an", "IsCorrect": false},
+      {"Text": "a", "IsCorrect": false}
     ]
   }
 ]

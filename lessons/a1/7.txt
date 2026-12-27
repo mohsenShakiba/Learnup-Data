@@ -1,21 +1,29 @@
-A New Job
+A Book at Home
 
-سارا از فردا می‌ره سر کار جدیدش و باید صبح زود بیدار شه.
+سارا به دوستش کمک می‌کنه کتابی رو که برای کلاس لازم داره پیدا کنه.
 
-A: Sara starts a new job tomorrow.
-B: At the cafe near the park?
-A: Yes. She starts early, at seven every morning.
-B: Seven? She usually gets up at nine!
-A: I know. I need to call her at six.
-B: You? You always sleep until ten!
+A: Sara, where’s my book?
+B: The green one?
+A: Yes. I need it for class.
+B: Let me help you. Is it on the table?
+A: No, it isn’t.
+B: Maybe it’s in your bag.
+A: No, it’s not.
+B: Oh, here it is! It’s on the sofa.
+A: Thank you!
+B: You’re welcome.
 
-A: سارا از فردا می‌ره سر کار جدیدش.
-B: توی همون کافه‌ی نزدیک پارک؟
-A: آره، کارش زود شروع می‌شه. هر روز صبح ساعت هفت.
-B: هفت؟ سارا معمولاً ساعت نُه از خواب پا می‌شه!
-A: می‌دونم. باید ساعت شیش بهش زنگ بزنم.
-B: تو؟ تو که همیشه تا ساعت ده می‌خوابی!
+A: سارا، کتابم کجاست؟
+B: همون سبزه؟
+A: آره، برای کلاس لازمش دارم.
+B: بذار کمکت کنم. روی میزه؟
+A: نه، نیست.
+B: شاید توی کیفت باشه.
+A: نه، اونجا هم نیست.
+B: آهان، اینجاست! روی مبله.
+A: ممنون!
+B: خواهش می‌کنم.
 
-Vocabulary: always, early, every, get, get up, her, job, know, morning, she, sleep, tomorrow, until, up, usually
-Core Vocabs: job, sleep, until, morning, afternoon, evening, night, midnight, yesterday, today, tomorrow, every, day, always, usually, often, sometimes, never
-Speakers: A=Sam, B=Alex
+Vocabulary: bag, book, green, help, in, let, maybe, me, on, sofa, table
+Core Vocabs: table, bag, sofa, maybe, green, red, blue, here, there, help
+Speakers: A=Alex, B=Sara

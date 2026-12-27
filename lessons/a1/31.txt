@@ -1,33 +1,29 @@
-Beach Weather
+An Old Photo
 
-سارا و سَم تلفنی درباره‌ی هوای شهرهاشون حرف می‌زنن.
+میا داره یه عکس قدیمی از خانواده‌ی الکس رو نگاه می‌کنه.
 
-A: Sam, how’s the weather?
-B: It’s snowing here!
-A: Are you cold?
-B: A little. How’s the weather in your city?
-A: It’s nice and warm! I’m wearing shorts and a T-shirt.
-B: Shorts? I’m wearing two sweaters and a coat!
-A: I’m going for a walk on the beach this afternoon.
-B: I miss the beach so much!
-A: And then I’ll go for a swim.
-B: Sara, please!
-A: What?
-B: Can we talk about something else?
+A: Alex, is this a photo of your family?
+B: Yes. That’s my grandmother and my grandfather.
+A: Your grandmother was very beautiful!
+B: She still is!
+A: And who’s that little girl with the long hair?
+B: That’s not a girl.
+A: Oh! Is that your brother?
+B: No, that’s me!
+A: Really? What happened to your hair?
+B: I ask myself that every morning.
 
-A: سَم، هوا چطوره؟
-B: اینجا داره برف میاد!
-A: سردته؟
-B: یه کم. هوای شهر شما چطوره؟
-A: هوا خیلی خوب و گرمه! من شلوارک و تی‌شرت پوشیدم.
-B: شلوارک؟ من دو تا پلیور و یه پالتو پوشیدم!
-A: امروز بعدازظهر می‌رم لب ساحل قدم بزنم.
-B: خیلی دلم برای ساحل تنگ شده!
-A: بعدشم می‌رم شنا.
-B: سارا، تو رو خدا!
-A: چیه؟
-B: می‌شه درباره‌ی یه چیز دیگه حرف بزنیم؟
+A: الکس، این عکس خانواده‌ته؟
+B: آره. اینا مادربزرگ و پدربزرگمن.
+A: مادربزرگت خیلی خوشگل بوده!
+B: هنوزم هست!
+A: اون دختر کوچولو که موهاش بلنده کیه؟
+B: اون دختر نیست.
+A: اِ! داداشته؟
+B: نه، اون خودمم!
+A: جدی؟ پس موهات چی شدن؟
+B: منم هر روز صبح همینو از خودم می‌پرسم.
 
-Vocabulary: afternoon, beach, city, coat, shorts, snow, swim, t-shirt, talk, walk, warm, weather
-Core Vocabs: weather, sun, snow, spring, summer, fall, winter, cold, cool, warm, hot, shorts, beach, sea, walk, swim, swimming, pool
-Speakers: A=Sara, B=Sam
+Vocabulary: ask, brother, girl, grandfather, grandmother, hair, myself, photo, who
+Core Vocabs: photo, who, age, born, grandmother, grandfather, grandma, grandpa, girl, boy, hair, myself, yourself
+Speakers: A=Mia, B=Alex

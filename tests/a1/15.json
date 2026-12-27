@@ -1,102 +1,112 @@
 [
   {
-    "Type": 2,
-    "Question": "house",
-    "Options": [
-      {"Text": "تولد", "IsCorrect": false},
-      {"Text": "خانه", "IsCorrect": true},
-      {"Text": "اشتباه", "IsCorrect": false},
-      {"Text": "پنجره", "IsCorrect": false}
-    ]
-  },
-  {
     "Type": 3,
-    "Question": "The books are for the children. They’re the ___ books.",
+    "Question": "Where ___ your umbrella yesterday?",
+    "Explanation": "کلمهٔ yesterday یعنی «دیروز». چون umbrella مفرده، برای گذشته از was استفاده می‌کنیم.",
     "Options": [
-      {"Text": "childrens", "IsCorrect": false},
-      {"Text": "childrens’", "IsCorrect": false},
-      {"Text": "children’s", "IsCorrect": true},
-      {"Text": "children", "IsCorrect": false}
+      {"Text": "were", "IsCorrect": false},
+      {"Text": "was", "IsCorrect": true},
+      {"Text": "did", "IsCorrect": false},
+      {"Text": "does", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "pencil",
+    "Question": "time",
+    "Explanation": "کلمهٔ time یعنی «زمان» یا «وقت». «I don’t have time» یعنی «وقت ندارم».",
     "Options": [
-      {"Text": "کتاب", "IsCorrect": false},
-      {"Text": "پنجره", "IsCorrect": false},
-      {"Text": "میز تحریر", "IsCorrect": false},
-      {"Text": "مداد", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "I won’t ___ late for dinner.",
-    "Options": [
-      {"Text": "was", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": true},
-      {"Text": "to be", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ do you live? On Park Street.",
-    "Options": [
-      {"Text": "Who", "IsCorrect": false},
-      {"Text": "Why", "IsCorrect": false},
-      {"Text": "Where", "IsCorrect": true},
-      {"Text": "When", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "library",
-    "Options": [
-      {"Text": "شغل", "IsCorrect": false},
-      {"Text": "کافه", "IsCorrect": false},
+      {"Text": "آب", "IsCorrect": false},
       {"Text": "ساعت", "IsCorrect": false},
-      {"Text": "کتابخانه", "IsCorrect": true}
+      {"Text": "زمان", "IsCorrect": true},
+      {"Text": "پزشک", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Mia has a house. We’re at ___ house.",
+    "Question": "The dog is small. ___ name is Max.",
+    "Explanation": "برای گفتن اسم سگ می‌گیم «Its name». اینجا Its مالکیت رو نشون می‌ده، ولی It’s شکل کوتاه It is هست.",
     "Options": [
-      {"Text": "Mia is", "IsCorrect": false},
-      {"Text": "Mia’s", "IsCorrect": true},
-      {"Text": "Mias", "IsCorrect": false},
-      {"Text": "Mia", "IsCorrect": false}
+      {"Text": "It", "IsCorrect": false},
+      {"Text": "They", "IsCorrect": false},
+      {"Text": "It’s", "IsCorrect": false},
+      {"Text": "Its", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I left ___ bag at home.",
+    "Explanation": "برای گفتن «کیفم»، قبل از bag از my به معنی «مال من» استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "my", "IsCorrect": true},
+      {"Text": "you", "IsCorrect": false},
+      {"Text": "me", "IsCorrect": false},
+      {"Text": "I", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We need ___ books for class.",
+    "Explanation": "کتاب‌ها مال ما هستن. برای گفتن «کتاب‌هامون» قبل از books از our استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "they", "IsCorrect": false},
+      {"Text": "us", "IsCorrect": false},
+      {"Text": "our", "IsCorrect": true},
+      {"Text": "we", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "umbrella",
+    "Explanation": "کلمهٔ umbrella یعنی «چتر». برای گفتن «یه چتر» می‌گیم «an umbrella».",
+    "Options": [
+      {"Text": "نویسنده", "IsCorrect": false},
+      {"Text": "سالاد", "IsCorrect": false},
+      {"Text": "ساعت", "IsCorrect": false},
+      {"Text": "چتر", "IsCorrect": true}
     ]
   },
   {
     "Type": 1,
-    "Question": "شام",
+    "Question": "میز تحریر",
+    "Explanation": "میزی که پشتش می‌شینی و درس می‌خونی یا کار می‌کنی، desk یا «میز تحریر»ه.",
     "Options": [
-      {"Text": "dinner", "IsCorrect": true},
-      {"Text": "umbrella", "IsCorrect": false},
-      {"Text": "pen", "IsCorrect": false},
+      {"Text": "doctor", "IsCorrect": false},
+      {"Text": "desk", "IsCorrect": true},
+      {"Text": "plant", "IsCorrect": false},
       {"Text": "teacher", "IsCorrect": false}
     ]
   },
   {
-    "Type": 1,
-    "Question": "در",
+    "Type": 2,
+    "Question": "under",
+    "Explanation": "برای گفتن اینکه چیزی زیر چیز دیگه‌ایه، از under استفاده می‌کنیم. «under the desk» یعنی «زیر میز تحریر».",
     "Options": [
-      {"Text": "window", "IsCorrect": false},
-      {"Text": "doctor", "IsCorrect": false},
-      {"Text": "bag", "IsCorrect": false},
-      {"Text": "door", "IsCorrect": true}
+      {"Text": "زیر", "IsCorrect": true},
+      {"Text": "مداد", "IsCorrect": false},
+      {"Text": "سلام", "IsCorrect": false},
+      {"Text": "خداحافظ", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Those ___ my English books.",
+    "Question": "Did you ___ my bag?",
+    "Explanation": "خود Did زمان گذشته رو نشون می‌ده، پس بعد از you شکل سادهٔ see رو میاریم.",
     "Options": [
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": false}
+      {"Text": "sees", "IsCorrect": false},
+      {"Text": "to see", "IsCorrect": false},
+      {"Text": "see", "IsCorrect": true},
+      {"Text": "has", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "پنجره",
+    "Explanation": "کلمهٔ window یعنی «پنجره». «a table by the window» یعنی «یه میز کنار پنجره».",
+    "Options": [
+      {"Text": "window", "IsCorrect": true},
+      {"Text": "water", "IsCorrect": false},
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "salad", "IsCorrect": false}
     ]
   }
 ]

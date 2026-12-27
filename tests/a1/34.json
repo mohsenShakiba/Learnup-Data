@@ -1,102 +1,112 @@
 [
   {
-    "Type": 1,
-    "Question": "گوشت مرغ",
+    "Type": 3,
+    "Question": "Let’s ___ home.",
+    "Explanation": "بعد از Let’s شکل سادهٔ فعل میاد. «Let’s go home» یعنی «بیا بریم خونه».",
     "Options": [
-      {"Text": "cheese", "IsCorrect": false},
-      {"Text": "cake", "IsCorrect": false},
-      {"Text": "chicken", "IsCorrect": true},
-      {"Text": "soup", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "خوابیدن",
-    "Options": [
-      {"Text": "start", "IsCorrect": false},
-      {"Text": "help", "IsCorrect": false},
-      {"Text": "sleep", "IsCorrect": true},
-      {"Text": "walk", "IsCorrect": false}
+      {"Text": "goes", "IsCorrect": false},
+      {"Text": "go", "IsCorrect": true},
+      {"Text": "went", "IsCorrect": false},
+      {"Text": "to go", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "What are you going to ___ for dinner?",
+    "Question": "He’s ___ by the door.",
+    "Explanation": "اینجا He’s یعنی He is. برای توصیف کاری که الان داره انجام می‌ده، به stand پسوند ing اضافه می‌کنیم و می‌شه standing.",
     "Options": [
-      {"Text": "makes", "IsCorrect": false},
-      {"Text": "made", "IsCorrect": false},
-      {"Text": "making", "IsCorrect": false},
-      {"Text": "make", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "I hate ___ the dishes.",
-    "Options": [
-      {"Text": "washed", "IsCorrect": false},
-      {"Text": "wash", "IsCorrect": false},
-      {"Text": "washes", "IsCorrect": false},
-      {"Text": "washing", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ you like cooking?",
-    "Options": [
-      {"Text": "Do", "IsCorrect": true},
-      {"Text": "Is", "IsCorrect": false},
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": false}
+      {"Text": "to stand", "IsCorrect": false},
+      {"Text": "stands", "IsCorrect": false},
+      {"Text": "standing", "IsCorrect": true},
+      {"Text": "stand", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "زود",
+    "Question": "دوست",
+    "Explanation": "کلمهٔ friend یعنی «دوست». «my best friend» یعنی «بهترین دوستم».",
     "Options": [
-      {"Text": "late", "IsCorrect": false},
-      {"Text": "early", "IsCorrect": true},
-      {"Text": "often", "IsCorrect": false},
-      {"Text": "always", "IsCorrect": false}
+      {"Text": "friend", "IsCorrect": true},
+      {"Text": "movie", "IsCorrect": false},
+      {"Text": "flower", "IsCorrect": false},
+      {"Text": "cafe", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Are you going to take the train? Yes, I ___.",
+    "Question": "They ___ talking about school.",
+    "Explanation": "برای ساختن حال استمراری با they، قبل از talking از are استفاده می‌کنیم.",
     "Options": [
-      {"Text": "was", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": true},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "coat",
+    "Explanation": "کلمهٔ coat اینجا یعنی «پالتو». «a warm coat» یعنی «یه پالتوی گرم».",
+    "Options": [
+      {"Text": "شلوارک", "IsCorrect": false},
+      {"Text": "کفش", "IsCorrect": false},
+      {"Text": "پیراهن", "IsCorrect": false},
+      {"Text": "پالتو", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "stand",
+    "Explanation": "فعل stand یعنی «ایستادن». «stand by the door» یعنی «کنار در ایستادن».",
+    "Options": [
+      {"Text": "زنگ زدن", "IsCorrect": false},
+      {"Text": "ایستادن", "IsCorrect": true},
+      {"Text": "شروع شدن", "IsCorrect": false},
+      {"Text": "داشتن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "حوصله‌سربر",
+    "Explanation": "چیزی که حوصله‌ت رو سر می‌بره boring هست. «I’m bored» یعنی «حوصله‌م سر رفته».",
+    "Options": [
+      {"Text": "boring", "IsCorrect": true},
+      {"Text": "bored", "IsCorrect": false},
+      {"Text": "new", "IsCorrect": false},
+      {"Text": "early", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Who ___ that boy?",
+    "Explanation": "چون «that boy» به یه پسر اشاره می‌کنه، سؤال رو با «Who is» شروع می‌کنیم.",
+    "Options": [
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "do", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "ساعت (مدت زمان)",
+    "Explanation": "کلمهٔ hour مدت زمان رو نشون می‌ده. «an hour» یعنی «یه ساعت» یا همون شصت دقیقه.",
+    "Options": [
+      {"Text": "river", "IsCorrect": false},
+      {"Text": "soup", "IsCorrect": false},
+      {"Text": "hour", "IsCorrect": true},
+      {"Text": "shirt", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I ___ a little bored.",
+    "Explanation": "برای گفتن حسمون با I از am استفاده می‌کنیم. «I am a little bored» یعنی «یه کم حوصله‌م سر رفته».",
+    "Options": [
       {"Text": "is", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "have someone over",
-    "Options": [
-      {"Text": "کسی رو به خونه دعوت کردن", "IsCorrect": true},
-      {"Text": "به کسی زنگ زدن", "IsCorrect": false},
-      {"Text": "از کسی کمک خواستن", "IsCorrect": false},
-      {"Text": "با کسی حرف زدن", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "trip",
-    "Options": [
-      {"Text": "کتابخونه", "IsCorrect": false},
-      {"Text": "قطار", "IsCorrect": false},
-      {"Text": "سفر", "IsCorrect": true},
-      {"Text": "در", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Alex loves ___ for his friends.",
-    "Options": [
-      {"Text": "cook", "IsCorrect": false},
-      {"Text": "cooking", "IsCorrect": true},
-      {"Text": "cooks", "IsCorrect": false},
-      {"Text": "cooked", "IsCorrect": false}
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": true}
     ]
   }
 ]

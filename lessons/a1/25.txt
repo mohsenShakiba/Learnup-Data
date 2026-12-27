@@ -1,33 +1,35 @@
-Two Left Shoes
+Movie Night
 
-یه مشتری توی کفش‌فروشی داره یه جفت کفش رو امتحان می‌کنه.
+سارا و سَم می‌خوان با هم فیلم ببینن، ولی سارا بین دو تا فیلم مونده.
 
-B: Is everything OK?
-A: There’s a problem with these shoes.
-B: Are they too small?
-A: No. Where’s the right shoe? These are both for my left foot!
-B: Oh, I’m sorry! I’ll get another pair.
-A: Thanks.
-B: Here you go. Try these.
-A: These are smaller than the first pair! I need a nine.
-B: You’re right. I got the wrong box. How about these?
-A: These are brown. I wanted black!
-B: I’ll get another pair.
-A: Please don’t. I’ll try another shop.
+A: Sam, I can’t choose between these two movies.
+B: Let’s watch the funny one. I hate scary movies.
+A: OK. Hey, why’s the screen black?
+B: Is the TV on?
+A: Yes. I can hear the movie.
+B: OK. Let me take a look.
+A: Hey, it’s working now!
+B: Great! Wait… where’s the chocolate?
+A: Sorry. I was hungry.
+B: Were you that hungry?
+A: I still am!
+B: I’ll get some more. This time, it’s for me!
+A: I’d like some, too!
 
-B: همه‌چی خوبه؟
-A: این کفش‌ها یه مشکلی دارن.
-B: خیلی کوچیکن؟
-A: نه، لنگه‌ی راستش کجاست؟ اینا هر دو برای پای چپمن!
-B: وای، ببخشید! یه جفت دیگه میارم.
-A: ممنون.
-B: بفرمایید. اینا رو امتحان کنید.
-A: اینا از جفت اول هم کوچیک‌ترن! من سایز نُه می‌پوشم.
-B: حق با شماست. جعبه رو اشتباهی آوردم. اینا چطورن؟
-A: اینا قهوه‌ای‌ان. من مشکی می‌خواستم!
-B: یه جفت دیگه میارم.
-A: خواهش می‌کنم دیگه نیارین! می‌رم یه مغازه‌ی دیگه.
+A: سَم، نمی‌دونم کدوم یکی از این دو تا فیلم رو انتخاب کنم.
+B: بیا اون فیلم خنده‌دار رو ببینیم. از فیلم ترسناک متنفرم.
+A: باشه. اِ، چرا صفحه سیاهه؟
+B: تلویزیون روشنه؟
+A: آره. صدای فیلم رو می‌شنوم.
+B: باشه، بذار یه نگاه بندازم.
+A: اِ، درست شد!
+B: عالیه! صبر کن ببینم… شکلات کجاست؟
+A: ببخشید، گرسنه‌م بود.
+B: این‌قدر گرسنه بودی؟
+A: هنوزم گرسنمه!
+B: یه کم دیگه میارم. این دفعه مال خودمه!
+A: منم یه کم می‌خوام!
 
-Vocabulary: both, brown, everything, foot, left, pair, problem, right, shoe, shop, than, try, wrong
-Core Vocabs: shop, shoe, sock, pair, try, left, right, wrong, both, another, other, size, large, than, problem, OK
-Speakers: A=Sara, B=Alex
+Vocabulary: between, choose, funny, look, movie, scary, screen, TV, watch
+Core Vocabs: choose, between, movie, film, cinema, watch, screen, TV, television, on, off, actor, star, famous, story, funny, scary, laugh, cry
+Speakers: A=Sara, B=Sam

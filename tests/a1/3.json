@@ -1,102 +1,112 @@
 [
   {
-    "Type": 3,
-    "Question": "Sara ___ a pencil.",
-    "Options": [
-      {"Text": "has", "IsCorrect": true},
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "have", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "لازم داشتن",
-    "Options": [
-      {"Text": "know", "IsCorrect": false},
-      {"Text": "meet", "IsCorrect": false},
-      {"Text": "have", "IsCorrect": false},
-      {"Text": "need", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ you have a pen?",
-    "Options": [
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": false},
-      {"Text": "Do", "IsCorrect": true},
-      {"Text": "Is", "IsCorrect": false}
-    ]
-  },
-  {
     "Type": 2,
-    "Question": "student",
+    "Question": "bike",
+    "Explanation": "کلمهٔ bike یعنی «دوچرخه». وقتی میا می‌گه «Nice bike!» یعنی «چه دوچرخهٔ قشنگی!»",
     "Options": [
-      {"Text": "معلم", "IsCorrect": false},
-      {"Text": "نویسنده", "IsCorrect": false},
-      {"Text": "دانش‌آموز", "IsCorrect": true},
-      {"Text": "کتاب", "IsCorrect": false}
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "دوچرخه", "IsCorrect": true},
+      {"Text": "مدرسه", "IsCorrect": false},
+      {"Text": "معلم", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "It’s ___ old book.",
+    "Question": "It’s ___.",
+    "Explanation": "برای گفتن «یه دوچرخهٔ آبی»، اول a میاد، بعد رنگ و بعد اسم. می‌گی «It’s a blue bike».",
     "Options": [
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "a", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "an", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "خودکار",
-    "Options": [
-      {"Text": "pencil", "IsCorrect": false},
-      {"Text": "pen", "IsCorrect": true},
-      {"Text": "book", "IsCorrect": false},
-      {"Text": "name", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Sam ___ a pen for class.",
-    "Options": [
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "needs", "IsCorrect": true},
-      {"Text": "need", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "too",
-    "Options": [
-      {"Text": "هم", "IsCorrect": true},
-      {"Text": "از", "IsCorrect": false},
-      {"Text": "و", "IsCorrect": false},
-      {"Text": "کجا", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "The pencils ___ new.",
-    "Options": [
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true}
+      {"Text": "a bike blue", "IsCorrect": false},
+      {"Text": "blue a bike", "IsCorrect": false},
+      {"Text": "bike a blue", "IsCorrect": false},
+      {"Text": "a blue bike", "IsCorrect": true}
     ]
   },
   {
     "Type": 1,
     "Question": "معلم",
+    "Explanation": "کلمهٔ teacher یعنی «معلم». «an art teacher» یعنی «یه معلم هنر».",
     "Options": [
       {"Text": "teacher", "IsCorrect": true},
       {"Text": "student", "IsCorrect": false},
-      {"Text": "writer", "IsCorrect": false},
-      {"Text": "class", "IsCorrect": false}
+      {"Text": "school", "IsCorrect": false},
+      {"Text": "art", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Your bike ___ blue.",
+    "Explanation": "برای یه دوچرخه از is استفاده کن. رنگش رو بعد از is می‌گی، یعنی «Your bike is blue».",
+    "Options": [
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "be", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "جدید",
+    "Explanation": "کلمهٔ new یعنی «جدید» و قبل از اسم میاد. «a new student» یعنی «یه دانش‌آموز جدید».",
+    "Options": [
+      {"Text": "old", "IsCorrect": false},
+      {"Text": "good", "IsCorrect": false},
+      {"Text": "new", "IsCorrect": true},
+      {"Text": "bad", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’m ___ art teacher.",
+    "Explanation": "برای معرفی شغلت، به صدای اول art توجه کن. با صدای «آ» شروع می‌شه، پس می‌گی «an art teacher».",
+    "Options": [
+      {"Text": "a", "IsCorrect": false},
+      {"Text": "an", "IsCorrect": true},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "clean",
+    "Explanation": "سَم می‌گه «It’s just clean now!» یعنی «فقط الان تمیزه!» پس clean یعنی «تمیز».",
+    "Options": [
+      {"Text": "تمیز", "IsCorrect": true},
+      {"Text": "کثیف", "IsCorrect": false},
+      {"Text": "قدیمی", "IsCorrect": false},
+      {"Text": "آبی", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "It’s a book. ___ book is new.",
+    "Explanation": "کتاب رو توی جملهٔ اول معرفی کردیم. حالا که دربارهٔ همون کتاب حرف می‌زنیم، می‌گیم «the book».",
+    "Options": [
+      {"Text": "An", "IsCorrect": false},
+      {"Text": "The", "IsCorrect": true},
+      {"Text": "It’s", "IsCorrect": false},
+      {"Text": "They’re", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "اهل کجایی؟",
+    "Explanation": "برای پرسیدن اینکه کسی اهل کجاست می‌گی «Where are you from?»",
+    "Options": [
+      {"Text": "What’s your name?", "IsCorrect": false},
+      {"Text": "Are you a teacher?", "IsCorrect": false},
+      {"Text": "Where are you from?", "IsCorrect": true},
+      {"Text": "Are you from Italy?", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Mia is ___.",
+    "Explanation": "برای گفتن «یه معلم جدید»، اول a میاد، بعد صفت new و آخرش اسم teacher. می‌گیم «Mia is a new teacher».",
+    "Options": [
+      {"Text": "a teacher new", "IsCorrect": false},
+      {"Text": "new a teacher", "IsCorrect": false},
+      {"Text": "teacher a new", "IsCorrect": false},
+      {"Text": "a new teacher", "IsCorrect": true}
     ]
   }
 ]

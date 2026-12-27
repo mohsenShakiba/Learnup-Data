@@ -1,27 +1,21 @@
-A New Plant
+A New Job
 
-میا به دوستش می‌گه چطور از گیاه جدیدش نگهداری می‌کنه.
+سارا از فردا می‌ره سر کار جدیدش و باید صبح زود بیدار شه.
 
-A: Mia, the new plant is beautiful!
-B: Thank you!
-A: Does it need a lot of water?
-B: No, it’s easy to take care of. I water it once a week.
-A: Where’s it from?
-B: The local market.
-A: How much is a small one?
-B: Five dollars.
-A: Great! I want one for the garden.
+A: Sara starts a new job tomorrow.
+B: At the cafe near the park?
+A: Yes. She starts early, at seven every morning.
+B: Seven? She usually gets up at nine!
+A: I know. I need to call her at six.
+B: You? You always sleep until ten!
 
-A: میا، گیاه جدیدت خیلی قشنگه!
-B: ممنون!
-A: خیلی آب می‌خواد؟
-B: نه، نگهداریش راحته. هفته‌ای یه بار بهش آب می‌دم.
-A: از کجا گرفتیش؟
-B: از بازار محله.
-A: کوچیکش چنده؟
-B: پنج دلار.
-A: چه خوب! برای باغچه یه دونه می‌خوام.
+A: سارا از فردا می‌ره سر کار جدیدش.
+B: توی همون کافه‌ی نزدیک پارک؟
+A: آره، کارش زود شروع می‌شه. هر روز صبح ساعت هفت.
+B: هفت؟ سارا معمولاً ساعت نُه از خواب پا می‌شه!
+A: می‌دونم. باید ساعت شیش بهش زنگ بزنم.
+B: تو؟ تو که همیشه تا ساعت ده می‌خوابی!
 
-Vocabulary: beautiful, care, dollar, easy, garden, local, lot, market, much, of, once, plant, water, week
-Core Vocabs: garden, plant, tree, water, care, easy, hard, local, market, buy, sell, much, dollar
-Speakers: A=Sam, B=Mia
+Vocabulary: always, early, every, get, get up, her, job, know, morning, she, sleep, tomorrow, until, up, usually
+Core Vocabs: job, sleep, until, morning, afternoon, evening, night, midnight, yesterday, today, tomorrow, every, day, always, usually, often, sometimes, never
+Speakers: A=Sam, B=Alex

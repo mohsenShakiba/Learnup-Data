@@ -1,102 +1,112 @@
 [
   {
-    "Type": 1,
-    "Question": "ناهار",
+    "Type": 3,
+    "Question": "I’d ___ a card, please.",
+    "Explanation": "برای درخواست مؤدبانه می‌گیم «I’d like» یعنی «می‌خوام». اینجا I’d کوتاه‌شدهٔ I would هست.",
     "Options": [
-      {"Text": "lunch", "IsCorrect": true},
-      {"Text": "shirt", "IsCorrect": false},
-      {"Text": "garden", "IsCorrect": false},
-      {"Text": "dinner", "IsCorrect": false}
+      {"Text": "liked", "IsCorrect": false},
+      {"Text": "like", "IsCorrect": true},
+      {"Text": "liking", "IsCorrect": false},
+      {"Text": "likes", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "گل",
+    "Explanation": "کلمهٔ flower یعنی «گل». «some flowers» یعنی «چند شاخه گل».",
+    "Options": [
+      {"Text": "plant", "IsCorrect": false},
+      {"Text": "flower", "IsCorrect": true},
+      {"Text": "house", "IsCorrect": false},
+      {"Text": "meeting", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The flowers are for my wife. Please give them to ___.",
+    "Explanation": "گل‌ها رو به همسرم می‌دیم. بعد از to برای اشاره به my wife از her استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "her", "IsCorrect": true},
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "she", "IsCorrect": false},
+      {"Text": "they", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’d like ___ send some flowers.",
+    "Explanation": "اگه بعد از «I’d like» بخوایم یه کار رو بگیم، قبل از فعل to میاد. «I’d like to send» یعنی «می‌خوام بفرستم».",
+    "Options": [
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "to", "IsCorrect": true},
+      {"Text": "of", "IsCorrect": false},
+      {"Text": "for", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you like anything else?",
+    "Explanation": "برای پیشنهاد مؤدبانه از «Would you like» استفاده می‌کنیم. سؤال یعنی «چیز دیگه‌ای هم میل دارین؟»",
+    "Options": [
+      {"Text": "Would", "IsCorrect": true},
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کیک",
+    "Explanation": "کلمهٔ cake یعنی «کیک». «birthday cake» یعنی «کیک تولد».",
+    "Options": [
+      {"Text": "park", "IsCorrect": false},
+      {"Text": "water", "IsCorrect": false},
+      {"Text": "plant", "IsCorrect": false},
+      {"Text": "cake", "IsCorrect": true}
     ]
   },
   {
     "Type": 2,
-    "Question": "movie",
+    "Question": "sweater",
+    "Explanation": "کلمهٔ sweater یعنی «پلیور» یا «بلوز بافتنی». «a red sweater» یعنی «یه پلیور قرمز».",
     "Options": [
-      {"Text": "تلفن", "IsCorrect": false},
+      {"Text": "باران", "IsCorrect": false},
+      {"Text": "در", "IsCorrect": false},
+      {"Text": "اسم", "IsCorrect": false},
+      {"Text": "پلیور", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "card",
+    "Explanation": "اینجا card یعنی «کارت». «a birthday card» یعنی «یه کارت تبریک تولد».",
+    "Options": [
+      {"Text": "شام", "IsCorrect": false},
       {"Text": "باغچه", "IsCorrect": false},
-      {"Text": "فیلم", "IsCorrect": true},
-      {"Text": "باران", "IsCorrect": false}
+      {"Text": "کارت", "IsCorrect": true},
+      {"Text": "پنجره", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "How much ___ the pizzas?",
+    "Question": "She ___ at the cafe every day.",
+    "Explanation": "عبارت «every day» یه عادت رو نشون می‌ده. توی حال ساده با she به آخر work حرف s اضافه می‌کنیم و می‌شه works.",
     "Options": [
-      {"Text": "does", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Can we ___ two pizzas?",
-    "Options": [
-      {"Text": "gets", "IsCorrect": false},
-      {"Text": "got", "IsCorrect": false},
-      {"Text": "getting", "IsCorrect": false},
-      {"Text": "get", "IsCorrect": true}
+      {"Text": "work", "IsCorrect": false},
+      {"Text": "working", "IsCorrect": false},
+      {"Text": "works", "IsCorrect": true},
+      {"Text": "to work", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "کتاب",
+    "Question": "فرستادن",
+    "Explanation": "فعل send یعنی «فرستادن». «send some flowers» یعنی «چند شاخه گل فرستادن».",
     "Options": [
-      {"Text": "book", "IsCorrect": true},
-      {"Text": "flower", "IsCorrect": false},
-      {"Text": "minute", "IsCorrect": false},
-      {"Text": "plant", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "How ___ is a sandwich? Six dollars.",
-    "Options": [
-      {"Text": "long", "IsCorrect": false},
-      {"Text": "much", "IsCorrect": true},
-      {"Text": "old", "IsCorrect": false},
-      {"Text": "often", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "ساندویچ",
-    "Options": [
-      {"Text": "screen", "IsCorrect": false},
-      {"Text": "sandwich", "IsCorrect": true},
-      {"Text": "floor", "IsCorrect": false},
-      {"Text": "sister", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "pay",
-    "Options": [
-      {"Text": "زنگ زدن", "IsCorrect": false},
-      {"Text": "لازم داشتن", "IsCorrect": false},
-      {"Text": "شروع شدن", "IsCorrect": false},
-      {"Text": "پرداخت کردن", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Alex ___ his lunch at home yesterday.",
-    "Options": [
-      {"Text": "leaving", "IsCorrect": false},
-      {"Text": "leaves", "IsCorrect": false},
-      {"Text": "left", "IsCorrect": true},
-      {"Text": "leave", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "I’ll ___ for lunch.",
-    "Options": [
-      {"Text": "pay", "IsCorrect": true},
-      {"Text": "paid", "IsCorrect": false},
-      {"Text": "pays", "IsCorrect": false},
-      {"Text": "to pay", "IsCorrect": false}
+      {"Text": "help", "IsCorrect": false},
+      {"Text": "find", "IsCorrect": false},
+      {"Text": "send", "IsCorrect": true},
+      {"Text": "start", "IsCorrect": false}
     ]
   }
 ]

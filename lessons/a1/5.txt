@@ -1,29 +1,21 @@
-A Book at Home
+A Pen for Class
 
-سارا به دوستش کمک می‌کنه کتابی رو که برای کلاس لازم داره پیدا کنه.
+یکی از هم‌کلاسی‌های سارا ازش یه خودکار می‌خواد.
 
-A: Sara, where’s my book?
-B: The green one?
-A: Yes. I need it for class.
-B: Let me help you. Is it on the table?
-A: No, it isn’t.
-B: Maybe it’s in your bag.
-A: No, it’s not.
-B: Oh, here it is! It’s on the sofa.
+A: Sara, I need a pen for class. Do you have one?
+B: Sorry, I don’t. I have a pencil.
+A: Do you need it?
+B: No. Here you go.
 A: Thank you!
 B: You’re welcome.
 
-A: سارا، کتابم کجاست؟
-B: همون سبزه؟
-A: آره، برای کلاس لازمش دارم.
-B: بذار کمکت کنم. روی میزه؟
-A: نه، نیست.
-B: شاید توی کیفت باشه.
-A: نه، اونجا هم نیست.
-B: آهان، اینجاست! روی مبله.
+A: سارا، برای کلاس یه خودکار لازم دارم. تو داری؟
+B: ببخشید، ندارم. یه مداد دارم.
+A: خودت لازمش داری؟
+B: نه، بیا. (بفرمایید)
 A: ممنون!
 B: خواهش می‌کنم.
 
-Vocabulary: bag, book, green, help, in, let, maybe, me, on, sofa, table
-Core Vocabs: table, bag, sofa, maybe, green, red, blue, here, there, help
-Speakers: A=Alex, B=Sara
+Vocabulary: class, do, for, have, need, not, pen, pencil, sorry, thank
+Core Vocabs: pen, pencil, class, have, need, sorry, Here you go, You're welcome
+Speakers: A=Sam, B=Sara

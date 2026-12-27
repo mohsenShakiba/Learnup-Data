@@ -1,7 +1,7 @@
 {
   "level": "a1",
   "lesson": 7,
-  "title": "A New Job",
+  "title": "A Book at Home",
   "provider": "elevenlabs",
   "model": "eleven_v4",
   "sample_rate_hz": 24000,
@@ -10,53 +10,85 @@
   "turns": [
     {
       "speaker": "A",
-      "voice": "bIHbv24MWmeRgasZH58o",
-      "text": "Sara starts a new job tomorrow.",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "Sara, where’s my book?",
       "file": "01.mp3",
       "start_ms": 0,
-      "end_ms": 2481
+      "end_ms": 1910
     },
     {
       "speaker": "B",
-      "voice": "cjVigY5qzO86Huf0OWal",
-      "text": "At the cafe near the park?",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "text": "The green one?",
       "file": "02.mp3",
-      "start_ms": 2951,
-      "end_ms": 4846
+      "start_ms": 2661,
+      "end_ms": 3806
     },
     {
       "speaker": "A",
-      "voice": "bIHbv24MWmeRgasZH58o",
-      "text": "Yes. She starts early, at seven every morning.",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "Yes. I need it for class.",
       "file": "03.mp3",
-      "start_ms": 5553,
-      "end_ms": 9539
+      "start_ms": 4574,
+      "end_ms": 7030
     },
     {
       "speaker": "B",
-      "voice": "cjVigY5qzO86Huf0OWal",
-      "text": "Seven? She usually gets up at nine!",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "text": "Let me help you. Is it on the table?",
       "file": "04.mp3",
-      "start_ms": 10186,
-      "end_ms": 13366
+      "start_ms": 7694,
+      "end_ms": 10222
     },
     {
       "speaker": "A",
-      "voice": "bIHbv24MWmeRgasZH58o",
-      "text": "I know. I need to call her at six.",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "No, it isn’t.",
       "file": "05.mp3",
-      "start_ms": 14058,
-      "end_ms": 17277
+      "start_ms": 11040,
+      "end_ms": 12339
     },
     {
       "speaker": "B",
-      "voice": "cjVigY5qzO86Huf0OWal",
-      "text": "You? You always sleep until ten!",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "text": "Maybe it’s in your bag.",
       "file": "06.mp3",
-      "start_ms": 17963,
-      "end_ms": 21203
+      "start_ms": 13003,
+      "end_ms": 14667
+    },
+    {
+      "speaker": "A",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "No, it’s not.",
+      "file": "07.mp3",
+      "start_ms": 15353,
+      "end_ms": 16921
+    },
+    {
+      "speaker": "B",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "text": "Oh, here it is! It’s on the sofa.",
+      "file": "08.mp3",
+      "start_ms": 17614,
+      "end_ms": 20400
+    },
+    {
+      "speaker": "A",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "Thank you!",
+      "file": "09.mp3",
+      "start_ms": 21076,
+      "end_ms": 21964
+    },
+    {
+      "speaker": "B",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "text": "You’re welcome.",
+      "file": "10.mp3",
+      "start_ms": 22673,
+      "end_ms": 23681
     }
   ],
-  "fingerprint": "9d530aaf901facee6c690c8373ae58c5b04967649f30699a8f43581d1753e2bc",
-  "duration_ms": 21203
+  "fingerprint": "167f25394fcf96e6cd27cec926cba40a8c4cfd1dfbfdbb6812feb063718b6ebe",
+  "duration_ms": 23681
 }

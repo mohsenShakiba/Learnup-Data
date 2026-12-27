@@ -30,7 +30,7 @@ assignments without generating audio. The script skips unchanged lessons.
 
 Follow [Characters and voices](characters.md) before recording. The generator
 reads the final `Speakers:` line in each lesson, such as `Speakers: A=Mia, B=Sam`
-in [A1/4](../lessons/a1/4.txt). Lessons with `Core Vocabs:` require two distinct
+in [A1/6](../lessons/a1/6.txt). Lessons with `Core Vocabs:` require two distinct
 characters. Older lessons without either line retain the Sam and Sara voices.
 
 Each generation sends only the English dialogue, voice IDs and synthesis

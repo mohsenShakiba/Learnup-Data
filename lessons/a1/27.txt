@@ -1,29 +1,33 @@
-A Room at the Back
+Two Left Shoes
 
-الکس دیشب توی هتل خوب نخوابیده و از سارا، مسئول پذیرش، می‌خواد اتاقش رو عوض کنه.
+یه مشتری توی کفش‌فروشی داره یه جفت کفش رو امتحان می‌کنه.
 
-A: Good morning. I’m in room 12. Could you move me to another room?
-B: Of course. Is everything OK?
-A: I couldn’t sleep last night. I could hear every car on the road.
-B: I’m sorry. I can give you room 15. It’s at the back of the hotel.
-A: Can I still see the mountains from there?
-B: No, but you can see the river from your window.
-A: That sounds nice. Is it the same price?
-B: Yes. It’s also a little bigger.
-A: Great, I’ll take it.
-B: Here’s your new key. I hope you sleep better tonight.
+B: Is everything OK?
+A: There’s a problem with these shoes.
+B: Are they too small?
+A: No. Where’s the right shoe? These are both for my left foot!
+B: Oh, I’m sorry! I’ll get another pair.
+A: Thanks.
+B: Here you go. Try these.
+A: These are smaller than the first pair! I need a nine.
+B: You’re right. I got the wrong box. How about these?
+A: These are brown. I wanted black!
+B: I’ll get another pair.
+A: Please don’t. I’ll try another shop.
 
-A: صبح بخیر. من توی اتاق ۱۲ هستم. می‌شه اتاقم رو عوض کنین؟
-B: حتماً. مشکلی پیش اومده؟
-A: دیشب نتونستم بخوابم. صدای تک‌تک ماشین‌های توی جاده رو می‌شنیدم.
-B: متأسفم. می‌تونم اتاق ۱۵ رو بهتون بدم. توی قسمت پشتی هتله.
-A: از اونجا هم می‌شه کوه‌ها رو دید؟
-B: نه، ولی از پنجره‌ی اتاقتون می‌تونین رودخونه رو ببینین.
-A: چه خوب! قیمتش همونه؟
-B: بله، یه کم بزرگ‌تر هم هست.
-A: عالیه، همون رو می‌گیرم.
-B: بفرمایین، اینم کلید اتاق جدیدتون. امیدوارم امشب بهتر بخوابین.
+B: همه‌چی خوبه؟
+A: این کفش‌ها یه مشکلی دارن.
+B: خیلی کوچیکن؟
+A: نه، لنگه‌ی راستش کجاست؟ اینا هر دو برای پای چپمن!
+B: وای، ببخشید! یه جفت دیگه میارم.
+A: ممنون.
+B: بفرمایید. اینا رو امتحان کنید.
+A: اینا از جفت اول هم کوچیک‌ترن! من سایز نُه می‌پوشم.
+B: حق با شماست. جعبه رو اشتباهی آوردم. اینا چطورن؟
+A: اینا قهوه‌ای‌ان. من مشکی می‌خواستم!
+B: یه جفت دیگه میارم.
+A: خواهش می‌کنم دیگه نیارین! می‌رم یه مغازه‌ی دیگه.
 
-Vocabulary: also, back, better, car, could, course, hotel, little, mountain, price, river, road, room, same, sound
-Core Vocabs: hotel, room, could, Of course, quiet, noisy, sound, car, road, front, back, mountain, river, same, different, little, better
-Speakers: A=Alex, B=Sara
+Vocabulary: both, everything, foot, left, pair, problem, right, shoe, shop, than, try, wrong
+Core Vocabs: shop, shoe, sock, pair, try, left, right, wrong, both, another, other, size, large, than, problem, OK
+Speakers: A=Sara, B=Alex

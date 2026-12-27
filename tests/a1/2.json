@@ -2,6 +2,7 @@
   {
     "Type": 2,
     "Question": "teacher",
+    "Explanation": "کسی که بهت درس می‌ده teacher هست. «English teacher» یعنی «معلم انگلیسی».",
     "Options": [
       {"Text": "کتاب", "IsCorrect": false},
       {"Text": "معلم", "IsCorrect": true},
@@ -12,6 +13,7 @@
   {
     "Type": 3,
     "Question": "Mia is ___ English teacher.",
+    "Explanation": "کلمهٔ English با صدای مصوت شروع می‌شه، برای همین می‌گیم «an English teacher».",
     "Options": [
       {"Text": "am", "IsCorrect": false},
       {"Text": "are", "IsCorrect": false},
@@ -21,17 +23,19 @@
   },
   {
     "Type": 1,
-    "Question": "جدید",
+    "Question": "هنر",
+    "Explanation": "کلمهٔ art یعنی «هنر». الکس می‌گه «I’m the art teacher»، یعنی «من معلم هنر اینجام».",
     "Options": [
-      {"Text": "old", "IsCorrect": false},
-      {"Text": "good", "IsCorrect": false},
-      {"Text": "new", "IsCorrect": true},
-      {"Text": "bad", "IsCorrect": false}
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "school", "IsCorrect": false},
+      {"Text": "art", "IsCorrect": true},
+      {"Text": "teacher", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
     "Question": "___ Alex a teacher?",
+    "Explanation": "چون Alex یه نفره، از is استفاده می‌کنیم. توی سؤال، Is قبل از اسم میاد.",
     "Options": [
       {"Text": "Are", "IsCorrect": false},
       {"Text": "Am", "IsCorrect": false},
@@ -42,6 +46,7 @@
   {
     "Type": 2,
     "Question": "name",
+    "Explanation": "کلمهٔ name یعنی «اسم». برای پرسیدن اسم کسی می‌گی «What’s your name?»",
     "Options": [
       {"Text": "اسم", "IsCorrect": true},
       {"Text": "کتاب", "IsCorrect": false},
@@ -52,6 +57,7 @@
   {
     "Type": 3,
     "Question": "I’m ___ student.",
+    "Explanation": "کلمهٔ student مفرده و با صدای «س» شروع می‌شه، پس قبلش a میاد.",
     "Options": [
       {"Text": "a", "IsCorrect": true},
       {"Text": "an", "IsCorrect": false},
@@ -62,6 +68,7 @@
   {
     "Type": 1,
     "Question": "خداحافظ",
+    "Explanation": "وقتی از کسی جدا می‌شی، برای خداحافظی می‌گی «Goodbye!» یا کوتاه‌ترش «Bye!»",
     "Options": [
       {"Text": "hello", "IsCorrect": false},
       {"Text": "yes", "IsCorrect": false},
@@ -71,17 +78,19 @@
   },
   {
     "Type": 3,
-    "Question": "It’s a book. ___ book is new.",
+    "Question": "I’m Alex. I’m ___ art teacher here.",
+    "Explanation": "الکس دربارهٔ یه معلم مشخص حرف می‌زنه، یعنی معلم هنر این مدرسه. برای همین می‌گه «the art teacher».",
     "Options": [
-      {"Text": "An", "IsCorrect": false},
-      {"Text": "The", "IsCorrect": true},
-      {"Text": "It’s", "IsCorrect": false},
-      {"Text": "They’re", "IsCorrect": false}
+      {"Text": "a", "IsCorrect": false},
+      {"Text": "the", "IsCorrect": true},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
     "Question": "where",
+    "Explanation": "برای پرسیدن «کجا؟» از where استفاده می‌کنی. «Where are you from?» یعنی «اهل کجایی؟»",
     "Options": [
       {"Text": "هم", "IsCorrect": false},
       {"Text": "از", "IsCorrect": false},
@@ -91,12 +100,13 @@
   },
   {
     "Type": 3,
-    "Question": "Your books ___ here.",
+    "Question": "___ you from Italy?",
+    "Explanation": "با you از are استفاده می‌کنی. برای پرسیدن «اهل ایتالیا هستی؟» می‌گی «Are you from Italy?»",
     "Options": [
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": false}
+      {"Text": "Is", "IsCorrect": false},
+      {"Text": "Am", "IsCorrect": false},
+      {"Text": "Be", "IsCorrect": false},
+      {"Text": "Are", "IsCorrect": true}
     ]
   }
 ]

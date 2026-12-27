@@ -1,102 +1,112 @@
 [
   {
-    "Type": 3,
-    "Question": "My meeting ___ in five minutes.",
-    "Options": [
-      {"Text": "starts", "IsCorrect": true},
-      {"Text": "start", "IsCorrect": false},
-      {"Text": "to start", "IsCorrect": false},
-      {"Text": "starting", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "meeting",
-    "Options": [
-      {"Text": "خواهر", "IsCorrect": false},
-      {"Text": "جلسه", "IsCorrect": true},
-      {"Text": "گیاه", "IsCorrect": false},
-      {"Text": "چای", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Please ___ me the yellow shirt.",
-    "Options": [
-      {"Text": "gives", "IsCorrect": false},
-      {"Text": "giving", "IsCorrect": false},
-      {"Text": "gave", "IsCorrect": false},
-      {"Text": "give", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "پلیور",
-    "Options": [
-      {"Text": "sweater", "IsCorrect": true},
-      {"Text": "doctor", "IsCorrect": false},
-      {"Text": "sister", "IsCorrect": false},
-      {"Text": "floor", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "shirt",
-    "Options": [
-      {"Text": "گیاه", "IsCorrect": false},
-      {"Text": "پیراهن", "IsCorrect": true},
-      {"Text": "خواهر", "IsCorrect": false},
-      {"Text": "تولد", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "You can ___ my sweater.",
-    "Options": [
-      {"Text": "wears", "IsCorrect": false},
-      {"Text": "wearing", "IsCorrect": false},
-      {"Text": "to wear", "IsCorrect": false},
-      {"Text": "wear", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "bus",
-    "Options": [
-      {"Text": "نویسنده", "IsCorrect": false},
-      {"Text": "معلم", "IsCorrect": false},
-      {"Text": "اتوبوس", "IsCorrect": true},
-      {"Text": "ایده", "IsCorrect": false}
-    ]
-  },
-  {
     "Type": 1,
     "Question": "کثیف",
+    "Explanation": "کلمهٔ dirty یعنی «کثیف». «dirty dishes» یعنی «ظرف‌های کثیف».",
     "Options": [
-      {"Text": "late", "IsCorrect": false},
-      {"Text": "tired", "IsCorrect": false},
       {"Text": "dirty", "IsCorrect": true},
-      {"Text": "good", "IsCorrect": false}
+      {"Text": "wet", "IsCorrect": false},
+      {"Text": "new", "IsCorrect": false},
+      {"Text": "hungry", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "bill",
+    "Explanation": "توی رستوران bill یعنی «صورت‌حساب». برای خواستنش می‌تونی بگی «The bill, please».",
+    "Options": [
+      {"Text": "میز", "IsCorrect": false},
+      {"Text": "دقیقه", "IsCorrect": false},
+      {"Text": "صورت‌حساب", "IsCorrect": true},
+      {"Text": "خانه", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "___ you at home yesterday?",
+    "Question": "Don’t ___ late.",
+    "Explanation": "برای اینکه بگیم «دیر نکن»، بعد از Don’t شکل سادهٔ فعل رو میاریم و می‌گیم «Don’t be late».",
     "Options": [
-      {"Text": "Did", "IsCorrect": false},
-      {"Text": "Were", "IsCorrect": true},
-      {"Text": "Do", "IsCorrect": false},
-      {"Text": "Was", "IsCorrect": false}
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": true},
+      {"Text": "to be", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I don’t have ___ clean shirts.",
+    "Question": "The dishes are dirty. I’ll wash ___.",
+    "Explanation": "منظور از «اون‌ها» ظرف‌هاست. وقتی ظرف‌ها رو می‌شوریم، بعد از wash به جای the dishes می‌گیم them.",
     "Options": [
-      {"Text": "an", "IsCorrect": false},
-      {"Text": "it", "IsCorrect": false},
-      {"Text": "any", "IsCorrect": true},
-      {"Text": "a", "IsCorrect": false}
+      {"Text": "they", "IsCorrect": false},
+      {"Text": "their", "IsCorrect": false},
+      {"Text": "them", "IsCorrect": true},
+      {"Text": "we", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "باران",
+    "Explanation": "کلمهٔ rain یعنی «باران». برای گفتن «داره بارون میاد» می‌گیم «It’s raining».",
+    "Options": [
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "pen", "IsCorrect": false},
+      {"Text": "hour", "IsCorrect": false},
+      {"Text": "rain", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The customer is ___ for his food.",
+    "Explanation": "مشتری الان منتظره. برای حال استمراری بعد از is به wait پسوند ing اضافه می‌کنیم و می‌شه waiting.",
+    "Options": [
+      {"Text": "waiting", "IsCorrect": true},
+      {"Text": "waits", "IsCorrect": false},
+      {"Text": "waited", "IsCorrect": false},
+      {"Text": "wait", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "wash",
+    "Explanation": "فعل wash یعنی «شستن». «wash the dishes» یعنی «ظرف‌ها رو شستن».",
+    "Options": [
+      {"Text": "داشتن", "IsCorrect": false},
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "شروع شدن", "IsCorrect": false},
+      {"Text": "شستن", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Please ___ the bill to table two.",
+    "Explanation": "برای درخواست مؤدبانه، جمله رو با Please و شکل سادهٔ فعل شروع می‌کنیم. اینجا می‌گیم «Please take».",
+    "Options": [
+      {"Text": "take", "IsCorrect": true},
+      {"Text": "taking", "IsCorrect": false},
+      {"Text": "to take", "IsCorrect": false},
+      {"Text": "takes", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "cafe",
+    "Explanation": "کلمهٔ cafe یعنی «کافه». «Let’s go to the cafe» یعنی «بیا بریم کافه».",
+    "Options": [
+      {"Text": "ایده", "IsCorrect": false},
+      {"Text": "کافه", "IsCorrect": true},
+      {"Text": "دوربین", "IsCorrect": false},
+      {"Text": "پنجره", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Let’s ___ the dishes.",
+    "Explanation": "بعد از Let’s شکل سادهٔ wash میاد. «Let’s wash the dishes» یعنی «بیا ظرف‌ها رو بشوریم».",
+    "Options": [
+      {"Text": "washes", "IsCorrect": false},
+      {"Text": "washed", "IsCorrect": false},
+      {"Text": "to wash", "IsCorrect": false},
+      {"Text": "wash", "IsCorrect": true}
     ]
   }
 ]

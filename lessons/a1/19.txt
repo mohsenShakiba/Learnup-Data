@@ -1,23 +1,25 @@
-Closing Time
+Outside Without a Key
 
-ده دقیقه دیگه کافه می‌بنده و سارا و همکارش هنوز کلی کار دارن.
+یکی از دوستای سَم پشت در مونده و بهش زنگ می‌زنه.
 
-A: Sara, we close in ten minutes. Please take this bill to table two.
-B: OK. The customer at table three is still waiting.
-A: I know. His food’s ready now. I’ll take it to him.
-B: What about the dirty dishes on table one?
-A: Bring them to the kitchen. I’ll wash them.
-B: I’m really tired. I can’t wait to go home.
-A: Me too. Let’s finish up and go home.
+A: Sam, are you home? I can’t get into my house.
+B: What happened?
+A: I left my keys on the kitchen table. I can see them through the window!
+B: Does your mom have a key?
+A: Yes, but she’s at work until nine.
+B: It’s cold outside. Do you want to wait at my house?
+A: Yes, please. I’m really cold.
+B: I’ll make you a cup of tea.
 
-A: سارا، ده دقیقه دیگه می‌بندیم. لطفاً این صورت‌حساب رو ببر سر میز دو.
-B: باشه. مشتری میز سه هنوز منتظره.
-A: می‌دونم. غذاش دیگه آماده‌ست. خودم براش می‌برم.
-B: ظرف‌های کثیف میز یک چی؟
-A: بیارشون آشپزخونه. خودم می‌شورمشون.
-B: خیلی خسته‌م. دلم می‌خواد هرچی زودتر برم خونه.
-A: منم همین‌طور. بیا کارمون رو تموم کنیم و بریم خونه.
+A: سَم، خونه‌ای؟ نمی‌تونم برم توی خونه‌مون.
+B: چی شده؟
+A: کلیدام رو روی میز آشپزخونه جا گذاشتم. از پشت پنجره می‌بینمشون!
+B: مامانت کلید داره؟
+A: آره، ولی تا ساعت نُه سر کاره.
+B: بیرون سرده. می‌خوای بیای خونه‌ی من منتظر بمونی؟
+A: آره، ممنون. خیلی سردمه.
+B: برات یه فنجون چای درست می‌کنم.
 
-Vocabulary: bill, customer, dirty, dish, finish, food, him, his, still, wash
-Core Vocabs: customer, waiter, food, bill, bring, still, him, dish, dirty, clean, wash, soap, mess, break, I can't wait
-Speakers: A=Alex, B=Sara
+Vocabulary: cup, happen, into, key, kitchen, mom, outside, tea, them, through, wait
+Core Vocabs: happen, key, get, kitchen, in, out, inside, outside, into, through, mom, dad, wait
+Speakers: A=Mia, B=Sam

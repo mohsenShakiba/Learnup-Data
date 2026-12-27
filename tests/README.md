@@ -5,6 +5,14 @@ Write **10 questions** per lesson. Aim for roughly half on the current lesson an
 1. **Choose the material.** Read the lesson’s vocabulary lists and check `grammars/<level>/<level>_grammar_to_lessons.csv`. Give more practice to a new grammar pattern or to vocabulary when the grammar is familiar. If there’s no new grammar, practice a pattern from the lesson.
 2. **Choose what to review.** Mix recent and older lessons when possible. For A1 lesson 1, use only the current material.
 3. **Write and check each question.** Test one skill at a time using familiar language. Give four distinct choices with one clearly correct answer. Mix the questions and vary the correct answer’s position.
+4. **Explain each A1 answer.** Write one or two short sentences in conversational Persian. Learners see the explanation after submitting either a correct or an incorrect answer and when reviewing their answers.
+
+## A1 explanations
+
+Add a nonempty `Explanation` string to each A1 question, alongside `Question`. Leave it out for other levels. Use plain text and avoid references to option positions or the learner’s choice.
+
+- **Grammar.** Point out the clue in the sentence and explain how it determines the correct form. For “Let’s ___ together!” you could write “بعد از Let’s شکل سادهٔ فعل میاد. «Let’s cook together!» یعنی «بیا با هم آشپزی کنیم!»”
+- **Vocabulary.** Show the intended meaning in a familiar phrase or example. For “busy” in lesson 32, write “وقتی دربارهٔ یه مکان حرف می‌زنیم، busy یعنی «شلوغ». «The gym is busy» یعنی «باشگاه شلوغه».”
 
 ## Test format
 
@@ -19,3 +27,14 @@ Save a JSON array in `tests/<level>/<lesson>.json`, using the lesson number with
 Each question has `Type`, `Question`, and an `Options` array. Each option has `Text` and a Boolean `IsCorrect`. Set exactly one to `true`. These flags serve as the answer key.
 
 When importing, use the lesson’s database ID. Learnup maps `Type` to `TestQuestionType` and uses `TestType.Vocab` for all three formats, including grammar questions.
+
+## Updating existing A1 tests
+
+Apply the Learnup server’s `AddTestExplanation` migration first. From the Language repository root, use Python with `psycopg` installed and set `DATABASE_URL` to the target PostgreSQL database. Preview the changes, then save them with `--apply`.
+
+```sh
+python scripts/sync_test_explanations.py
+python scripts/sync_test_explanations.py --apply
+```
+
+The script matches published English A1 tests by lesson order, question type, prompt, and choices including the answer key. Choice order can vary. A mismatch stops the update. Only `Test.Explanation` changes, so existing answers and scores stay intact.

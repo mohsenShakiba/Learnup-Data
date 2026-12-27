@@ -1,102 +1,112 @@
 [
   {
     "Type": 1,
-    "Question": "کثیف",
+    "Question": "آشپزخانه",
+    "Explanation": "به جایی که توی خونه غذا درست می‌کنیم می‌گیم kitchen. «in the kitchen» یعنی «توی آشپزخونه».",
     "Options": [
-      {"Text": "dirty", "IsCorrect": true},
-      {"Text": "wet", "IsCorrect": false},
-      {"Text": "new", "IsCorrect": false},
-      {"Text": "hungry", "IsCorrect": false}
+      {"Text": "mistake", "IsCorrect": false},
+      {"Text": "kitchen", "IsCorrect": true},
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "time", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’ll ___ you a cup of tea.",
+    "Explanation": "شکل کامل I’ll می‌شه I will. بعد از will شکل سادهٔ make میاد.",
+    "Options": [
+      {"Text": "to make", "IsCorrect": false},
+      {"Text": "makes", "IsCorrect": false},
+      {"Text": "make", "IsCorrect": true},
+      {"Text": "made", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "bill",
+    "Question": "tea",
+    "Explanation": "کلمهٔ tea یعنی «چای». «a cup of tea» یعنی «یه فنجون چای».",
     "Options": [
-      {"Text": "میز", "IsCorrect": false},
+      {"Text": "ساعت", "IsCorrect": false},
+      {"Text": "مداد", "IsCorrect": false},
       {"Text": "دقیقه", "IsCorrect": false},
-      {"Text": "صورت‌حساب", "IsCorrect": true},
-      {"Text": "خانه", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Don’t ___ late.",
-    "Options": [
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": true},
-      {"Text": "to be", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "The dishes are dirty. I’ll wash ___.",
-    "Options": [
-      {"Text": "they", "IsCorrect": false},
-      {"Text": "their", "IsCorrect": false},
-      {"Text": "them", "IsCorrect": true},
-      {"Text": "we", "IsCorrect": false}
+      {"Text": "چای", "IsCorrect": true}
     ]
   },
   {
     "Type": 1,
-    "Question": "باران",
+    "Question": "خانه",
+    "Explanation": "کلمهٔ house یعنی «خانه». «at my house» یعنی «توی خونهٔ من».",
     "Options": [
-      {"Text": "name", "IsCorrect": false},
-      {"Text": "pen", "IsCorrect": false},
-      {"Text": "hour", "IsCorrect": false},
-      {"Text": "rain", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "The customer is ___ for his food.",
-    "Options": [
-      {"Text": "waiting", "IsCorrect": true},
-      {"Text": "waits", "IsCorrect": false},
-      {"Text": "waited", "IsCorrect": false},
-      {"Text": "wait", "IsCorrect": false}
+      {"Text": "water", "IsCorrect": false},
+      {"Text": "mistake", "IsCorrect": false},
+      {"Text": "bag", "IsCorrect": false},
+      {"Text": "house", "IsCorrect": true}
     ]
   },
   {
     "Type": 2,
-    "Question": "wash",
+    "Question": "rest",
+    "Explanation": "فعل rest یعنی «استراحت کردن». «You should rest» یعنی «بهتره استراحت کنی».",
     "Options": [
+      {"Text": "استراحت کردن", "IsCorrect": true},
+      {"Text": "زنگ زدن", "IsCorrect": false},
       {"Text": "داشتن", "IsCorrect": false},
-      {"Text": "لازم داشتن", "IsCorrect": false},
-      {"Text": "شروع شدن", "IsCorrect": false},
-      {"Text": "شستن", "IsCorrect": true}
+      {"Text": "خوابیدن", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Please ___ the bill to table two.",
+    "Question": "Can I ___ at your house?",
+    "Explanation": "برای اجازه گرفتن، بعد از «Can I» شکل سادهٔ فعل میاد. «Can I wait?» یعنی «می‌تونم منتظر بمونم؟»",
     "Options": [
-      {"Text": "take", "IsCorrect": true},
-      {"Text": "taking", "IsCorrect": false},
-      {"Text": "to take", "IsCorrect": false},
-      {"Text": "takes", "IsCorrect": false}
+      {"Text": "wait", "IsCorrect": true},
+      {"Text": "waits", "IsCorrect": false},
+      {"Text": "to wait", "IsCorrect": false},
+      {"Text": "waited", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "She ___ her keys at home yesterday.",
+    "Explanation": "کلمهٔ yesterday به گذشته اشاره می‌کنه. گذشتهٔ leave می‌شه left و «left her keys» اینجا یعنی «کلیدهاش رو جا گذاشت».",
+    "Options": [
+      {"Text": "to leave", "IsCorrect": false},
+      {"Text": "leave", "IsCorrect": false},
+      {"Text": "leaves", "IsCorrect": false},
+      {"Text": "left", "IsCorrect": true}
     ]
   },
   {
     "Type": 2,
-    "Question": "cafe",
+    "Question": "key",
+    "Explanation": "کلمهٔ key یعنی «کلید». «my keys» یعنی «کلیدهام».",
     "Options": [
-      {"Text": "ایده", "IsCorrect": false},
-      {"Text": "کافه", "IsCorrect": true},
-      {"Text": "دوربین", "IsCorrect": false},
-      {"Text": "پنجره", "IsCorrect": false}
+      {"Text": "در", "IsCorrect": false},
+      {"Text": "تولد", "IsCorrect": false},
+      {"Text": "کلید", "IsCorrect": true},
+      {"Text": "دوربین", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Let’s ___ the dishes.",
+    "Question": "My keys ___ on the kitchen table.",
+    "Explanation": "کلمهٔ keys یعنی «کلیدها» و جمعه. برای همین باهاش از are استفاده می‌کنیم.",
     "Options": [
-      {"Text": "washes", "IsCorrect": false},
-      {"Text": "washed", "IsCorrect": false},
-      {"Text": "to wash", "IsCorrect": false},
-      {"Text": "wash", "IsCorrect": true}
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "be", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Does your mom ___ a key?",
+    "Explanation": "وقتی سؤال با Does شروع می‌شه، فعل اصلی به شکل ساده میاد. اینجا به جای has می‌گیم have.",
+    "Options": [
+      {"Text": "to have", "IsCorrect": false},
+      {"Text": "have", "IsCorrect": true},
+      {"Text": "had", "IsCorrect": false},
+      {"Text": "has", "IsCorrect": false}
     ]
   }
 ]

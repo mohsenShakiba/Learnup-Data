@@ -13,9 +13,9 @@ The [audio generator](../scripts/generate_audio.py) stores the voice IDs in `VOI
 
 ## Choose the speakers
 
-1. Read the English turns and Persian summary. Identify who speaks, who is being addressed, and who is only mentioned. In [A1/5](../lessons/a1/5.txt), A asks “Sara, where’s my book?” so Sara is B. In [A1/7](../lessons/a1/7.txt), both speakers talk about Sara. Choose two other speakers.
+1. Read the English turns and Persian summary. Identify who speaks, who is being addressed, and who is only mentioned. In [A1/7](../lessons/a1/7.txt), A asks “Sara, where’s my book?” so Sara is B. In [A1/9](../lessons/a1/9.txt), both speakers talk about Sara. Choose two other speakers.
 2. Assign two different characters to A and B. Use the same four for unnamed roles such as a doctor, customer, or coworker. Leave the names out of the dialogue when people would naturally speak without them. Vary the pairings when either role is open.
-3. End each revised lesson with one `Speakers:` line immediately below `Core Vocabs:`. Use the characters’ English names in A then B order, even when B speaks first, as in [A1/25](../lessons/a1/25.txt). [A1/4](../lessons/a1/4.txt) ends with these lines.
+3. End each revised lesson with one `Speakers:` line immediately below `Core Vocabs:`. Use the characters’ English names in A then B order, even when B speaks first, as in [A1/27](../lessons/a1/27.txt). [A1/6](../lessons/a1/6.txt) ends with these lines.
 
    ```text
    Vocabulary: at, but, call, first, good, home, idea, late, nine, start, time

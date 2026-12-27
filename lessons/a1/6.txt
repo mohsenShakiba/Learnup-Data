@@ -1,21 +1,23 @@
-A Cafe Near Here
+The Wrong Time
 
-یکی از دوستای سارا ازش می‌پرسه همین نزدیکی‌ها کافه‌ای هست یا نه.
+سَم هنوز خونه‌ست و فکر می‌کنه کلاسش ساعت ده شروع می‌شه.
 
-A: Sara, is there a cafe near here?
-B: There are two. There’s one near the park and one next to the school.
-A: Is the one near the park open now?
-B: No, but the one next to the school is open.
-A: Great! I really want a coffee.
-B: Me too. Let’s go!
+A: Sam, are you at home?
+B: Yes. What time is it?
+A: It’s nine.
+B: But my first class starts at ten.
+A: No, it starts at nine!
+B: Oh no! I’m late. I need to call the teacher.
+A: Good idea.
 
-A: سارا، همین نزدیکی‌ها کافه‌ای هست؟
-B: دو تا هست. یکی نزدیک پارکه، یکی هم کنار مدرسه.
-A: اونی که نزدیک پارکه الان بازه؟
-B: نه، ولی اونی که کنار مدرسه‌ست بازه.
-A: چه خوب! خیلی دلم یه قهوه می‌خواد.
-B: منم همین‌طور. بریم!
+A: سَم، خونه‌ای؟
+B: آره. ساعت چنده؟
+A: ساعت نُهه.
+B: ولی اولین کلاسم ساعت ده شروع می‌شه.
+A: نه، ساعت نُه شروع می‌شه!
+B: وای، دیرم شد! باید به معلم زنگ بزنم.
+A: فکر خوبیه.
 
-Vocabulary: cafe, coffee, great, near, next, next to, now, open, park, really, there, us, want
-Core Vocabs: cafe, coffee, tea, milk, juice, cup, spoon, sugar, near, far, park, open, closed, now, want, go
-Speakers: A=Mia, B=Sara
+Vocabulary: at, but, call, first, good, home, idea, late, nine, start, time
+Core Vocabs: home, time, start, finish, early, late, call, idea
+Speakers: A=Mia, B=Sam

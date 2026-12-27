@@ -1,102 +1,112 @@
 [
   {
     "Type": 2,
-    "Question": "early",
+    "Question": "ticket",
+    "Explanation": "وقتی سارا می‌گه «Three tickets, please» سه تا بلیت می‌خواد.",
     "Options": [
-      {"Text": "همیشه", "IsCorrect": false},
-      {"Text": "زود", "IsCorrect": true},
-      {"Text": "حالا", "IsCorrect": false},
-      {"Text": "دیر", "IsCorrect": false}
+      {"Text": "مدرسه", "IsCorrect": false},
+      {"Text": "بچه", "IsCorrect": false},
+      {"Text": "بلیت", "IsCorrect": true},
+      {"Text": "بزرگسال", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "My first class starts ___ nine.",
+    "Question": "Three ___, please.",
+    "Explanation": "بعد از three باید اسم رو جمع ببندی. به آخر ticket یه s اضافه می‌کنی و می‌گی «three tickets».",
     "Options": [
-      {"Text": "in", "IsCorrect": false},
-      {"Text": "on", "IsCorrect": false},
-      {"Text": "at", "IsCorrect": true},
-      {"Text": "to", "IsCorrect": false}
+      {"Text": "tickets", "IsCorrect": true},
+      {"Text": "ticket", "IsCorrect": false},
+      {"Text": "a ticket", "IsCorrect": false},
+      {"Text": "ticketes", "IsCorrect": false}
     ]
   },
   {
-    "Type": 2,
-    "Question": "pencil",
+    "Type": 1,
+    "Question": "دانش‌آموز",
+    "Explanation": "کسی که توی مدرسه درس می‌خونه student هست. کسی که درس می‌ده teacher هست.",
     "Options": [
-      {"Text": "کتاب", "IsCorrect": false},
-      {"Text": "کلاس", "IsCorrect": false},
-      {"Text": "خودکار", "IsCorrect": false},
-      {"Text": "مداد", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "We have class ___ Monday.",
-    "Options": [
-      {"Text": "to", "IsCorrect": false},
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "in", "IsCorrect": false},
-      {"Text": "on", "IsCorrect": true}
+      {"Text": "school", "IsCorrect": false},
+      {"Text": "teacher", "IsCorrect": false},
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "student", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "I need ___ the teacher.",
+    "Question": "I ___ Sara.",
+    "Explanation": "برای معرفی خودت بعد از I از am استفاده کن. «I am Sara» رو می‌تونی کوتاه کنی و بگی «I’m Sara».",
     "Options": [
-      {"Text": "to call", "IsCorrect": true},
-      {"Text": "calls", "IsCorrect": false},
       {"Text": "is", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "شروع کردن",
-    "Options": [
-      {"Text": "call", "IsCorrect": false},
-      {"Text": "start", "IsCorrect": true},
-      {"Text": "finish", "IsCorrect": false},
-      {"Text": "need", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Mia ___ English every day.",
-    "Options": [
-      {"Text": "study", "IsCorrect": false},
-      {"Text": "is study", "IsCorrect": false},
-      {"Text": "studies", "IsCorrect": true},
-      {"Text": "to study", "IsCorrect": false}
+      {"Text": "am", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "nice to meet you",
+    "Question": "adult",
+    "Explanation": "کلمهٔ adult یعنی «بزرگسال». سارا می‌گه «one adult and two kids»، یعنی «یه بزرگسال و دو تا بچه».",
     "Options": [
-      {"Text": "از آشنایی باهات خوشحالم", "IsCorrect": true},
-      {"Text": "خواهش می‌کنم", "IsCorrect": false},
-      {"Text": "خداحافظ", "IsCorrect": false},
-      {"Text": "ممنونم", "IsCorrect": false}
+      {"Text": "بزرگسال", "IsCorrect": true},
+      {"Text": "بچه", "IsCorrect": false},
+      {"Text": "معلم", "IsCorrect": false},
+      {"Text": "دانش‌آموز", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I study ___ the morning.",
+    "Question": "One ___ and two kids.",
+    "Explanation": "بعد از one اسم مفرد میاد. می‌گیم «one adult». برای دو نفر می‌گیم «two adults».",
     "Options": [
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "in", "IsCorrect": true},
-      {"Text": "on", "IsCorrect": false},
-      {"Text": "to", "IsCorrect": false}
+      {"Text": "adults", "IsCorrect": false},
+      {"Text": "an adult", "IsCorrect": false},
+      {"Text": "adult", "IsCorrect": true},
+      {"Text": "an adults", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "کتاب",
+    "Question": "مدرسه",
+    "Explanation": "کلمهٔ school یعنی «مدرسه». «Is it a school?» یعنی «مدرسه‌ست؟»",
     "Options": [
-      {"Text": "class", "IsCorrect": false},
-      {"Text": "pen", "IsCorrect": false},
-      {"Text": "book", "IsCorrect": true},
-      {"Text": "pencil", "IsCorrect": false}
+      {"Text": "student", "IsCorrect": false},
+      {"Text": "school", "IsCorrect": true},
+      {"Text": "teacher", "IsCorrect": false},
+      {"Text": "book", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Your books ___ here.",
+    "Explanation": "کلمهٔ books جمعه، پس می‌گیم «Your books are here».",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "Nice to meet you.",
+    "Explanation": "وقتی برای اولین بار با کسی آشنا می‌شی، با «Nice to meet you» می‌گی از آشنایی باهاش خوشحالی.",
+    "Options": [
+      {"Text": "اهل کجایی؟", "IsCorrect": false},
+      {"Text": "اسمت چیه؟", "IsCorrect": false},
+      {"Text": "به مدرسهٔ ما خوش اومدی.", "IsCorrect": false},
+      {"Text": "از آشنایی باهات خوشحالم.", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Alex is ___ teacher.",
+    "Explanation": "صدای اول teacher مثل «ت» هست. برای معرفی شغل الکس می‌گی «Alex is a teacher».",
+    "Options": [
+      {"Text": "a", "IsCorrect": true},
+      {"Text": "an", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false}
     ]
   }
 ]

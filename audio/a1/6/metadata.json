@@ -1,7 +1,7 @@
 {
   "level": "a1",
   "lesson": 6,
-  "title": "A Cafe Near Here",
+  "title": "The Wrong Time",
   "provider": "elevenlabs",
   "model": "eleven_v4",
   "sample_rate_hz": 24000,
@@ -11,52 +11,60 @@
     {
       "speaker": "A",
       "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "Sara, is there a cafe near here?",
+      "text": "Sam, are you at home?",
       "file": "01.mp3",
       "start_ms": 0,
-      "end_ms": 2626
+      "end_ms": 1876
     },
     {
       "speaker": "B",
-      "voice": "cgSgspJ2msm6clMCkdW9",
-      "text": "There are two. There’s one near the park and one next to the school.",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "Yes. What time is it?",
       "file": "02.mp3",
-      "start_ms": 3332,
-      "end_ms": 7888
+      "start_ms": 2532,
+      "end_ms": 4653
     },
     {
       "speaker": "A",
       "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "Is the one near the park open now?",
+      "text": "It’s nine.",
       "file": "03.mp3",
-      "start_ms": 8546,
-      "end_ms": 10739
+      "start_ms": 5438,
+      "end_ms": 6560
     },
     {
       "speaker": "B",
-      "voice": "cgSgspJ2msm6clMCkdW9",
-      "text": "No, but the one next to the school is open.",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "But my first class starts at ten.",
       "file": "04.mp3",
-      "start_ms": 11479,
-      "end_ms": 14520
+      "start_ms": 7197,
+      "end_ms": 9489
     },
     {
       "speaker": "A",
       "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "Great! I really want a coffee.",
+      "text": "No, it starts at nine!",
       "file": "05.mp3",
-      "start_ms": 15223,
-      "end_ms": 18168
+      "start_ms": 10231,
+      "end_ms": 12698
     },
     {
       "speaker": "B",
-      "voice": "cgSgspJ2msm6clMCkdW9",
-      "text": "Me too. Let’s go!",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "Oh no! I’m late. I need to call the teacher.",
       "file": "06.mp3",
-      "start_ms": 18882,
-      "end_ms": 21339
+      "start_ms": 13379,
+      "end_ms": 17178
+    },
+    {
+      "speaker": "A",
+      "voice": "EXAVITQu4vr4xnSDxMaL",
+      "text": "Good idea.",
+      "file": "07.mp3",
+      "start_ms": 17887,
+      "end_ms": 19106
     }
   ],
-  "fingerprint": "20362c5f8327f2e600caaabdb4bf15031eb6b00cb0edf1684a6520a4847dd48a",
-  "duration_ms": 21339
+  "fingerprint": "fb5afbc09bfa8561d9a9ce3a38233be6107cbc670dac153ef7c75635ea3345f9",
+  "duration_ms": 19106
 }

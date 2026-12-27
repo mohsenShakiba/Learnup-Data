@@ -1,102 +1,112 @@
 [
   {
-    "Type": 3,
-    "Question": "We’re going to ___ at the hotel.",
+    "Type": 1,
+    "Question": "سفر",
+    "Explanation": "کلمهٔ trip یعنی «سفر». «take a short trip» یعنی «به یه سفر کوتاه رفتن».",
     "Options": [
-      {"Text": "ate", "IsCorrect": false},
-      {"Text": "eats", "IsCorrect": false},
-      {"Text": "eating", "IsCorrect": false},
-      {"Text": "eat", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "When are you ___ back?",
-    "Options": [
-      {"Text": "coming", "IsCorrect": true},
-      {"Text": "come", "IsCorrect": false},
-      {"Text": "came", "IsCorrect": false},
-      {"Text": "comes", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "The kids ___ staying with my parents.",
-    "Options": [
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "do", "IsCorrect": false}
+      {"Text": "bill", "IsCorrect": false},
+      {"Text": "lunch", "IsCorrect": false},
+      {"Text": "hour", "IsCorrect": false},
+      {"Text": "trip", "IsCorrect": true}
     ]
   },
   {
     "Type": 2,
-    "Question": "plane",
+    "Question": "call",
+    "Explanation": "وقتی دربارهٔ تلفن حرف می‌زنیم، call یعنی «زنگ زدن». «I’ll call you» یعنی «بهت زنگ می‌زنم».",
     "Options": [
-      {"Text": "پارک", "IsCorrect": false},
-      {"Text": "خانه", "IsCorrect": false},
-      {"Text": "هواپیما", "IsCorrect": true},
-      {"Text": "جلسه", "IsCorrect": false}
+      {"Text": "ایستادن", "IsCorrect": false},
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "شروع شدن", "IsCorrect": false},
+      {"Text": "زنگ زدن", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "___ you like swimming?",
+    "Question": "Sara, can you help ___?",
+    "Explanation": "از سارا می‌خوام به من کمک کنه. بعد از help برای اشاره به خودم از me استفاده می‌کنم.",
     "Options": [
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Do", "IsCorrect": true},
-      {"Text": "Is", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": false}
+      {"Text": "me", "IsCorrect": true},
+      {"Text": "I", "IsCorrect": false},
+      {"Text": "my", "IsCorrect": false},
+      {"Text": "we", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "What time did the plane ___?",
+    "Question": "Let’s ___ together.",
+    "Explanation": "بعد از Let’s شکل سادهٔ فعل میاد. «Let’s practice together» یعنی «بیا با هم تمرین کنیم».",
     "Options": [
-      {"Text": "landing", "IsCorrect": false},
-      {"Text": "lands", "IsCorrect": false},
-      {"Text": "landed", "IsCorrect": false},
-      {"Text": "land", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "beach",
-    "Options": [
-      {"Text": "خانه", "IsCorrect": false},
-      {"Text": "ساحل", "IsCorrect": true},
-      {"Text": "کفش", "IsCorrect": false},
-      {"Text": "سالاد", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "message",
-    "Options": [
-      {"Text": "پیام", "IsCorrect": true},
-      {"Text": "عکس", "IsCorrect": false},
-      {"Text": "صورت‌حساب", "IsCorrect": false},
-      {"Text": "کیف", "IsCorrect": false}
+      {"Text": "practices", "IsCorrect": false},
+      {"Text": "practicing", "IsCorrect": false},
+      {"Text": "practice", "IsCorrect": true},
+      {"Text": "practiced", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "شنا کردن",
+    "Question": "شغل",
+    "Explanation": "کلمهٔ job یعنی «شغل». «a new job» یعنی «یه شغل جدید».",
     "Options": [
-      {"Text": "drive", "IsCorrect": false},
-      {"Text": "swim", "IsCorrect": true},
-      {"Text": "stand", "IsCorrect": false},
-      {"Text": "need", "IsCorrect": false}
+      {"Text": "trip", "IsCorrect": false},
+      {"Text": "money", "IsCorrect": false},
+      {"Text": "job", "IsCorrect": true},
+      {"Text": "home", "IsCorrect": false}
     ]
   },
   {
-    "Type": 1,
-    "Question": "فرودگاه",
+    "Type": 3,
+    "Question": "My room is bigger ___ your room.",
+    "Explanation": "برای مقایسهٔ اندازهٔ دو اتاق، بعد از bigger از than استفاده می‌کنیم. «bigger than» یعنی «بزرگ‌تر از».",
     "Options": [
-      {"Text": "apartment", "IsCorrect": false},
-      {"Text": "hotel", "IsCorrect": false},
-      {"Text": "airport", "IsCorrect": true},
-      {"Text": "restaurant", "IsCorrect": false}
+      {"Text": "that", "IsCorrect": false},
+      {"Text": "than", "IsCorrect": true},
+      {"Text": "from", "IsCorrect": false},
+      {"Text": "then", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "true",
+    "Explanation": "وقتی حرفی درسته و واقعیت داره، می‌تونی بگی «That’s true» یعنی «درسته».",
+    "Options": [
+      {"Text": "دور", "IsCorrect": false},
+      {"Text": "درست", "IsCorrect": true},
+      {"Text": "گرسنه", "IsCorrect": false},
+      {"Text": "مشغول", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ do you want this job? Because I need money.",
+    "Explanation": "جواب با Because شروع شده و دلیل رو می‌گه. برای پرسیدن دلیل از Why به معنی «چرا» استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "Why", "IsCorrect": true},
+      {"Text": "When", "IsCorrect": false},
+      {"Text": "Where", "IsCorrect": false},
+      {"Text": "Who", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "free lunch",
+    "Explanation": "اینجا free یعنی «رایگان». «free lunch» یعنی ناهاری که بابتش پول نمی‌دی.",
+    "Options": [
+      {"Text": "شام زودهنگام", "IsCorrect": false},
+      {"Text": "ناهار رایگان", "IsCorrect": true},
+      {"Text": "صبحانه‌ی گرم", "IsCorrect": false},
+      {"Text": "شام خانوادگی", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Alex loves ___ for his friends.",
+    "Explanation": "برای گفتن اینکه الکس عاشق چه کاریه، می‌تونیم بعد از loves فعل رو با ing بیاریم. «loves cooking» یعنی «عاشق آشپزیه».",
+    "Options": [
+      {"Text": "cook", "IsCorrect": false},
+      {"Text": "cooks", "IsCorrect": false},
+      {"Text": "cooked", "IsCorrect": false},
+      {"Text": "cooking", "IsCorrect": true}
     ]
   }
 ]

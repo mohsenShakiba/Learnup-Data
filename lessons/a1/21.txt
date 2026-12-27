@@ -1,27 +1,23 @@
-Coffee on a Shirt
+Closing Time
 
-یکی از همکارا چند دقیقه مونده به جلسه روی پیراهن سفیدش قهوه می‌ریزه.
+ده دقیقه دیگه کافه می‌بنده و سارا و همکارش هنوز کلی کار دارن.
 
-A: Oh no! I got coffee on my white shirt!
-B: Do you have time to change?
-A: My meeting starts in five minutes. I don’t have another shirt!
-B: You can wear my red sweater over it.
-A: It’s too short for me.
-B: Well, I have a clean shirt in my bag. It’s yellow.
-A: I hate yellow!
-B: You have four minutes.
-A: OK, give me the yellow shirt.
+A: Sara, we close in ten minutes. Please take this bill to table two.
+B: OK. The customer at table three is still waiting.
+A: I know. His food’s ready now. I’ll take it to him.
+B: What about the dirty dishes on table one?
+A: Bring them to the kitchen. I’ll wash them.
+B: I’m really tired. I can’t wait to go home.
+A: Me too. Let’s finish up and go home.
 
-A: وای! روی پیراهن سفیدم قهوه ریختم!
-B: وقت داری لباست رو عوض کنی؟
-A: پنج دقیقه دیگه جلسه‌م شروع می‌شه. پیراهن دیگه‌ای هم ندارم!
-B: می‌تونی پلیور قرمزم رو روش بپوشی.
-A: واسه من زیادی کوتاهه.
-B: خب، یه پیراهن تمیز توی کیفم دارم. زرده.
-A: از زرد متنفرم!
-B: چهار دقیقه وقت داری.
-A: باشه، همون پیراهن زرد رو بده بهم.
+A: سارا، ده دقیقه دیگه می‌بندیم. لطفاً این صورت‌حساب رو ببر سر میز دو.
+B: باشه. مشتری میز سه هنوز منتظره.
+A: می‌دونم. غذاش دیگه آماده‌ست. خودم براش می‌برم.
+B: ظرف‌های کثیف میز یک چی؟
+A: بیارشون آشپزخونه. خودم می‌شورمشون.
+B: خیلی خسته‌م. دلم می‌خواد هرچی زودتر برم خونه.
+A: منم همین‌طور. بیا کارمون رو تموم کنیم و بریم خونه.
 
-Vocabulary: another, change, clean, give, hate, meeting, over, red, short, sweater, white, yellow
-Core Vocabs: change, meeting, white, black, yellow, orange, purple, pink, brown, light, dark, too, short, long
-Speakers: A=Sam, B=Alex
+Vocabulary: bill, customer, dirty, dish, finish, food, him, his, still, wash
+Core Vocabs: customer, waiter, food, bill, bring, still, him, dish, dirty, clean, wash, soap, mess, break, I can't wait
+Speakers: A=Alex, B=Sara

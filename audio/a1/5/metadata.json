@@ -1,7 +1,7 @@
 {
   "level": "a1",
   "lesson": 5,
-  "title": "A Book at Home",
+  "title": "A Pen for Class",
   "provider": "elevenlabs",
   "model": "eleven_v4",
   "sample_rate_hz": 24000,
@@ -10,85 +10,53 @@
   "turns": [
     {
       "speaker": "A",
-      "voice": "cjVigY5qzO86Huf0OWal",
-      "text": "Sara, where’s my book?",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "Sara, I need a pen for class. Do you have one?",
       "file": "01.mp3",
       "start_ms": 0,
-      "end_ms": 1910
+      "end_ms": 3680
     },
     {
       "speaker": "B",
       "voice": "cgSgspJ2msm6clMCkdW9",
-      "text": "The green one?",
+      "text": "Sorry, I don’t. I have a pencil.",
       "file": "02.mp3",
-      "start_ms": 2661,
-      "end_ms": 3806
+      "start_ms": 4420,
+      "end_ms": 7782
     },
     {
       "speaker": "A",
-      "voice": "cjVigY5qzO86Huf0OWal",
-      "text": "Yes. I need it for class.",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "Do you need it?",
       "file": "03.mp3",
-      "start_ms": 4574,
-      "end_ms": 7030
+      "start_ms": 8440,
+      "end_ms": 9258
     },
     {
       "speaker": "B",
       "voice": "cgSgspJ2msm6clMCkdW9",
-      "text": "Let me help you. Is it on the table?",
+      "text": "No. Here you go.",
       "file": "04.mp3",
-      "start_ms": 7694,
-      "end_ms": 10222
+      "start_ms": 9997,
+      "end_ms": 11632
     },
     {
       "speaker": "A",
-      "voice": "cjVigY5qzO86Huf0OWal",
-      "text": "No, it isn’t.",
-      "file": "05.mp3",
-      "start_ms": 11040,
-      "end_ms": 12339
-    },
-    {
-      "speaker": "B",
-      "voice": "cgSgspJ2msm6clMCkdW9",
-      "text": "Maybe it’s in your bag.",
-      "file": "06.mp3",
-      "start_ms": 13003,
-      "end_ms": 14667
-    },
-    {
-      "speaker": "A",
-      "voice": "cjVigY5qzO86Huf0OWal",
-      "text": "No, it’s not.",
-      "file": "07.mp3",
-      "start_ms": 15353,
-      "end_ms": 16921
-    },
-    {
-      "speaker": "B",
-      "voice": "cgSgspJ2msm6clMCkdW9",
-      "text": "Oh, here it is! It’s on the sofa.",
-      "file": "08.mp3",
-      "start_ms": 17614,
-      "end_ms": 20400
-    },
-    {
-      "speaker": "A",
-      "voice": "cjVigY5qzO86Huf0OWal",
+      "voice": "bIHbv24MWmeRgasZH58o",
       "text": "Thank you!",
-      "file": "09.mp3",
-      "start_ms": 21076,
-      "end_ms": 21964
+      "file": "05.mp3",
+      "start_ms": 12302,
+      "end_ms": 13150
     },
     {
       "speaker": "B",
       "voice": "cgSgspJ2msm6clMCkdW9",
       "text": "You’re welcome.",
-      "file": "10.mp3",
-      "start_ms": 22673,
-      "end_ms": 23681
+      "file": "06.mp3",
+      "start_ms": 13842,
+      "end_ms": 14852
     }
   ],
-  "fingerprint": "18189b0d62eff48a4047445cd495539b7e488370fe776660239b09bf78de8bdb",
-  "duration_ms": 23681
+  "fingerprint": "447743497e61283628cbd5c0dc79e42f43bf4f4b29564d7d529a5e87926f213d",
+  "duration_ms": 14852
 }

@@ -1,102 +1,112 @@
 [
   {
-    "Type": 1,
-    "Question": "باغچه",
-    "Options": [
-      {"Text": "pencil", "IsCorrect": false},
-      {"Text": "garden", "IsCorrect": true},
-      {"Text": "sofa", "IsCorrect": false},
-      {"Text": "home", "IsCorrect": false}
-    ]
-  },
-  {
     "Type": 3,
-    "Question": "Did we ___ the bus?",
+    "Question": "The water in the glass ___ cold.",
+    "Explanation": "اینجا داریم دربارهٔ آب حرف می‌زنیم. water غیرقابل‌شمارشه و باهاش از is استفاده می‌کنیم.",
     "Options": [
-      {"Text": "misses", "IsCorrect": false},
-      {"Text": "miss", "IsCorrect": true},
-      {"Text": "missed", "IsCorrect": false},
-      {"Text": "to miss", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "The bus ___ five minutes ago.",
-    "Options": [
-      {"Text": "to leave", "IsCorrect": false},
-      {"Text": "leaves", "IsCorrect": false},
-      {"Text": "leave", "IsCorrect": false},
-      {"Text": "left", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Should we ___ a taxi?",
-    "Options": [
-      {"Text": "to take", "IsCorrect": false},
-      {"Text": "does", "IsCorrect": false},
-      {"Text": "takes", "IsCorrect": false},
-      {"Text": "take", "IsCorrect": true}
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "minute",
+    "Question": "garden",
+    "Explanation": "اینجا garden یعنی «باغچه». «in the garden» یعنی «توی باغچه».",
     "Options": [
       {"Text": "کیف", "IsCorrect": false},
-      {"Text": "اسم", "IsCorrect": false},
-      {"Text": "دقیقه", "IsCorrect": true},
-      {"Text": "کیک", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "What time ___ the next bus come?",
-    "Options": [
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "does", "IsCorrect": true},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "اشتباه",
-    "Options": [
-      {"Text": "mistake", "IsCorrect": true},
-      {"Text": "idea", "IsCorrect": false},
-      {"Text": "job", "IsCorrect": false},
-      {"Text": "plant", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "table",
-    "Options": [
-      {"Text": "مداد", "IsCorrect": false},
-      {"Text": "زمان", "IsCorrect": false},
-      {"Text": "میز", "IsCorrect": true},
-      {"Text": "شغل", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "bus",
-    "Options": [
-      {"Text": "کیف", "IsCorrect": false},
-      {"Text": "ایده", "IsCorrect": false},
+      {"Text": "کتاب", "IsCorrect": false},
       {"Text": "خانه", "IsCorrect": false},
-      {"Text": "اتوبوس", "IsCorrect": true}
+      {"Text": "باغچه", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "I didn’t ___ a mistake.",
+    "Question": "I need two ___ of water.",
+    "Explanation": "اینجا لیوان‌ها رو می‌شماریم. بعد از two شکل جمع glass رو میاریم که می‌شه glasses.",
     "Options": [
-      {"Text": "make", "IsCorrect": true},
-      {"Text": "to make", "IsCorrect": false},
-      {"Text": "made", "IsCorrect": false},
-      {"Text": "makes", "IsCorrect": false}
+      {"Text": "glass", "IsCorrect": false},
+      {"Text": "glasses", "IsCorrect": true},
+      {"Text": "a glass", "IsCorrect": false},
+      {"Text": "water", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "تولد",
+    "Explanation": "کلمهٔ birthday یعنی «روز تولد». برای تبریک تولد می‌گی «Happy birthday!»",
+    "Options": [
+      {"Text": "birthday", "IsCorrect": true},
+      {"Text": "table", "IsCorrect": false},
+      {"Text": "book", "IsCorrect": false},
+      {"Text": "job", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How ___ is a small plant? Five dollars.",
+    "Explanation": "جواب «Five dollars» قیمته. برای پرسیدن قیمت می‌گیم «How much».",
+    "Options": [
+      {"Text": "long", "IsCorrect": false},
+      {"Text": "old", "IsCorrect": false},
+      {"Text": "much", "IsCorrect": true},
+      {"Text": "often", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Where ___ the plants from?",
+    "Explanation": "چون plants جمعه، توی سؤال هم از are استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "She ___ the plant once a week.",
+    "Explanation": "اینجا water یعنی «آب دادن». توی حال ساده با she به آخر این فعل s اضافه می‌کنیم و می‌شه waters.",
+    "Options": [
+      {"Text": "waters", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "to water", "IsCorrect": false},
+      {"Text": "water", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "آب",
+    "Explanation": "کلمهٔ water اینجا اسمه و یعنی «آب». «a glass of water» یعنی «یه لیوان آب».",
+    "Options": [
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "park", "IsCorrect": false},
+      {"Text": "water", "IsCorrect": true},
+      {"Text": "hour", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "good",
+    "Explanation": "کلمهٔ good یعنی «خوب». «a good idea» یعنی «یه فکر خوب».",
+    "Options": [
+      {"Text": "سبز", "IsCorrect": false},
+      {"Text": "خوب", "IsCorrect": true},
+      {"Text": "زود", "IsCorrect": false},
+      {"Text": "دیر", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "plant",
+    "Explanation": "کلمهٔ plant یعنی «گیاه». «a small plant» یعنی «یه گیاه کوچیک».",
+    "Options": [
+      {"Text": "کیف", "IsCorrect": false},
+      {"Text": "پارک", "IsCorrect": false},
+      {"Text": "گیاه", "IsCorrect": true},
+      {"Text": "خودکار", "IsCorrect": false}
     ]
   }
 ]

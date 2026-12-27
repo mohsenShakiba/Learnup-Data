@@ -1,31 +1,35 @@
-Sam’s New House
+No Lunch
 
-میا برای اولین بار رفته خونه‌ی جدید سَم.
+الکس ناهارش رو خونه جا گذاشته و خونه‌ش هم دوره.
 
-A: Sam, I love your new house! When did you move in?
-B: Yesterday. Come upstairs. I’ll show you my bedroom.
-A: There’s nothing in here!
-B: Hey, there’s a pillow!
-A: Did you sleep on the sofa last night?
-B: I don’t have a sofa. I slept on the floor.
-A: Why didn’t you buy a bed?
-B: I needed the money for something more important.
-A: More important than a bed?
-B: Come downstairs. Let me show you.
-A: Sam! That TV’s bigger than my bed!
+A: Alex, where’s your lunch?
+B: I left it at home.
+A: Can you go home and get it?
+B: No, I live too far away.
+A: Then let’s get pizza at the cafe across the street.
+B: What about your sandwich?
+A: I ate it at ten. But I’m hungry again!
+B: How much are the pizzas?
+A: Six dollars each, with a drink.
+B: OK, I’ll pay for lunch.
+A: Thanks! Let’s get two pizzas.
+B: Great. One for you and one for me.
+A: Oh, you want one, too?
 
-A: سَم، عاشق خونه‌ی جدیدتم! کِی اسباب‌کشی کردی؟
-B: دیروز. بیا بالا، اتاق خوابم رو نشونت بدم.
-A: اینجا که هیچی نیست!
-B: یه بالش که هست!
-A: دیشب روی مبل خوابیدی؟
-B: مبل ندارم. روی زمین خوابیدم.
-A: چرا تخت نخریدی؟
-B: پولش رو برای یه چیز مهم‌تر لازم داشتم.
-A: مهم‌تر از تخت؟
-B: بیا پایین. بذار نشونت بدم.
-A: سَم! اون تلویزیون از تخت منم بزرگ‌تره!
+A: الکس، ناهارت کجاست؟
+B: خونه جا گذاشتمش.
+A: می‌تونی بری خونه بیاریش؟
+B: نه، خونه‌م خیلی دوره.
+A: پس بیا از کافه‌ی اون طرف خیابون پیتزا بگیریم.
+B: پس ساندویچت چی؟
+A: ساعت ده خوردمش. ولی دوباره گرسنه‌م شده!
+B: پیتزاها چندن؟
+A: با نوشیدنی، دونه‌ای شش دلار.
+B: باشه، پول ناهار رو من می‌دم.
+A: مرسی! پس بیا دو تا پیتزا بگیریم.
+B: عالیه. یکی واسه تو، یکی واسه من.
+A: اِ، تو هم یکی می‌خوای؟
 
-Vocabulary: bed, bedroom, downstairs, important, love, money, move, nothing, pillow, show, something, upstairs
-Core Vocabs: move, build, show, bedroom, stairs, upstairs, downstairs, up, down, furniture, bed, pillow, nothing, something, everything, important
-Speakers: A=Mia, B=Sam
+Vocabulary: away, drink, each, far, lunch, pay, sandwich, with
+Core Vocabs: sandwich, pizza, burger, meat, fish, each, price, cheap, expensive, money, pay, street, across, way, turn, away
+Speakers: A=Mia, B=Alex

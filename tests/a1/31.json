@@ -1,102 +1,112 @@
 [
   {
-    "Type": 1,
-    "Question": "ساحل",
+    "Type": 3,
+    "Question": "___ is that little girl? She’s my sister.",
+    "Explanation": "جواب «She’s my sister» می‌گه اون دختر کیه. برای پرسیدن «کیه؟» از Who استفاده می‌کنیم.",
     "Options": [
-      {"Text": "rain", "IsCorrect": false},
-      {"Text": "beach", "IsCorrect": true},
-      {"Text": "river", "IsCorrect": false},
-      {"Text": "park", "IsCorrect": false}
+      {"Text": "Who", "IsCorrect": true},
+      {"Text": "When", "IsCorrect": false},
+      {"Text": "How", "IsCorrect": false},
+      {"Text": "Where", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "price",
+    "Explanation": "کلمهٔ price یعنی «قیمت». «the same price» یعنی «همون قیمت».",
+    "Options": [
+      {"Text": "آشپزخانه", "IsCorrect": false},
+      {"Text": "قیمت", "IsCorrect": true},
+      {"Text": "پنجره", "IsCorrect": false},
+      {"Text": "اتاق", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "grandfather",
+    "Explanation": "کلمهٔ grandfather یعنی «پدربزرگ». «my grandfather» یعنی «پدربزرگم».",
+    "Options": [
+      {"Text": "برادر", "IsCorrect": false},
+      {"Text": "خواهر", "IsCorrect": false},
+      {"Text": "مادربزرگ", "IsCorrect": false},
+      {"Text": "پدربزرگ", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "How many ___ are in the photo?",
-    "Options": [
-      {"Text": "girl’s", "IsCorrect": false},
-      {"Text": "a girl", "IsCorrect": false},
-      {"Text": "girls", "IsCorrect": true},
-      {"Text": "girl", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "How ___ do you go to the gym? Twice a week.",
+    "Question": "How ___ tomatoes do we need?",
+    "Explanation": "گوجه‌ها رو می‌شه شمرد، پس برای پرسیدن تعدادشون می‌گیم «How many tomatoes».",
     "Options": [
       {"Text": "much", "IsCorrect": false},
-      {"Text": "many", "IsCorrect": false},
-      {"Text": "often", "IsCorrect": true},
-      {"Text": "old", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "What ___ you wearing?",
-    "Options": [
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true}
+      {"Text": "old", "IsCorrect": false},
+      {"Text": "many", "IsCorrect": true},
+      {"Text": "long", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "weather",
+    "Question": "photo",
+    "Explanation": "کلمهٔ photo یعنی «عکس». «a family photo» یعنی «یه عکس خانوادگی».",
     "Options": [
-      {"Text": "آب‌وهوا", "IsCorrect": true},
-      {"Text": "رودخونه", "IsCorrect": false},
-      {"Text": "پنجره", "IsCorrect": false},
-      {"Text": "بعدازظهر", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "shorts",
-    "Options": [
-      {"Text": "پالتو", "IsCorrect": false},
-      {"Text": "پلیور", "IsCorrect": false},
+      {"Text": "عکس", "IsCorrect": true},
+      {"Text": "کیف", "IsCorrect": false},
       {"Text": "پیراهن", "IsCorrect": false},
-      {"Text": "شلوارک", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Look! It’s ___ outside.",
-    "Options": [
-      {"Text": "snowing", "IsCorrect": true},
-      {"Text": "snow", "IsCorrect": false},
-      {"Text": "snows", "IsCorrect": false},
-      {"Text": "snowed", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "cup",
-    "Options": [
-      {"Text": "دقیقه", "IsCorrect": false},
-      {"Text": "فنجان", "IsCorrect": true},
-      {"Text": "مبل", "IsCorrect": false},
-      {"Text": "سالاد", "IsCorrect": false}
+      {"Text": "کفش", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "باشگاه",
+    "Question": "مو",
+    "Explanation": "کلمهٔ hair یعنی «مو». «long hair» یعنی «موی بلند».",
     "Options": [
-      {"Text": "gym", "IsCorrect": true},
-      {"Text": "sister", "IsCorrect": false},
-      {"Text": "rain", "IsCorrect": false},
-      {"Text": "floor", "IsCorrect": false}
+      {"Text": "hand", "IsCorrect": false},
+      {"Text": "hair", "IsCorrect": true},
+      {"Text": "shirt", "IsCorrect": false},
+      {"Text": "shoe", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "The class starts ___ Saturday morning.",
+    "Question": "I’ll call ___ now.",
+    "Explanation": "کسی که بهش زنگ می‌زنیم مفعول جمله‌ست. شکل مفعولی he می‌شه him، پس می‌گیم «call him».",
     "Options": [
-      {"Text": "to", "IsCorrect": false},
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "on", "IsCorrect": true},
-      {"Text": "in", "IsCorrect": false}
+      {"Text": "he", "IsCorrect": false},
+      {"Text": "him", "IsCorrect": true},
+      {"Text": "his", "IsCorrect": false},
+      {"Text": "they", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "سوپ",
+    "Explanation": "کلمهٔ soup یعنی «سوپ». «tomato soup» یعنی «سوپ گوجه‌فرنگی».",
+    "Options": [
+      {"Text": "cafe", "IsCorrect": false},
+      {"Text": "garden", "IsCorrect": false},
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "soup", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My grandmother ___ at home yesterday.",
+    "Explanation": "کلمهٔ yesterday به گذشته اشاره می‌کنه. چون grandmother یه نفره، از was استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "were", "IsCorrect": false},
+      {"Text": "was", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My sister ___ upstairs.",
+    "Explanation": "توی حال ساده برای my sister هم مثل she به آخر live حرف s اضافه می‌کنیم و می‌شه lives.",
+    "Options": [
+      {"Text": "living", "IsCorrect": false},
+      {"Text": "live", "IsCorrect": false},
+      {"Text": "to live", "IsCorrect": false},
+      {"Text": "lives", "IsCorrect": true}
     ]
   }
 ]

@@ -1,23 +1,23 @@
-The Wrong Time
+Three Tickets, Please
 
-سَم هنوز خونه‌ست و فکر می‌کنه کلاسش ساعت ده شروع می‌شه.
+سارا می‌خواد برای خودش و دو تا بچه‌ش بلیت بخره.
 
-A: Sam, are you at home?
-B: Yes. What time is it?
-A: It’s nine.
-B: But my first class starts at ten.
-A: No, it starts at nine!
-B: Oh no! I’m late. I need to call the teacher.
-A: Good idea.
+A: Hi! Three tickets, please.
+B: Three adults?
+A: No, one adult and two kids.
+B: Kids are free today.
+A: Oh, great! Just one ticket, please.
+B: Here you go.
+A: Thanks!
 
-A: سَم، خونه‌ای؟
-B: آره. ساعت چنده؟
-A: ساعت نُهه.
-B: ولی اولین کلاسم ساعت ده شروع می‌شه.
-A: نه، ساعت نُه شروع می‌شه!
-B: وای، دیرم شد! باید به معلم زنگ بزنم.
-A: فکر خوبیه.
+A: سلام! سه تا بلیت لطفاً.
+B: سه نفر بزرگسال؟
+A: نه، یه بزرگسال و دو تا بچه.
+B: امروز ورودی برای بچه‌ها رایگانه.
+A: چه خوب! پس فقط یه بلیت لطفاً.
+B: بفرمایید.
+A: ممنون!
 
-Vocabulary: at, but, call, first, good, home, idea, late, nine, start, time
-Core Vocabs: home, time, start, finish, early, late, call, idea
-Speakers: A=Mia, B=Sam
+Vocabulary: adult, free, go, great, kid, please, ticket, today
+Core Vocabs: ticket, adult, kid, free, today, just, please, Here you go
+Speakers: A=Sara, B=Alex

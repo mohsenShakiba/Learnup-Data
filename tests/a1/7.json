@@ -1,102 +1,112 @@
 [
   {
-    "Type": 1,
-    "Question": "نزدیک",
-    "Options": [
-      {"Text": "new", "IsCorrect": false},
-      {"Text": "near", "IsCorrect": true},
-      {"Text": "late", "IsCorrect": false},
-      {"Text": "good", "IsCorrect": false}
-    ]
-  },
-  {
     "Type": 2,
-    "Question": "name",
+    "Question": "bag",
+    "Explanation": "کلمهٔ bag یعنی «کیف». «in my bag» یعنی «توی کیفم».",
     "Options": [
-      {"Text": "اسم", "IsCorrect": true},
-      {"Text": "کافه", "IsCorrect": false},
-      {"Text": "پارک", "IsCorrect": false},
-      {"Text": "کلاس", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "early",
-    "Options": [
-      {"Text": "خوب", "IsCorrect": false},
-      {"Text": "جدید", "IsCorrect": false},
-      {"Text": "زود", "IsCorrect": true},
-      {"Text": "دیر", "IsCorrect": false}
+      {"Text": "میز", "IsCorrect": false},
+      {"Text": "مداد", "IsCorrect": false},
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "کیف", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "Sara needs ___ early.",
+    "Question": "___ the book on the table?",
+    "Explanation": "چون book مفرده، از is استفاده می‌کنیم. برای پرسیدن سؤال، Is رو قبل از the book میاریم.",
     "Options": [
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "does", "IsCorrect": false},
-      {"Text": "gets up", "IsCorrect": false},
-      {"Text": "to get up", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Sara usually ___ up at nine.",
-    "Options": [
-      {"Text": "to get", "IsCorrect": false},
-      {"Text": "get", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "gets", "IsCorrect": true}
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Do", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": true},
+      {"Text": "Does", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "شغل",
+    "Question": "دیر",
+    "Explanation": "وقتی دیر به جایی می‌رسی، می‌گی «I’m late» یعنی «دیر رسیدم».",
     "Options": [
-      {"Text": "class", "IsCorrect": false},
-      {"Text": "writer", "IsCorrect": false},
-      {"Text": "job", "IsCorrect": true},
-      {"Text": "time", "IsCorrect": false}
+      {"Text": "early", "IsCorrect": false},
+      {"Text": "late", "IsCorrect": true},
+      {"Text": "first", "IsCorrect": false},
+      {"Text": "new", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The book ___ in the bag.",
+    "Explanation": "برای یه کتاب از is استفاده می‌کنیم. شکل کوتاه is not می‌شه isn’t.",
+    "Options": [
+      {"Text": "isn’t", "IsCorrect": true},
+      {"Text": "doesn’t", "IsCorrect": false},
+      {"Text": "don’t", "IsCorrect": false},
+      {"Text": "aren’t", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ Sara have the book?",
+    "Explanation": "برای Sara سؤال حال ساده رو با Does شروع می‌کنیم و بعد از اسمش شکل سادهٔ have رو میاریم.",
+    "Options": [
+      {"Text": "Do", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": true},
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "sleep",
+    "Question": "class",
+    "Explanation": "کلمهٔ class یعنی «کلاس». «I have class at nine» یعنی «ساعت نُه کلاس دارم».",
     "Options": [
-      {"Text": "کمک کردن", "IsCorrect": false},
-      {"Text": "لازم داشتن", "IsCorrect": false},
-      {"Text": "خوابیدن", "IsCorrect": true},
-      {"Text": "زنگ زدن", "IsCorrect": false}
+      {"Text": "معلم", "IsCorrect": false},
+      {"Text": "دانش‌آموز", "IsCorrect": false},
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "کلاس", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "We’re here. Do you need ___?",
+    "Question": "Let me ___ you.",
+    "Explanation": "بعد از «Let me» شکل سادهٔ فعل میاد. «Let me help you» یعنی «بذار کمکت کنم».",
     "Options": [
-      {"Text": "we", "IsCorrect": false},
-      {"Text": "us", "IsCorrect": true},
-      {"Text": "they", "IsCorrect": false},
-      {"Text": "I", "IsCorrect": false}
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "to help", "IsCorrect": false},
+      {"Text": "help", "IsCorrect": true},
+      {"Text": "helps", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "شاید",
+    "Explanation": "وقتی مطمئن نیستی، می‌تونی بگی «Maybe» یعنی «شاید».",
+    "Options": [
+      {"Text": "really", "IsCorrect": false},
+      {"Text": "too", "IsCorrect": false},
+      {"Text": "here", "IsCorrect": false},
+      {"Text": "maybe", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "Sara’s at home. I need to call ___.",
+    "Question": "Sara ___ need the book.",
+    "Explanation": "برای منفی کردن حال ساده با Sara از doesn’t استفاده می‌کنیم و need ساده می‌مونه.",
     "Options": [
-      {"Text": "her", "IsCorrect": true},
-      {"Text": "we", "IsCorrect": false},
-      {"Text": "he", "IsCorrect": false},
-      {"Text": "she", "IsCorrect": false}
+      {"Text": "doesn’t", "IsCorrect": true},
+      {"Text": "isn’t", "IsCorrect": false},
+      {"Text": "don’t", "IsCorrect": false},
+      {"Text": "aren’t", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "There ___ a book in my bag.",
+    "Question": "Sara ___ a green pen.",
+    "Explanation": "توی جملهٔ مثبت حال ساده، برای Sara هم مثل she از has استفاده می‌کنیم.",
     "Options": [
-      {"Text": "am", "IsCorrect": false},
+      {"Text": "have", "IsCorrect": false},
+      {"Text": "has", "IsCorrect": true},
       {"Text": "are", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": true}
+      {"Text": "do", "IsCorrect": false}
     ]
   }
 ]

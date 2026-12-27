@@ -1,31 +1,25 @@
-Dinner at Mia’s House
+A Bag and an Umbrella
 
-سَم برای شام خونه‌ی میا دعوته، ولی باید برای کلاس فردا هم تمرین کنه.
+سارا دیروز کیفش رو روی میز دوستش جا گذاشته.
 
-A: Sam, will you be at Mia’s house for dinner tonight?
-B: Maybe. I need to practice for tomorrow’s English lesson.
-A: Why don’t we study together first?
-B: Where? The library closes at five.
-A: At my house.
-B: Where do you live?
-A: On Park Street. Mia lives next door.
-B: OK. What time is dinner?
-A: We need to be at Mia’s house at eight.
-B: Let’s study at five.
-A: Great! See you then.
+A: Sara, you left your bag on my desk yesterday.
+B: Thanks! Did you see my umbrella?
+A: The black one?
+B: Yes. Where was it?
+A: Under my desk. Here you go.
+B: Let me buy you a coffee.
+A: Only a coffee? I brought your bag and your umbrella!
+B: OK, a coffee and a piece of cake!
 
-A: سَم، امشب برای شام خونه‌ی میا هستی؟
-B: شاید. باید برای کلاس انگلیسی فردا تمرین کنم.
-A: چطوره اول با هم درس بخونیم؟
-B: کجا؟ کتابخونه ساعت پنج می‌بنده.
-A: خونه‌ی من.
-B: کجا زندگی می‌کنی؟
-A: خیابون پارک. میا همسایه‌ی دیواربه‌دیوارمونه.
-B: باشه. شام ساعت چنده؟
-A: ساعت هشت باید خونه‌ی میا باشیم.
-B: بیا ساعت پنج با هم درس بخونیم.
-A: عالیه! پس همون موقع می‌بینمت.
+A: سارا، دیروز کیفت رو روی میزم جا گذاشتی.
+B: ممنون! چترم رو هم دیدی؟
+A: همون مشکیه؟
+B: آره. کجا بود؟
+A: زیر میزم. بیا، اینم چترت.
+B: بذار یه قهوه برات بخرم.
+A: فقط یه قهوه؟ هم کیفت رو آوردم، هم چترت رو!
+B: باشه، یه قهوه و یه تیکه کیک!
 
-Vocabulary: be, close, dinner, house, lesson, library, live, practice, street, study, then, together
-Core Vocabs: lesson, study, group, partner, together, library, close, book, word, sentence, write, spell, history, art, house, live
-Speakers: A=Alex, B=Sam
+Vocabulary: black, bring, buy, desk, OK, piece, see, umbrella, under, yesterday
+Core Vocabs: whose, my, your, his, her, our, their, desk, umbrella, over, under, behind, give, thank, please, piece
+Speakers: A=Alex, B=Sara

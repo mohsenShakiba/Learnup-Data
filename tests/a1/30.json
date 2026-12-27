@@ -1,102 +1,112 @@
 [
   {
-    "Type": 2,
-    "Question": "busy",
-    "Options": [
-      {"Text": "زود", "IsCorrect": false},
-      {"Text": "کثیف", "IsCorrect": false},
-      {"Text": "نزدیک", "IsCorrect": false},
-      {"Text": "شلوغ", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "The gym is open ___ Saturday.",
-    "Options": [
-      {"Text": "to", "IsCorrect": false},
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "on", "IsCorrect": true},
-      {"Text": "in", "IsCorrect": false}
-    ]
-  },
-  {
     "Type": 1,
-    "Question": "خنده‌دار",
+    "Question": "کثیف",
+    "Explanation": "کلمهٔ dirty یعنی «کثیف». «dirty dishes» یعنی «ظرف‌های کثیف».",
     "Options": [
-      {"Text": "late", "IsCorrect": false},
-      {"Text": "funny", "IsCorrect": true},
-      {"Text": "early", "IsCorrect": false},
-      {"Text": "green", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "باشگاه",
-    "Options": [
-      {"Text": "river", "IsCorrect": false},
-      {"Text": "shirt", "IsCorrect": false},
-      {"Text": "teacher", "IsCorrect": false},
-      {"Text": "gym", "IsCorrect": true}
+      {"Text": "green", "IsCorrect": false},
+      {"Text": "tired", "IsCorrect": false},
+      {"Text": "dirty", "IsCorrect": true},
+      {"Text": "good", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "We exercise ___ the morning.",
+    "Question": "How ___ tomatoes do we need?",
+    "Explanation": "گوجه‌ها رو می‌شه شمرد، پس برای پرسیدن تعدادشون می‌گیم «How many tomatoes».",
     "Options": [
-      {"Text": "in", "IsCorrect": true},
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "to", "IsCorrect": false},
-      {"Text": "on", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "How ___ do you exercise? Once a week.",
-    "Options": [
-      {"Text": "often", "IsCorrect": true},
-      {"Text": "many", "IsCorrect": false},
+      {"Text": "many", "IsCorrect": true},
       {"Text": "old", "IsCorrect": false},
+      {"Text": "much", "IsCorrect": false},
       {"Text": "long", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "___ the gym open now?",
+    "Question": "There ___ six tomatoes in the box.",
+    "Explanation": "دربارهٔ شش تا گوجه حرف می‌زنیم. چون tomatoes جمعه، از «There are» استفاده می‌کنیم.",
     "Options": [
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Do", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": false},
-      {"Text": "Is", "IsCorrect": true}
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How ___ water do we need?",
+    "Explanation": "آب رو اینجا با لیوان یا بطری نمی‌شماریم. برای پرسیدن مقدارش می‌گیم «How much water».",
+    "Options": [
+      {"Text": "many", "IsCorrect": false},
+      {"Text": "often", "IsCorrect": false},
+      {"Text": "much", "IsCorrect": true},
+      {"Text": "old", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We have a lot ___ tomatoes.",
+    "Explanation": "برای گفتن «تعداد زیادی گوجه»، کل عبارت «a lot of» رو قبل از tomatoes میاریم.",
+    "Options": [
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "on", "IsCorrect": false},
+      {"Text": "of", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Could you ___ the tomatoes, please?",
+    "Explanation": "برای درخواست مؤدبانه بعد از «Could you» شکل سادهٔ wash میاد.",
+    "Options": [
+      {"Text": "washed", "IsCorrect": false},
+      {"Text": "washes", "IsCorrect": false},
+      {"Text": "wash", "IsCorrect": true},
+      {"Text": "to wash", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "گوجه‌فرنگی",
+    "Explanation": "کلمهٔ tomato یعنی «گوجه‌فرنگی». برای دو تا گوجه می‌گیم «two tomatoes».",
+    "Options": [
+      {"Text": "tomato", "IsCorrect": true},
+      {"Text": "fruit", "IsCorrect": false},
+      {"Text": "sugar", "IsCorrect": false},
+      {"Text": "library", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "نمک",
+    "Explanation": "کلمهٔ salt یعنی «نمک». «a little salt» یعنی «یه کم نمک».",
+    "Options": [
+      {"Text": "cup", "IsCorrect": false},
+      {"Text": "screen", "IsCorrect": false},
+      {"Text": "garden", "IsCorrect": false},
+      {"Text": "salt", "IsCorrect": true}
     ]
   },
   {
     "Type": 2,
     "Question": "soup",
+    "Explanation": "کلمهٔ soup یعنی «سوپ». «tomato soup» یعنی «سوپ گوجه‌فرنگی».",
     "Options": [
-      {"Text": "تلفن", "IsCorrect": false},
-      {"Text": "ایده", "IsCorrect": false},
       {"Text": "سوپ", "IsCorrect": true},
-      {"Text": "آشپزخانه", "IsCorrect": false}
+      {"Text": "باغچه", "IsCorrect": false},
+      {"Text": "فنجان", "IsCorrect": false},
+      {"Text": "کیک", "IsCorrect": false}
     ]
   },
   {
-    "Type": 3,
-    "Question": "The gym is open from six ___ ten.",
+    "Type": 2,
+    "Question": "same",
+    "Explanation": "کلمهٔ same یعنی «یکسان» یا «همون». «the same price» یعنی «قیمت یکسان».",
     "Options": [
-      {"Text": "on", "IsCorrect": false},
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "to", "IsCorrect": true},
-      {"Text": "in", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "آخر هفته",
-    "Options": [
-      {"Text": "hour", "IsCorrect": false},
-      {"Text": "weekend", "IsCorrect": true},
-      {"Text": "park", "IsCorrect": false},
-      {"Text": "key", "IsCorrect": false}
+      {"Text": "زود", "IsCorrect": false},
+      {"Text": "یکسان", "IsCorrect": true},
+      {"Text": "خیس", "IsCorrect": false},
+      {"Text": "نزدیک", "IsCorrect": false}
     ]
   }
 ]
