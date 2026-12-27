@@ -1,35 +1,33 @@
-Movie Night
+Flowers and a Card
 
-سارا و سَم می‌خوان با هم فیلم ببینن، ولی سارا بین دو تا فیلم مونده.
+یه آقا از گل‌فروش می‌خواد چند شاخه گل بفرسته محل کار همسرش.
 
-A: Sam, I can’t choose between these two movies.
-B: Let’s watch the funny one. I hate scary movies.
-A: OK. Hey, why’s the screen black?
-B: Is the TV on?
-A: Yes. I can hear the movie.
-B: OK. Let me take a look.
-A: Hey, it’s working now!
-B: Great! Wait… where’s the chocolate?
-A: Sorry. I was hungry.
-B: Were you that hungry?
-A: I still am!
-B: I’ll get some more. This time, it’s for me!
-A: I’d like some, too!
+A: Hi. I’d like to send some flowers to my wife at work.
+B: What time do you want them there?
+A: Around three, please. She leaves at three thirty.
+B: What address should I use?
+A: She works at the cafe across from the old hospital.
+B: Would you like anything else?
+A: Yes, I’d like a card, too.
+B: What should I write on it?
+A: “Happy birthday, Sara!”
+B: Wait, I think I know her! She makes my coffee sometimes.
+A: Really?
+B: Yes! I’ll put in one more flower. This one’s from me.
 
-A: سَم، نمی‌دونم کدوم یکی از این دو تا فیلم رو انتخاب کنم.
-B: بیا اون فیلم خنده‌دار رو ببینیم. از فیلم ترسناک متنفرم.
-A: باشه. اِ، چرا صفحه سیاهه؟
-B: تلویزیون روشنه؟
-A: آره. صدای فیلم رو می‌شنوم.
-B: باشه، بذار یه نگاه بندازم.
-A: اِ، درست شد!
-B: عالیه! صبر کن ببینم… شکلات کجاست؟
-A: ببخشید، گرسنه‌م بود.
-B: این‌قدر گرسنه بودی؟
-A: هنوزم گرسنمه!
-B: یه کم دیگه میارم. این دفعه مال خودمه!
-A: منم یه کم می‌خوام!
+A: سلام. می‌خوام چند شاخه گل بفرستم محل کار همسرم.
+B: می‌خواین ساعت چند به دستش برسه؟
+A: حدود ساعت سه، لطفاً. سه و نیم می‌ره.
+B: به چه آدرسی بفرستم؟
+A: همسرم توی کافه‌ی روبه‌روی بیمارستان قدیمی کار می‌کنه.
+B: چیز دیگه‌ای هم می‌خواین؟
+A: بله، یه کارت هم می‌خوام.
+B: روش چی بنویسم؟
+A: «سارا، تولدت مبارک!»
+B: اِ، فکر کنم می‌شناسمش! بعضی وقتا برام قهوه درست می‌کنه.
+A: جدی؟
+B: آره! یه شاخه گل دیگه هم می‌ذارم. این یکی از طرف من!
 
-Vocabulary: between, choose, funny, look, movie, scary, screen, TV, watch
-Core Vocabs: choose, between, movie, film, cinema, watch, screen, TV, television, on, off, actor, star, famous, story, funny, scary, laugh, cry
-Speakers: A=Sara, B=Sam
+Vocabulary: across, address, anything, card, else, flower, hospital, send, sometimes, use, wife, write
+Core Vocabs: I'd like, Would you like, anything, else, more, flower, wife, husband, card, dear, send, letter, post, address, use, half, quarter, past
+Speakers: A=Alex, B=Mia

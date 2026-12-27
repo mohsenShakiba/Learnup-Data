@@ -1,35 +1,35 @@
-No Lunch
+Movie Night
 
-الکس ناهارش رو خونه جا گذاشته و خونه‌ش هم دوره.
+سارا و سَم می‌خوان با هم فیلم ببینن، ولی سارا بین دو تا فیلم مونده.
 
-A: Alex, where’s your lunch?
-B: I left it at home.
-A: Can you go home and get it?
-B: No, I live too far away.
-A: Then let’s get pizza at the cafe across the street.
-B: What about your sandwich?
-A: I ate it at ten. But I’m hungry again!
-B: How much are the pizzas?
-A: Six dollars each, with a drink.
-B: OK, I’ll pay for lunch.
-A: Thanks! Let’s get two pizzas.
-B: Great. One for you and one for me.
-A: Oh, you want one, too?
+A: Sam, I can’t choose between these two movies.
+B: Let’s watch the funny one. I hate scary movies.
+A: OK. Hey, why’s the screen black?
+B: Is the TV on?
+A: Yes. I can hear the movie.
+B: OK. Let me take a look.
+A: Hey, it’s working now!
+B: Great! Wait… where’s the chocolate?
+A: Sorry. I was hungry.
+B: Were you that hungry?
+A: I still am!
+B: I’ll get some more. This time, it’s for me!
+A: I’d like some, too!
 
-A: الکس، ناهارت کجاست؟
-B: خونه جا گذاشتمش.
-A: می‌تونی بری خونه بیاریش؟
-B: نه، خونه‌م خیلی دوره.
-A: پس بیا از کافه‌ی اون طرف خیابون پیتزا بگیریم.
-B: پس ساندویچت چی؟
-A: ساعت ده خوردمش. ولی دوباره گرسنه‌م شده!
-B: پیتزاها چندن؟
-A: با نوشیدنی، دونه‌ای شش دلار.
-B: باشه، پول ناهار رو من می‌دم.
-A: مرسی! پس بیا دو تا پیتزا بگیریم.
-B: عالیه. یکی واسه تو، یکی واسه من.
-A: اِ، تو هم یکی می‌خوای؟
+A: سَم، نمی‌دونم کدوم یکی از این دو تا فیلم رو انتخاب کنم.
+B: بیا اون فیلم خنده‌دار رو ببینیم. از فیلم ترسناک متنفرم.
+A: باشه. اِ، چرا صفحه سیاهه؟
+B: تلویزیون روشنه؟
+A: آره. صدای فیلم رو می‌شنوم.
+B: باشه، بذار یه نگاه بندازم.
+A: اِ، درست شد!
+B: عالیه! صبر کن ببینم… شکلات کجاست؟
+A: ببخشید، گرسنه‌م بود.
+B: این‌قدر گرسنه بودی؟
+A: هنوزم گرسنمه!
+B: یه کم دیگه میارم. این دفعه مال خودمه!
+A: منم یه کم می‌خوام!
 
-Vocabulary: away, drink, each, far, lunch, pay, sandwich, with
-Core Vocabs: sandwich, pizza, burger, meat, fish, each, price, cheap, expensive, money, pay, street, across, way, turn, away
-Speakers: A=Mia, B=Alex
+Vocabulary: between, choose, funny, look, movie, scary, screen, TV, watch
+Core Vocabs: choose, between, movie, film, cinema, watch, screen, TV, television, on, off, actor, star, famous, story, funny, scary, laugh, cry
+Speakers: A=Sara, B=Sam

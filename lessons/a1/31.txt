@@ -1,29 +1,39 @@
-An Old Photo
+Too Many Tomatoes
 
-میا داره یه عکس قدیمی از خانواده‌ی الکس رو نگاه می‌کنه.
+میا می‌خواد بدونه سَم برای سالاد چند تا گوجه‌فرنگی لازم داره.
 
-A: Alex, is this a photo of your family?
-B: Yes. That’s my grandmother and my grandfather.
-A: Your grandmother was very beautiful!
-B: She still is!
-A: And who’s that little girl with the long hair?
-B: That’s not a girl.
-A: Oh! Is that your brother?
-B: No, that’s me!
-A: Really? What happened to your hair?
-B: I ask myself that every morning.
+A: Sam, how many tomatoes do you need for the salad?
+B: Six. Why?
+A: The supermarket just sent us six large boxes of tomatoes!
+B: Six boxes? Oh no! I only wanted six tomatoes!
+A: What can we do with all these tomatoes?
+B: Let’s make tomato soup.
+A: Is it hard to make?
+B: No, it’s easy. I’ll wash the tomatoes. Can you cut them?
+A: Then what?
+B: We cook them with a little water and salt.
+A: How much time does it take?
+B: About four hours.
+A: But that’s a lot of tomatoes! It’ll take all night!
+B: Well, we can have soup for breakfast!
+A: Oh no!
 
-A: الکس، این عکس خانواده‌ته؟
-B: آره. اینا مادربزرگ و پدربزرگمن.
-A: مادربزرگت خیلی خوشگل بوده!
-B: هنوزم هست!
-A: اون دختر کوچولو که موهاش بلنده کیه؟
-B: اون دختر نیست.
-A: اِ! داداشته؟
-B: نه، اون خودمم!
-A: جدی؟ پس موهات چی شدن؟
-B: منم هر روز صبح همینو از خودم می‌پرسم.
+A: سَم، برای سالاد چند تا گوجه‌فرنگی لازم داری؟
+B: شیش تا. چطور مگه؟
+A: سوپرمارکت همین الان شیش تا جعبه‌ی بزرگ گوجه‌فرنگی برامون فرستاد!
+B: شیش تا جعبه؟ وای نه! من فقط شیش تا گوجه می‌خواستم!
+A: با این همه گوجه چی کار کنیم؟
+B: بیا سوپ گوجه درست کنیم.
+A: درست کردنش سخته؟
+B: نه، آسونه. من گوجه‌ها رو می‌شورم. تو می‌تونی خردشون کنی؟
+A: بعدش چی؟
+B: با یه کم آب و نمک می‌پزیمشون.
+A: چقدر طول می‌کشه؟
+B: حدود چهار ساعت.
+A: ولی گوجه‌ها خیلی زیادن! تا صبح طول می‌کشه!
+B: خب، می‌تونیم برای صبحونه سوپ بخوریم!
+A: وای نه!
 
-Vocabulary: ask, brother, girl, grandfather, grandmother, hair, myself, photo, who
-Core Vocabs: photo, who, age, born, grandmother, grandfather, grandma, grandpa, girl, boy, hair, myself, yourself
-Speakers: A=Mia, B=Alex
+Vocabulary: breakfast, cook, cut, hard, large, many, salt, soup, supermarket, tomato
+Core Vocabs: supermarket, tomato, salt, pepper, soup, many, few, lot, pound, less, most, fill, full, empty, cut, about
+Speakers: A=Mia, B=Sam

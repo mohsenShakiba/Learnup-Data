@@ -1,33 +1,35 @@
-Two Left Shoes
+No Lunch
 
-یه مشتری توی کفش‌فروشی داره یه جفت کفش رو امتحان می‌کنه.
+الکس ناهارش رو خونه جا گذاشته و خونه‌ش هم دوره.
 
-B: Is everything OK?
-A: There’s a problem with these shoes.
-B: Are they too small?
-A: No. Where’s the right shoe? These are both for my left foot!
-B: Oh, I’m sorry! I’ll get another pair.
-A: Thanks.
-B: Here you go. Try these.
-A: These are smaller than the first pair! I need a nine.
-B: You’re right. I got the wrong box. How about these?
-A: These are brown. I wanted black!
-B: I’ll get another pair.
-A: Please don’t. I’ll try another shop.
+A: Alex, where’s your lunch?
+B: I left it at home.
+A: Can you go home and get it?
+B: No, I live too far away.
+A: Then let’s get pizza at the cafe across the street.
+B: What about your sandwich?
+A: I ate it at ten. But I’m hungry again!
+B: How much are the pizzas?
+A: Six dollars each, with a drink.
+B: OK, I’ll pay for lunch.
+A: Thanks! Let’s get two pizzas.
+B: Great. One for you and one for me.
+A: Oh, you want one, too?
 
-B: همه‌چی خوبه؟
-A: این کفش‌ها یه مشکلی دارن.
-B: خیلی کوچیکن؟
-A: نه، لنگه‌ی راستش کجاست؟ اینا هر دو برای پای چپمن!
-B: وای، ببخشید! یه جفت دیگه میارم.
-A: ممنون.
-B: بفرمایید. اینا رو امتحان کنید.
-A: اینا از جفت اول هم کوچیک‌ترن! من سایز نُه می‌پوشم.
-B: حق با شماست. جعبه رو اشتباهی آوردم. اینا چطورن؟
-A: اینا قهوه‌ای‌ان. من مشکی می‌خواستم!
-B: یه جفت دیگه میارم.
-A: خواهش می‌کنم دیگه نیارین! می‌رم یه مغازه‌ی دیگه.
+A: الکس، ناهارت کجاست؟
+B: خونه جا گذاشتمش.
+A: می‌تونی بری خونه بیاریش؟
+B: نه، خونه‌م خیلی دوره.
+A: پس بیا از کافه‌ی اون طرف خیابون پیتزا بگیریم.
+B: پس ساندویچت چی؟
+A: ساعت ده خوردمش. ولی دوباره گرسنه‌م شده!
+B: پیتزاها چندن؟
+A: با نوشیدنی، دونه‌ای شش دلار.
+B: باشه، پول ناهار رو من می‌دم.
+A: مرسی! پس بیا دو تا پیتزا بگیریم.
+B: عالیه. یکی واسه تو، یکی واسه من.
+A: اِ، تو هم یکی می‌خوای؟
 
-Vocabulary: both, everything, foot, left, pair, problem, right, shoe, shop, than, try, wrong
-Core Vocabs: shop, shoe, sock, pair, try, left, right, wrong, both, another, other, size, large, than, problem, OK
-Speakers: A=Sara, B=Alex
+Vocabulary: away, drink, each, far, lunch, pay, sandwich, with
+Core Vocabs: sandwich, pizza, burger, meat, fish, each, price, cheap, expensive, money, pay, street, across, way, turn, away
+Speakers: A=Mia, B=Alex

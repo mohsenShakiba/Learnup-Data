@@ -1,33 +1,31 @@
-Beach Weather
+Six in the Morning?
 
-سارا و سَم تلفنی درباره‌ی هوای شهرهاشون حرف می‌زنن.
+سارا می‌خواد با سَم بره باشگاه و ازش می‌پرسه معمولاً کِی می‌ره.
 
-A: Sam, how’s the weather?
-B: It’s snowing here!
-A: Are you cold?
-B: A little. How’s the weather in your city?
-A: It’s nice and warm! I’m wearing shorts and a T-shirt.
-B: Shorts? I’m wearing two sweaters and a coat!
-A: I’m going for a walk on the beach this afternoon.
-B: I miss the beach so much!
-A: And then I’ll go for a swim.
-B: Sara, please!
-A: What?
-B: Can we talk about something else?
+A: Sam, how often do you go to the gym?
+B: Twice a week, on Tuesdays and Thursdays.
+A: I need to exercise more. Can I come with you on Tuesday?
+B: Of course! Let’s meet there at six.
+A: Great! I finish work at five.
+B: Sara, I mean six in the morning.
+A: Oh. Is the gym open on weekends?
+B: Yes, from eight to twelve on Saturday and Sunday.
+A: How about Saturday at ten?
+B: OK, but it’s usually busy then.
+A: It’s better than waking up at five!
 
-A: سَم، هوا چطوره؟
-B: اینجا داره برف میاد!
-A: سردته؟
-B: یه کم. هوای شهر شما چطوره؟
-A: هوا خیلی خوب و گرمه! من شلوارک و تی‌شرت پوشیدم.
-B: شلوارک؟ من دو تا پلیور و یه پالتو پوشیدم!
-A: امروز بعدازظهر می‌رم لب ساحل قدم بزنم.
-B: خیلی دلم برای ساحل تنگ شده!
-A: بعدشم می‌رم شنا.
-B: سارا، تو رو خدا!
-A: چیه؟
-B: می‌شه درباره‌ی یه چیز دیگه حرف بزنیم؟
+A: سَم، چند وقت یه بار می‌ری باشگاه؟
+B: هفته‌ای دو بار، سه‌شنبه‌ها و پنج‌شنبه‌ها.
+A: باید بیشتر ورزش کنم. می‌تونم سه‌شنبه باهات بیام؟
+B: حتماً! ساعت شیش اونجا همدیگه رو ببینیم.
+A: عالیه! کارم ساعت پنج تموم می‌شه.
+B: سارا، منظورم شیش صبحه.
+A: اِ! آخر هفته‌ها باشگاه بازه؟
+B: آره، شنبه‌ها و یکشنبه‌ها از هشت تا دوازده.
+A: شنبه ساعت ده چطوره؟
+B: باشه، ولی اون موقع معمولاً شلوغه.
+A: از ساعت پنج بیدار شدن که بهتره!
 
-Vocabulary: afternoon, beach, city, coat, shorts, snow, swim, t-shirt, talk, walk, warm, weather
-Core Vocabs: weather, sun, snow, spring, summer, fall, winter, cold, cool, warm, hot, shorts, beach, sea, walk, swim, swimming, pool
+Vocabulary: busy, exercise, gym, mean, often, Thursday, Tuesday, twice, wake, weekend
+Core Vocabs: gym, exercise, run, sport, strong, weak, week, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, weekend, once, twice, mean, wake, busy
 Speakers: A=Sara, B=Sam

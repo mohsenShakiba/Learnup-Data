@@ -1,33 +1,37 @@
-A Weekend Trip
+A Boring Party
 
-سَم و میا برای آخر هفته برنامه‌ی سفر دارن و سَم از الکس می‌خواد باهاشون بیاد.
+سارا و دوستش میا با هم رفتن یه مهمونی، ولی خیلی بهشون خوش نمی‌گذره.
 
-A: Alex, Mia and I are going to take a short trip this weekend. Want to come?
-B: Maybe. Where are you going?
-A: To a small town just north of here.
-B: Are you going to drive?
-A: No, we’re going to take the train. It’s only an hour.
-B: What are you going to do there?
-A: We’re going to visit the gardens and take a boat ride on the river.
-B: And where are we going to eat?
-A: There’s a restaurant by the river. You can see the mountains from there.
-B: Great! I’ll come.
-A: Are you looking at photos of the town?
-B: No, I’m looking at the menu!
+A: Mia, do you know anyone here?
+B: Just my boyfriend and his friends.
+A: Where’s your boyfriend?
+B: He’s standing by the door.
+A: Who’s that boy he’s talking to?
+B: That’s his best friend.
+A: They’re having fun.
+B: What about you?
+A: Well, I’m a little bored.
+B: Me too. This party is so boring.
+A: Do you want to go back to my place?
+B: And watch a movie?
+A: Yes! We can get some pizza, too.
+B: That sounds much better! Let me tell my boyfriend.
 
-A: الکس، من و میا قراره این آخر هفته بریم یه سفر کوتاه. تو هم میای؟
-B: شاید. کجا می‌رین؟
-A: یه شهر کوچیک، یه کم شمال‌تر از اینجا.
-B: قراره با ماشین برین؟
-A: نه، قراره با قطار بریم. فقط یه ساعت راهه.
-B: اونجا قراره چی کار کنین؟
-A: قراره بریم باغ‌ها رو ببینیم و بعدش هم روی رودخونه قایق‌سواری کنیم.
-B: خب، کجا قراره غذا بخوریم؟
-A: کنار رودخونه یه رستوران هست. از اونجا می‌تونی کوه‌ها رو ببینی.
-B: عالیه! منم میام.
-A: داری عکس‌های شهر رو نگاه می‌کنی؟
-B: نه، دارم منوی رستوران رو نگاه می‌کنم!
+A: میا، اینجا کسی رو می‌شناسی؟
+B: فقط دوست‌پسرم و دوستاش رو.
+A: دوست‌پسرت کجاست؟
+B: دم در وایساده.
+A: اون پسری که داره باهاش حرف می‌زنه کیه؟
+B: صمیمی‌ترین دوستشه.
+A: داره بهشون خوش می‌گذره.
+B: به تو چی؟
+A: خب، من یه کم حوصله‌م سر رفته.
+B: منم همین‌طور. این مهمونی خیلی حوصله‌سربره.
+A: می‌خوای برگردیم خونه‌ی من؟
+B: و فیلم ببینیم؟
+A: آره! می‌تونیم پیتزا هم بگیریم.
+B: این که خیلی بهتره! بذار به دوست‌پسرم بگم.
 
-Vocabulary: boat, drive, menu, north, ride, town, train, trip, visit
-Core Vocabs: trip, town, city, country, map, north, south, east, west, drive, train, boat, ride, mile, fast, slow, visit, museum, island
-Speakers: A=Sam, B=Alex
+Vocabulary: anyone, best, bored, boring, boy, boyfriend, by, friend, fun, he, place, stand, tell
+Core Vocabs: friend, best, friendly, boyfriend, girlfriend, anyone, everyone, nobody, bored, excited, fun, boring, interesting, stand, by, My place
+Speakers: A=Sara, B=Mia

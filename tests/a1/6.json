@@ -45,13 +45,13 @@
   },
   {
     "Type": 3,
-    "Question": "I need ___ the teacher.",
-    "Explanation": "وقتی لازمه کاری انجام بدی، بعد از need اول to و بعد شکل سادهٔ فعل میاد. «need to call» یعنی «لازمه زنگ بزنم».",
+    "Question": "Sam, are you ___ home?",
+    "Explanation": "برای گفتن «خونه» وقتی می‌پرسی کسی کجاست، از at home استفاده کن. «Sam, are you at home?» یعنی «سَم، خونه‌ای؟»",
     "Options": [
-      {"Text": "to call", "IsCorrect": true},
-      {"Text": "calls", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": false}
+      {"Text": "at", "IsCorrect": true},
+      {"Text": "on", "IsCorrect": false},
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "in", "IsCorrect": false}
     ]
   },
   {

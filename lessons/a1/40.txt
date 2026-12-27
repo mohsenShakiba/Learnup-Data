@@ -1,37 +1,29 @@
-Mia’s Uncle
+Our First Vacation Without the Kids
 
-سَم و میا توی یه مهمونی درباره‌ی عموی میا و خانواده‌ش حرف می‌زنن.
+سارا و سَم تازه رسیدن ایتالیا و سارا دلش برای بچه‌ها تنگ شده.
 
-A: Mia, is that your uncle?
-B: Yes, he’s a scientist.
-A: He looks really good!
-B: See the woman next to him in the blue dress? That’s his wife.
-A: Wow, she’s beautiful!
-B: And the young woman in the pink dress is their daughter.
-A: Oh! She looks just like her mother!
-B: She does. So, do you want to meet my uncle?
-A: Yes, but… could you tell me about their daughter?
-B: Why? Do you like her?
-A: Of course not! But she’s looking at me.
-B: No, she isn’t.
-A: I’m going to talk to her.
-B: Wait! Stop!
+A: Sam, can we call the kids before we leave the airport?
+B: Sara, our plane just landed!
+A: I know. It’s our first vacation without them.
+B: They always have fun with my parents.
+A: Do you think they miss us?
+B: Let’s see. I just got a message.
+A: What does it say?
+B: “When are you coming back?”
+A: See? They miss us!
+B: Sara, it’s from my parents!
 
-A: میا، اون عموته؟
-B: آره، دانشمنده.
-A: خیلی خوش‌تیپه!
-B: اون خانومی رو که کنارش وایساده و پیراهن آبی پوشیده می‌بینی؟ همسرشه.
-A: وای، چقدر خوشگله!
-B: اون خانوم جوون هم که پیراهن صورتی پوشیده، دخترشونه.
-A: اِ! عین مامانشه!
-B: آره، واقعاً. خب، می‌خوای با عموم آشنا بشی؟
-A: آره، ولی… می‌شه درباره‌ی دخترشون بهم بگی؟
-B: چرا؟ ازش خوشت اومده؟
-A: معلومه که نه! ولی داره منو نگاه می‌کنه.
-B: نه، تو رو نگاه نمی‌کنه.
-A: می‌رم باهاش حرف بزنم.
-B: صبر کن! وایسا!
+A: سَم، می‌شه قبل از اینکه از فرودگاه بریم، به بچه‌ها زنگ بزنیم؟
+B: سارا، هواپیمامون تازه نشسته!
+A: می‌دونم. اولین باره که بدون بچه‌ها می‌ریم سفر.
+B: پیش مامان‌بابام همیشه بهشون خوش می‌گذره.
+A: فکر می‌کنی دلشون برامون تنگ شده؟
+B: بذار ببینم. همین الان یه پیام گرفتم.
+A: چی نوشته؟
+B: «کِی برمی‌گردین؟»
+A: دیدی؟ دلشون برامون تنگ شده!
+B: سارا، پیام از طرف مامان‌بابامه!
 
-Vocabulary: daughter, dress, mother, pink, scientist, their, uncle, woman, young
-Core Vocabs: uncle, aunt, daughter, son, mother, father, person, people, woman, man, young, old, scientist, look, beautiful, tall, talk, tell
-Speakers: A=Sam, B=Mia
+Vocabulary: airport, before, land, message, our, parent, plane, vacation, without
+Core Vocabs: vacation, holiday, travel, world, airport, plane, air, flight, fly, land, before, after, come, kid, parent, with, without
+Speakers: A=Sara, B=Sam

@@ -1,57 +1,46 @@
 [
   {
     "Type": 1,
-    "Question": "گرسنه",
-    "Explanation": "وقتی گرسنه‌ای، می‌گی «I’m hungry» یعنی «گرسنه‌مه».",
+    "Question": "باغچه",
+    "Explanation": "اینجا garden یعنی «باغچه». «in the garden» یعنی «توی باغچه».",
     "Options": [
-      {"Text": "near", "IsCorrect": false},
-      {"Text": "hungry", "IsCorrect": true},
-      {"Text": "tired", "IsCorrect": false},
-      {"Text": "late", "IsCorrect": false}
+      {"Text": "pencil", "IsCorrect": false},
+      {"Text": "garden", "IsCorrect": true},
+      {"Text": "sofa", "IsCorrect": false},
+      {"Text": "home", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I want ___ a salad.",
-    "Explanation": "برای گفتن کاری که می‌خوای انجام بدی، بعد از want از to و شکل سادهٔ فعل استفاده کن. «want to eat» یعنی «می‌خوام بخورم».",
+    "Question": "Did we ___ the bus?",
+    "Explanation": "خود Did نشون می‌ده سؤال دربارهٔ گذشته‌ست، پس فعل miss رو به شکل ساده میاریم.",
     "Options": [
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "eats", "IsCorrect": false},
-      {"Text": "to eat", "IsCorrect": true},
-      {"Text": "ate", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "جدید",
-    "Explanation": "کلمهٔ new یعنی «جدید» و قبل از اسم میاد. «a new student» یعنی «یه دانش‌آموز جدید».",
-    "Options": [
-      {"Text": "early", "IsCorrect": false},
-      {"Text": "new", "IsCorrect": true},
-      {"Text": "green", "IsCorrect": false},
-      {"Text": "good", "IsCorrect": false}
+      {"Text": "misses", "IsCorrect": false},
+      {"Text": "miss", "IsCorrect": true},
+      {"Text": "missed", "IsCorrect": false},
+      {"Text": "to miss", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "___ the tables free last night?",
-    "Explanation": "عبارت «last night» یعنی «دیشب» و tables جمعه. پس برای سؤال از Were استفاده می‌کنیم.",
+    "Question": "The bus ___ five minutes ago.",
+    "Explanation": "عبارت «five minutes ago» یعنی «پنج دقیقه پیش». شکل گذشتهٔ leave می‌شه left.",
     "Options": [
-      {"Text": "Did", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": false},
-      {"Text": "Were", "IsCorrect": true},
-      {"Text": "Was", "IsCorrect": false}
+      {"Text": "to leave", "IsCorrect": false},
+      {"Text": "leaves", "IsCorrect": false},
+      {"Text": "leave", "IsCorrect": false},
+      {"Text": "left", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "The restaurant ___ closed last night.",
-    "Explanation": "دربارهٔ یه رستوران توی گذشته حرف می‌زنیم. شکل گذشتهٔ is می‌شه was.",
+    "Question": "Should we ___ a taxi?",
+    "Explanation": "بعد از should و فاعل we شکل سادهٔ فعل میاد. «take a taxi» یعنی «تاکسی گرفتن».",
     "Options": [
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "were", "IsCorrect": false},
-      {"Text": "was", "IsCorrect": true}
+      {"Text": "to take", "IsCorrect": false},
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "takes", "IsCorrect": false},
+      {"Text": "take", "IsCorrect": true}
     ]
   },
   {
@@ -59,54 +48,65 @@
     "Question": "minute",
     "Explanation": "کلمهٔ minute یعنی «دقیقه». «five minutes ago» یعنی «پنج دقیقه پیش».",
     "Options": [
+      {"Text": "کیف", "IsCorrect": false},
+      {"Text": "اسم", "IsCorrect": false},
       {"Text": "دقیقه", "IsCorrect": true},
-      {"Text": "زمان", "IsCorrect": false},
-      {"Text": "ساعت", "IsCorrect": false},
-      {"Text": "آب", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Was Sara hungry? No, she ___.",
-    "Explanation": "سؤال با Was شروع شده. برای جواب کوتاه منفی با she می‌گیم «No, she wasn’t».",
-    "Options": [
-      {"Text": "didn’t", "IsCorrect": false},
-      {"Text": "isn’t", "IsCorrect": false},
-      {"Text": "wasn’t", "IsCorrect": true},
-      {"Text": "weren’t", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Did you ___ the bus last night?",
-    "Explanation": "چون سؤال با Did شروع شده، فعل miss رو به شکل ساده میاریم.",
-    "Options": [
-      {"Text": "missed", "IsCorrect": false},
-      {"Text": "misses", "IsCorrect": false},
-      {"Text": "to miss", "IsCorrect": false},
-      {"Text": "miss", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "window",
-    "Explanation": "کلمهٔ window یعنی «پنجره». «a table by the window» یعنی «یه میز کنار پنجره».",
-    "Options": [
-      {"Text": "پنجره", "IsCorrect": true},
-      {"Text": "تولد", "IsCorrect": false},
-      {"Text": "اتوبوس", "IsCorrect": false},
       {"Text": "کیک", "IsCorrect": false}
     ]
   },
   {
-    "Type": 1,
-    "Question": "سالاد",
-    "Explanation": "کلمهٔ salad یعنی «سالاد». «a small salad» یعنی «یه سالاد کوچیک».",
+    "Type": 3,
+    "Question": "What time ___ the next bus come?",
+    "Explanation": "چون دربارهٔ یه اتوبوس می‌پرسیم، از does استفاده می‌کنیم و come ساده می‌مونه.",
     "Options": [
-      {"Text": "teacher", "IsCorrect": false},
-      {"Text": "salad", "IsCorrect": true},
-      {"Text": "bag", "IsCorrect": false},
-      {"Text": "class", "IsCorrect": false}
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "does", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "اشتباه",
+    "Explanation": "کلمهٔ mistake یعنی «اشتباه». برای گفتن «اشتباه کردن» می‌گیم «make a mistake».",
+    "Options": [
+      {"Text": "mistake", "IsCorrect": true},
+      {"Text": "idea", "IsCorrect": false},
+      {"Text": "job", "IsCorrect": false},
+      {"Text": "plant", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "table",
+    "Explanation": "کلمهٔ table یعنی «میز». «on the table» یعنی «روی میز».",
+    "Options": [
+      {"Text": "مداد", "IsCorrect": false},
+      {"Text": "زمان", "IsCorrect": false},
+      {"Text": "میز", "IsCorrect": true},
+      {"Text": "شغل", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "bus",
+    "Explanation": "کلمهٔ bus یعنی «اتوبوس». «miss the bus» یعنی «از اتوبوس جا موندن».",
+    "Options": [
+      {"Text": "کیف", "IsCorrect": false},
+      {"Text": "ایده", "IsCorrect": false},
+      {"Text": "خانه", "IsCorrect": false},
+      {"Text": "اتوبوس", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I didn’t ___ a mistake.",
+    "Explanation": "بعد از didn’t شکل سادهٔ فعل میاد. «didn’t make a mistake» یعنی «اشتباه نکردم».",
+    "Options": [
+      {"Text": "make", "IsCorrect": true},
+      {"Text": "to make", "IsCorrect": false},
+      {"Text": "made", "IsCorrect": false},
+      {"Text": "makes", "IsCorrect": false}
     ]
   }
 ]

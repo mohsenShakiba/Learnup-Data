@@ -1,68 +1,24 @@
 [
   {
     "Type": 1,
-    "Question": "خوب",
-    "Explanation": "کلمهٔ good یعنی «خوب». «a good idea» یعنی «یه فکر خوب».",
+    "Question": "نزدیک",
+    "Explanation": "برای گفتن اینکه چیزی به جایی نزدیکه، از near استفاده می‌کنیم. «near here» یعنی «نزدیک اینجا».",
     "Options": [
-      {"Text": "near", "IsCorrect": false},
-      {"Text": "good", "IsCorrect": true},
       {"Text": "new", "IsCorrect": false},
-      {"Text": "late", "IsCorrect": false}
+      {"Text": "near", "IsCorrect": true},
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "good", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "birthday",
-    "Explanation": "کلمهٔ birthday یعنی «روز تولد». برای تبریک تولد می‌گی «Happy birthday!»",
+    "Question": "name",
+    "Explanation": "کلمهٔ name یعنی «اسم». برای پرسیدن اسم کسی می‌گی «What’s your name?»",
     "Options": [
-      {"Text": "مبل", "IsCorrect": false},
-      {"Text": "معلم", "IsCorrect": false},
-      {"Text": "تولد", "IsCorrect": true},
-      {"Text": "کیف", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "ساعت",
-    "Explanation": "کلمهٔ hour مدت زمان رو نشون می‌ده. «an hour» یعنی «یه ساعت» یا همون شصت دقیقه.",
-    "Options": [
-      {"Text": "hour", "IsCorrect": true},
-      {"Text": "bag", "IsCorrect": false},
-      {"Text": "sofa", "IsCorrect": false},
-      {"Text": "book", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Sara needs a pen. Do you have one for ___?",
-    "Explanation": "خودکار برای ساراست. بعد از for برای اشاره به سارا می‌گیم her.",
-    "Options": [
-      {"Text": "we", "IsCorrect": false},
-      {"Text": "her", "IsCorrect": true},
-      {"Text": "they", "IsCorrect": false},
-      {"Text": "she", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "What time ___ the party?",
-    "Explanation": "چون party مفرده، برای پرسیدن ساعت مهمونی می‌گیم «What time is the party?»",
-    "Options": [
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": true},
-      {"Text": "does", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ do you need the cake? At five.",
-    "Explanation": "جواب «At five» زمان رو می‌گه. برای پرسیدن «کِی؟» از When استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "Who", "IsCorrect": false},
-      {"Text": "When", "IsCorrect": true},
-      {"Text": "Where", "IsCorrect": false},
-      {"Text": "Why", "IsCorrect": false}
+      {"Text": "اسم", "IsCorrect": true},
+      {"Text": "کافه", "IsCorrect": false},
+      {"Text": "پارک", "IsCorrect": false},
+      {"Text": "کلاس", "IsCorrect": false}
     ]
   },
   {
@@ -70,43 +26,87 @@
     "Question": "early",
     "Explanation": "وقتی زود به جایی می‌رسی، می‌تونی بگی «I’m early» یعنی «زود رسیدم».",
     "Options": [
-      {"Text": "نزدیک", "IsCorrect": false},
+      {"Text": "خوب", "IsCorrect": false},
       {"Text": "جدید", "IsCorrect": false},
-      {"Text": "دیر", "IsCorrect": false},
-      {"Text": "زود", "IsCorrect": true}
+      {"Text": "زود", "IsCorrect": true},
+      {"Text": "دیر", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "How long ___ it take?",
-    "Explanation": "برای it توی سؤال حال ساده از does استفاده می‌کنیم. «How long does it take?» یعنی «چقدر طول می‌کشه؟»",
+    "Question": "Sara needs ___ early.",
+    "Explanation": "بعد از needs برای گفتن کاری که لازمه انجام بشه، to میاد. «needs to get up» یعنی «لازمه از خواب بلند بشه».",
     "Options": [
-      {"Text": "does", "IsCorrect": true},
-      {"Text": "are", "IsCorrect": false},
       {"Text": "is", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": false}
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "gets up", "IsCorrect": false},
+      {"Text": "to get up", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sara usually ___ up at nine.",
+    "Explanation": "کلمهٔ usually می‌گه سارا معمولاً این کار رو می‌کنه. برای Sara توی حال ساده، get up می‌شه gets up.",
+    "Options": [
+      {"Text": "to get", "IsCorrect": false},
+      {"Text": "get", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "gets", "IsCorrect": true}
     ]
   },
   {
     "Type": 1,
-    "Question": "کیک",
-    "Explanation": "کلمهٔ cake یعنی «کیک». «birthday cake» یعنی «کیک تولد».",
+    "Question": "شغل",
+    "Explanation": "کلمهٔ job یعنی «شغل». «a new job» یعنی «یه شغل جدید».",
     "Options": [
-      {"Text": "bag", "IsCorrect": false},
-      {"Text": "park", "IsCorrect": false},
-      {"Text": "home", "IsCorrect": false},
-      {"Text": "cake", "IsCorrect": true}
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "writer", "IsCorrect": false},
+      {"Text": "job", "IsCorrect": true},
+      {"Text": "time", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "sleep",
+    "Explanation": "فعل sleep یعنی «خوابیدن». «I need to sleep» یعنی «باید بخوابم».",
+    "Options": [
+      {"Text": "کمک کردن", "IsCorrect": false},
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "خوابیدن", "IsCorrect": true},
+      {"Text": "زنگ زدن", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "My English class starts ___ nine.",
-    "Explanation": "برای ساعت مشخص از at استفاده می‌کنیم. «at nine» یعنی «ساعت نُه».",
+    "Question": "We’re here. Do you need ___?",
+    "Explanation": "توی جملهٔ اول we یعنی «ما». وقتی می‌پرسیم «به ما نیاز داری؟»، بعد از need شکل مفعولی we یعنی us میاد.",
     "Options": [
-      {"Text": "on", "IsCorrect": false},
-      {"Text": "in", "IsCorrect": false},
-      {"Text": "at", "IsCorrect": true},
-      {"Text": "to", "IsCorrect": false}
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "us", "IsCorrect": true},
+      {"Text": "they", "IsCorrect": false},
+      {"Text": "I", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sara’s at home. I need to call ___.",
+    "Explanation": "کسی که بهش زنگ می‌زنیم ساراست. بعد از call برای اشاره به سارا از her استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "her", "IsCorrect": true},
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "he", "IsCorrect": false},
+      {"Text": "she", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "There ___ a book in my bag.",
+    "Explanation": "توی کیف یه کتاب هست. برای گفتن اینکه یه چیز جایی هست، از «There is» استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true}
     ]
   }
 ]

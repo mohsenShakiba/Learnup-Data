@@ -1,21 +1,29 @@
-A Cafe Near Here
+A Book at Home
 
-یکی از دوستای سارا ازش می‌پرسه همین نزدیکی‌ها کافه‌ای هست یا نه.
+سارا به دوستش کمک می‌کنه کتابی رو که برای کلاس لازم داره پیدا کنه.
 
-A: Sara, is there a cafe near here?
-B: There are two. There’s one near the park and one next to the school.
-A: Is the one near the park open now?
-B: No, but the one next to the school is open.
-A: Great! I really want a coffee.
-B: Me too. Let’s go!
+A: Sara, where’s my book?
+B: The green one?
+A: Yes. I need it for class.
+B: Let me help you. Is it on the table?
+A: No, it isn’t.
+B: Maybe it’s in your bag.
+A: No, it’s not.
+B: Oh, here it is! It’s on the sofa.
+A: Thank you!
+B: You’re welcome.
 
-A: سارا، همین نزدیکی‌ها کافه‌ای هست؟
-B: دو تا هست. یکی نزدیک پارکه، یکی هم کنار مدرسه.
-A: اونی که نزدیک پارکه الان بازه؟
-B: نه، ولی اونی که کنار مدرسه‌ست بازه.
-A: چه خوب! خیلی دلم یه قهوه می‌خواد.
-B: منم همین‌طور. بریم!
+A: سارا، کتابم کجاست؟
+B: همون سبزه؟
+A: آره، برای کلاس لازمش دارم.
+B: بذار کمکت کنم. روی میزه؟
+A: نه، نیست.
+B: شاید توی کیفت باشه.
+A: نه، اونجا هم نیست.
+B: آهان، اینجاست! روی مبله.
+A: ممنون!
+B: خواهش می‌کنم.
 
-Vocabulary: cafe, coffee, near, next, next to, open, park, really, school, there, us, want
-Core Vocabs: cafe, coffee, tea, milk, juice, cup, spoon, sugar, near, far, park, open, closed, now, want, go
-Speakers: A=Mia, B=Sara
+Vocabulary: bag, book, green, help, in, let, maybe, me, sofa, table
+Core Vocabs: table, bag, sofa, maybe, green, red, blue, here, there, help
+Speakers: A=Alex, B=Sara

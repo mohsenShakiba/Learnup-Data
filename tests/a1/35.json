@@ -1,101 +1,24 @@
 [
   {
     "Type": 3,
-    "Question": "There ___ a restaurant by the river.",
-    "Explanation": "دربارهٔ یه رستوران حرف می‌زنیم. برای گفتن اینکه کنار رودخونه یه رستوران هست، از «There is» استفاده می‌کنیم.",
+    "Question": "Let’s ___ home.",
+    "Explanation": "بعد از Let’s شکل سادهٔ فعل میاد. «Let’s go home» یعنی «بیا بریم خونه».",
     "Options": [
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": true},
-      {"Text": "am", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "dinner",
-    "Explanation": "به وعدهٔ غذایی شب می‌گیم dinner. «after dinner» یعنی «بعد از شام».",
-    "Options": [
-      {"Text": "چتر", "IsCorrect": false},
-      {"Text": "شام", "IsCorrect": true},
-      {"Text": "صورت‌حساب", "IsCorrect": false},
-      {"Text": "خودکار", "IsCorrect": false}
+      {"Text": "goes", "IsCorrect": false},
+      {"Text": "go", "IsCorrect": true},
+      {"Text": "went", "IsCorrect": false},
+      {"Text": "to go", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "This is the ___ restaurant in town.",
-    "Explanation": "داریم بهترین رستوران شهر رو معرفی می‌کنیم. برای گفتن «بهترین» شکل good عوض می‌شه و می‌گیم «the best».",
+    "Question": "He’s ___ by the door.",
+    "Explanation": "اینجا He’s یعنی He is. برای توصیف کاری که الان داره انجام می‌ده، به stand پسوند ing اضافه می‌کنیم و می‌شه standing.",
     "Options": [
-      {"Text": "more good", "IsCorrect": false},
-      {"Text": "better than", "IsCorrect": false},
-      {"Text": "goodest", "IsCorrect": false},
-      {"Text": "best", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "trip",
-    "Explanation": "کلمهٔ trip یعنی «سفر». «take a short trip» یعنی «به یه سفر کوتاه رفتن».",
-    "Options": [
-      {"Text": "کلاس", "IsCorrect": false},
-      {"Text": "زمان", "IsCorrect": false},
-      {"Text": "سفر", "IsCorrect": true},
-      {"Text": "تلفن", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "قطار",
-    "Explanation": "کلمهٔ train یعنی «قطار». «take the train» یعنی «با قطار رفتن».",
-    "Options": [
-      {"Text": "coat", "IsCorrect": false},
-      {"Text": "train", "IsCorrect": true},
-      {"Text": "camera", "IsCorrect": false},
-      {"Text": "friend", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "boat",
-    "Explanation": "کلمهٔ boat یعنی «قایق». «a boat ride» یعنی «قایق‌سواری».",
-    "Options": [
-      {"Text": "ساحل", "IsCorrect": false},
-      {"Text": "در", "IsCorrect": false},
-      {"Text": "ناهار", "IsCorrect": false},
-      {"Text": "قایق", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "She’s going to ___ her grandmother.",
-    "Explanation": "برای گفتن برنامهٔ آینده، بعد از «going to» شکل سادهٔ visit میاد. قراره بره دیدن مادربزرگش.",
-    "Options": [
-      {"Text": "visits", "IsCorrect": false},
-      {"Text": "visit", "IsCorrect": true},
-      {"Text": "visited", "IsCorrect": false},
-      {"Text": "visiting", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "We’re going ___ the train.",
-    "Explanation": "برای گفتن برنامهٔ سفر، بعد از going از to و شکل سادهٔ فعل استفاده می‌کنیم. «We’re going to take the train» یعنی «قراره با قطار بریم».",
-    "Options": [
-      {"Text": "takes", "IsCorrect": false},
-      {"Text": "to taking", "IsCorrect": false},
-      {"Text": "took", "IsCorrect": false},
-      {"Text": "to take", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ you going to drive?",
-    "Explanation": "برای پرسیدن برنامهٔ طرف مقابل، جای you و are رو عوض می‌کنیم و می‌گیم «Are you going to drive?»",
-    "Options": [
-      {"Text": "Are", "IsCorrect": true},
-      {"Text": "Do", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": false},
-      {"Text": "Is", "IsCorrect": false}
+      {"Text": "to stand", "IsCorrect": false},
+      {"Text": "stands", "IsCorrect": false},
+      {"Text": "standing", "IsCorrect": true},
+      {"Text": "stand", "IsCorrect": false}
     ]
   },
   {
@@ -104,9 +27,86 @@
     "Explanation": "کلمهٔ friend یعنی «دوست». «my best friend» یعنی «بهترین دوستم».",
     "Options": [
       {"Text": "friend", "IsCorrect": true},
-      {"Text": "sofa", "IsCorrect": false},
-      {"Text": "window", "IsCorrect": false},
-      {"Text": "lunch", "IsCorrect": false}
+      {"Text": "movie", "IsCorrect": false},
+      {"Text": "flower", "IsCorrect": false},
+      {"Text": "cafe", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "They ___ talking about school.",
+    "Explanation": "برای ساختن حال استمراری با they، قبل از talking از are استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "coat",
+    "Explanation": "کلمهٔ coat اینجا یعنی «پالتو». «a warm coat» یعنی «یه پالتوی گرم».",
+    "Options": [
+      {"Text": "شلوارک", "IsCorrect": false},
+      {"Text": "کفش", "IsCorrect": false},
+      {"Text": "پیراهن", "IsCorrect": false},
+      {"Text": "پالتو", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "stand",
+    "Explanation": "فعل stand یعنی «ایستادن». «stand by the door» یعنی «کنار در ایستادن».",
+    "Options": [
+      {"Text": "زنگ زدن", "IsCorrect": false},
+      {"Text": "ایستادن", "IsCorrect": true},
+      {"Text": "شروع شدن", "IsCorrect": false},
+      {"Text": "داشتن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "حوصله‌سربر",
+    "Explanation": "چیزی که حوصله‌ت رو سر می‌بره boring هست. «I’m bored» یعنی «حوصله‌م سر رفته».",
+    "Options": [
+      {"Text": "boring", "IsCorrect": true},
+      {"Text": "bored", "IsCorrect": false},
+      {"Text": "new", "IsCorrect": false},
+      {"Text": "early", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Who ___ that boy?",
+    "Explanation": "چون «that boy» به یه پسر اشاره می‌کنه، سؤال رو با «Who is» شروع می‌کنیم.",
+    "Options": [
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "do", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "ساعت (مدت زمان)",
+    "Explanation": "کلمهٔ hour مدت زمان رو نشون می‌ده. «an hour» یعنی «یه ساعت» یا همون شصت دقیقه.",
+    "Options": [
+      {"Text": "river", "IsCorrect": false},
+      {"Text": "soup", "IsCorrect": false},
+      {"Text": "hour", "IsCorrect": true},
+      {"Text": "shirt", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I ___ a little bored.",
+    "Explanation": "برای گفتن حسمون با I از am استفاده می‌کنیم. «I am a little bored» یعنی «یه کم حوصله‌م سر رفته».",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": true}
     ]
   }
 ]

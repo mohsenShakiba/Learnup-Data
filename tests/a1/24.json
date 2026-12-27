@@ -1,112 +1,112 @@
 [
   {
     "Type": 3,
-    "Question": "I’d ___ a card, please.",
-    "Explanation": "برای درخواست مؤدبانه می‌گیم «I’d like» یعنی «می‌خوام». اینجا I’d کوتاه‌شدهٔ I would هست.",
+    "Question": "My meeting ___ in five minutes.",
+    "Explanation": "دربارهٔ زمان شروع یه جلسه حرف می‌زنیم. چون meeting مفرده، توی حال ساده start می‌شه starts.",
     "Options": [
-      {"Text": "liked", "IsCorrect": false},
-      {"Text": "like", "IsCorrect": true},
-      {"Text": "liking", "IsCorrect": false},
-      {"Text": "likes", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "گل",
-    "Explanation": "کلمهٔ flower یعنی «گل». «some flowers» یعنی «چند شاخه گل».",
-    "Options": [
-      {"Text": "plant", "IsCorrect": false},
-      {"Text": "flower", "IsCorrect": true},
-      {"Text": "house", "IsCorrect": false},
-      {"Text": "meeting", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "The flowers are for my wife. Please give them to ___.",
-    "Explanation": "گل‌ها رو به همسرم می‌دیم. بعد از to برای اشاره به my wife از her استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "her", "IsCorrect": true},
-      {"Text": "we", "IsCorrect": false},
-      {"Text": "she", "IsCorrect": false},
-      {"Text": "they", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "I’d like ___ send some flowers.",
-    "Explanation": "اگه بعد از «I’d like» بخوایم یه کار رو بگیم، قبل از فعل to میاد. «I’d like to send» یعنی «می‌خوام بفرستم».",
-    "Options": [
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "to", "IsCorrect": true},
-      {"Text": "of", "IsCorrect": false},
-      {"Text": "for", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ you like anything else?",
-    "Explanation": "برای پیشنهاد مؤدبانه از «Would you like» استفاده می‌کنیم. سؤال یعنی «چیز دیگه‌ای هم میل دارین؟»",
-    "Options": [
-      {"Text": "Would", "IsCorrect": true},
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": false},
-      {"Text": "Is", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "کیک",
-    "Explanation": "کلمهٔ cake یعنی «کیک». «birthday cake» یعنی «کیک تولد».",
-    "Options": [
-      {"Text": "park", "IsCorrect": false},
-      {"Text": "water", "IsCorrect": false},
-      {"Text": "plant", "IsCorrect": false},
-      {"Text": "cake", "IsCorrect": true}
+      {"Text": "starts", "IsCorrect": true},
+      {"Text": "start", "IsCorrect": false},
+      {"Text": "to start", "IsCorrect": false},
+      {"Text": "starting", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "sweater",
+    "Question": "meeting",
+    "Explanation": "کلمهٔ meeting یعنی «جلسه». «I have a meeting» یعنی «جلسه دارم».",
+    "Options": [
+      {"Text": "خواهر", "IsCorrect": false},
+      {"Text": "جلسه", "IsCorrect": true},
+      {"Text": "گیاه", "IsCorrect": false},
+      {"Text": "چای", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Please ___ me the yellow shirt.",
+    "Explanation": "برای درخواست مؤدبانه بعد از Please شکل سادهٔ give میاد. «Please give me» یعنی «لطفاً به من بده».",
+    "Options": [
+      {"Text": "gives", "IsCorrect": false},
+      {"Text": "giving", "IsCorrect": false},
+      {"Text": "gave", "IsCorrect": false},
+      {"Text": "give", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "پلیور",
     "Explanation": "کلمهٔ sweater یعنی «پلیور» یا «بلوز بافتنی». «a red sweater» یعنی «یه پلیور قرمز».",
     "Options": [
-      {"Text": "باران", "IsCorrect": false},
-      {"Text": "در", "IsCorrect": false},
-      {"Text": "اسم", "IsCorrect": false},
-      {"Text": "پلیور", "IsCorrect": true}
+      {"Text": "sweater", "IsCorrect": true},
+      {"Text": "doctor", "IsCorrect": false},
+      {"Text": "sister", "IsCorrect": false},
+      {"Text": "floor", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "card",
-    "Explanation": "اینجا card یعنی «کارت». «a birthday card» یعنی «یه کارت تبریک تولد».",
+    "Question": "shirt",
+    "Explanation": "کلمهٔ shirt یعنی «پیراهن». «a white shirt» یعنی «یه پیراهن سفید».",
     "Options": [
-      {"Text": "شام", "IsCorrect": false},
-      {"Text": "باغچه", "IsCorrect": false},
-      {"Text": "کارت", "IsCorrect": true},
-      {"Text": "پنجره", "IsCorrect": false}
+      {"Text": "گیاه", "IsCorrect": false},
+      {"Text": "پیراهن", "IsCorrect": true},
+      {"Text": "خواهر", "IsCorrect": false},
+      {"Text": "تولد", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "She ___ at the cafe every day.",
-    "Explanation": "عبارت «every day» یه عادت رو نشون می‌ده. توی حال ساده با she به آخر work حرف s اضافه می‌کنیم و می‌شه works.",
+    "Question": "You can ___ my sweater.",
+    "Explanation": "بعد از can شکل سادهٔ فعل میاد. «You can wear» یعنی «می‌تونی بپوشی».",
     "Options": [
-      {"Text": "work", "IsCorrect": false},
-      {"Text": "working", "IsCorrect": false},
-      {"Text": "works", "IsCorrect": true},
-      {"Text": "to work", "IsCorrect": false}
+      {"Text": "wears", "IsCorrect": false},
+      {"Text": "wearing", "IsCorrect": false},
+      {"Text": "to wear", "IsCorrect": false},
+      {"Text": "wear", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "bus",
+    "Explanation": "کلمهٔ bus یعنی «اتوبوس». «miss the bus» یعنی «از اتوبوس جا موندن».",
+    "Options": [
+      {"Text": "نویسنده", "IsCorrect": false},
+      {"Text": "معلم", "IsCorrect": false},
+      {"Text": "اتوبوس", "IsCorrect": true},
+      {"Text": "ایده", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "فرستادن",
-    "Explanation": "فعل send یعنی «فرستادن». «send some flowers» یعنی «چند شاخه گل فرستادن».",
+    "Question": "کثیف",
+    "Explanation": "کلمهٔ dirty یعنی «کثیف». «dirty dishes» یعنی «ظرف‌های کثیف».",
     "Options": [
-      {"Text": "help", "IsCorrect": false},
-      {"Text": "find", "IsCorrect": false},
-      {"Text": "send", "IsCorrect": true},
-      {"Text": "start", "IsCorrect": false}
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "tired", "IsCorrect": false},
+      {"Text": "dirty", "IsCorrect": true},
+      {"Text": "good", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you at home yesterday?",
+    "Explanation": "کلمهٔ yesterday به گذشته اشاره می‌کنه. برای you از were استفاده می‌کنیم و توی سؤال اول می‌گیم «Were you».",
+    "Options": [
+      {"Text": "Did", "IsCorrect": false},
+      {"Text": "Were", "IsCorrect": true},
+      {"Text": "Do", "IsCorrect": false},
+      {"Text": "Was", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I don’t have ___ clean shirts.",
+    "Explanation": "جمله با don’t منفی شده. «I don’t have any clean shirts» یعنی «هیچ پیراهن تمیزی ندارم».",
+    "Options": [
+      {"Text": "an", "IsCorrect": false},
+      {"Text": "it", "IsCorrect": false},
+      {"Text": "any", "IsCorrect": true},
+      {"Text": "a", "IsCorrect": false}
     ]
   }
 ]

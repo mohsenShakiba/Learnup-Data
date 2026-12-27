@@ -1,112 +1,112 @@
 [
   {
+    "Type": 3,
+    "Question": "Let’s ___ to the cafe.",
+    "Explanation": "بعد از «Let’s» شکل سادهٔ فعل میاد. «Let’s go» یعنی «بیا بریم».",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "to go", "IsCorrect": false},
+      {"Text": "go", "IsCorrect": true},
+      {"Text": "goes", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "There ___ two cafes near here.",
+    "Explanation": "دربارهٔ دو تا کافه حرف می‌زنیم، پس برای گفتن اینکه اونجا هستن از «There are» استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "park",
+    "Explanation": "کلمهٔ park یعنی «پارک». «near the park» یعنی «نزدیک پارک».",
+    "Options": [
+      {"Text": "کیف", "IsCorrect": false},
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "مداد", "IsCorrect": false},
+      {"Text": "پارک", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Are there two books on the table? Yes, ___.",
+    "Explanation": "سؤال با «Are there» شروع شده. توی جواب کوتاه مثبت جاشون عوض می‌شه و می‌گیم «Yes, there are».",
+    "Options": [
+      {"Text": "it is", "IsCorrect": false},
+      {"Text": "there are", "IsCorrect": true},
+      {"Text": "there do", "IsCorrect": false},
+      {"Text": "there is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ there a school near the park?",
+    "Explanation": "چون دربارهٔ یه مدرسه می‌پرسیم، سؤال رو با «Is there» شروع می‌کنیم.",
+    "Options": [
+      {"Text": "Does", "IsCorrect": false},
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": true},
+      {"Text": "Do", "IsCorrect": false}
+    ]
+  },
+  {
     "Type": 1,
     "Question": "نزدیک",
     "Explanation": "برای گفتن اینکه چیزی به جایی نزدیکه، از near استفاده می‌کنیم. «near here» یعنی «نزدیک اینجا».",
     "Options": [
-      {"Text": "new", "IsCorrect": false},
-      {"Text": "near", "IsCorrect": true},
       {"Text": "late", "IsCorrect": false},
-      {"Text": "good", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "name",
-    "Explanation": "کلمهٔ name یعنی «اسم». برای پرسیدن اسم کسی می‌گی «What’s your name?»",
-    "Options": [
-      {"Text": "اسم", "IsCorrect": true},
-      {"Text": "کافه", "IsCorrect": false},
-      {"Text": "پارک", "IsCorrect": false},
-      {"Text": "کلاس", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "early",
-    "Explanation": "وقتی زود به جایی می‌رسی، می‌تونی بگی «I’m early» یعنی «زود رسیدم».",
-    "Options": [
-      {"Text": "خوب", "IsCorrect": false},
-      {"Text": "جدید", "IsCorrect": false},
-      {"Text": "زود", "IsCorrect": true},
-      {"Text": "دیر", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Sara needs ___ early.",
-    "Explanation": "بعد از needs برای گفتن کاری که لازمه انجام بشه، to میاد. «needs to get up» یعنی «لازمه از خواب بلند بشه».",
-    "Options": [
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "does", "IsCorrect": false},
-      {"Text": "gets up", "IsCorrect": false},
-      {"Text": "to get up", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Sara usually ___ up at nine.",
-    "Explanation": "کلمهٔ usually می‌گه سارا معمولاً این کار رو می‌کنه. برای Sara توی حال ساده، get up می‌شه gets up.",
-    "Options": [
-      {"Text": "to get", "IsCorrect": false},
-      {"Text": "get", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "gets", "IsCorrect": true}
+      {"Text": "good", "IsCorrect": false},
+      {"Text": "near", "IsCorrect": true},
+      {"Text": "new", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "شغل",
-    "Explanation": "کلمهٔ job یعنی «شغل». «a new job» یعنی «یه شغل جدید».",
+    "Question": "معلم",
+    "Explanation": "کسی که بهت درس می‌ده teacher هست. «English teacher» یعنی «معلم انگلیسی».",
     "Options": [
-      {"Text": "class", "IsCorrect": false},
-      {"Text": "writer", "IsCorrect": false},
-      {"Text": "job", "IsCorrect": true},
-      {"Text": "time", "IsCorrect": false}
+      {"Text": "teacher", "IsCorrect": true},
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "book", "IsCorrect": false},
+      {"Text": "bag", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "sleep",
-    "Explanation": "فعل sleep یعنی «خوابیدن». «I need to sleep» یعنی «باید بخوابم».",
+    "Question": "green",
+    "Explanation": "کلمهٔ green اسم رنگ سبزه. «a green pen» یعنی «یه خودکار سبز».",
     "Options": [
-      {"Text": "کمک کردن", "IsCorrect": false},
-      {"Text": "لازم داشتن", "IsCorrect": false},
-      {"Text": "خوابیدن", "IsCorrect": true},
-      {"Text": "زنگ زدن", "IsCorrect": false}
+      {"Text": "خوب", "IsCorrect": false},
+      {"Text": "سبز", "IsCorrect": true},
+      {"Text": "دیر", "IsCorrect": false},
+      {"Text": "جدید", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کافه",
+    "Explanation": "کلمهٔ cafe یعنی «کافه». «Let’s go to the cafe» یعنی «بیا بریم کافه».",
+    "Options": [
+      {"Text": "cafe", "IsCorrect": true},
+      {"Text": "book", "IsCorrect": false},
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "pencil", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "We’re here. Do you need ___?",
-    "Explanation": "توی جملهٔ اول we یعنی «ما». وقتی می‌پرسیم «به ما نیاز داری؟»، بعد از need شکل مفعولی we یعنی us میاد.",
+    "Question": "___ Sara need a pencil?",
+    "Explanation": "برای پرسیدن اینکه سارا چیزی لازم داره، از Does و شکل سادهٔ need استفاده می‌کنیم.",
     "Options": [
-      {"Text": "we", "IsCorrect": false},
-      {"Text": "us", "IsCorrect": true},
-      {"Text": "they", "IsCorrect": false},
-      {"Text": "I", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Sara’s at home. I need to call ___.",
-    "Explanation": "کسی که بهش زنگ می‌زنیم ساراست. بعد از call برای اشاره به سارا از her استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "her", "IsCorrect": true},
-      {"Text": "we", "IsCorrect": false},
-      {"Text": "he", "IsCorrect": false},
-      {"Text": "she", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "There ___ a book in my bag.",
-    "Explanation": "توی کیف یه کتاب هست. برای گفتن اینکه یه چیز جایی هست، از «There is» استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": true}
+      {"Text": "Does", "IsCorrect": true},
+      {"Text": "Is", "IsCorrect": false},
+      {"Text": "Has", "IsCorrect": false},
+      {"Text": "Are", "IsCorrect": false}
     ]
   }
 ]

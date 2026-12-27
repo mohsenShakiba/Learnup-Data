@@ -1,31 +1,33 @@
-Sam’s New House
+Two Left Shoes
 
-میا برای اولین بار رفته خونه‌ی جدید سَم.
+یه مشتری توی کفش‌فروشی داره یه جفت کفش رو امتحان می‌کنه.
 
-A: Sam, I love your new house! When did you move in?
-B: Yesterday. Come upstairs. I’ll show you my bedroom.
-A: There’s nothing in here!
-B: Hey, there’s a pillow!
-A: Did you sleep on the sofa last night?
-B: I don’t have a sofa. I slept on the floor.
-A: Why didn’t you buy a bed?
-B: I needed the money for something more important.
-A: More important than a bed?
-B: Come downstairs. Let me show you.
-A: Sam! That TV’s bigger than my bed!
+B: Is everything OK?
+A: There’s a problem with these shoes.
+B: Are they too small?
+A: No. Where’s the right shoe? These are both for my left foot!
+B: Oh, I’m sorry! I’ll get another pair.
+A: Thanks.
+B: Here you go. Try these.
+A: These are smaller than the first pair! I need a nine.
+B: You’re right. I got the wrong box. How about these?
+A: These are brown. I wanted black!
+B: I’ll get another pair.
+A: Please don’t. I’ll try another shop.
 
-A: سَم، عاشق خونه‌ی جدیدتم! کِی اسباب‌کشی کردی؟
-B: دیروز. بیا بالا، اتاق خوابم رو نشونت بدم.
-A: اینجا که هیچی نیست!
-B: یه بالش که هست!
-A: دیشب روی مبل خوابیدی؟
-B: مبل ندارم. روی زمین خوابیدم.
-A: چرا تخت نخریدی؟
-B: پولش رو برای یه چیز مهم‌تر لازم داشتم.
-A: مهم‌تر از تخت؟
-B: بیا پایین. بذار نشونت بدم.
-A: سَم! اون تلویزیون از تخت منم بزرگ‌تره!
+B: همه‌چی خوبه؟
+A: این کفش‌ها یه مشکلی دارن.
+B: خیلی کوچیکن؟
+A: نه، لنگه‌ی راستش کجاست؟ اینا هر دو برای پای چپمن!
+B: وای، ببخشید! یه جفت دیگه میارم.
+A: ممنون.
+B: بفرمایید. اینا رو امتحان کنید.
+A: اینا از جفت اول هم کوچیک‌ترن! من سایز نُه می‌پوشم.
+B: حق با شماست. جعبه رو اشتباهی آوردم. اینا چطورن؟
+A: اینا قهوه‌ای‌ان. من مشکی می‌خواستم!
+B: یه جفت دیگه میارم.
+A: خواهش می‌کنم دیگه نیارین! می‌رم یه مغازه‌ی دیگه.
 
-Vocabulary: bed, bedroom, downstairs, important, love, money, move, nothing, pillow, show, something, upstairs
-Core Vocabs: move, build, show, bedroom, stairs, upstairs, downstairs, up, down, furniture, bed, pillow, nothing, something, everything, important
-Speakers: A=Mia, B=Sam
+Vocabulary: both, everything, foot, left, pair, problem, right, shoe, shop, than, try, wrong
+Core Vocabs: shop, shoe, sock, pair, try, left, right, wrong, both, another, other, size, large, than, problem, OK
+Speakers: A=Sara, B=Alex

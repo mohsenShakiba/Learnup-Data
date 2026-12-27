@@ -1,7 +1,7 @@
 {
   "level": "a1",
   "lesson": 12,
-  "title": "A Visit to the Doctor",
+  "title": "A New Plant",
   "provider": "elevenlabs",
   "model": "eleven_v4",
   "sample_rate_hz": 24000,
@@ -10,61 +10,77 @@
   "turns": [
     {
       "speaker": "A",
-      "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "Doctor, I have a cold. Should I go to school today?",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "Mia, the new plant is beautiful!",
       "file": "01.mp3",
       "start_ms": 0,
-      "end_ms": 4332
+      "end_ms": 2995
     },
     {
       "speaker": "B",
-      "voice": "cjVigY5qzO86Huf0OWal",
-      "text": "How do you feel?",
+      "voice": "EXAVITQu4vr4xnSDxMaL",
+      "text": "Thank you!",
       "file": "02.mp3",
-      "start_ms": 4883,
-      "end_ms": 6162
+      "start_ms": 3676,
+      "end_ms": 4762
     },
     {
       "speaker": "A",
-      "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "Not very well. I’m really tired.",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "Does it need a lot of water?",
       "file": "03.mp3",
-      "start_ms": 6708,
-      "end_ms": 10452
+      "start_ms": 5337,
+      "end_ms": 6924
     },
     {
       "speaker": "B",
-      "voice": "cjVigY5qzO86Huf0OWal",
-      "text": "You should stay home and rest.",
+      "voice": "EXAVITQu4vr4xnSDxMaL",
+      "text": "No, it’s easy to take care of. I water it once a week.",
       "file": "04.mp3",
-      "start_ms": 11039,
-      "end_ms": 13013
+      "start_ms": 7714,
+      "end_ms": 12473
     },
     {
       "speaker": "A",
-      "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "Great!",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "Where’s it from?",
       "file": "05.mp3",
-      "start_ms": 13638,
-      "end_ms": 14593
+      "start_ms": 13110,
+      "end_ms": 14171
     },
     {
       "speaker": "B",
-      "voice": "cjVigY5qzO86Huf0OWal",
-      "text": "Why are you so happy?",
+      "voice": "EXAVITQu4vr4xnSDxMaL",
+      "text": "The local market.",
       "file": "06.mp3",
-      "start_ms": 15124,
-      "end_ms": 16695
+      "start_ms": 15017,
+      "end_ms": 16337
     },
     {
       "speaker": "A",
-      "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "Because we have a test today!",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "How much is a small one?",
       "file": "07.mp3",
-      "start_ms": 17440,
-      "end_ms": 19396
+      "start_ms": 17024,
+      "end_ms": 18578
+    },
+    {
+      "speaker": "B",
+      "voice": "EXAVITQu4vr4xnSDxMaL",
+      "text": "Five dollars.",
+      "file": "08.mp3",
+      "start_ms": 19435,
+      "end_ms": 20606
+    },
+    {
+      "speaker": "A",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "text": "Great! I want one for the garden.",
+      "file": "09.mp3",
+      "start_ms": 21304,
+      "end_ms": 24116
     }
   ],
-  "fingerprint": "35982c93207abaa44e4702d44736729e8fd4e57a155feff7358c7a51ef18a9ff",
-  "duration_ms": 19396
+  "fingerprint": "68a7f0602b90e798c7a494b4cb9fe574581f487e60ef5fcf59f2a03168e4621d",
+  "duration_ms": 24116
 }

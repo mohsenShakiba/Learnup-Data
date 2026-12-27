@@ -1,112 +1,112 @@
 [
   {
-    "Type": 2,
-    "Question": "chair",
-    "Explanation": "کلمهٔ chair یعنی «صندلی». «on the chair» یعنی «روی صندلی».",
+    "Type": 1,
+    "Question": "آشپزخانه",
+    "Explanation": "به جایی که توی خونه غذا درست می‌کنیم می‌گیم kitchen. «in the kitchen» یعنی «توی آشپزخونه».",
     "Options": [
-      {"Text": "اشتباه", "IsCorrect": false},
-      {"Text": "صندلی", "IsCorrect": true},
-      {"Text": "اتوبوس", "IsCorrect": false},
-      {"Text": "گیاه", "IsCorrect": false}
+      {"Text": "mistake", "IsCorrect": false},
+      {"Text": "kitchen", "IsCorrect": true},
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "time", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Your clothes ___ getting wet.",
-    "Explanation": "کلمهٔ clothes توی انگلیسی جمعه. برای گفتن اینکه لباس‌ها دارن خیس می‌شن، می‌گیم «are getting wet».",
+    "Question": "I’ll ___ you a cup of tea.",
+    "Explanation": "شکل کامل I’ll می‌شه I will. بعد از will شکل سادهٔ make میاد.",
     "Options": [
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ skirt is dry.",
-    "Explanation": "کلمهٔ skirt مفرده. برای اشاره به یه دامن نزدیک می‌گیم «This skirt» یعنی «این دامن».",
-    "Options": [
-      {"Text": "They", "IsCorrect": false},
-      {"Text": "These", "IsCorrect": false},
-      {"Text": "This", "IsCorrect": true},
-      {"Text": "Those", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "خیس",
-    "Explanation": "کلمهٔ wet یعنی «خیس» و برعکسش dry یعنی «خشک». «My shirt is wet» یعنی «پیراهنم خیسه».",
-    "Options": [
-      {"Text": "new", "IsCorrect": false},
-      {"Text": "late", "IsCorrect": false},
-      {"Text": "wet", "IsCorrect": true},
-      {"Text": "green", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "ساعت",
-    "Explanation": "کلمهٔ hour مدت زمان رو نشون می‌ده. «an hour» یعنی «یه ساعت» یا همون شصت دقیقه.",
-    "Options": [
-      {"Text": "cafe", "IsCorrect": false},
-      {"Text": "hour", "IsCorrect": true},
-      {"Text": "home", "IsCorrect": false},
-      {"Text": "class", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "باران",
-    "Explanation": "کلمهٔ rain یعنی «باران». برای گفتن «داره بارون میاد» می‌گیم «It’s raining».",
-    "Options": [
-      {"Text": "pen", "IsCorrect": false},
-      {"Text": "cake", "IsCorrect": false},
-      {"Text": "phone", "IsCorrect": false},
-      {"Text": "rain", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Is it raining? No, it ___.",
-    "Explanation": "سؤال با «Is it» شروع شده. توی جواب کوتاه منفی می‌گیم «No, it isn’t».",
-    "Options": [
-      {"Text": "didn’t", "IsCorrect": false},
-      {"Text": "isn’t", "IsCorrect": true},
-      {"Text": "aren’t", "IsCorrect": false},
-      {"Text": "doesn’t", "IsCorrect": false}
+      {"Text": "to make", "IsCorrect": false},
+      {"Text": "makes", "IsCorrect": false},
+      {"Text": "make", "IsCorrect": true},
+      {"Text": "made", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "find",
-    "Explanation": "فعل find یعنی «پیدا کردن». «I can’t find my phone» یعنی «نمی‌تونم تلفنم رو پیدا کنم».",
+    "Question": "tea",
+    "Explanation": "کلمهٔ tea یعنی «چای». «a cup of tea» یعنی «یه فنجون چای».",
     "Options": [
+      {"Text": "ساعت", "IsCorrect": false},
+      {"Text": "مداد", "IsCorrect": false},
+      {"Text": "دقیقه", "IsCorrect": false},
+      {"Text": "چای", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خانه",
+    "Explanation": "کلمهٔ house یعنی «خانه». «at my house» یعنی «توی خونهٔ من».",
+    "Options": [
+      {"Text": "water", "IsCorrect": false},
+      {"Text": "mistake", "IsCorrect": false},
+      {"Text": "bag", "IsCorrect": false},
+      {"Text": "house", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "rest",
+    "Explanation": "فعل rest یعنی «استراحت کردن». «You should rest» یعنی «بهتره استراحت کنی».",
+    "Options": [
+      {"Text": "استراحت کردن", "IsCorrect": true},
       {"Text": "زنگ زدن", "IsCorrect": false},
-      {"Text": "خوابیدن", "IsCorrect": false},
       {"Text": "داشتن", "IsCorrect": false},
-      {"Text": "پیدا کردن", "IsCorrect": true}
+      {"Text": "خوابیدن", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Can you ___ these shirts on the chair?",
-    "Explanation": "بعد از «Can you» شکل سادهٔ فعل میاد. اینجا put یعنی «گذاشتن».",
+    "Question": "Can I ___ at your house?",
+    "Explanation": "برای اجازه گرفتن، بعد از «Can I» شکل سادهٔ فعل میاد. «Can I wait?» یعنی «می‌تونم منتظر بمونم؟»",
     "Options": [
-      {"Text": "put", "IsCorrect": true},
-      {"Text": "puts", "IsCorrect": false},
-      {"Text": "putting", "IsCorrect": false},
-      {"Text": "to put", "IsCorrect": false}
+      {"Text": "wait", "IsCorrect": true},
+      {"Text": "waits", "IsCorrect": false},
+      {"Text": "to wait", "IsCorrect": false},
+      {"Text": "waited", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "My shirt is ___ wet.",
-    "Explanation": "پیراهن داره خیس می‌شه. برای حال استمراری، بعد از is به get یه t دیگه و بعد ing اضافه می‌کنیم و می‌شه getting.",
+    "Question": "She ___ her keys at home yesterday.",
+    "Explanation": "کلمهٔ yesterday به گذشته اشاره می‌کنه. گذشتهٔ leave می‌شه left و «left her keys» اینجا یعنی «کلیدهاش رو جا گذاشت».",
     "Options": [
-      {"Text": "to get", "IsCorrect": false},
-      {"Text": "gets", "IsCorrect": false},
-      {"Text": "get", "IsCorrect": false},
-      {"Text": "getting", "IsCorrect": true}
+      {"Text": "to leave", "IsCorrect": false},
+      {"Text": "leave", "IsCorrect": false},
+      {"Text": "leaves", "IsCorrect": false},
+      {"Text": "left", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "key",
+    "Explanation": "کلمهٔ key یعنی «کلید». «my keys» یعنی «کلیدهام».",
+    "Options": [
+      {"Text": "در", "IsCorrect": false},
+      {"Text": "تولد", "IsCorrect": false},
+      {"Text": "کلید", "IsCorrect": true},
+      {"Text": "دوربین", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My keys ___ on the kitchen table.",
+    "Explanation": "کلمهٔ keys یعنی «کلیدها» و جمعه. برای همین باهاش از are استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "be", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Does your mom ___ a key?",
+    "Explanation": "وقتی سؤال با Does شروع می‌شه، فعل اصلی به شکل ساده میاد. اینجا به جای has می‌گیم have.",
+    "Options": [
+      {"Text": "to have", "IsCorrect": false},
+      {"Text": "have", "IsCorrect": true},
+      {"Text": "had", "IsCorrect": false},
+      {"Text": "has", "IsCorrect": false}
     ]
   }
 ]

@@ -1,35 +1,13 @@
 [
   {
-    "Type": 3,
-    "Question": "___ is that little girl? She’s my sister.",
-    "Explanation": "جواب «She’s my sister» می‌گه اون دختر کیه. برای پرسیدن «کیه؟» از Who استفاده می‌کنیم.",
+    "Type": 1,
+    "Question": "کثیف",
+    "Explanation": "کلمهٔ dirty یعنی «کثیف». «dirty dishes» یعنی «ظرف‌های کثیف».",
     "Options": [
-      {"Text": "Who", "IsCorrect": true},
-      {"Text": "When", "IsCorrect": false},
-      {"Text": "How", "IsCorrect": false},
-      {"Text": "Where", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "price",
-    "Explanation": "کلمهٔ price یعنی «قیمت». «the same price» یعنی «همون قیمت».",
-    "Options": [
-      {"Text": "آشپزخانه", "IsCorrect": false},
-      {"Text": "قیمت", "IsCorrect": true},
-      {"Text": "پنجره", "IsCorrect": false},
-      {"Text": "اتاق", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "grandfather",
-    "Explanation": "کلمهٔ grandfather یعنی «پدربزرگ». «my grandfather» یعنی «پدربزرگم».",
-    "Options": [
-      {"Text": "برادر", "IsCorrect": false},
-      {"Text": "خواهر", "IsCorrect": false},
-      {"Text": "مادربزرگ", "IsCorrect": false},
-      {"Text": "پدربزرگ", "IsCorrect": true}
+      {"Text": "green", "IsCorrect": false},
+      {"Text": "tired", "IsCorrect": false},
+      {"Text": "dirty", "IsCorrect": true},
+      {"Text": "good", "IsCorrect": false}
     ]
   },
   {
@@ -37,76 +15,98 @@
     "Question": "How ___ tomatoes do we need?",
     "Explanation": "گوجه‌ها رو می‌شه شمرد، پس برای پرسیدن تعدادشون می‌گیم «How many tomatoes».",
     "Options": [
-      {"Text": "much", "IsCorrect": false},
-      {"Text": "old", "IsCorrect": false},
       {"Text": "many", "IsCorrect": true},
+      {"Text": "old", "IsCorrect": false},
+      {"Text": "much", "IsCorrect": false},
       {"Text": "long", "IsCorrect": false}
     ]
   },
   {
-    "Type": 2,
-    "Question": "photo",
-    "Explanation": "کلمهٔ photo یعنی «عکس». «a family photo» یعنی «یه عکس خانوادگی».",
+    "Type": 3,
+    "Question": "There ___ six tomatoes in the box.",
+    "Explanation": "دربارهٔ شش تا گوجه حرف می‌زنیم. چون tomatoes جمعه، از «There are» استفاده می‌کنیم.",
     "Options": [
-      {"Text": "عکس", "IsCorrect": true},
-      {"Text": "کیف", "IsCorrect": false},
-      {"Text": "پیراهن", "IsCorrect": false},
-      {"Text": "کفش", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "مو",
-    "Explanation": "کلمهٔ hair یعنی «مو». «long hair» یعنی «موی بلند».",
-    "Options": [
-      {"Text": "hand", "IsCorrect": false},
-      {"Text": "hair", "IsCorrect": true},
-      {"Text": "shirt", "IsCorrect": false},
-      {"Text": "shoe", "IsCorrect": false}
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I’ll call ___ now.",
-    "Explanation": "کسی که بهش زنگ می‌زنیم مفعول جمله‌ست. شکل مفعولی he می‌شه him، پس می‌گیم «call him».",
+    "Question": "How ___ water do we need?",
+    "Explanation": "آب رو اینجا با لیوان یا بطری نمی‌شماریم. برای پرسیدن مقدارش می‌گیم «How much water».",
     "Options": [
-      {"Text": "he", "IsCorrect": false},
-      {"Text": "him", "IsCorrect": true},
-      {"Text": "his", "IsCorrect": false},
-      {"Text": "they", "IsCorrect": false}
+      {"Text": "many", "IsCorrect": false},
+      {"Text": "often", "IsCorrect": false},
+      {"Text": "much", "IsCorrect": true},
+      {"Text": "old", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We have a lot ___ tomatoes.",
+    "Explanation": "برای گفتن «تعداد زیادی گوجه»، کل عبارت «a lot of» رو قبل از tomatoes میاریم.",
+    "Options": [
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "on", "IsCorrect": false},
+      {"Text": "of", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Could you ___ the tomatoes, please?",
+    "Explanation": "برای درخواست مؤدبانه بعد از «Could you» شکل سادهٔ wash میاد.",
+    "Options": [
+      {"Text": "washed", "IsCorrect": false},
+      {"Text": "washes", "IsCorrect": false},
+      {"Text": "wash", "IsCorrect": true},
+      {"Text": "to wash", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "سوپ",
+    "Question": "گوجه‌فرنگی",
+    "Explanation": "کلمهٔ tomato یعنی «گوجه‌فرنگی». برای دو تا گوجه می‌گیم «two tomatoes».",
+    "Options": [
+      {"Text": "tomato", "IsCorrect": true},
+      {"Text": "fruit", "IsCorrect": false},
+      {"Text": "sugar", "IsCorrect": false},
+      {"Text": "library", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "نمک",
+    "Explanation": "کلمهٔ salt یعنی «نمک». «a little salt» یعنی «یه کم نمک».",
+    "Options": [
+      {"Text": "cup", "IsCorrect": false},
+      {"Text": "screen", "IsCorrect": false},
+      {"Text": "garden", "IsCorrect": false},
+      {"Text": "salt", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "soup",
     "Explanation": "کلمهٔ soup یعنی «سوپ». «tomato soup» یعنی «سوپ گوجه‌فرنگی».",
     "Options": [
-      {"Text": "cafe", "IsCorrect": false},
-      {"Text": "garden", "IsCorrect": false},
-      {"Text": "name", "IsCorrect": false},
-      {"Text": "soup", "IsCorrect": true}
+      {"Text": "سوپ", "IsCorrect": true},
+      {"Text": "باغچه", "IsCorrect": false},
+      {"Text": "فنجان", "IsCorrect": false},
+      {"Text": "کیک", "IsCorrect": false}
     ]
   },
   {
-    "Type": 3,
-    "Question": "My grandmother ___ at home yesterday.",
-    "Explanation": "کلمهٔ yesterday به گذشته اشاره می‌کنه. چون grandmother یه نفره، از was استفاده می‌کنیم.",
+    "Type": 2,
+    "Question": "same",
+    "Explanation": "کلمهٔ same یعنی «یکسان» یا «همون». «the same price» یعنی «قیمت یکسان».",
     "Options": [
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "were", "IsCorrect": false},
-      {"Text": "was", "IsCorrect": true},
-      {"Text": "are", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "My sister ___ upstairs.",
-    "Explanation": "توی حال ساده برای my sister هم مثل she به آخر live حرف s اضافه می‌کنیم و می‌شه lives.",
-    "Options": [
-      {"Text": "living", "IsCorrect": false},
-      {"Text": "live", "IsCorrect": false},
-      {"Text": "to live", "IsCorrect": false},
-      {"Text": "lives", "IsCorrect": true}
+      {"Text": "زود", "IsCorrect": false},
+      {"Text": "یکسان", "IsCorrect": true},
+      {"Text": "خیس", "IsCorrect": false},
+      {"Text": "نزدیک", "IsCorrect": false}
     ]
   }
 ]
