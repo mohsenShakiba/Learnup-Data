@@ -1,43 +1,37 @@
-A New Hobby
+A Spider in the Bathroom
 
-سارا دنبال یه سرگرمی جدیده و میا چند تا پیشنهاد براش داره.
+الکس توی دستشویی یه عنکبوت دیده و از سَم کمک می‌خواد.
 
-A: Mia, I need a new hobby.
-B: What do you usually do in your free time?
-A: My husband and I watch movies.
-B: How often?
-A: Every night. Sometimes we watch two!
-B: Wow, you really like movies!
-A: It’s the only thing we both like.
-B: What about reading? Do you like books?
-A: Sometimes, but I usually don’t finish them.
-B: What about cooking? Do you ever cook?
-A: No, my husband does all the cooking.
-B: It’s really fun! Want to learn?
-A: I don’t know.
-B: I’m going to make banana bread on Sunday.
-A: Banana bread? How long does it take?
-B: About two hours.
-A: Great! We can watch a movie!
+A: Sam, could you come upstairs?
+B: What’s wrong?
+A: There’s a big spider in the bathroom!
+B: Where is it?
+A: On the wall above the toilet.
+B: You’re afraid of that little thing?
+A: Yes! Can you please take it outside?
+B: OK. I need a cup and a piece of paper.
+A: Here you go.
+B: Wait. Where did it go?
+A: Sam… don’t move.
+B: Why?
+A: It’s on your leg.
+B: Ah! Get it off me! Please!
 
-A: میا، یه سرگرمی جدید می‌خوام.
-B: معمولاً توی وقت آزادت چی کار می‌کنی؟
-A: من و شوهرم فیلم می‌بینیم.
-B: چند وقت یه بار؟
-A: هر شب. بعضی شبا حتی دو تا فیلم می‌بینیم!
-B: وای، شما دو تا چقدر فیلم دوست دارین!
-A: تنها چیزیه که هر دومون دوست داریم.
-B: کتاب خوندن چطور؟ اهل کتابی؟
-A: گاهی آره، ولی معمولاً کتابا رو تا آخر نمی‌خونم.
-B: آشپزی چطور؟ گاهی آشپزی می‌کنی؟
-A: نه، همیشه شوهرم آشپزی می‌کنه.
-B: خیلی کیف می‌ده! دوست داری یاد بگیری؟
-A: نمی‌دونم.
-B: یکشنبه می‌خوام نون موزی بپزم.
-A: نون موزی؟ چقدر طول می‌کشه؟
-B: حدود دو ساعت.
-A: چه خوب! می‌تونیم یه فیلم ببینیم!
+A: سَم، می‌شه بیای بالا؟
+B: چی شده؟
+A: یه عنکبوت بزرگ توی دستشوییه!
+B: کجاست؟
+A: روی دیوار، بالای توالت.
+B: از این کوچولو می‌ترسی؟
+A: آره! می‌شه لطفاً ببریش بیرون؟
+B: باشه. یه لیوان و یه تیکه کاغذ لازم دارم.
+A: بیا.
+B: صبر کن ببینم. کجا رفت؟
+A: سَم… تکون نخور.
+B: چرا؟
+A: روی پاته.
+B: وای! از روم برش دار! تو رو خدا!
 
-Vocabulary: bread, ever, hobby, husband, learn, read
-Core Vocabs: hobby, learn, read, writer, draw, paint, music, sing, song, play, game, ball, team, win, lose, ever, really, bread
-Speakers: A=Sara, B=Mia
+Vocabulary: above, afraid, bathroom, leg, paper, thing, toilet, wall
+Core Vocabs: bathroom, toilet, bath, shower, wall, paper, above, below, body, head, face, eye, ear, nose, mouth, tooth, arm, hand, leg, foot, afraid, thing, Get it off me
+Speakers: A=Alex, B=Sam

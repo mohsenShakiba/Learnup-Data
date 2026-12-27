@@ -1,21 +1,21 @@
-A New Job
+A Cafe Near Here
 
-سارا از فردا می‌ره سر کار جدیدش و باید صبح زود بیدار شه.
+یکی از دوستای سارا ازش می‌پرسه همین نزدیکی‌ها کافه‌ای هست یا نه.
 
-A: Sara starts a new job tomorrow.
-B: At the cafe near the park?
-A: Yes. She starts early, at seven every morning.
-B: Seven? She usually gets up at nine!
-A: I know. I need to call her at six.
-B: You? You always sleep until ten!
+A: Sara, is there a cafe near here?
+B: There are two. There’s one near the park and one next to the school.
+A: Is the one near the park open now?
+B: No, but the one next to the school is open.
+A: Great! I really want a coffee.
+B: Me too. Let’s go!
 
-A: سارا از فردا می‌ره سر کار جدیدش.
-B: توی همون کافه‌ی نزدیک پارک؟
-A: آره، کارش زود شروع می‌شه. هر روز صبح ساعت هفت.
-B: هفت؟ سارا معمولاً ساعت نُه از خواب پا می‌شه!
-A: می‌دونم. باید ساعت شیش بهش زنگ بزنم.
-B: تو؟ تو که همیشه تا ساعت ده می‌خوابی!
+A: سارا، همین نزدیکی‌ها کافه‌ای هست؟
+B: دو تا هست. یکی نزدیک پارکه، یکی هم کنار مدرسه.
+A: اونی که نزدیک پارکه الان بازه؟
+B: نه، ولی اونی که کنار مدرسه‌ست بازه.
+A: چه خوب! خیلی دلم یه قهوه می‌خواد.
+B: منم همین‌طور. بریم!
 
-Vocabulary: always, call, early, every, get, get up, her, job, know, morning, she, sleep, tomorrow, until, up, usually
-Core Vocabs: job, sleep, until, morning, afternoon, evening, night, midnight, yesterday, today, tomorrow, every, day, always, usually, often, sometimes, never
-Speakers: A=Sam, B=Alex
+Vocabulary: but, cafe, coffee, near, next, next to, open, park, school, there, us
+Core Vocabs: cafe, coffee, tea, milk, juice, cup, spoon, sugar, near, far, park, open, closed, now, want, go
+Speakers: A=Mia, B=Sara

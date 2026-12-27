@@ -1,7 +1,7 @@
 {
   "level": "a1",
   "lesson": 9,
-  "title": "A Cafe Near Here",
+  "title": "A Book at Home",
   "provider": "elevenlabs",
   "model": "eleven_v4",
   "sample_rate_hz": 24000,
@@ -10,53 +10,85 @@
   "turns": [
     {
       "speaker": "A",
-      "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "Sara, is there a cafe near here?",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "Sara, where’s my book?",
       "file": "01.mp3",
       "start_ms": 0,
-      "end_ms": 2626
+      "end_ms": 1910
     },
     {
       "speaker": "B",
       "voice": "cgSgspJ2msm6clMCkdW9",
-      "text": "There are two. There’s one near the park and one next to the school.",
+      "text": "The green one?",
       "file": "02.mp3",
-      "start_ms": 3332,
-      "end_ms": 7888
+      "start_ms": 2661,
+      "end_ms": 3806
     },
     {
       "speaker": "A",
-      "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "Is the one near the park open now?",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "Yes. I need it for class.",
       "file": "03.mp3",
-      "start_ms": 8546,
-      "end_ms": 10739
+      "start_ms": 4574,
+      "end_ms": 7030
     },
     {
       "speaker": "B",
       "voice": "cgSgspJ2msm6clMCkdW9",
-      "text": "No, but the one next to the school is open.",
+      "text": "Let me help you. Is it on the table?",
       "file": "04.mp3",
-      "start_ms": 11479,
-      "end_ms": 14520
+      "start_ms": 7694,
+      "end_ms": 10222
     },
     {
       "speaker": "A",
-      "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "Great! I really want a coffee.",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "No, it isn’t.",
       "file": "05.mp3",
-      "start_ms": 15223,
-      "end_ms": 18168
+      "start_ms": 11040,
+      "end_ms": 12339
     },
     {
       "speaker": "B",
       "voice": "cgSgspJ2msm6clMCkdW9",
-      "text": "Me too. Let’s go!",
+      "text": "Maybe it’s in your bag.",
       "file": "06.mp3",
-      "start_ms": 18882,
-      "end_ms": 21339
+      "start_ms": 13003,
+      "end_ms": 14667
+    },
+    {
+      "speaker": "A",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "No, it’s not.",
+      "file": "07.mp3",
+      "start_ms": 15353,
+      "end_ms": 16921
+    },
+    {
+      "speaker": "B",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "text": "Oh, here it is! It’s on the sofa.",
+      "file": "08.mp3",
+      "start_ms": 17614,
+      "end_ms": 20400
+    },
+    {
+      "speaker": "A",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "Thank you!",
+      "file": "09.mp3",
+      "start_ms": 21076,
+      "end_ms": 21964
+    },
+    {
+      "speaker": "B",
+      "voice": "cgSgspJ2msm6clMCkdW9",
+      "text": "You’re welcome.",
+      "file": "10.mp3",
+      "start_ms": 22673,
+      "end_ms": 23681
     }
   ],
-  "fingerprint": "754467e3e2dd06a85d32c488b8c0c7807b92786c919e74fe62de39a709de840d",
-  "duration_ms": 21339
+  "fingerprint": "654a9fb2fac318bb4e93ab1a58dda89743a8ff74828a4950121e7c64776cfcaf",
+  "duration_ms": 23681
 }

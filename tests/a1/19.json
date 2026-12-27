@@ -1,35 +1,57 @@
 [
   {
-    "Type": 1,
-    "Question": "تلفن",
-    "Explanation": "کلمهٔ phone یعنی «تلفن». «phone number» یعنی «شماره تلفن».",
+    "Type": 2,
+    "Question": "house",
+    "Explanation": "کلمهٔ house یعنی «خانه». «at my house» یعنی «توی خونهٔ من».",
     "Options": [
-      {"Text": "phone", "IsCorrect": true},
-      {"Text": "cake", "IsCorrect": false},
-      {"Text": "camera", "IsCorrect": false},
-      {"Text": "cafe", "IsCorrect": false}
+      {"Text": "تولد", "IsCorrect": false},
+      {"Text": "خانه", "IsCorrect": true},
+      {"Text": "اشتباه", "IsCorrect": false},
+      {"Text": "پنجره", "IsCorrect": false}
     ]
   },
   {
-    "Type": 1,
-    "Question": "معلم",
-    "Explanation": "کسی که بهت درس می‌ده teacher هست. «English teacher» یعنی «معلم انگلیسی».",
+    "Type": 3,
+    "Question": "The books are for the children. They’re the ___ books.",
+    "Explanation": "کلمهٔ children خودش جمعه و آخرش s نداره. برای نشون دادن مالکیت به آخرش ’s اضافه می‌کنیم و می‌گیم «children’s books».",
     "Options": [
-      {"Text": "cake", "IsCorrect": false},
-      {"Text": "door", "IsCorrect": false},
-      {"Text": "teacher", "IsCorrect": true},
-      {"Text": "writer", "IsCorrect": false}
+      {"Text": "childrens", "IsCorrect": false},
+      {"Text": "childrens’", "IsCorrect": false},
+      {"Text": "children’s", "IsCorrect": true},
+      {"Text": "children", "IsCorrect": false}
     ]
   },
   {
-    "Type": 1,
-    "Question": "کف اتاق",
-    "Explanation": "اینجا floor یعنی «کف اتاق». «on the floor» یعنی «روی زمین».",
+    "Type": 2,
+    "Question": "pencil",
+    "Explanation": "کلمهٔ pencil یعنی «مداد». اگه خودکار بخوای، می‌گی pen.",
     "Options": [
-      {"Text": "job", "IsCorrect": false},
-      {"Text": "floor", "IsCorrect": true},
-      {"Text": "pencil", "IsCorrect": false},
-      {"Text": "cake", "IsCorrect": false}
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "پنجره", "IsCorrect": false},
+      {"Text": "میز تحریر", "IsCorrect": false},
+      {"Text": "مداد", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I won’t ___ late for dinner.",
+    "Explanation": "کلمهٔ won’t کوتاه‌شدهٔ will not هست. بعدش شکل سادهٔ فعل میاد، پس می‌گیم «won’t be late».",
+    "Options": [
+      {"Text": "was", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": true},
+      {"Text": "to be", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ do you live? On Park Street.",
+    "Explanation": "جواب «On Park Street» یه مکانه. برای پرسیدن «کجا؟» از Where استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "Who", "IsCorrect": false},
+      {"Text": "Why", "IsCorrect": false},
+      {"Text": "Where", "IsCorrect": true},
+      {"Text": "When", "IsCorrect": false}
     ]
   },
   {
@@ -37,76 +59,54 @@
     "Question": "library",
     "Explanation": "به جایی که ازش کتاب امانت می‌گیری می‌گیم library یعنی «کتابخانه».",
     "Options": [
-      {"Text": "شام", "IsCorrect": false},
-      {"Text": "چتر", "IsCorrect": false},
-      {"Text": "کتابخانه", "IsCorrect": true},
-      {"Text": "دقیقه", "IsCorrect": false}
+      {"Text": "شغل", "IsCorrect": false},
+      {"Text": "کافه", "IsCorrect": false},
+      {"Text": "ساعت", "IsCorrect": false},
+      {"Text": "کتابخانه", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "I have your number. I’ll call ___.",
-    "Explanation": "کسی که بهش زنگ می‌زنم «تو» هستی. بعد از call هم برای «تو» از you استفاده می‌کنیم.",
+    "Question": "Mia has a house. We’re at ___ house.",
+    "Explanation": "خونه مال میاست. برای نشون دادن مالکیت، به آخر اسم Mia علامت ’s اضافه می‌کنیم و می‌گیم «Mia’s house».",
     "Options": [
-      {"Text": "your", "IsCorrect": false},
-      {"Text": "we", "IsCorrect": false},
-      {"Text": "I", "IsCorrect": false},
-      {"Text": "you", "IsCorrect": true}
+      {"Text": "Mia is", "IsCorrect": false},
+      {"Text": "Mia’s", "IsCorrect": true},
+      {"Text": "Mias", "IsCorrect": false},
+      {"Text": "Mia", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "شام",
+    "Explanation": "به وعدهٔ غذایی شب می‌گیم dinner. «after dinner» یعنی «بعد از شام».",
+    "Options": [
+      {"Text": "dinner", "IsCorrect": true},
+      {"Text": "umbrella", "IsCorrect": false},
+      {"Text": "pen", "IsCorrect": false},
+      {"Text": "teacher", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "در",
+    "Explanation": "کلمهٔ door یعنی «دَر». «Open the door» یعنی «در رو باز کن».",
+    "Options": [
+      {"Text": "window", "IsCorrect": false},
+      {"Text": "doctor", "IsCorrect": false},
+      {"Text": "bag", "IsCorrect": false},
+      {"Text": "door", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "Can I use your phone? Yes, you ___.",
-    "Explanation": "سؤال با «Can I» برای اجازه گرفتنه. برای اجازه دادن می‌گیم «Yes, you can».",
+    "Question": "Those ___ my English books.",
+    "Explanation": "کلمهٔ Those یعنی «اون‌ها» و به چند کتاب اشاره می‌کنه، پس باهاش are میاد.",
     "Options": [
-      {"Text": "can", "IsCorrect": true},
-      {"Text": "did", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "find",
-    "Explanation": "فعل find یعنی «پیدا کردن». «I can’t find my phone» یعنی «نمی‌تونم تلفنم رو پیدا کنم».",
-    "Options": [
-      {"Text": "پیدا کردن", "IsCorrect": true},
-      {"Text": "لازم داشتن", "IsCorrect": false},
-      {"Text": "خوابیدن", "IsCorrect": false},
-      {"Text": "شروع شدن", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "When did you last ___ it?",
-    "Explanation": "کلمهٔ did نشون می‌ده سؤال دربارهٔ گذشته‌ست. برای همین به جای saw شکل سادهٔ see رو میاریم.",
-    "Options": [
-      {"Text": "saw", "IsCorrect": false},
-      {"Text": "see", "IsCorrect": true},
-      {"Text": "sees", "IsCorrect": false},
-      {"Text": "to see", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "She can’t ___ her phone.",
-    "Explanation": "بعد از can’t شکل سادهٔ فعل میاد، حتی با she. پس می‌گیم «She can’t find».",
-    "Options": [
-      {"Text": "to find", "IsCorrect": false},
-      {"Text": "finds", "IsCorrect": false},
-      {"Text": "find", "IsCorrect": true},
-      {"Text": "has", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Can you ___ me?",
-    "Explanation": "برای درخواست کمک، بعد از «Can you» شکل سادهٔ help رو میاریم.",
-    "Options": [
-      {"Text": "helped", "IsCorrect": false},
-      {"Text": "to help", "IsCorrect": false},
-      {"Text": "helps", "IsCorrect": false},
-      {"Text": "help", "IsCorrect": true}
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false}
     ]
   }
 ]

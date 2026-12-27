@@ -24,7 +24,7 @@ Follow [Characters and voices](characters.md). Assign two different speakers fro
 2. Look up the lesson number in the [A1 grammar map](../grammars/a1/a1_grammar_to_lessons.csv). Follow [Grammar Progression](grammar_progression.md) for the structures learners should produce. Give the current grammar point a natural use, such as *at home* and *at nine* for place and time.
 3. Keep the dialogue easy to say aloud. Use everyday American English, short turns, and natural contractions such as “I’m,” “it’s,” and “you’re.” Keep full forms where speech requires them, as in “Yes, I am.”
 4. A slightly advanced line can work when the situation makes its meaning clear. “Let me help you” works early. “Let me help you find it” adds a third verb. Simplify language that needs several new explanations. Using a line in the dialogue does not qualify it as a core expression or move the formal grammar lesson forward.
-5. Read the exchange aloud without the title or summary. Keep useful repetition and vary mechanical exchanges. In A1/8, “Is it on the table?” followed by “Maybe it’s in your bag” gives Sara two different ways to help. Apply the plausibility and wording checks in [Dialogue](dialog.md).
+5. Read the exchange aloud without the title or summary. Keep useful repetition and vary mechanical exchanges. In A1/9, “Is it on the table?” followed by “Maybe it’s in your bag” gives Sara two different ways to help. Apply the plausibility and wording checks in [Dialogue](dialog.md).
 
 ## 4. Write the Persian
 
@@ -32,7 +32,7 @@ Write one short, casual sentence under the English title. Set up the situation w
 
 > سَم هنوز خونه‌ست و فکر می‌کنه کلاسش ساعت ده شروع می‌شه.
 
-Translate the complete exchange in a second block. Match every English turn to one Persian line with the same speaker label. Preserve the meaning, names, timing, and relationship. “Maybe it’s in your bag” becomes «شاید توی کیفت باشه.» Between classmates, “Here you go” can be «بیا». Add a polite alternative in parentheses only when it helps, as in A1/5 below.
+Translate the complete exchange in a second block. Match every English turn to one Persian line with the same speaker label. Preserve the meaning, names, timing, and relationship. “Maybe it’s in your bag” becomes «شاید توی کیفت باشه.» Between classmates, “Here you go” can be «بیا». Add a polite alternative in parentheses only when it helps.
 
 ## 5. Build the two vocabulary lists
 
@@ -43,7 +43,7 @@ Translate the complete exchange in a second block. Match every English turn to o
 
 - Follow [Vocabulary Tracking](vocab_tracking.md). Check earlier **English turns** in both filename formats against [the A1 list](../vocabs/a1.csv). Exclude titles, summaries, Persian lines, speaker labels, names, and both vocabulary lists. Normalize forms such as *books → book*, *starts → start*, and *don’t → do + not*. Count each eligible lemma once.
 - A1 conversations have no minimum number of new words. Choose words that fit the scene and report the actual count. Never add a line just to increase the count.
-- When a first use moves, adjust the affected `Vocabulary:` lines. Introducing *maybe* in A1/8 moved its credit from A1/26. When removing a word, find its next actual use and assign credit there. Leave other conversations and their core lists intact. Verify the first uses in all affected lessons.
+- When a first use moves, adjust the affected `Vocabulary:` lines. Introducing *maybe* in A1/9 moved its credit from A1/27. When removing a word, find its next actual use and assign credit there. Leave other conversations and their core lists intact. Verify the first uses in all affected lessons.
 - Update the [used](../lessons/a1_used_vocabs.csv) and [missing](../lessons/a1_missing_vocabs.csv) trackers only when coverage across the whole level changes. Moving a first use between lessons leaves both trackers unchanged.
 
 ### Decide whether a phrase qualifies as an expression
@@ -54,15 +54,15 @@ Compare a direct Persian rendering with what the speaker means in the scene. All
 
 | English in context | What a Persian speaker would understand | Decision |
 | --- | --- | --- |
-| *Here you go* in A1/4, A1/5 and A1/16 | «اینجا می‌ری» suggests movement. The speaker is handing something over and means «بفرما». | Keep |
+| *Here you go* in A1/4, A1/5, A1/7 and A1/17 | «اینجا می‌ری» suggests movement. The speaker is handing something over and means «بفرما». | Keep |
 | *You're welcome* in A1/5 | «خوش اومدی» greets someone. The speaker is responding to thanks with «خواهش می‌کنم». | Keep |
-| *I can't wait* in A1/22 | «نمی‌تونم صبر کنم» could imply an inability to wait. The speaker means «دلم می‌خواد هرچی زودتر برم خونه». | Keep |
+| *I can't wait* in A1/23 | «نمی‌تونم صبر کنم» could imply an inability to wait. The speaker means «دلم می‌خواد هرچی زودتر برم خونه». | Keep |
 | *Thank you* in A1/5 | «ازت تشکر می‌کنم» already conveys the gratitude expressed by «ممنون». | Omit |
-| *Here it is* in A1/8 | «اینجاست» directly identifies the book’s location. | Omit |
-| *What about you?* in A1/15 | «تو چطور؟» returns the question to the other speaker. | Omit |
-| *You know what?* in A1/15 | «می‌دونی چیه؟» introduces a change of mind in Persian, too. | Omit |
+| *Here it is* in A1/9 | «اینجاست» directly identifies the book’s location. | Omit |
+| *What about you?* in A1/16 | «تو چطور؟» returns the question to the other speaker. | Omit |
+| *You know what?* in A1/16 | «می‌دونی چیه؟» introduces a change of mind in Persian, too. | Omit |
 
-Check the actual sense in each scene. In A1/16, *a piece of cake* means «یه تیکه کیک». The idiom *It's a piece of cake* would describe an easy task.
+Check the actual sense in each scene. In A1/17, *a piece of cake* means «یه تیکه کیک». The idiom *It's a piece of cake* would describe an easy task.
 
 Every multiword entry in `Core Vocabs:` must also match the `expression` column of [expressions.csv](../expressions/expressions.csv). Check the meaning first, even for existing rows. Copy the catalog wording and punctuation. For a missing expression, check spelling and apostrophe variants before adding a new ID and category. The automated check verifies membership. The meaning check requires reading both sides of the dialogue.
 
@@ -87,7 +87,7 @@ Save as UTF-8 in `lessons/a1/<number>.txt`, such as `9.txt`. Rename the original
 ```text
 A Pen for Class
 
-یکی از هم‌کلاسی‌های سارا ازش یه خودکار می‌خواد.
+سَم برای کلاس از سارا یه خودکار می‌خواد.
 
 A: Sara, I need a pen for class. Do you have one?
 B: Sorry, I don’t. I have a pencil.
@@ -99,7 +99,7 @@ B: You’re welcome.
 A: سارا، برای کلاس یه خودکار لازم دارم. تو داری؟
 B: ببخشید، ندارم. یه مداد دارم.
 A: خودت لازمش داری؟
-B: نه، بیا. (بفرمایید)
+B: نه، بیا.
 A: ممنون!
 B: خواهش می‌کنم.
 

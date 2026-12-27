@@ -1,13 +1,24 @@
 [
   {
-    "Type": 1,
-    "Question": "ناهار",
-    "Explanation": "به وعدهٔ غذایی وسط روز می‌گیم lunch. «after lunch» یعنی «بعد از ناهار».",
+    "Type": 3,
+    "Question": "Let’s ___ a funny movie.",
+    "Explanation": "برای پیشنهاد انجام یه کار با هم، بعد از Let’s شکل سادهٔ فعل میاد. «Let’s watch» یعنی «بیا تماشا کنیم».",
     "Options": [
-      {"Text": "lunch", "IsCorrect": true},
-      {"Text": "shirt", "IsCorrect": false},
-      {"Text": "garden", "IsCorrect": false},
-      {"Text": "dinner", "IsCorrect": false}
+      {"Text": "watches", "IsCorrect": false},
+      {"Text": "to watch", "IsCorrect": false},
+      {"Text": "watched", "IsCorrect": false},
+      {"Text": "watch", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Did you ___ the chocolate?",
+    "Explanation": "چون Did نشون می‌ده سؤال دربارهٔ گذشته‌ست، به جای ate شکل سادهٔ eat رو میاریم.",
+    "Options": [
+      {"Text": "ate", "IsCorrect": false},
+      {"Text": "eat", "IsCorrect": true},
+      {"Text": "eats", "IsCorrect": false},
+      {"Text": "eating", "IsCorrect": false}
     ]
   },
   {
@@ -15,98 +26,87 @@
     "Question": "movie",
     "Explanation": "کلمهٔ movie یعنی «فیلم». «watch a movie» یعنی «فیلم دیدن».",
     "Options": [
-      {"Text": "تلفن", "IsCorrect": false},
       {"Text": "باغچه", "IsCorrect": false},
+      {"Text": "مبل", "IsCorrect": false},
       {"Text": "فیلم", "IsCorrect": true},
-      {"Text": "باران", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "How much ___ the pizzas?",
-    "Explanation": "برای پرسیدن قیمت از «How much» استفاده می‌کنیم. چون pizzas جمعه، بعدش are میاد.",
-    "Options": [
-      {"Text": "does", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Can we ___ two pizzas?",
-    "Explanation": "برای سفارش دادن، بعد از «Can we» شکل سادهٔ فعل میاد. «Can we get two pizzas?» یعنی «می‌شه دو تا پیتزا بدین؟»",
-    "Options": [
-      {"Text": "gets", "IsCorrect": false},
-      {"Text": "got", "IsCorrect": false},
-      {"Text": "getting", "IsCorrect": false},
-      {"Text": "get", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "کتاب",
-    "Explanation": "کلمهٔ book یعنی «کتاب». «my English book» یعنی «کتاب انگلیسی من».",
-    "Options": [
-      {"Text": "book", "IsCorrect": true},
-      {"Text": "flower", "IsCorrect": false},
-      {"Text": "minute", "IsCorrect": false},
-      {"Text": "plant", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "How ___ is a sandwich? Six dollars.",
-    "Explanation": "جواب «Six dollars» قیمته. برای پرسیدن قیمت ساندویچ سؤال رو با «How much» شروع می‌کنیم.",
-    "Options": [
-      {"Text": "long", "IsCorrect": false},
-      {"Text": "much", "IsCorrect": true},
-      {"Text": "old", "IsCorrect": false},
-      {"Text": "often", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "ساندویچ",
-    "Explanation": "کلمهٔ sandwich یعنی «ساندویچ». «two sandwiches» یعنی «دو تا ساندویچ».",
-    "Options": [
-      {"Text": "screen", "IsCorrect": false},
-      {"Text": "sandwich", "IsCorrect": true},
-      {"Text": "floor", "IsCorrect": false},
-      {"Text": "sister", "IsCorrect": false}
+      {"Text": "میز", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "pay",
-    "Explanation": "فعل pay یعنی «پرداخت کردن». «I’ll pay for lunch» یعنی «پول ناهار رو من می‌دم».",
+    "Question": "screen",
+    "Explanation": "به قسمتی از تلویزیون که تصویر رو نشون می‌ده می‌گیم screen یا «صفحهٔ نمایش».",
     "Options": [
-      {"Text": "زنگ زدن", "IsCorrect": false},
-      {"Text": "لازم داشتن", "IsCorrect": false},
-      {"Text": "شروع شدن", "IsCorrect": false},
-      {"Text": "پرداخت کردن", "IsCorrect": true}
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "دوربین", "IsCorrect": false},
+      {"Text": "صفحهٔ نمایش", "IsCorrect": true},
+      {"Text": "کلید", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "job",
+    "Explanation": "کلمهٔ job یعنی «شغل». «a new job» یعنی «یه شغل جدید».",
+    "Options": [
+      {"Text": "شغل", "IsCorrect": true},
+      {"Text": "کف اتاق", "IsCorrect": false},
+      {"Text": "اشتباه", "IsCorrect": false},
+      {"Text": "تلفن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خنده‌دار",
+    "Explanation": "چیزی که باعث می‌شه بخندی funny یا «خنده‌دار»ه. «a funny movie» یعنی «یه فیلم خنده‌دار».",
+    "Options": [
+      {"Text": "dirty", "IsCorrect": false},
+      {"Text": "funny", "IsCorrect": true},
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "good", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کارت",
+    "Explanation": "اینجا card یعنی «کارت». «a birthday card» یعنی «یه کارت تبریک تولد».",
+    "Options": [
+      {"Text": "sweater", "IsCorrect": false},
+      {"Text": "card", "IsCorrect": true},
+      {"Text": "flower", "IsCorrect": false},
+      {"Text": "house", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Alex ___ his lunch at home yesterday.",
-    "Explanation": "کلمهٔ yesterday یعنی «دیروز»، پس از left که گذشتهٔ leave هست استفاده می‌کنیم. الکس ناهارش رو خونه جا گذاشت.",
+    "Question": "I’d like to ___ the movie.",
+    "Explanation": "بعد از «I’d like to» شکل سادهٔ فعل میاد. برای گفتن «می‌خوام فیلم رو ببینم» از watch استفاده می‌کنیم.",
     "Options": [
-      {"Text": "leaving", "IsCorrect": false},
-      {"Text": "leaves", "IsCorrect": false},
-      {"Text": "left", "IsCorrect": true},
-      {"Text": "leave", "IsCorrect": false}
+      {"Text": "watch", "IsCorrect": true},
+      {"Text": "watching", "IsCorrect": false},
+      {"Text": "watches", "IsCorrect": false},
+      {"Text": "watched", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I’ll ___ for lunch.",
-    "Explanation": "شکل کامل I’ll می‌شه I will. بعد از will شکل سادهٔ pay میاد.",
+    "Question": "The TV is ___ now.",
+    "Explanation": "دربارهٔ وضعیت تلویزیون همین الان حرف می‌زنیم. بعد از is شکل ing فعل میاد و «is working» یعنی «داره کار می‌کنه».",
     "Options": [
-      {"Text": "pay", "IsCorrect": true},
-      {"Text": "paid", "IsCorrect": false},
-      {"Text": "pays", "IsCorrect": false},
-      {"Text": "to pay", "IsCorrect": false}
+      {"Text": "working", "IsCorrect": true},
+      {"Text": "works", "IsCorrect": false},
+      {"Text": "work", "IsCorrect": false},
+      {"Text": "worked", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you hungry after the movie last night?",
+    "Explanation": "عبارت «last night» یعنی «دیشب». برای پرسیدن اینکه اون موقع گرسنه بودی، می‌گیم «Were you hungry?»",
+    "Options": [
+      {"Text": "Did", "IsCorrect": false},
+      {"Text": "Was", "IsCorrect": false},
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Were", "IsCorrect": true}
     ]
   }
 ]

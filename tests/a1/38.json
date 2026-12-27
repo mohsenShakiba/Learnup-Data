@@ -1,101 +1,101 @@
 [
   {
     "Type": 1,
-    "Question": "سفر",
-    "Explanation": "کلمهٔ trip یعنی «سفر». «take a short trip» یعنی «به یه سفر کوتاه رفتن».",
+    "Question": "گوشت مرغ",
+    "Explanation": "وقتی دربارهٔ غذا حرف می‌زنیم، chicken یعنی «گوشت مرغ». «chicken and rice» یعنی «مرغ و برنج».",
     "Options": [
-      {"Text": "bill", "IsCorrect": false},
-      {"Text": "lunch", "IsCorrect": false},
-      {"Text": "hour", "IsCorrect": false},
-      {"Text": "trip", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "call",
-    "Explanation": "وقتی دربارهٔ تلفن حرف می‌زنیم، call یعنی «زنگ زدن». «I’ll call you» یعنی «بهت زنگ می‌زنم».",
-    "Options": [
-      {"Text": "ایستادن", "IsCorrect": false},
-      {"Text": "لازم داشتن", "IsCorrect": false},
-      {"Text": "شروع شدن", "IsCorrect": false},
-      {"Text": "زنگ زدن", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Sara, can you help ___?",
-    "Explanation": "از سارا می‌خوام به من کمک کنه. بعد از help برای اشاره به خودم از me استفاده می‌کنم.",
-    "Options": [
-      {"Text": "me", "IsCorrect": true},
-      {"Text": "I", "IsCorrect": false},
-      {"Text": "my", "IsCorrect": false},
-      {"Text": "we", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Let’s ___ together.",
-    "Explanation": "بعد از Let’s شکل سادهٔ فعل میاد. «Let’s practice together» یعنی «بیا با هم تمرین کنیم».",
-    "Options": [
-      {"Text": "practices", "IsCorrect": false},
-      {"Text": "practicing", "IsCorrect": false},
-      {"Text": "practice", "IsCorrect": true},
-      {"Text": "practiced", "IsCorrect": false}
+      {"Text": "cheese", "IsCorrect": false},
+      {"Text": "cake", "IsCorrect": false},
+      {"Text": "chicken", "IsCorrect": true},
+      {"Text": "soup", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "شغل",
-    "Explanation": "کلمهٔ job یعنی «شغل». «a new job» یعنی «یه شغل جدید».",
+    "Question": "خوابیدن",
+    "Explanation": "فعل sleep یعنی «خوابیدن». «I need to sleep» یعنی «باید بخوابم».",
     "Options": [
-      {"Text": "trip", "IsCorrect": false},
-      {"Text": "money", "IsCorrect": false},
-      {"Text": "job", "IsCorrect": true},
-      {"Text": "home", "IsCorrect": false}
+      {"Text": "start", "IsCorrect": false},
+      {"Text": "help", "IsCorrect": false},
+      {"Text": "sleep", "IsCorrect": true},
+      {"Text": "walk", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "My room is bigger ___ your room.",
-    "Explanation": "برای مقایسهٔ اندازهٔ دو اتاق، بعد از bigger از than استفاده می‌کنیم. «bigger than» یعنی «بزرگ‌تر از».",
+    "Question": "What are you going to ___ for dinner?",
+    "Explanation": "برای پرسیدن برنامهٔ شام، بعد از «going to» شکل سادهٔ make میاد.",
     "Options": [
-      {"Text": "that", "IsCorrect": false},
-      {"Text": "than", "IsCorrect": true},
-      {"Text": "from", "IsCorrect": false},
-      {"Text": "then", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "true",
-    "Explanation": "وقتی حرفی درسته و واقعیت داره، می‌تونی بگی «That’s true» یعنی «درسته».",
-    "Options": [
-      {"Text": "دور", "IsCorrect": false},
-      {"Text": "درست", "IsCorrect": true},
-      {"Text": "گرسنه", "IsCorrect": false},
-      {"Text": "مشغول", "IsCorrect": false}
+      {"Text": "makes", "IsCorrect": false},
+      {"Text": "made", "IsCorrect": false},
+      {"Text": "making", "IsCorrect": false},
+      {"Text": "make", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "___ do you want this job? Because I need money.",
-    "Explanation": "جواب با Because شروع شده و دلیل رو می‌گه. برای پرسیدن دلیل از Why به معنی «چرا» استفاده می‌کنیم.",
+    "Question": "I hate ___ the dishes.",
+    "Explanation": "برای گفتن اینکه از کاری بدت میاد، می‌تونی بعد از hate فعل رو با ing بیاری. «washing the dishes» یعنی «ظرف شستن».",
     "Options": [
-      {"Text": "Why", "IsCorrect": true},
-      {"Text": "When", "IsCorrect": false},
-      {"Text": "Where", "IsCorrect": false},
-      {"Text": "Who", "IsCorrect": false}
+      {"Text": "washed", "IsCorrect": false},
+      {"Text": "wash", "IsCorrect": false},
+      {"Text": "washes", "IsCorrect": false},
+      {"Text": "washing", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you like cooking?",
+    "Explanation": "اینجا فعل اصلی like هست. برای سؤال حال ساده با you از Do استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "Do", "IsCorrect": true},
+      {"Text": "Is", "IsCorrect": false},
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "زود",
+    "Explanation": "وقتی زود به جایی می‌رسی، می‌تونی بگی «I’m early» یعنی «زود رسیدم».",
+    "Options": [
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "early", "IsCorrect": true},
+      {"Text": "often", "IsCorrect": false},
+      {"Text": "always", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Are you going to take the train? Yes, I ___.",
+    "Explanation": "سؤال با «Are you» شروع شده. وقتی دربارهٔ برنامهٔ خودت جواب می‌دی، با I از am استفاده می‌کنی و می‌گی «Yes, I am».",
+    "Options": [
+      {"Text": "was", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "free lunch",
-    "Explanation": "اینجا free یعنی «رایگان». «free lunch» یعنی ناهاری که بابتش پول نمی‌دی.",
+    "Question": "have someone over",
+    "Explanation": "عبارت «have someone over» یعنی کسی رو به خونه‌ت دعوت کنی. «have friends over» یعنی «دوست‌هات رو دعوت کنی خونه‌ت».",
     "Options": [
-      {"Text": "شام زودهنگام", "IsCorrect": false},
-      {"Text": "ناهار رایگان", "IsCorrect": true},
-      {"Text": "صبحانه‌ی گرم", "IsCorrect": false},
-      {"Text": "شام خانوادگی", "IsCorrect": false}
+      {"Text": "کسی رو به خونه دعوت کردن", "IsCorrect": true},
+      {"Text": "به کسی زنگ زدن", "IsCorrect": false},
+      {"Text": "از کسی کمک خواستن", "IsCorrect": false},
+      {"Text": "با کسی حرف زدن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "trip",
+    "Explanation": "کلمهٔ trip یعنی «سفر». «take a short trip» یعنی «به یه سفر کوتاه رفتن».",
+    "Options": [
+      {"Text": "کتابخونه", "IsCorrect": false},
+      {"Text": "قطار", "IsCorrect": false},
+      {"Text": "سفر", "IsCorrect": true},
+      {"Text": "در", "IsCorrect": false}
     ]
   },
   {
@@ -104,9 +104,9 @@
     "Explanation": "برای گفتن اینکه الکس عاشق چه کاریه، می‌تونیم بعد از loves فعل رو با ing بیاریم. «loves cooking» یعنی «عاشق آشپزیه».",
     "Options": [
       {"Text": "cook", "IsCorrect": false},
+      {"Text": "cooking", "IsCorrect": true},
       {"Text": "cooks", "IsCorrect": false},
-      {"Text": "cooked", "IsCorrect": false},
-      {"Text": "cooking", "IsCorrect": true}
+      {"Text": "cooked", "IsCorrect": false}
     ]
   }
 ]

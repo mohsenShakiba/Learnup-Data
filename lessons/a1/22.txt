@@ -1,23 +1,21 @@
-Closing Time
+Clothes in the Rain
 
-ده دقیقه دیگه کافه می‌بنده و سارا و همکارش هنوز کلی کار دارن.
+بارون گرفته و میا می‌ترسه دامن بنفشش خیس بشه.
 
-A: Sara, we close in ten minutes. Please take this bill to table two.
-B: OK. The customer at table three is still waiting.
-A: I know. His food’s ready now. I’ll take it to him.
-B: What about the dirty dishes on table one?
-A: Bring them to the kitchen. I’ll wash them.
-B: I’m really tired. I can’t wait to go home.
-A: Me too. Let’s finish up and go home.
+A: Mia, it’s raining! Your clothes are getting wet.
+B: Oh no! Can you bring them in?
+A: Yes. Where should I put these shirts?
+B: On the chair, please. Is my purple skirt wet, too?
+A: No, it’s dry. I brought it in this morning.
+B: Oh, good! I want to wear it to the party tonight.
 
-A: سارا، ده دقیقه دیگه می‌بندیم. لطفاً این صورت‌حساب رو ببر سر میز دو.
-B: باشه. مشتری میز سه هنوز منتظره.
-A: می‌دونم. غذاش دیگه آماده‌ست. خودم براش می‌برم.
-B: ظرف‌های کثیف میز یک چی؟
-A: بیارشون آشپزخونه. خودم می‌شورمشون.
-B: خیلی خسته‌م. دلم می‌خواد هرچی زودتر برم خونه.
-A: منم همین‌طور. بیا کارمون رو تموم کنیم و بریم خونه.
+A: میا، داره بارون میاد! لباس‌هات دارن خیس می‌شن.
+B: وای! می‌تونی بیاریشون تو؟
+A: آره. این پیراهن‌ها رو کجا بذارم؟
+B: لطفاً بذارشون روی صندلی. دامن بنفشم هم خیس شده؟
+A: نه، خشکه. امروز صبح آوردمش تو.
+B: آخیش! می‌خوام برای مهمونی امشب بپوشمش.
 
-Vocabulary: bill, customer, dirty, dish, finish, food, him, his, still, wash
-Core Vocabs: customer, waiter, food, bill, bring, still, him, dish, dirty, clean, wash, soap, mess, break, I can't wait
-Speakers: A=Alex, B=Sara
+Vocabulary: chair, clothes, dry, good, purple, put, rain, shirt, skirt, these, wear, wet
+Core Vocabs: clothes, wear, put, chair, shirt, t-shirt, sweater, pants, jeans, skirt, dress, jacket, coat, hat, boot, rain, wet, dry
+Speakers: A=Sam, B=Mia

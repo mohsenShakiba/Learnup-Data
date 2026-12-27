@@ -1,112 +1,112 @@
 [
   {
     "Type": 1,
-    "Question": "کثیف",
-    "Explanation": "کلمهٔ dirty یعنی «کثیف». «dirty dishes» یعنی «ظرف‌های کثیف».",
+    "Question": "پول",
+    "Explanation": "کلمهٔ money یعنی «پول». «I need money» یعنی «پول لازم دارم».",
     "Options": [
-      {"Text": "green", "IsCorrect": false},
-      {"Text": "tired", "IsCorrect": false},
-      {"Text": "dirty", "IsCorrect": true},
-      {"Text": "good", "IsCorrect": false}
+      {"Text": "bag", "IsCorrect": false},
+      {"Text": "money", "IsCorrect": true},
+      {"Text": "time", "IsCorrect": false},
+      {"Text": "hour", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "How ___ tomatoes do we need?",
-    "Explanation": "گوجه‌ها رو می‌شه شمرد، پس برای پرسیدن تعدادشون می‌گیم «How many tomatoes».",
+    "Question": "There ___ a pillow on the floor.",
+    "Explanation": "دربارهٔ یه بالش حرف می‌زنیم. برای گفتن اینکه یه بالش روی زمینه، از «There is» استفاده می‌کنیم.",
     "Options": [
-      {"Text": "many", "IsCorrect": true},
-      {"Text": "old", "IsCorrect": false},
-      {"Text": "much", "IsCorrect": false},
-      {"Text": "long", "IsCorrect": false}
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "does", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "river",
+    "Explanation": "کلمهٔ river یعنی «رودخانه». «by the river» یعنی «کنار رودخونه».",
+    "Options": [
+      {"Text": "خانواده", "IsCorrect": false},
+      {"Text": "رودخانه", "IsCorrect": true},
+      {"Text": "دقیقه", "IsCorrect": false},
+      {"Text": "کیف", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "tired",
+    "Explanation": "برای گفتن اینکه خسته‌ای، از tired استفاده می‌کنی. «I’m very tired» یعنی «خیلی خسته‌م».",
+    "Options": [
+      {"Text": "خسته", "IsCorrect": true},
+      {"Text": "گرسنه", "IsCorrect": false},
+      {"Text": "خوشحال", "IsCorrect": false},
+      {"Text": "آماده", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "جاده",
+    "Explanation": "کلمهٔ road یعنی «جاده». «near the road» یعنی «نزدیک جاده».",
+    "Options": [
+      {"Text": "umbrella", "IsCorrect": false},
+      {"Text": "door", "IsCorrect": false},
+      {"Text": "road", "IsCorrect": true},
+      {"Text": "minute", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "There ___ six tomatoes in the box.",
-    "Explanation": "دربارهٔ شش تا گوجه حرف می‌زنیم. چون tomatoes جمعه، از «There are» استفاده می‌کنیم.",
+    "Question": "I couldn’t ___ last night.",
+    "Explanation": "کلمهٔ couldn’t یعنی «نتونستم». بعدش فعل به شکل ساده میاد، پس می‌گیم «couldn’t sleep».",
     "Options": [
-      {"Text": "be", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false}
+      {"Text": "slept", "IsCorrect": false},
+      {"Text": "sleep", "IsCorrect": true},
+      {"Text": "sleeps", "IsCorrect": false},
+      {"Text": "sleeping", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "price",
+    "Explanation": "کلمهٔ price یعنی «قیمت». «the same price» یعنی «همون قیمت».",
+    "Options": [
+      {"Text": "اتاق", "IsCorrect": false},
+      {"Text": "کلید", "IsCorrect": false},
+      {"Text": "قیمت", "IsCorrect": true},
+      {"Text": "پنجره", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "How ___ water do we need?",
-    "Explanation": "آب رو اینجا با لیوان یا بطری نمی‌شماریم. برای پرسیدن مقدارش می‌گیم «How much water».",
+    "Question": "Could you ___ me to another room?",
+    "Explanation": "برای درخواست مؤدبانه بعد از «Could you» شکل سادهٔ move میاد.",
     "Options": [
-      {"Text": "many", "IsCorrect": false},
-      {"Text": "often", "IsCorrect": false},
-      {"Text": "much", "IsCorrect": true},
-      {"Text": "old", "IsCorrect": false}
+      {"Text": "move", "IsCorrect": true},
+      {"Text": "to move", "IsCorrect": false},
+      {"Text": "moves", "IsCorrect": false},
+      {"Text": "moved", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "We have a lot ___ tomatoes.",
-    "Explanation": "برای گفتن «تعداد زیادی گوجه»، کل عبارت «a lot of» رو قبل از tomatoes میاریم.",
+    "Question": "This room is a little bigger ___ that one.",
+    "Explanation": "عبارت «a little bigger» یعنی «یه کم بزرگ‌تر». برای گفتن اینکه از چی بزرگ‌تره، بعدش than میاد.",
     "Options": [
+      {"Text": "that", "IsCorrect": false},
       {"Text": "to", "IsCorrect": false},
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "on", "IsCorrect": false},
-      {"Text": "of", "IsCorrect": true}
+      {"Text": "then", "IsCorrect": false},
+      {"Text": "than", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "Could you ___ the tomatoes, please?",
-    "Explanation": "برای درخواست مؤدبانه بعد از «Could you» شکل سادهٔ wash میاد.",
+    "Question": "Could you hear the cars last night? Yes, I ___.",
+    "Explanation": "سؤال دربارهٔ توانایی شنیدن صدا توی گذشته‌ست. توی جواب کوتاه هم could رو تکرار می‌کنیم و می‌گیم «Yes, I could».",
     "Options": [
-      {"Text": "washed", "IsCorrect": false},
-      {"Text": "washes", "IsCorrect": false},
-      {"Text": "wash", "IsCorrect": true},
-      {"Text": "to wash", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "گوجه‌فرنگی",
-    "Explanation": "کلمهٔ tomato یعنی «گوجه‌فرنگی». برای دو تا گوجه می‌گیم «two tomatoes».",
-    "Options": [
-      {"Text": "tomato", "IsCorrect": true},
-      {"Text": "fruit", "IsCorrect": false},
-      {"Text": "sugar", "IsCorrect": false},
-      {"Text": "library", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "نمک",
-    "Explanation": "کلمهٔ salt یعنی «نمک». «a little salt» یعنی «یه کم نمک».",
-    "Options": [
-      {"Text": "cup", "IsCorrect": false},
-      {"Text": "screen", "IsCorrect": false},
-      {"Text": "garden", "IsCorrect": false},
-      {"Text": "salt", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "soup",
-    "Explanation": "کلمهٔ soup یعنی «سوپ». «tomato soup» یعنی «سوپ گوجه‌فرنگی».",
-    "Options": [
-      {"Text": "سوپ", "IsCorrect": true},
-      {"Text": "باغچه", "IsCorrect": false},
-      {"Text": "فنجان", "IsCorrect": false},
-      {"Text": "کیک", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "same",
-    "Explanation": "کلمهٔ same یعنی «یکسان» یا «همون». «the same price» یعنی «قیمت یکسان».",
-    "Options": [
-      {"Text": "زود", "IsCorrect": false},
-      {"Text": "یکسان", "IsCorrect": true},
-      {"Text": "خیس", "IsCorrect": false},
-      {"Text": "نزدیک", "IsCorrect": false}
+      {"Text": "was", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "can", "IsCorrect": false},
+      {"Text": "could", "IsCorrect": true}
     ]
   }
 ]

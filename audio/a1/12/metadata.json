@@ -1,7 +1,7 @@
 {
   "level": "a1",
   "lesson": 12,
-  "title": "A New Plant",
+  "title": "A Birthday Cake",
   "provider": "elevenlabs",
   "model": "eleven_v4",
   "sample_rate_hz": 24000,
@@ -10,77 +10,77 @@
   "turns": [
     {
       "speaker": "A",
-      "voice": "bIHbv24MWmeRgasZH58o",
-      "text": "Mia, the new plant is beautiful!",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "Hi. Do you have a small birthday cake?",
       "file": "01.mp3",
       "start_ms": 0,
-      "end_ms": 2995
+      "end_ms": 2932
     },
     {
       "speaker": "B",
       "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "Thank you!",
+      "text": "What kind?",
       "file": "02.mp3",
-      "start_ms": 3676,
-      "end_ms": 4762
+      "start_ms": 3578,
+      "end_ms": 4750
     },
     {
       "speaker": "A",
-      "voice": "bIHbv24MWmeRgasZH58o",
-      "text": "Does it need a lot of water?",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "Chocolate, please.",
       "file": "03.mp3",
-      "start_ms": 5337,
-      "end_ms": 6924
+      "start_ms": 5457,
+      "end_ms": 6670
     },
     {
       "speaker": "B",
       "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "No, it’s easy to take care of. I water it once a week.",
+      "text": "Sorry, I don’t have one ready.",
       "file": "04.mp3",
-      "start_ms": 7714,
-      "end_ms": 12473
+      "start_ms": 7301,
+      "end_ms": 9847
     },
     {
       "speaker": "A",
-      "voice": "bIHbv24MWmeRgasZH58o",
-      "text": "Where’s it from?",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "How long does it take?",
       "file": "05.mp3",
-      "start_ms": 13110,
-      "end_ms": 14171
+      "start_ms": 10450,
+      "end_ms": 11894
     },
     {
       "speaker": "B",
       "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "The local market.",
+      "text": "An hour. When do you need it?",
       "file": "06.mp3",
-      "start_ms": 15017,
-      "end_ms": 16337
+      "start_ms": 12606,
+      "end_ms": 14833
     },
     {
       "speaker": "A",
-      "voice": "bIHbv24MWmeRgasZH58o",
-      "text": "How much is a small one?",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "At five today. The party starts at six.",
       "file": "07.mp3",
-      "start_ms": 17024,
-      "end_ms": 18578
+      "start_ms": 15529,
+      "end_ms": 18679
     },
     {
       "speaker": "B",
       "voice": "EXAVITQu4vr4xnSDxMaL",
-      "text": "Five dollars.",
+      "text": "Five is fine. What do you want on the cake?",
       "file": "08.mp3",
-      "start_ms": 19435,
-      "end_ms": 20606
+      "start_ms": 19294,
+      "end_ms": 22290
     },
     {
       "speaker": "A",
-      "voice": "bIHbv24MWmeRgasZH58o",
-      "text": "Great! I want one for the garden.",
+      "voice": "cjVigY5qzO86Huf0OWal",
+      "text": "“Happy Birthday, Sara,” please.",
       "file": "09.mp3",
-      "start_ms": 21304,
-      "end_ms": 24116
+      "start_ms": 23019,
+      "end_ms": 25187
     }
   ],
-  "fingerprint": "68a7f0602b90e798c7a494b4cb9fe574581f487e60ef5fcf59f2a03168e4621d",
-  "duration_ms": 24116
+  "fingerprint": "6382713fee28724067083f374d5952ac29fe9b6573f39f431f9b123872465447",
+  "duration_ms": 25187
 }

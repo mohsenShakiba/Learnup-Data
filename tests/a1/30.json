@@ -1,112 +1,112 @@
 [
   {
-    "Type": 1,
-    "Question": "پول",
-    "Explanation": "کلمهٔ money یعنی «پول». «I need money» یعنی «پول لازم دارم».",
+    "Type": 2,
+    "Question": "pillow",
+    "Explanation": "چیزی که موقع خواب زیر سرت می‌ذاری pillow یا «بالش»ه.",
     "Options": [
-      {"Text": "bag", "IsCorrect": false},
-      {"Text": "money", "IsCorrect": true},
-      {"Text": "time", "IsCorrect": false},
+      {"Text": "اسم", "IsCorrect": false},
+      {"Text": "تولد", "IsCorrect": false},
+      {"Text": "بالش", "IsCorrect": true},
+      {"Text": "آشپزخانه", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "lunch",
+    "Explanation": "به وعدهٔ غذایی وسط روز می‌گیم lunch. «after lunch» یعنی «بعد از ناهار».",
+    "Options": [
+      {"Text": "ناهار", "IsCorrect": true},
+      {"Text": "تولد", "IsCorrect": false},
+      {"Text": "خواهر", "IsCorrect": false},
+      {"Text": "پارک", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Why didn’t Sam ___ a bed?",
+    "Explanation": "خود didn’t گذشته رو نشون می‌ده، پس بعد از Sam به جای bought شکل سادهٔ buy رو میاریم.",
+    "Options": [
+      {"Text": "bought", "IsCorrect": false},
+      {"Text": "buy", "IsCorrect": true},
+      {"Text": "buys", "IsCorrect": false},
+      {"Text": "buying", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "فنجان",
+    "Explanation": "کلمهٔ cup یعنی «فنجان». «a cup of coffee» یعنی «یه فنجون قهوه».",
+    "Options": [
+      {"Text": "plant", "IsCorrect": false},
+      {"Text": "key", "IsCorrect": false},
+      {"Text": "cup", "IsCorrect": true},
+      {"Text": "umbrella", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "There ___ three people here.",
+    "Explanation": "عبارت «three people» یعنی «سه نفر» و جمعه. برای گفتن اینکه اینجا هستن از «There are» استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "طبقه‌ی پایین",
+    "Explanation": "کلمهٔ downstairs یعنی «طبقهٔ پایین». «go downstairs» یعنی «برو طبقهٔ پایین».",
+    "Options": [
+      {"Text": "upstairs", "IsCorrect": false},
+      {"Text": "downstairs", "IsCorrect": true},
+      {"Text": "outside", "IsCorrect": false},
+      {"Text": "bedroom", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Is a TV ___ important than a bed?",
+    "Explanation": "برای مقایسه، قبل از important کلمهٔ more میاد. «more important than» یعنی «مهم‌تر از».",
+    "Options": [
+      {"Text": "most", "IsCorrect": false},
+      {"Text": "very", "IsCorrect": false},
+      {"Text": "the most", "IsCorrect": false},
+      {"Text": "more", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "پیراهن",
+    "Explanation": "کلمهٔ shirt یعنی «پیراهن». «a white shirt» یعنی «یه پیراهن سفید».",
+    "Options": [
+      {"Text": "mistake", "IsCorrect": false},
+      {"Text": "shirt", "IsCorrect": true},
+      {"Text": "desk", "IsCorrect": false},
       {"Text": "hour", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "There ___ a pillow on the floor.",
-    "Explanation": "دربارهٔ یه بالش حرف می‌زنیم. برای گفتن اینکه یه بالش روی زمینه، از «There is» استفاده می‌کنیم.",
+    "Question": "That TV is ___ than my bed!",
+    "Explanation": "برای مقایسهٔ اندازهٔ تلویزیون و تخت، به big پسوند er اضافه می‌کنیم. حرف g رو دو بار می‌نویسیم و می‌شه bigger یعنی «بزرگ‌تر».",
     "Options": [
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": true},
-      {"Text": "does", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "river",
-    "Explanation": "کلمهٔ river یعنی «رودخانه». «by the river» یعنی «کنار رودخونه».",
-    "Options": [
-      {"Text": "خانواده", "IsCorrect": false},
-      {"Text": "رودخانه", "IsCorrect": true},
-      {"Text": "دقیقه", "IsCorrect": false},
-      {"Text": "کیف", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "tired",
-    "Explanation": "برای گفتن اینکه خسته‌ای، از tired استفاده می‌کنی. «I’m very tired» یعنی «خیلی خسته‌م».",
-    "Options": [
-      {"Text": "خسته", "IsCorrect": true},
-      {"Text": "گرسنه", "IsCorrect": false},
-      {"Text": "خوشحال", "IsCorrect": false},
-      {"Text": "آماده", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "جاده",
-    "Explanation": "کلمهٔ road یعنی «جاده». «near the road» یعنی «نزدیک جاده».",
-    "Options": [
-      {"Text": "umbrella", "IsCorrect": false},
-      {"Text": "door", "IsCorrect": false},
-      {"Text": "road", "IsCorrect": true},
-      {"Text": "minute", "IsCorrect": false}
+      {"Text": "bigger", "IsCorrect": true},
+      {"Text": "big", "IsCorrect": false},
+      {"Text": "biggest", "IsCorrect": false},
+      {"Text": "the biggest", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I couldn’t ___ last night.",
-    "Explanation": "کلمهٔ couldn’t یعنی «نتونستم». بعدش فعل به شکل ساده میاد، پس می‌گیم «couldn’t sleep».",
+    "Question": "I’d like ___ cup of coffee, please.",
+    "Explanation": "منظور یه فنجون قهوه‌ست. کلمهٔ cup مفرده و با صدای «ک» شروع می‌شه، پس می‌گیم «a cup of coffee».",
     "Options": [
-      {"Text": "slept", "IsCorrect": false},
-      {"Text": "sleep", "IsCorrect": true},
-      {"Text": "sleeps", "IsCorrect": false},
-      {"Text": "sleeping", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "price",
-    "Explanation": "کلمهٔ price یعنی «قیمت». «the same price» یعنی «همون قیمت».",
-    "Options": [
-      {"Text": "اتاق", "IsCorrect": false},
-      {"Text": "کلید", "IsCorrect": false},
-      {"Text": "قیمت", "IsCorrect": true},
-      {"Text": "پنجره", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Could you ___ me to another room?",
-    "Explanation": "برای درخواست مؤدبانه بعد از «Could you» شکل سادهٔ move میاد.",
-    "Options": [
-      {"Text": "move", "IsCorrect": true},
-      {"Text": "to move", "IsCorrect": false},
-      {"Text": "moves", "IsCorrect": false},
-      {"Text": "moved", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "This room is a little bigger ___ that one.",
-    "Explanation": "عبارت «a little bigger» یعنی «یه کم بزرگ‌تر». برای گفتن اینکه از چی بزرگ‌تره، بعدش than میاد.",
-    "Options": [
-      {"Text": "that", "IsCorrect": false},
-      {"Text": "to", "IsCorrect": false},
-      {"Text": "then", "IsCorrect": false},
-      {"Text": "than", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Could you hear the cars last night? Yes, I ___.",
-    "Explanation": "سؤال دربارهٔ توانایی شنیدن صدا توی گذشته‌ست. توی جواب کوتاه هم could رو تکرار می‌کنیم و می‌گیم «Yes, I could».",
-    "Options": [
-      {"Text": "was", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "can", "IsCorrect": false},
-      {"Text": "could", "IsCorrect": true}
+      {"Text": "a", "IsCorrect": true},
+      {"Text": "it", "IsCorrect": false},
+      {"Text": "two", "IsCorrect": false},
+      {"Text": "an", "IsCorrect": false}
     ]
   }
 ]

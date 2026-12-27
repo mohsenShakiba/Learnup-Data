@@ -1,112 +1,112 @@
 [
   {
-    "Type": 3,
-    "Question": "We’re going to ___ at the hotel.",
-    "Explanation": "برای گفتن برنامهٔ آینده، بعد از «going to» شکل سادهٔ eat رو میاریم.",
+    "Type": 1,
+    "Question": "آپارتمان",
+    "Explanation": "کلمهٔ apartment یعنی «آپارتمان». «a new apartment» یعنی «یه آپارتمان جدید».",
     "Options": [
-      {"Text": "ate", "IsCorrect": false},
-      {"Text": "eats", "IsCorrect": false},
-      {"Text": "eating", "IsCorrect": false},
-      {"Text": "eat", "IsCorrect": true}
+      {"Text": "house", "IsCorrect": false},
+      {"Text": "street", "IsCorrect": false},
+      {"Text": "restaurant", "IsCorrect": false},
+      {"Text": "apartment", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "When are you ___ back?",
-    "Explanation": "برای پرسیدن زمان برگشت، از حال استمراری استفاده می‌کنیم. بعد از «When are you» می‌گیم «coming back».",
-    "Options": [
-      {"Text": "coming", "IsCorrect": true},
-      {"Text": "come", "IsCorrect": false},
-      {"Text": "came", "IsCorrect": false},
-      {"Text": "comes", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "The kids ___ staying with my parents.",
-    "Explanation": "چون kids جمعه، برای ساختن حال استمراری قبل از staying از are استفاده می‌کنیم.",
+    "Question": "Do you like cooking? Yes, I ___.",
+    "Explanation": "سؤال با «Do you» شروع شده. برای جواب کوتاه مثبت دربارهٔ خودمون می‌گیم «Yes, I do».",
     "Options": [
       {"Text": "am", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "do", "IsCorrect": false}
+      {"Text": "did", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": true},
+      {"Text": "does", "IsCorrect": false}
     ]
   },
   {
-    "Type": 2,
-    "Question": "plane",
-    "Explanation": "کلمهٔ plane یعنی «هواپیما». «The plane landed» یعنی «هواپیما فرود اومد».",
+    "Type": 1,
+    "Question": "روزی که سر کار نمی‌ری",
+    "Explanation": "عبارت «day off» یعنی روزی که لازم نیست بری سر کار. «Saturday is my day off» یعنی «شنبه روز تعطیلمه».",
     "Options": [
-      {"Text": "پارک", "IsCorrect": false},
-      {"Text": "خانه", "IsCorrect": false},
-      {"Text": "هواپیما", "IsCorrect": true},
-      {"Text": "جلسه", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ you like swimming?",
-    "Explanation": "اینجا دربارهٔ علاقه به شنا می‌پرسیم. برای سؤال حال ساده با you و فعل like سؤال رو با Do شروع می‌کنیم.",
-    "Options": [
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Do", "IsCorrect": true},
-      {"Text": "Is", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": false}
+      {"Text": "job", "IsCorrect": false},
+      {"Text": "week", "IsCorrect": false},
+      {"Text": "day off", "IsCorrect": true},
+      {"Text": "night", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "What time did the plane ___?",
-    "Explanation": "چون did گذشته رو نشون می‌ده، بعد از «the plane» شکل سادهٔ land به معنی «فرود اومدن» میاد.",
+    "Question": "I’d ___ the chicken, please.",
+    "Explanation": "برای سفارش مؤدبانه از «I’d like» استفاده می‌کنیم. اینجا یعنی «لطفاً برای من مرغ بیارین».",
     "Options": [
-      {"Text": "landing", "IsCorrect": false},
-      {"Text": "lands", "IsCorrect": false},
-      {"Text": "landed", "IsCorrect": false},
-      {"Text": "land", "IsCorrect": true}
+      {"Text": "like", "IsCorrect": true},
+      {"Text": "likes", "IsCorrect": false},
+      {"Text": "liking", "IsCorrect": false},
+      {"Text": "liked", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’m ___ to a new apartment.",
+    "Explanation": "اینجا I’m یعنی I am. برای ساختن moving حرف e آخر move رو برمی‌داریم و ing اضافه می‌کنیم.",
+    "Options": [
+      {"Text": "moving", "IsCorrect": true},
+      {"Text": "moves", "IsCorrect": false},
+      {"Text": "move", "IsCorrect": false},
+      {"Text": "moved", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How ___ do you go to the gym? Twice a week.",
+    "Explanation": "جواب «Twice a week» یعنی «هفته‌ای دو بار». برای پرسیدن اینکه هر چند وقت یه بار باشگاه می‌ری، از «How often» استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "old", "IsCorrect": false},
+      {"Text": "many", "IsCorrect": false},
+      {"Text": "long", "IsCorrect": false},
+      {"Text": "often", "IsCorrect": true}
     ]
   },
   {
     "Type": 2,
-    "Question": "beach",
-    "Explanation": "کلمهٔ beach یعنی «ساحل». «at the beach» یعنی «کنار دریا».",
+    "Question": "plan",
+    "Explanation": "کلمهٔ plan اینجا اسمه و یعنی «برنامه». «What’s the plan?» یعنی «برنامه چیه؟»",
     "Options": [
-      {"Text": "خانه", "IsCorrect": false},
-      {"Text": "ساحل", "IsCorrect": true},
-      {"Text": "کفش", "IsCorrect": false},
-      {"Text": "سالاد", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "message",
-    "Explanation": "کلمهٔ message یعنی «پیام». «send a message» یعنی «پیام فرستادن».",
-    "Options": [
-      {"Text": "پیام", "IsCorrect": true},
+      {"Text": "سفر", "IsCorrect": false},
+      {"Text": "برنامه", "IsCorrect": true},
       {"Text": "عکس", "IsCorrect": false},
-      {"Text": "صورت‌حساب", "IsCorrect": false},
-      {"Text": "کیف", "IsCorrect": false}
+      {"Text": "دوربین", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "What are you going to ___ on Saturday?",
+    "Explanation": "بعد از «going to» شکل سادهٔ فعل میاد. «What are you going to do?» یعنی «قراره چی کار کنی؟»",
+    "Options": [
+      {"Text": "doing", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": true},
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "did", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "شنا کردن",
-    "Explanation": "فعل swim یعنی «شنا کردن». «I can swim» یعنی «می‌تونم شنا کنم».",
+    "Question": "مبل",
+    "Explanation": "کلمهٔ sofa یعنی «مبل» یا «کاناپه». «on the sofa» یعنی «روی مبل».",
     "Options": [
-      {"Text": "drive", "IsCorrect": false},
-      {"Text": "swim", "IsCorrect": true},
-      {"Text": "stand", "IsCorrect": false},
-      {"Text": "need", "IsCorrect": false}
+      {"Text": "camera", "IsCorrect": false},
+      {"Text": "sofa", "IsCorrect": true},
+      {"Text": "movie", "IsCorrect": false},
+      {"Text": "desk", "IsCorrect": false}
     ]
   },
   {
-    "Type": 1,
-    "Question": "فرودگاه",
-    "Explanation": "فرودگاه جاییه که هواپیماها بلند می‌شن و فرود میان. «at the airport» یعنی «توی فرودگاه».",
+    "Type": 2,
+    "Question": "nothing",
+    "Explanation": "کلمهٔ nothing یعنی «هیچی». «There’s nothing in the box» یعنی «توی جعبه هیچی نیست».",
     "Options": [
-      {"Text": "apartment", "IsCorrect": false},
-      {"Text": "hotel", "IsCorrect": false},
-      {"Text": "airport", "IsCorrect": true},
-      {"Text": "restaurant", "IsCorrect": false}
+      {"Text": "همه‌چیز", "IsCorrect": false},
+      {"Text": "همه", "IsCorrect": false},
+      {"Text": "یه چیزی", "IsCorrect": false},
+      {"Text": "هیچی", "IsCorrect": true}
     ]
   }
 ]

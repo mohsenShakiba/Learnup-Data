@@ -1,25 +1,23 @@
-A Family Visit
+Closing Time
 
-سارا و دوستش می‌خوان برای خانواده‌ی سارا سالاد میوه درست کنن.
+ده دقیقه دیگه کافه می‌بنده و سارا و همکارش هنوز کلی کار دارن.
 
-A: Sara, when will your family arrive?
-B: Around seven. Why?
-A: I want to make a fruit salad. Do we have any fruit?
-B: We have some apples, but we don’t have any bananas.
-A: But I bought some yesterday!
-B: I know. They were really good!
-A: You ate them all?
-B: You only bought two!
+A: Sara, we close in ten minutes. Please take this bill to table two.
+B: OK. The customer at table three is still waiting.
+A: I know. His food’s ready now. I’ll take it to him.
+B: What about the dirty dishes on table one?
+A: Bring them to the kitchen. I’ll wash them.
+B: I’m really tired. I can’t wait to go home.
+A: Me too. Let’s finish up and go home.
 
-A: سارا، خانواده‌ت کِی می‌رسن؟
-B: حدود هفت. چرا؟
-A: می‌خوام سالاد میوه درست کنم. میوه داریم؟
-B: چند تا سیب داریم، ولی موز نداریم.
-A: ولی من دیروز چند تا خریدم!
-B: می‌دونم. خیلی خوشمزه بودن!
-A: همه‌شون رو خوردی؟
-B: آخه تو فقط دو تا خریدی!
+A: سارا، ده دقیقه دیگه می‌بندیم. لطفاً این صورت‌حساب رو ببر سر میز دو.
+B: باشه. مشتری میز سه هنوز منتظره.
+A: می‌دونم. غذاش دیگه آماده‌ست. خودم براش می‌برم.
+B: ظرف‌های کثیف میز یک چی؟
+A: بیارشون آشپزخونه. خودم می‌شورمشون.
+B: خیلی خسته‌م. دلم می‌خواد هرچی زودتر برم خونه.
+A: منم همین‌طور. بیا کارمون رو تموم کنیم و بریم خونه.
 
-Vocabulary: all, any, apple, around, arrive, banana, family, fruit, some
-Core Vocabs: family, baby, child, children, adult, cousin, around, fruit, vegetable, apple, banana, some, any, only, all
-Speakers: A=Mia, B=Sara
+Vocabulary: bill, customer, dirty, dish, finish, food, him, his, still, wash
+Core Vocabs: customer, waiter, food, bill, bring, still, him, dish, dirty, clean, wash, soap, mess, break, I can't wait
+Speakers: A=Alex, B=Sara

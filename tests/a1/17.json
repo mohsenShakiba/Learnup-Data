@@ -1,112 +1,112 @@
 [
   {
     "Type": 3,
-    "Question": "Mia has a sister. ___ sister is a teacher.",
-    "Explanation": "برای گفتن «خواهر میا» می‌تونیم به جای اسم میا از Her استفاده کنیم و بگیم «Her sister».",
+    "Question": "Where ___ your umbrella yesterday?",
+    "Explanation": "کلمهٔ yesterday یعنی «دیروز». چون umbrella مفرده، برای گذشته از was استفاده می‌کنیم.",
     "Options": [
-      {"Text": "It", "IsCorrect": false},
-      {"Text": "Her", "IsCorrect": true},
-      {"Text": "She", "IsCorrect": false},
-      {"Text": "We", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "We ___ at the party last night.",
-    "Explanation": "عبارت «last night» به گذشته اشاره می‌کنه. برای we شکل گذشتهٔ are می‌شه were.",
-    "Options": [
-      {"Text": "were", "IsCorrect": true},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "was", "IsCorrect": false},
-      {"Text": "did", "IsCorrect": false}
+      {"Text": "were", "IsCorrect": false},
+      {"Text": "was", "IsCorrect": true},
+      {"Text": "did", "IsCorrect": false},
+      {"Text": "does", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "door",
-    "Explanation": "کلمهٔ door یعنی «دَر». «Open the door» یعنی «در رو باز کن».",
-    "Options": [
-      {"Text": "باغچه", "IsCorrect": false},
-      {"Text": "کافه", "IsCorrect": false},
-      {"Text": "در", "IsCorrect": true},
-      {"Text": "معلم", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "desk",
-    "Explanation": "میزی که پشتش می‌شینی و درس می‌خونی یا کار می‌کنی، desk یا «میز تحریر»ه.",
-    "Options": [
-      {"Text": "ساعت", "IsCorrect": false},
-      {"Text": "اسم", "IsCorrect": false},
-      {"Text": "میز تحریر", "IsCorrect": true},
-      {"Text": "کتاب", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "زمان",
+    "Question": "time",
     "Explanation": "کلمهٔ time یعنی «زمان» یا «وقت». «I don’t have time» یعنی «وقت ندارم».",
     "Options": [
-      {"Text": "time", "IsCorrect": true},
-      {"Text": "name", "IsCorrect": false},
-      {"Text": "teacher", "IsCorrect": false},
-      {"Text": "umbrella", "IsCorrect": false}
+      {"Text": "آب", "IsCorrect": false},
+      {"Text": "ساعت", "IsCorrect": false},
+      {"Text": "زمان", "IsCorrect": true},
+      {"Text": "پزشک", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "___ boxes are for Sara.",
-    "Explanation": "کلمهٔ boxes جمعه. برای اشاره به چند جعبهٔ نزدیک می‌گیم «These boxes» یعنی «این جعبه‌ها».",
+    "Question": "The dog is small. ___ name is Max.",
+    "Explanation": "برای گفتن اسم سگ می‌گیم «Its name». اینجا Its مالکیت رو نشون می‌ده، ولی It’s شکل کوتاه It is هست.",
     "Options": [
       {"Text": "It", "IsCorrect": false},
-      {"Text": "These", "IsCorrect": true},
-      {"Text": "That", "IsCorrect": false},
-      {"Text": "This", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "دوربین",
-    "Explanation": "وسیله‌ای که باهاش عکس می‌گیری camera یا «دوربین»ه. خود عکس می‌شه photo.",
-    "Options": [
-      {"Text": "window", "IsCorrect": false},
-      {"Text": "mistake", "IsCorrect": false},
-      {"Text": "camera", "IsCorrect": true},
-      {"Text": "garden", "IsCorrect": false}
+      {"Text": "They", "IsCorrect": false},
+      {"Text": "It’s", "IsCorrect": false},
+      {"Text": "Its", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "Will you come tonight? Yes, I ___.",
-    "Explanation": "سؤال با Will شروع شده، پس توی جواب کوتاه مثبت می‌گیم «Yes, I will».",
+    "Question": "I left ___ bag at home.",
+    "Explanation": "برای گفتن «کیفم»، قبل از bag از my به معنی «مال من» استفاده می‌کنیم.",
     "Options": [
-      {"Text": "was", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "will", "IsCorrect": true}
+      {"Text": "my", "IsCorrect": true},
+      {"Text": "you", "IsCorrect": false},
+      {"Text": "me", "IsCorrect": false},
+      {"Text": "I", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I’ll ___ you after work.",
-    "Explanation": "شکل کامل I’ll می‌شه I will. بعد از will شکل سادهٔ call میاد.",
+    "Question": "We need ___ books for class.",
+    "Explanation": "کتاب‌ها مال ما هستن. برای گفتن «کتاب‌هامون» قبل از books از our استفاده می‌کنیم.",
     "Options": [
-      {"Text": "call", "IsCorrect": true},
-      {"Text": "called", "IsCorrect": false},
-      {"Text": "to call", "IsCorrect": false},
-      {"Text": "calls", "IsCorrect": false}
+      {"Text": "they", "IsCorrect": false},
+      {"Text": "us", "IsCorrect": false},
+      {"Text": "our", "IsCorrect": true},
+      {"Text": "we", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "umbrella",
+    "Explanation": "کلمهٔ umbrella یعنی «چتر». برای گفتن «یه چتر» می‌گیم «an umbrella».",
+    "Options": [
+      {"Text": "نویسنده", "IsCorrect": false},
+      {"Text": "سالاد", "IsCorrect": false},
+      {"Text": "ساعت", "IsCorrect": false},
+      {"Text": "چتر", "IsCorrect": true}
     ]
   },
   {
     "Type": 1,
-    "Question": "خواهر",
-    "Explanation": "کلمهٔ sister یعنی «خواهر». «my sister» یعنی «خواهرم».",
+    "Question": "میز تحریر",
+    "Explanation": "میزی که پشتش می‌شینی و درس می‌خونی یا کار می‌کنی، desk یا «میز تحریر»ه.",
     "Options": [
-      {"Text": "table", "IsCorrect": false},
+      {"Text": "doctor", "IsCorrect": false},
+      {"Text": "desk", "IsCorrect": true},
+      {"Text": "plant", "IsCorrect": false},
+      {"Text": "teacher", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "under",
+    "Explanation": "برای گفتن اینکه چیزی زیر چیز دیگه‌ایه، از under استفاده می‌کنیم. «under the desk» یعنی «زیر میز تحریر».",
+    "Options": [
+      {"Text": "زیر", "IsCorrect": true},
+      {"Text": "مداد", "IsCorrect": false},
+      {"Text": "سلام", "IsCorrect": false},
+      {"Text": "خداحافظ", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Did you ___ my bag?",
+    "Explanation": "خود Did زمان گذشته رو نشون می‌ده، پس بعد از you شکل سادهٔ see رو میاریم.",
+    "Options": [
+      {"Text": "sees", "IsCorrect": false},
+      {"Text": "to see", "IsCorrect": false},
+      {"Text": "see", "IsCorrect": true},
+      {"Text": "has", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "پنجره",
+    "Explanation": "کلمهٔ window یعنی «پنجره». «a table by the window» یعنی «یه میز کنار پنجره».",
+    "Options": [
+      {"Text": "window", "IsCorrect": true},
+      {"Text": "water", "IsCorrect": false},
       {"Text": "class", "IsCorrect": false},
-      {"Text": "job", "IsCorrect": false},
-      {"Text": "sister", "IsCorrect": true}
+      {"Text": "salad", "IsCorrect": false}
     ]
   }
 ]

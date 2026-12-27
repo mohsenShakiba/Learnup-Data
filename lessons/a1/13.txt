@@ -1,23 +1,27 @@
-A Visit to the Doctor
+A New Plant
 
-یه دانش‌آموز سرما خورده و از دکتر می‌پرسه امروز بره مدرسه یا نه.
+میا به دوستش می‌گه چطور از گیاه جدیدش نگهداری می‌کنه.
 
-A: Doctor, I have a cold. Should I go to school today?
-B: How do you feel?
-A: Not very well. I’m really tired.
-B: You should stay home and rest.
-A: Great!
-B: Why are you so happy?
-A: Because we have a test today!
+A: Mia, the new plant is beautiful!
+B: Thank you!
+A: Does it need a lot of water?
+B: No, it’s easy to take care of. I water it once a week.
+A: Where’s it from?
+B: The local market.
+A: How much is a small one?
+B: Five dollars.
+A: Great! I want one for the garden.
 
-A: دکتر، سرما خوردم. امروز برم مدرسه؟
-B: حالت چطوره؟
-A: زیاد خوب نیستم. خیلی خسته‌ام.
-B: بهتره خونه بمونی و استراحت کنی.
-A: عالیه!
-B: چرا این‌قدر خوشحالی؟
-A: چون امروز امتحان داریم!
+A: میا، گیاه جدیدت خیلی قشنگه!
+B: ممنون!
+A: خیلی آب می‌خواد؟
+B: نه، نگهداریش راحته. هفته‌ای یه بار بهش آب می‌دم.
+A: از کجا گرفتیش؟
+B: از بازار محله.
+A: کوچیکش چنده؟
+B: پنج دلار.
+A: چه خوب! برای باغچه یه دونه می‌خوام.
 
-Vocabulary: because, cold, doctor, feel, rest, should, stay, tired, very, we, well, why
-Core Vocabs: doctor, nurse, hospital, medicine, sick, healthy, feel, very, well, tired, rest, should, stay, test, why, because, so, angry
-Speakers: A=Mia, B=Alex
+Vocabulary: beautiful, care, easy, garden, local, lot, market, much, of, once, plant, water, week
+Core Vocabs: garden, plant, tree, water, care, easy, hard, local, market, buy, sell, much, dollar
+Speakers: A=Sam, B=Mia

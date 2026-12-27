@@ -1,37 +1,37 @@
-A Spider in the Bathroom
+Mia’s Uncle
 
-الکس توی دستشویی یه عنکبوت دیده و از سَم کمک می‌خواد.
+سَم و میا توی یه مهمونی درباره‌ی عموی میا و خانواده‌ش حرف می‌زنن.
 
-A: Sam, could you come upstairs?
-B: What’s wrong?
-A: There’s a big spider in the bathroom!
-B: Where is it?
-A: On the wall above the toilet.
-B: You’re afraid of that little thing?
-A: Yes! Can you please take it outside?
-B: OK. I need a cup and a piece of paper.
-A: Here you go.
-B: Wait. Where did it go?
-A: Sam… don’t move.
-B: Why?
-A: It’s on your leg.
-B: Ah! Get it off me! Please!
+A: Mia, is that your uncle?
+B: Yes, he’s a scientist.
+A: He looks really good!
+B: See the woman next to him in the blue dress? That’s his wife.
+A: Wow, she’s beautiful!
+B: And the young woman in the pink dress is their daughter.
+A: Oh! She looks just like her mother!
+B: She does. So, do you want to meet my uncle?
+A: Yes, but… could you tell me about their daughter?
+B: Why? Do you like her?
+A: Of course not! But she’s looking at me.
+B: No, she isn’t.
+A: I’m going to talk to her.
+B: Wait! Stop!
 
-A: سَم، می‌شه بیای بالا؟
-B: چی شده؟
-A: یه عنکبوت بزرگ توی دستشوییه!
-B: کجاست؟
-A: روی دیوار، بالای توالت.
-B: از این کوچولو می‌ترسی؟
-A: آره! می‌شه لطفاً ببریش بیرون؟
-B: باشه. یه لیوان و یه تیکه کاغذ لازم دارم.
-A: بیا.
-B: صبر کن ببینم. کجا رفت؟
-A: سَم… تکون نخور.
-B: چرا؟
-A: روی پاته.
-B: وای! از روم برش دار! تو رو خدا!
+A: میا، اون عموته؟
+B: آره، دانشمنده.
+A: خیلی خوش‌تیپه!
+B: اون خانومی رو که کنارش وایساده و پیراهن آبی پوشیده می‌بینی؟ همسرشه.
+A: وای، چقدر خوشگله!
+B: اون خانوم جوون هم که پیراهن صورتی پوشیده، دخترشونه.
+A: اِ! عین مامانشه!
+B: آره، واقعاً. خب، می‌خوای با عموم آشنا بشی؟
+A: آره، ولی… می‌شه درباره‌ی دخترشون بهم بگی؟
+B: چرا؟ ازش خوشت اومده؟
+A: معلومه که نه! ولی داره منو نگاه می‌کنه.
+B: نه، تو رو نگاه نمی‌کنه.
+A: می‌رم باهاش حرف بزنم.
+B: صبر کن! وایسا!
 
-Vocabulary: above, afraid, bathroom, leg, paper, thing, toilet, wall
-Core Vocabs: bathroom, toilet, bath, shower, wall, paper, above, below, body, head, face, eye, ear, nose, mouth, tooth, arm, hand, leg, foot, afraid, thing, Get it off me
-Speakers: A=Alex, B=Sam
+Vocabulary: daughter, dress, mother, pink, scientist, their, uncle, woman, young
+Core Vocabs: uncle, aunt, daughter, son, mother, father, person, people, woman, man, young, old, scientist, look, beautiful, tall, talk, tell
+Speakers: A=Sam, B=Mia

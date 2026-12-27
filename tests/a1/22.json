@@ -1,46 +1,57 @@
 [
   {
-    "Type": 1,
-    "Question": "کثیف",
-    "Explanation": "کلمهٔ dirty یعنی «کثیف». «dirty dishes» یعنی «ظرف‌های کثیف».",
-    "Options": [
-      {"Text": "dirty", "IsCorrect": true},
-      {"Text": "wet", "IsCorrect": false},
-      {"Text": "new", "IsCorrect": false},
-      {"Text": "hungry", "IsCorrect": false}
-    ]
-  },
-  {
     "Type": 2,
-    "Question": "bill",
-    "Explanation": "توی رستوران bill یعنی «صورت‌حساب». برای خواستنش می‌تونی بگی «The bill, please».",
+    "Question": "chair",
+    "Explanation": "کلمهٔ chair یعنی «صندلی». «on the chair» یعنی «روی صندلی».",
     "Options": [
-      {"Text": "میز", "IsCorrect": false},
-      {"Text": "دقیقه", "IsCorrect": false},
-      {"Text": "صورت‌حساب", "IsCorrect": true},
-      {"Text": "خانه", "IsCorrect": false}
+      {"Text": "اشتباه", "IsCorrect": false},
+      {"Text": "صندلی", "IsCorrect": true},
+      {"Text": "اتوبوس", "IsCorrect": false},
+      {"Text": "گیاه", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Don’t ___ late.",
-    "Explanation": "برای اینکه بگیم «دیر نکن»، بعد از Don’t شکل سادهٔ فعل رو میاریم و می‌گیم «Don’t be late».",
+    "Question": "Your clothes ___ getting wet.",
+    "Explanation": "کلمهٔ clothes توی انگلیسی جمعه. برای گفتن اینکه لباس‌ها دارن خیس می‌شن، می‌گیم «are getting wet».",
     "Options": [
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": true},
-      {"Text": "to be", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": false}
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "The dishes are dirty. I’ll wash ___.",
-    "Explanation": "منظور از «اون‌ها» ظرف‌هاست. وقتی ظرف‌ها رو می‌شوریم، بعد از wash به جای the dishes می‌گیم them.",
+    "Question": "___ skirt is dry.",
+    "Explanation": "کلمهٔ skirt مفرده. برای اشاره به یه دامن نزدیک می‌گیم «This skirt» یعنی «این دامن».",
     "Options": [
-      {"Text": "they", "IsCorrect": false},
-      {"Text": "their", "IsCorrect": false},
-      {"Text": "them", "IsCorrect": true},
-      {"Text": "we", "IsCorrect": false}
+      {"Text": "They", "IsCorrect": false},
+      {"Text": "These", "IsCorrect": false},
+      {"Text": "This", "IsCorrect": true},
+      {"Text": "Those", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خیس",
+    "Explanation": "کلمهٔ wet یعنی «خیس» و برعکسش dry یعنی «خشک». «My shirt is wet» یعنی «پیراهنم خیسه».",
+    "Options": [
+      {"Text": "new", "IsCorrect": false},
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "wet", "IsCorrect": true},
+      {"Text": "green", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "ساعت",
+    "Explanation": "کلمهٔ hour مدت زمان رو نشون می‌ده. «an hour» یعنی «یه ساعت» یا همون شصت دقیقه.",
+    "Options": [
+      {"Text": "cafe", "IsCorrect": false},
+      {"Text": "hour", "IsCorrect": true},
+      {"Text": "home", "IsCorrect": false},
+      {"Text": "class", "IsCorrect": false}
     ]
   },
   {
@@ -48,65 +59,54 @@
     "Question": "باران",
     "Explanation": "کلمهٔ rain یعنی «باران». برای گفتن «داره بارون میاد» می‌گیم «It’s raining».",
     "Options": [
-      {"Text": "name", "IsCorrect": false},
       {"Text": "pen", "IsCorrect": false},
-      {"Text": "hour", "IsCorrect": false},
+      {"Text": "cake", "IsCorrect": false},
+      {"Text": "phone", "IsCorrect": false},
       {"Text": "rain", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "The customer is ___ for his food.",
-    "Explanation": "مشتری الان منتظره. برای حال استمراری بعد از is به wait پسوند ing اضافه می‌کنیم و می‌شه waiting.",
+    "Question": "Is it raining? No, it ___.",
+    "Explanation": "سؤال با «Is it» شروع شده. توی جواب کوتاه منفی می‌گیم «No, it isn’t».",
     "Options": [
-      {"Text": "waiting", "IsCorrect": true},
-      {"Text": "waits", "IsCorrect": false},
-      {"Text": "waited", "IsCorrect": false},
-      {"Text": "wait", "IsCorrect": false}
+      {"Text": "didn’t", "IsCorrect": false},
+      {"Text": "isn’t", "IsCorrect": true},
+      {"Text": "aren’t", "IsCorrect": false},
+      {"Text": "doesn’t", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "wash",
-    "Explanation": "فعل wash یعنی «شستن». «wash the dishes» یعنی «ظرف‌ها رو شستن».",
+    "Question": "find",
+    "Explanation": "فعل find یعنی «پیدا کردن». «I can’t find my phone» یعنی «نمی‌تونم تلفنم رو پیدا کنم».",
     "Options": [
+      {"Text": "زنگ زدن", "IsCorrect": false},
+      {"Text": "خوابیدن", "IsCorrect": false},
       {"Text": "داشتن", "IsCorrect": false},
-      {"Text": "لازم داشتن", "IsCorrect": false},
-      {"Text": "شروع شدن", "IsCorrect": false},
-      {"Text": "شستن", "IsCorrect": true}
+      {"Text": "پیدا کردن", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "Please ___ the bill to table two.",
-    "Explanation": "برای درخواست مؤدبانه، جمله رو با Please و شکل سادهٔ فعل شروع می‌کنیم. اینجا می‌گیم «Please take».",
+    "Question": "Can you ___ these shirts on the chair?",
+    "Explanation": "بعد از «Can you» شکل سادهٔ فعل میاد. اینجا put یعنی «گذاشتن».",
     "Options": [
-      {"Text": "take", "IsCorrect": true},
-      {"Text": "taking", "IsCorrect": false},
-      {"Text": "to take", "IsCorrect": false},
-      {"Text": "takes", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "cafe",
-    "Explanation": "کلمهٔ cafe یعنی «کافه». «Let’s go to the cafe» یعنی «بیا بریم کافه».",
-    "Options": [
-      {"Text": "ایده", "IsCorrect": false},
-      {"Text": "کافه", "IsCorrect": true},
-      {"Text": "دوربین", "IsCorrect": false},
-      {"Text": "پنجره", "IsCorrect": false}
+      {"Text": "put", "IsCorrect": true},
+      {"Text": "puts", "IsCorrect": false},
+      {"Text": "putting", "IsCorrect": false},
+      {"Text": "to put", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Let’s ___ the dishes.",
-    "Explanation": "بعد از Let’s شکل سادهٔ wash میاد. «Let’s wash the dishes» یعنی «بیا ظرف‌ها رو بشوریم».",
+    "Question": "My shirt is ___ wet.",
+    "Explanation": "پیراهن داره خیس می‌شه. برای حال استمراری، بعد از is به get یه t دیگه و بعد ing اضافه می‌کنیم و می‌شه getting.",
     "Options": [
-      {"Text": "washes", "IsCorrect": false},
-      {"Text": "washed", "IsCorrect": false},
-      {"Text": "to wash", "IsCorrect": false},
-      {"Text": "wash", "IsCorrect": true}
+      {"Text": "to get", "IsCorrect": false},
+      {"Text": "gets", "IsCorrect": false},
+      {"Text": "get", "IsCorrect": false},
+      {"Text": "getting", "IsCorrect": true}
     ]
   }
 ]

@@ -1,101 +1,68 @@
 [
   {
-    "Type": 1,
-    "Question": "دانشمند",
-    "Explanation": "به کسی که کار علمی و پژوهشی انجام می‌ده می‌گیم scientist یعنی «دانشمند».",
+    "Type": 3,
+    "Question": "We’re going to ___ at the hotel.",
+    "Explanation": "برای گفتن برنامهٔ آینده، بعد از «going to» شکل سادهٔ eat رو میاریم.",
     "Options": [
-      {"Text": "scientist", "IsCorrect": true},
-      {"Text": "pen", "IsCorrect": false},
-      {"Text": "bus", "IsCorrect": false},
-      {"Text": "park", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "پرداخت کردن",
-    "Explanation": "فعل pay یعنی «پرداخت کردن». «I’ll pay for lunch» یعنی «پول ناهار رو من می‌دم».",
-    "Options": [
-      {"Text": "rest", "IsCorrect": false},
-      {"Text": "pay", "IsCorrect": true},
-      {"Text": "draw", "IsCorrect": false},
-      {"Text": "wash", "IsCorrect": false}
+      {"Text": "ate", "IsCorrect": false},
+      {"Text": "eats", "IsCorrect": false},
+      {"Text": "eating", "IsCorrect": false},
+      {"Text": "eat", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "Does she ___ like her mother?",
-    "Explanation": "وقتی سؤال با Does شروع می‌شه، فعل look ساده می‌مونه. «look like» یعنی «شبیه کسی بودن».",
+    "Question": "When are you ___ back?",
+    "Explanation": "برای پرسیدن زمان برگشت، از حال استمراری استفاده می‌کنیم. بعد از «When are you» می‌گیم «coming back».",
     "Options": [
-      {"Text": "looked", "IsCorrect": false},
-      {"Text": "looking", "IsCorrect": false},
-      {"Text": "looks", "IsCorrect": false},
-      {"Text": "look", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "فرزند دختر",
-    "Explanation": "کلمهٔ daughter یعنی «فرزند دختر». «their daughter» یعنی «دخترشون».",
-    "Options": [
-      {"Text": "daughter", "IsCorrect": true},
-      {"Text": "phone", "IsCorrect": false},
-      {"Text": "hour", "IsCorrect": false},
-      {"Text": "coat", "IsCorrect": false}
+      {"Text": "coming", "IsCorrect": true},
+      {"Text": "come", "IsCorrect": false},
+      {"Text": "came", "IsCorrect": false},
+      {"Text": "comes", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "They’re looking at ___ now.",
-    "Explanation": "اون‌ها دارن به ما نگاه می‌کنن. بعد از at برای گفتن «ما» از شکل مفعولی we یعنی us استفاده می‌کنیم.",
+    "Question": "The kids ___ staying with my parents.",
+    "Explanation": "چون kids جمعه، برای ساختن حال استمراری قبل از staying از are استفاده می‌کنیم.",
     "Options": [
-      {"Text": "they", "IsCorrect": false},
-      {"Text": "we", "IsCorrect": false},
-      {"Text": "us", "IsCorrect": true},
-      {"Text": "our", "IsCorrect": false}
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "do", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "dress",
-    "Explanation": "کلمهٔ dress اینجا اسم لباسه و یعنی «پیراهن زنانه». «a pink dress» یعنی «یه پیراهن زنانهٔ صورتی».",
+    "Question": "plane",
+    "Explanation": "کلمهٔ plane یعنی «هواپیما». «The plane landed» یعنی «هواپیما فرود اومد».",
     "Options": [
-      {"Text": "مبل", "IsCorrect": false},
-      {"Text": "دوربین", "IsCorrect": false},
-      {"Text": "کتاب", "IsCorrect": false},
-      {"Text": "پیراهن زنانه", "IsCorrect": true}
+      {"Text": "پارک", "IsCorrect": false},
+      {"Text": "خانه", "IsCorrect": false},
+      {"Text": "هواپیما", "IsCorrect": true},
+      {"Text": "جلسه", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Who ___ the woman in pink?",
-    "Explanation": "عبارت «the woman in pink» به یه نفر اشاره می‌کنه. برای پرسیدن اینکه اون خانم کیه، می‌گیم «Who is».",
+    "Question": "___ you like swimming?",
+    "Explanation": "اینجا دربارهٔ علاقه به شنا می‌پرسیم. برای سؤال حال ساده با you و فعل like سؤال رو با Do شروع می‌کنیم.",
     "Options": [
-      {"Text": "is", "IsCorrect": true},
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "does", "IsCorrect": false}
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Do", "IsCorrect": true},
+      {"Text": "Is", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Their daughter ___ wearing a pink dress.",
-    "Explanation": "اینجا فقط یه نفر لباس صورتی پوشیده. چون daughter مفرده، قبل از wearing از is استفاده می‌کنیم.",
+    "Question": "What time did the plane ___?",
+    "Explanation": "چون did گذشته رو نشون می‌ده، بعد از «the plane» شکل سادهٔ land به معنی «فرود اومدن» میاد.",
     "Options": [
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": true},
-      {"Text": "does", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "The woman next to ___ is his wife.",
-    "Explanation": "بعد از «next to» شکل مفعولی ضمیر میاد. شکل مفعولی he می‌شه him و «next to him» یعنی «کنار اون».",
-    "Options": [
-      {"Text": "she", "IsCorrect": false},
-      {"Text": "him", "IsCorrect": true},
-      {"Text": "they", "IsCorrect": false},
-      {"Text": "he", "IsCorrect": false}
+      {"Text": "landing", "IsCorrect": false},
+      {"Text": "lands", "IsCorrect": false},
+      {"Text": "landed", "IsCorrect": false},
+      {"Text": "land", "IsCorrect": true}
     ]
   },
   {
@@ -103,10 +70,43 @@
     "Question": "beach",
     "Explanation": "کلمهٔ beach یعنی «ساحل». «at the beach» یعنی «کنار دریا».",
     "Options": [
-      {"Text": "سوپ", "IsCorrect": false},
+      {"Text": "خانه", "IsCorrect": false},
       {"Text": "ساحل", "IsCorrect": true},
-      {"Text": "آب", "IsCorrect": false},
-      {"Text": "میز تحریر", "IsCorrect": false}
+      {"Text": "کفش", "IsCorrect": false},
+      {"Text": "سالاد", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "message",
+    "Explanation": "کلمهٔ message یعنی «پیام». «send a message» یعنی «پیام فرستادن».",
+    "Options": [
+      {"Text": "پیام", "IsCorrect": true},
+      {"Text": "عکس", "IsCorrect": false},
+      {"Text": "صورت‌حساب", "IsCorrect": false},
+      {"Text": "کیف", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "شنا کردن",
+    "Explanation": "فعل swim یعنی «شنا کردن». «I can swim» یعنی «می‌تونم شنا کنم».",
+    "Options": [
+      {"Text": "drive", "IsCorrect": false},
+      {"Text": "swim", "IsCorrect": true},
+      {"Text": "stand", "IsCorrect": false},
+      {"Text": "need", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "فرودگاه",
+    "Explanation": "فرودگاه جاییه که هواپیماها بلند می‌شن و فرود میان. «at the airport» یعنی «توی فرودگاه».",
+    "Options": [
+      {"Text": "apartment", "IsCorrect": false},
+      {"Text": "hotel", "IsCorrect": false},
+      {"Text": "airport", "IsCorrect": true},
+      {"Text": "restaurant", "IsCorrect": false}
     ]
   }
 ]

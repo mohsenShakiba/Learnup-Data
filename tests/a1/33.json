@@ -1,112 +1,112 @@
 [
   {
+    "Type": 3,
+    "Question": "___ is that little girl? She’s my sister.",
+    "Explanation": "جواب «She’s my sister» می‌گه اون دختر کیه. برای پرسیدن «کیه؟» از Who استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "Who", "IsCorrect": true},
+      {"Text": "When", "IsCorrect": false},
+      {"Text": "How", "IsCorrect": false},
+      {"Text": "Where", "IsCorrect": false}
+    ]
+  },
+  {
     "Type": 2,
-    "Question": "busy",
-    "Explanation": "وقتی دربارهٔ یه مکان حرف می‌زنیم، busy یعنی «شلوغ». «The gym is busy» یعنی «باشگاه شلوغه».",
+    "Question": "price",
+    "Explanation": "کلمهٔ price یعنی «قیمت». «the same price» یعنی «همون قیمت».",
     "Options": [
-      {"Text": "زود", "IsCorrect": false},
-      {"Text": "کثیف", "IsCorrect": false},
-      {"Text": "نزدیک", "IsCorrect": false},
-      {"Text": "شلوغ", "IsCorrect": true}
+      {"Text": "آشپزخانه", "IsCorrect": false},
+      {"Text": "قیمت", "IsCorrect": true},
+      {"Text": "پنجره", "IsCorrect": false},
+      {"Text": "اتاق", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "grandfather",
+    "Explanation": "کلمهٔ grandfather یعنی «پدربزرگ». «my grandfather» یعنی «پدربزرگم».",
+    "Options": [
+      {"Text": "برادر", "IsCorrect": false},
+      {"Text": "خواهر", "IsCorrect": false},
+      {"Text": "مادربزرگ", "IsCorrect": false},
+      {"Text": "پدربزرگ", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "The gym is open ___ Saturday.",
-    "Explanation": "قبل از اسم روزهای هفته از on استفاده می‌کنیم. «on Saturday» یعنی «روز شنبه».",
+    "Question": "How ___ tomatoes do we need?",
+    "Explanation": "گوجه‌ها رو می‌شه شمرد، پس برای پرسیدن تعدادشون می‌گیم «How many tomatoes».",
     "Options": [
-      {"Text": "to", "IsCorrect": false},
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "on", "IsCorrect": true},
-      {"Text": "in", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "خنده‌دار",
-    "Explanation": "چیزی که باعث می‌شه بخندی funny یا «خنده‌دار»ه. «a funny movie» یعنی «یه فیلم خنده‌دار».",
-    "Options": [
-      {"Text": "late", "IsCorrect": false},
-      {"Text": "funny", "IsCorrect": true},
-      {"Text": "early", "IsCorrect": false},
-      {"Text": "green", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "باشگاه",
-    "Explanation": "به جایی که برای ورزش می‌ری می‌گیم gym یا «باشگاه». «go to the gym» یعنی «باشگاه رفتن».",
-    "Options": [
-      {"Text": "river", "IsCorrect": false},
-      {"Text": "shirt", "IsCorrect": false},
-      {"Text": "teacher", "IsCorrect": false},
-      {"Text": "gym", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "We exercise ___ the morning.",
-    "Explanation": "برای گفتن اینکه صبح‌ها ورزش می‌کنیم، از عبارت «in the morning» استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "in", "IsCorrect": true},
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "to", "IsCorrect": false},
-      {"Text": "on", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "How ___ do you exercise? Once a week.",
-    "Explanation": "جواب «Once a week» یعنی «هفته‌ای یه بار». برای پرسیدن اینکه هر چند وقت یه بار ورزش می‌کنی، می‌گیم «How often».",
-    "Options": [
-      {"Text": "often", "IsCorrect": true},
-      {"Text": "many", "IsCorrect": false},
+      {"Text": "much", "IsCorrect": false},
       {"Text": "old", "IsCorrect": false},
+      {"Text": "many", "IsCorrect": true},
       {"Text": "long", "IsCorrect": false}
     ]
   },
   {
-    "Type": 3,
-    "Question": "___ the gym open now?",
-    "Explanation": "اینجا open یعنی «باز» و gym مفرده. برای پرسیدن اینکه باشگاه بازه یا نه، می‌گیم «Is the gym open?»",
-    "Options": [
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Do", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": false},
-      {"Text": "Is", "IsCorrect": true}
-    ]
-  },
-  {
     "Type": 2,
-    "Question": "soup",
-    "Explanation": "کلمهٔ soup یعنی «سوپ». «tomato soup» یعنی «سوپ گوجه‌فرنگی».",
+    "Question": "photo",
+    "Explanation": "کلمهٔ photo یعنی «عکس». «a family photo» یعنی «یه عکس خانوادگی».",
     "Options": [
-      {"Text": "تلفن", "IsCorrect": false},
-      {"Text": "ایده", "IsCorrect": false},
-      {"Text": "سوپ", "IsCorrect": true},
-      {"Text": "آشپزخانه", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "The gym is open from six ___ ten.",
-    "Explanation": "برای گفتن ساعت شروع و پایان از from و to استفاده می‌کنیم. «from six to ten» یعنی «از ساعت شش تا ده».",
-    "Options": [
-      {"Text": "on", "IsCorrect": false},
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "to", "IsCorrect": true},
-      {"Text": "in", "IsCorrect": false}
+      {"Text": "عکس", "IsCorrect": true},
+      {"Text": "کیف", "IsCorrect": false},
+      {"Text": "پیراهن", "IsCorrect": false},
+      {"Text": "کفش", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "آخر هفته",
-    "Explanation": "کلمهٔ weekend یعنی «آخر هفته». «this weekend» یعنی «این آخر هفته».",
+    "Question": "مو",
+    "Explanation": "کلمهٔ hair یعنی «مو». «long hair» یعنی «موی بلند».",
     "Options": [
-      {"Text": "hour", "IsCorrect": false},
-      {"Text": "weekend", "IsCorrect": true},
-      {"Text": "park", "IsCorrect": false},
-      {"Text": "key", "IsCorrect": false}
+      {"Text": "hand", "IsCorrect": false},
+      {"Text": "hair", "IsCorrect": true},
+      {"Text": "shirt", "IsCorrect": false},
+      {"Text": "shoe", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’ll call ___ now.",
+    "Explanation": "کسی که بهش زنگ می‌زنیم مفعول جمله‌ست. شکل مفعولی he می‌شه him، پس می‌گیم «call him».",
+    "Options": [
+      {"Text": "he", "IsCorrect": false},
+      {"Text": "him", "IsCorrect": true},
+      {"Text": "his", "IsCorrect": false},
+      {"Text": "they", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "سوپ",
+    "Explanation": "کلمهٔ soup یعنی «سوپ». «tomato soup» یعنی «سوپ گوجه‌فرنگی».",
+    "Options": [
+      {"Text": "cafe", "IsCorrect": false},
+      {"Text": "garden", "IsCorrect": false},
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "soup", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My grandmother ___ at home yesterday.",
+    "Explanation": "کلمهٔ yesterday به گذشته اشاره می‌کنه. چون grandmother یه نفره، از was استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "were", "IsCorrect": false},
+      {"Text": "was", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My sister ___ upstairs.",
+    "Explanation": "توی حال ساده برای my sister هم مثل she به آخر live حرف s اضافه می‌کنیم و می‌شه lives.",
+    "Options": [
+      {"Text": "living", "IsCorrect": false},
+      {"Text": "live", "IsCorrect": false},
+      {"Text": "to live", "IsCorrect": false},
+      {"Text": "lives", "IsCorrect": true}
     ]
   }
 ]

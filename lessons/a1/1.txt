@@ -9,11 +9,11 @@ B: Where are you from?
 A: I’m from France. And you?
 B: I’m from Italy.
 
-A: سلام! اسم من سَمه. اسم تو چیه؟
-B: سلام سَم. من سارام. از آشنایی باهات خوشحالم.
+A: سلام! اسمم سَمه. اسمت چیه؟
+B: سلام، سَم! من سارام. از آشنایی باهات خوشحالم.
 A: منم از آشنایی باهات خوشحالم.
 B: اهل کجایی؟
-A: من اهل فرانسه‌ام. تو چطور؟
+A: اهل فرانسه‌ام. تو چطور؟
 B: من اهل ایتالیا هستم.
 
 Vocabulary: and, from, hello, hi, meet, my, name, nice, to, too, what, where, you, your

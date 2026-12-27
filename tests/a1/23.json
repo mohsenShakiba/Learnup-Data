@@ -1,112 +1,112 @@
 [
   {
     "Type": 1,
-    "Question": "موز",
-    "Explanation": "کلمهٔ banana یعنی «موز». برای دو تا موز می‌گیم «two bananas».",
+    "Question": "کثیف",
+    "Explanation": "کلمهٔ dirty یعنی «کثیف». «dirty dishes» یعنی «ظرف‌های کثیف».",
     "Options": [
-      {"Text": "plant", "IsCorrect": false},
-      {"Text": "banana", "IsCorrect": true},
-      {"Text": "bag", "IsCorrect": false},
-      {"Text": "class", "IsCorrect": false}
+      {"Text": "dirty", "IsCorrect": true},
+      {"Text": "wet", "IsCorrect": false},
+      {"Text": "new", "IsCorrect": false},
+      {"Text": "hungry", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "bill",
+    "Explanation": "توی رستوران bill یعنی «صورت‌حساب». برای خواستنش می‌تونی بگی «The bill, please».",
+    "Options": [
+      {"Text": "میز", "IsCorrect": false},
+      {"Text": "دقیقه", "IsCorrect": false},
+      {"Text": "صورت‌حساب", "IsCorrect": true},
+      {"Text": "خانه", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Don’t ___ late.",
+    "Explanation": "برای اینکه بگیم «دیر نکن»، بعد از Don’t شکل سادهٔ فعل رو میاریم و می‌گیم «Don’t be late».",
+    "Options": [
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": true},
+      {"Text": "to be", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The dishes are dirty. I’ll wash ___.",
+    "Explanation": "منظور از «اون‌ها» ظرف‌هاست. وقتی ظرف‌ها رو می‌شوریم، بعد از wash به جای the dishes می‌گیم them.",
+    "Options": [
+      {"Text": "they", "IsCorrect": false},
+      {"Text": "their", "IsCorrect": false},
+      {"Text": "them", "IsCorrect": true},
+      {"Text": "we", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "اتوبوس",
-    "Explanation": "کلمهٔ bus یعنی «اتوبوس». «miss the bus» یعنی «از اتوبوس جا موندن».",
-    "Options": [
-      {"Text": "home", "IsCorrect": false},
-      {"Text": "plant", "IsCorrect": false},
-      {"Text": "bus", "IsCorrect": true},
-      {"Text": "door", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Do we have ___ bananas?",
-    "Explanation": "وقتی می‌پرسیم اصلاً موز داریم یا نه، قبل از اسم جمع bananas معمولاً از any استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "a", "IsCorrect": false},
-      {"Text": "any", "IsCorrect": true},
-      {"Text": "an", "IsCorrect": false},
-      {"Text": "it", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "fruit",
-    "Explanation": "کلمهٔ fruit یعنی «میوه». سیب و موز هر دو میوه‌ان.",
-    "Options": [
-      {"Text": "اشتباه", "IsCorrect": false},
-      {"Text": "خودکار", "IsCorrect": false},
-      {"Text": "میوه", "IsCorrect": true},
-      {"Text": "نویسنده", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "We have ___ apples.",
-    "Explanation": "توی این جملهٔ مثبت تعداد دقیق سیب‌ها رو نمی‌گیم. «some apples» یعنی «چند تا سیب».",
-    "Options": [
-      {"Text": "it", "IsCorrect": false},
-      {"Text": "some", "IsCorrect": true},
-      {"Text": "an", "IsCorrect": false},
-      {"Text": "a", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "We don’t have ___ apples.",
-    "Explanation": "جمله با don’t منفی شده. «don’t have any apples» یعنی «هیچ سیبی نداریم».",
-    "Options": [
-      {"Text": "an", "IsCorrect": false},
-      {"Text": "a", "IsCorrect": false},
-      {"Text": "it", "IsCorrect": false},
-      {"Text": "any", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "rain",
+    "Question": "باران",
     "Explanation": "کلمهٔ rain یعنی «باران». برای گفتن «داره بارون میاد» می‌گیم «It’s raining».",
     "Options": [
-      {"Text": "پارک", "IsCorrect": false},
-      {"Text": "کف اتاق", "IsCorrect": false},
-      {"Text": "آب", "IsCorrect": false},
-      {"Text": "باران", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "خانواده",
-    "Explanation": "کلمهٔ family یعنی «خانواده». «my family» یعنی «خانواده‌م».",
-    "Options": [
-      {"Text": "family", "IsCorrect": true},
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "pen", "IsCorrect": false},
       {"Text": "hour", "IsCorrect": false},
-      {"Text": "book", "IsCorrect": false},
-      {"Text": "bill", "IsCorrect": false}
+      {"Text": "rain", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "What time will they ___?",
-    "Explanation": "برای سؤال دربارهٔ آینده، بعد از will و فاعل they شکل سادهٔ arrive میاد.",
+    "Question": "The customer is ___ for his food.",
+    "Explanation": "مشتری الان منتظره. برای حال استمراری بعد از is به wait پسوند ing اضافه می‌کنیم و می‌شه waiting.",
     "Options": [
-      {"Text": "arrive", "IsCorrect": true},
-      {"Text": "arrives", "IsCorrect": false},
-      {"Text": "to arrive", "IsCorrect": false},
-      {"Text": "arrived", "IsCorrect": false}
+      {"Text": "waiting", "IsCorrect": true},
+      {"Text": "waits", "IsCorrect": false},
+      {"Text": "waited", "IsCorrect": false},
+      {"Text": "wait", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "wash",
+    "Explanation": "فعل wash یعنی «شستن». «wash the dishes» یعنی «ظرف‌ها رو شستن».",
+    "Options": [
+      {"Text": "داشتن", "IsCorrect": false},
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "شروع شدن", "IsCorrect": false},
+      {"Text": "شستن", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "Can I have ___ water, please?",
-    "Explanation": "وقتی مؤدبانه چیزی می‌خوایم، توی سؤال هم می‌تونیم از some استفاده کنیم. «some water» یعنی «یه کم آب».",
+    "Question": "Please ___ the bill to table two.",
+    "Explanation": "برای درخواست مؤدبانه، جمله رو با Please و شکل سادهٔ فعل شروع می‌کنیم. اینجا می‌گیم «Please take».",
     "Options": [
-      {"Text": "some", "IsCorrect": true},
-      {"Text": "three", "IsCorrect": false},
-      {"Text": "an", "IsCorrect": false},
-      {"Text": "a", "IsCorrect": false}
+      {"Text": "take", "IsCorrect": true},
+      {"Text": "taking", "IsCorrect": false},
+      {"Text": "to take", "IsCorrect": false},
+      {"Text": "takes", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "cafe",
+    "Explanation": "کلمهٔ cafe یعنی «کافه». «Let’s go to the cafe» یعنی «بیا بریم کافه».",
+    "Options": [
+      {"Text": "ایده", "IsCorrect": false},
+      {"Text": "کافه", "IsCorrect": true},
+      {"Text": "دوربین", "IsCorrect": false},
+      {"Text": "پنجره", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Let’s ___ the dishes.",
+    "Explanation": "بعد از Let’s شکل سادهٔ wash میاد. «Let’s wash the dishes» یعنی «بیا ظرف‌ها رو بشوریم».",
+    "Options": [
+      {"Text": "washes", "IsCorrect": false},
+      {"Text": "washed", "IsCorrect": false},
+      {"Text": "to wash", "IsCorrect": false},
+      {"Text": "wash", "IsCorrect": true}
     ]
   }
 ]

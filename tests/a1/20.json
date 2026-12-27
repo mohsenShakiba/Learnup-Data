@@ -1,112 +1,112 @@
 [
   {
     "Type": 1,
-    "Question": "آشپزخانه",
-    "Explanation": "به جایی که توی خونه غذا درست می‌کنیم می‌گیم kitchen. «in the kitchen» یعنی «توی آشپزخونه».",
+    "Question": "تلفن",
+    "Explanation": "کلمهٔ phone یعنی «تلفن». «phone number» یعنی «شماره تلفن».",
     "Options": [
-      {"Text": "mistake", "IsCorrect": false},
-      {"Text": "kitchen", "IsCorrect": true},
-      {"Text": "class", "IsCorrect": false},
-      {"Text": "time", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "I’ll ___ you a cup of tea.",
-    "Explanation": "شکل کامل I’ll می‌شه I will. بعد از will شکل سادهٔ make میاد.",
-    "Options": [
-      {"Text": "to make", "IsCorrect": false},
-      {"Text": "makes", "IsCorrect": false},
-      {"Text": "make", "IsCorrect": true},
-      {"Text": "made", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "tea",
-    "Explanation": "کلمهٔ tea یعنی «چای». «a cup of tea» یعنی «یه فنجون چای».",
-    "Options": [
-      {"Text": "ساعت", "IsCorrect": false},
-      {"Text": "مداد", "IsCorrect": false},
-      {"Text": "دقیقه", "IsCorrect": false},
-      {"Text": "چای", "IsCorrect": true}
+      {"Text": "phone", "IsCorrect": true},
+      {"Text": "cake", "IsCorrect": false},
+      {"Text": "camera", "IsCorrect": false},
+      {"Text": "cafe", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "خانه",
-    "Explanation": "کلمهٔ house یعنی «خانه». «at my house» یعنی «توی خونهٔ من».",
+    "Question": "معلم",
+    "Explanation": "کسی که بهت درس می‌ده teacher هست. «English teacher» یعنی «معلم انگلیسی».",
     "Options": [
-      {"Text": "water", "IsCorrect": false},
-      {"Text": "mistake", "IsCorrect": false},
-      {"Text": "bag", "IsCorrect": false},
-      {"Text": "house", "IsCorrect": true}
+      {"Text": "cake", "IsCorrect": false},
+      {"Text": "door", "IsCorrect": false},
+      {"Text": "teacher", "IsCorrect": true},
+      {"Text": "writer", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کف اتاق",
+    "Explanation": "اینجا floor یعنی «کف اتاق». «on the floor» یعنی «روی زمین».",
+    "Options": [
+      {"Text": "job", "IsCorrect": false},
+      {"Text": "floor", "IsCorrect": true},
+      {"Text": "pencil", "IsCorrect": false},
+      {"Text": "cake", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "rest",
-    "Explanation": "فعل rest یعنی «استراحت کردن». «You should rest» یعنی «بهتره استراحت کنی».",
+    "Question": "library",
+    "Explanation": "به جایی که ازش کتاب امانت می‌گیری می‌گیم library یعنی «کتابخانه».",
     "Options": [
-      {"Text": "استراحت کردن", "IsCorrect": true},
-      {"Text": "زنگ زدن", "IsCorrect": false},
-      {"Text": "داشتن", "IsCorrect": false},
-      {"Text": "خوابیدن", "IsCorrect": false}
+      {"Text": "شام", "IsCorrect": false},
+      {"Text": "چتر", "IsCorrect": false},
+      {"Text": "کتابخانه", "IsCorrect": true},
+      {"Text": "دقیقه", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Can I ___ at your house?",
-    "Explanation": "برای اجازه گرفتن، بعد از «Can I» شکل سادهٔ فعل میاد. «Can I wait?» یعنی «می‌تونم منتظر بمونم؟»",
+    "Question": "I have your number. I’ll call ___.",
+    "Explanation": "کسی که بهش زنگ می‌زنم «تو» هستی. بعد از call هم برای «تو» از you استفاده می‌کنیم.",
     "Options": [
-      {"Text": "wait", "IsCorrect": true},
-      {"Text": "waits", "IsCorrect": false},
-      {"Text": "to wait", "IsCorrect": false},
-      {"Text": "waited", "IsCorrect": false}
+      {"Text": "your", "IsCorrect": false},
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "I", "IsCorrect": false},
+      {"Text": "you", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "She ___ her keys at home yesterday.",
-    "Explanation": "کلمهٔ yesterday به گذشته اشاره می‌کنه. گذشتهٔ leave می‌شه left و «left her keys» اینجا یعنی «کلیدهاش رو جا گذاشت».",
+    "Question": "Can I use your phone? Yes, you ___.",
+    "Explanation": "سؤال با «Can I» برای اجازه گرفتنه. برای اجازه دادن می‌گیم «Yes, you can».",
     "Options": [
-      {"Text": "to leave", "IsCorrect": false},
-      {"Text": "leave", "IsCorrect": false},
-      {"Text": "leaves", "IsCorrect": false},
-      {"Text": "left", "IsCorrect": true}
+      {"Text": "can", "IsCorrect": true},
+      {"Text": "did", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "key",
-    "Explanation": "کلمهٔ key یعنی «کلید». «my keys» یعنی «کلیدهام».",
+    "Question": "find",
+    "Explanation": "فعل find یعنی «پیدا کردن». «I can’t find my phone» یعنی «نمی‌تونم تلفنم رو پیدا کنم».",
     "Options": [
-      {"Text": "در", "IsCorrect": false},
-      {"Text": "تولد", "IsCorrect": false},
-      {"Text": "کلید", "IsCorrect": true},
-      {"Text": "دوربین", "IsCorrect": false}
+      {"Text": "پیدا کردن", "IsCorrect": true},
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "خوابیدن", "IsCorrect": false},
+      {"Text": "شروع شدن", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "My keys ___ on the kitchen table.",
-    "Explanation": "کلمهٔ keys یعنی «کلیدها» و جمعه. برای همین باهاش از are استفاده می‌کنیم.",
+    "Question": "When did you last ___ it?",
+    "Explanation": "کلمهٔ did نشون می‌ده سؤال دربارهٔ گذشته‌ست. برای همین به جای saw شکل سادهٔ see رو میاریم.",
     "Options": [
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "be", "IsCorrect": false}
+      {"Text": "saw", "IsCorrect": false},
+      {"Text": "see", "IsCorrect": true},
+      {"Text": "sees", "IsCorrect": false},
+      {"Text": "to see", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Does your mom ___ a key?",
-    "Explanation": "وقتی سؤال با Does شروع می‌شه، فعل اصلی به شکل ساده میاد. اینجا به جای has می‌گیم have.",
+    "Question": "She can’t ___ her phone.",
+    "Explanation": "بعد از can’t شکل سادهٔ فعل میاد، حتی با she. پس می‌گیم «She can’t find».",
     "Options": [
-      {"Text": "to have", "IsCorrect": false},
-      {"Text": "have", "IsCorrect": true},
-      {"Text": "had", "IsCorrect": false},
+      {"Text": "to find", "IsCorrect": false},
+      {"Text": "finds", "IsCorrect": false},
+      {"Text": "find", "IsCorrect": true},
       {"Text": "has", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Can you ___ me?",
+    "Explanation": "برای درخواست کمک، بعد از «Can you» شکل سادهٔ help رو میاریم.",
+    "Options": [
+      {"Text": "helped", "IsCorrect": false},
+      {"Text": "to help", "IsCorrect": false},
+      {"Text": "helps", "IsCorrect": false},
+      {"Text": "help", "IsCorrect": true}
     ]
   }
 ]

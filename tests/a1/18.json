@@ -1,112 +1,112 @@
 [
   {
-    "Type": 2,
-    "Question": "house",
-    "Explanation": "کلمهٔ house یعنی «خانه». «at my house» یعنی «توی خونهٔ من».",
+    "Type": 3,
+    "Question": "Mia has a sister. ___ sister is a teacher.",
+    "Explanation": "برای گفتن «خواهر میا» می‌تونیم به جای اسم میا از Her استفاده کنیم و بگیم «Her sister».",
     "Options": [
-      {"Text": "تولد", "IsCorrect": false},
-      {"Text": "خانه", "IsCorrect": true},
-      {"Text": "اشتباه", "IsCorrect": false},
-      {"Text": "پنجره", "IsCorrect": false}
+      {"Text": "It", "IsCorrect": false},
+      {"Text": "Her", "IsCorrect": true},
+      {"Text": "She", "IsCorrect": false},
+      {"Text": "We", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "The books are for the children. They’re the ___ books.",
-    "Explanation": "کلمهٔ children خودش جمعه و آخرش s نداره. برای نشون دادن مالکیت به آخرش ’s اضافه می‌کنیم و می‌گیم «children’s books».",
+    "Question": "We ___ at the party last night.",
+    "Explanation": "عبارت «last night» به گذشته اشاره می‌کنه. برای we شکل گذشتهٔ are می‌شه were.",
     "Options": [
-      {"Text": "childrens", "IsCorrect": false},
-      {"Text": "childrens’", "IsCorrect": false},
-      {"Text": "children’s", "IsCorrect": true},
-      {"Text": "children", "IsCorrect": false}
+      {"Text": "were", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "was", "IsCorrect": false},
+      {"Text": "did", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "pencil",
-    "Explanation": "کلمهٔ pencil یعنی «مداد». اگه خودکار بخوای، می‌گی pen.",
+    "Question": "door",
+    "Explanation": "کلمهٔ door یعنی «دَر». «Open the door» یعنی «در رو باز کن».",
     "Options": [
-      {"Text": "کتاب", "IsCorrect": false},
-      {"Text": "پنجره", "IsCorrect": false},
-      {"Text": "میز تحریر", "IsCorrect": false},
-      {"Text": "مداد", "IsCorrect": true}
+      {"Text": "باغچه", "IsCorrect": false},
+      {"Text": "کافه", "IsCorrect": false},
+      {"Text": "در", "IsCorrect": true},
+      {"Text": "معلم", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "desk",
+    "Explanation": "میزی که پشتش می‌شینی و درس می‌خونی یا کار می‌کنی، desk یا «میز تحریر»ه.",
+    "Options": [
+      {"Text": "ساعت", "IsCorrect": false},
+      {"Text": "اسم", "IsCorrect": false},
+      {"Text": "میز تحریر", "IsCorrect": true},
+      {"Text": "کتاب", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "زمان",
+    "Explanation": "کلمهٔ time یعنی «زمان» یا «وقت». «I don’t have time» یعنی «وقت ندارم».",
+    "Options": [
+      {"Text": "time", "IsCorrect": true},
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "teacher", "IsCorrect": false},
+      {"Text": "umbrella", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I won’t ___ late for dinner.",
-    "Explanation": "کلمهٔ won’t کوتاه‌شدهٔ will not هست. بعدش شکل سادهٔ فعل میاد، پس می‌گیم «won’t be late».",
+    "Question": "___ boxes are for Sara.",
+    "Explanation": "کلمهٔ boxes جمعه. برای اشاره به چند جعبهٔ نزدیک می‌گیم «These boxes» یعنی «این جعبه‌ها».",
+    "Options": [
+      {"Text": "It", "IsCorrect": false},
+      {"Text": "These", "IsCorrect": true},
+      {"Text": "That", "IsCorrect": false},
+      {"Text": "This", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "دوربین",
+    "Explanation": "وسیله‌ای که باهاش عکس می‌گیری camera یا «دوربین»ه. خود عکس می‌شه photo.",
+    "Options": [
+      {"Text": "window", "IsCorrect": false},
+      {"Text": "mistake", "IsCorrect": false},
+      {"Text": "camera", "IsCorrect": true},
+      {"Text": "garden", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Will you come tonight? Yes, I ___.",
+    "Explanation": "سؤال با Will شروع شده، پس توی جواب کوتاه مثبت می‌گیم «Yes, I will».",
     "Options": [
       {"Text": "was", "IsCorrect": false},
       {"Text": "am", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": true},
-      {"Text": "to be", "IsCorrect": false}
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "will", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "___ do you live? On Park Street.",
-    "Explanation": "جواب «On Park Street» یه مکانه. برای پرسیدن «کجا؟» از Where استفاده می‌کنیم.",
+    "Question": "I’ll ___ you after work.",
+    "Explanation": "شکل کامل I’ll می‌شه I will. بعد از will شکل سادهٔ call میاد.",
     "Options": [
-      {"Text": "Who", "IsCorrect": false},
-      {"Text": "Why", "IsCorrect": false},
-      {"Text": "Where", "IsCorrect": true},
-      {"Text": "When", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "library",
-    "Explanation": "به جایی که ازش کتاب امانت می‌گیری می‌گیم library یعنی «کتابخانه».",
-    "Options": [
-      {"Text": "شغل", "IsCorrect": false},
-      {"Text": "کافه", "IsCorrect": false},
-      {"Text": "ساعت", "IsCorrect": false},
-      {"Text": "کتابخانه", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Mia has a house. We’re at ___ house.",
-    "Explanation": "خونه مال میاست. برای نشون دادن مالکیت، به آخر اسم Mia علامت ’s اضافه می‌کنیم و می‌گیم «Mia’s house».",
-    "Options": [
-      {"Text": "Mia is", "IsCorrect": false},
-      {"Text": "Mia’s", "IsCorrect": true},
-      {"Text": "Mias", "IsCorrect": false},
-      {"Text": "Mia", "IsCorrect": false}
+      {"Text": "call", "IsCorrect": true},
+      {"Text": "called", "IsCorrect": false},
+      {"Text": "to call", "IsCorrect": false},
+      {"Text": "calls", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "شام",
-    "Explanation": "به وعدهٔ غذایی شب می‌گیم dinner. «after dinner» یعنی «بعد از شام».",
+    "Question": "خواهر",
+    "Explanation": "کلمهٔ sister یعنی «خواهر». «my sister» یعنی «خواهرم».",
     "Options": [
-      {"Text": "dinner", "IsCorrect": true},
-      {"Text": "umbrella", "IsCorrect": false},
-      {"Text": "pen", "IsCorrect": false},
-      {"Text": "teacher", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "در",
-    "Explanation": "کلمهٔ door یعنی «دَر». «Open the door» یعنی «در رو باز کن».",
-    "Options": [
-      {"Text": "window", "IsCorrect": false},
-      {"Text": "doctor", "IsCorrect": false},
-      {"Text": "bag", "IsCorrect": false},
-      {"Text": "door", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Those ___ my English books.",
-    "Explanation": "کلمهٔ Those یعنی «اون‌ها» و به چند کتاب اشاره می‌کنه، پس باهاش are میاد.",
-    "Options": [
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": false}
+      {"Text": "table", "IsCorrect": false},
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "job", "IsCorrect": false},
+      {"Text": "sister", "IsCorrect": true}
     ]
   }
 ]

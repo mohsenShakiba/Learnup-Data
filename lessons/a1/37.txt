@@ -1,35 +1,33 @@
-Dinner on Saturday
+A Weekend Trip
 
-سارا می‌خواد شنبه‌شب چند تا از دوستاش رو برای شام دعوت کنه خونه‌ش.
+سَم و میا برای آخر هفته برنامه‌ی سفر دارن و سَم از الکس می‌خواد باهاشون بیاد.
 
-A: Alex, do you like cooking?
-B: I love cooking! Why?
-A: I’m having some friends over for dinner on Saturday.
-B: That sounds nice. What are you going to make?
-A: Well, I hate cooking.
-B: I know.
-A: But everyone loves your cooking.
-B: Wait. Do you want me to cook for everyone?
-A: Of course not! Just come over for dinner.
-B: OK, I’ll come.
-A: Great! Come early. You’re making the chicken.
-B: What?!
-A: And the salad!
+A: Alex, Mia and I are going to take a short trip this weekend. Want to come?
+B: Maybe. Where are you going?
+A: To a small town just north of here.
+B: Are you going to drive?
+A: No, we’re going to take the train. It’s only an hour.
+B: What are you going to do there?
+A: We’re going to visit the gardens and take a boat ride on the river.
+B: And where are we going to eat?
+A: There’s a restaurant by the river. You can see the mountains from there.
+B: Great! I’ll come.
+A: Are you looking at photos of the town?
+B: No, I’m looking at the menu!
 
-A: الکس، آشپزی کردن رو دوست داری؟
-B: عاشق آشپزی‌ام! چطور مگه؟
-A: شنبه‌شب چند تا از دوستام برای شام میان خونه‌م.
-B: چه خوب! چی می‌خوای درست کنی؟
-A: خب، من از آشپزی متنفرم.
-B: می‌دونم.
-A: ولی همه عاشق آشپزیتن!
-B: صبر کن ببینم. می‌خوای من برای همه غذا درست کنم؟
-A: معلومه که نه! فقط برای شام بیا خونه‌م.
-B: باشه، میام.
-A: عالیه! زود بیا. مرغ رو تو درست می‌کنی.
-B: چی؟!
-A: سالاد رو هم همین‌طور!
+A: الکس، من و میا قراره این آخر هفته بریم یه سفر کوتاه. تو هم میای؟
+B: شاید. کجا می‌رین؟
+A: یه شهر کوچیک، یه کم شمال‌تر از اینجا.
+B: قراره با ماشین برین؟
+A: نه، قراره با قطار بریم. فقط یه ساعت راهه.
+B: اونجا قراره چی کار کنین؟
+A: قراره بریم باغ‌ها رو ببینیم و بعدش هم روی رودخونه قایق‌سواری کنیم.
+B: خب، کجا قراره غذا بخوریم؟
+A: کنار رودخونه یه رستوران هست. از اونجا می‌تونی کوه‌ها رو ببینی.
+B: عالیه! منم میام.
+A: داری عکس‌های شهر رو نگاه می‌کنی؟
+B: نه، دارم منوی رستوران رو نگاه می‌کنم!
 
-Vocabulary: chicken, cooking, everyone
-Core Vocabs: like, love, hate, enjoy, Have someone over, meal, everybody, cook, cooking, make, chicken, rice, egg, butter
-Speakers: A=Sara, B=Alex
+Vocabulary: boat, drive, menu, north, ride, town, train, trip, visit
+Core Vocabs: trip, town, city, country, map, north, south, east, west, drive, train, boat, ride, mile, fast, slow, visit, museum, island
+Speakers: A=Sam, B=Alex

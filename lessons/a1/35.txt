@@ -1,37 +1,33 @@
-A Boring Party
+Beach Weather
 
-سارا و دوستش میا با هم رفتن یه مهمونی، ولی خیلی بهشون خوش نمی‌گذره.
+سارا و سَم تلفنی درباره‌ی هوای شهرهاشون حرف می‌زنن.
 
-A: Mia, do you know anyone here?
-B: Just my boyfriend and his friends.
-A: Where’s your boyfriend?
-B: He’s standing by the door.
-A: Who’s that boy he’s talking to?
-B: That’s his best friend.
-A: They’re having fun.
-B: What about you?
-A: Well, I’m a little bored.
-B: Me too. This party is so boring.
-A: Do you want to go back to my place?
-B: And watch a movie?
-A: Yes! We can get some pizza, too.
-B: That sounds much better! Let me tell my boyfriend.
+A: Sam, how’s the weather?
+B: It’s snowing here!
+A: Are you cold?
+B: A little. How’s the weather in your city?
+A: It’s nice and warm! I’m wearing shorts and a T-shirt.
+B: Shorts? I’m wearing two sweaters and a coat!
+A: I’m going for a walk on the beach this afternoon.
+B: I miss the beach so much!
+A: And then I’ll go for a swim.
+B: Sara, please!
+A: What?
+B: Can we talk about something else?
 
-A: میا، اینجا کسی رو می‌شناسی؟
-B: فقط دوست‌پسرم و دوستاش رو.
-A: دوست‌پسرت کجاست؟
-B: دم در وایساده.
-A: اون پسری که داره باهاش حرف می‌زنه کیه؟
-B: صمیمی‌ترین دوستشه.
-A: داره بهشون خوش می‌گذره.
-B: به تو چی؟
-A: خب، من یه کم حوصله‌م سر رفته.
-B: منم همین‌طور. این مهمونی خیلی حوصله‌سربره.
-A: می‌خوای برگردیم خونه‌ی من؟
-B: و فیلم ببینیم؟
-A: آره! می‌تونیم پیتزا هم بگیریم.
-B: این که خیلی بهتره! بذار به دوست‌پسرم بگم.
+A: سَم، هوا چطوره؟
+B: اینجا داره برف میاد!
+A: سردته؟
+B: یه کم. هوای شهر شما چطوره؟
+A: هوا خیلی خوب و گرمه! من شلوارک و تی‌شرت پوشیدم.
+B: شلوارک؟ من دو تا پلیور و یه پالتو پوشیدم!
+A: امروز بعدازظهر می‌رم لب ساحل قدم بزنم.
+B: خیلی دلم برای ساحل تنگ شده!
+A: بعدشم می‌رم شنا.
+B: سارا، تو رو خدا!
+A: چیه؟
+B: می‌شه درباره‌ی یه چیز دیگه حرف بزنیم؟
 
-Vocabulary: anyone, best, bored, boring, boy, boyfriend, by, friend, fun, he, place, stand, tell
-Core Vocabs: friend, best, friendly, boyfriend, girlfriend, anyone, everyone, nobody, bored, excited, fun, boring, interesting, stand, by, My place
-Speakers: A=Sara, B=Mia
+Vocabulary: afternoon, beach, city, coat, shorts, snow, swim, t-shirt, talk, walk, warm, weather
+Core Vocabs: weather, sun, snow, spring, summer, fall, winter, cold, cool, warm, hot, shorts, beach, sea, walk, swim, swimming, pool
+Speakers: A=Sara, B=Sam

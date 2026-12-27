@@ -1,21 +1,25 @@
-Clothes in the Rain
+Outside Without a Key
 
-بارون گرفته و میا می‌ترسه دامن بنفشش خیس بشه.
+یکی از دوستای سَم پشت در مونده و بهش زنگ می‌زنه.
 
-A: Mia, it’s raining! Your clothes are getting wet.
-B: Oh no! Can you bring them in?
-A: Yes. Where should I put these shirts?
-B: On the chair, please. Is my purple skirt wet, too?
-A: No, it’s dry. I brought it in this morning.
-B: Oh, good! I want to wear it to the party tonight.
+A: Sam, are you home? I can’t get into my house.
+B: What happened?
+A: I left my keys on the kitchen table. I can see them through the window!
+B: Does your mom have a key?
+A: Yes, but she’s at work until nine.
+B: It’s cold outside. Do you want to wait at my house?
+A: Yes, please. I’m really cold.
+B: I’ll make you a cup of tea.
 
-A: میا، داره بارون میاد! لباس‌هات دارن خیس می‌شن.
-B: وای! می‌تونی بیاریشون تو؟
-A: آره. این پیراهن‌ها رو کجا بذارم؟
-B: لطفاً بذارشون روی صندلی. دامن بنفشم هم خیس شده؟
-A: نه، خشکه. امروز صبح آوردمش تو.
-B: آخیش! می‌خوام برای مهمونی امشب بپوشمش.
+A: سَم، خونه‌ای؟ نمی‌تونم برم توی خونه‌مون.
+B: چی شده؟
+A: کلیدام رو روی میز آشپزخونه جا گذاشتم. از پشت پنجره می‌بینمشون!
+B: مامانت کلید داره؟
+A: آره، ولی تا ساعت نُه سر کاره.
+B: بیرون سرده. می‌خوای بیای خونه‌ی من منتظر بمونی؟
+A: آره، ممنون. خیلی سردمه.
+B: برات یه فنجون چای درست می‌کنم.
 
-Vocabulary: chair, clothes, dry, good, purple, put, rain, shirt, skirt, these, wear, wet
-Core Vocabs: clothes, wear, put, chair, shirt, t-shirt, sweater, pants, jeans, skirt, dress, jacket, coat, hat, boot, rain, wet, dry
-Speakers: A=Sam, B=Mia
+Vocabulary: cup, happen, into, key, kitchen, mom, outside, tea, them, through, wait
+Core Vocabs: happen, key, get, kitchen, in, out, inside, outside, into, through, mom, dad, wait
+Speakers: A=Mia, B=Sam
