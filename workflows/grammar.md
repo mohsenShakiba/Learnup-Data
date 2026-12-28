@@ -12,10 +12,15 @@
 
 Use one UTF-8 file per topic in `grammars/<level>/`. Prefix a short lowercase topic with the zero-padded lesson number or `zz-`. A1 allows at most one new topic per conversation. Higher levels allow multiple topics per conversation.
 
-1. Check [scope](#determine-a-lessons-grammar-scope) and confirm the conversation uses the pattern. Reuse lines only when clear alone or with context you supply. Without context, prefer *Does the plant need a lot of water?* over *Does it need a lot of water?*
-2. Start [A1 lessons](#a1-markdown) with a short Persian rule. [A2 and higher](#learnup-json) may start with an example.
-3. Give each use a short Persian heading. Show changes in subject, word order or meaning. Cover essential forms, exceptions and short answers. Omit repetition, quizzes and practice prompts.
-4. Pair natural American English examples with contextual Persian translations. Group useful contrasts. Give unrelated examples and each dialogue turn separate cards.
+Apply these five rules when writing or revising a lesson.
+
+1. **Avoid overlap.** Give each use of a pattern one main lesson. Later lessons can reuse it or contrast it with a new use. Explain only what changes.
+2. **Check for gaps.** Compare the conversations with the level’s [grammar scope](#determine-a-lessons-grammar-scope). Make sure every pattern learners need to produce is taught by its first required use. Cover essential forms, exceptions and short answers where relevant.
+3. **Match the conversation.** For each assigned topic, find a line in the introducing conversation that naturally uses the pattern in the meaning taught. If none fits, revise the dialogue or the assignment.
+4. **Make the lesson stand alone.** Explain when and how to use the pattern in everyday situations. Learners should understand the rule and examples without reading the conversation or knowing its characters. Supply any needed context in the lesson. For example, write *Does the plant need a lot of water?* if the reader has no way to know what *it* refers to.
+5. **Keep it concise.** Use enough examples to show changes in form, word order or meaning. Cut sections and examples that add nothing new. Leave out quizzes and practice prompts.
+
+Start [A1 lessons](#a1-markdown) with a short Persian rule. [A2 and higher](#learnup-json) may start with an example. Give each use a short Persian heading. Pair natural American English examples with contextual Persian translations. Group useful contrasts. Give unrelated examples and each dialogue turn separate cards.
 
 ### Tone and closing reminders for A1 grammar
 
@@ -78,7 +83,8 @@ When migrating levels, retain originals until you verify generated payloads agai
 
 ## Review the grammar file
 
-- Check each example against its translation and the level vocabulary. Read A1 without the conversation. Can learners tell when and how to use the pattern in another situation?
+- Check the [five writing rules](#writing-a-grammar-lesson) against the surrounding lessons and the introducing conversation. Then set the conversation aside. Can learners tell when and how to use the pattern in a different situation?
+- Check each example against its translation and the level vocabulary.
 - To move a topic, rename it and check affected lessons for early uses and broken links.
 - After any change, run `python3 scripts/import_grammars.py grammars --check` from the repository root. This validates without publishing. Checks and imports regenerate `<level>_grammar_to_lessons.csv` from `name` and the filename prefix (`zz-` leaves `conversation_id` blank). Never edit exports manually.
 - Before publishing, preview translation order, full and short forms, and separate turns on a narrow screen. Preserve existing lesson links and verify saved updates.

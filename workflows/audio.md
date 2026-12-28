@@ -1,105 +1,56 @@
 # Lesson audio with ElevenLabs
 
-Run the [generator](../scripts/generate_audio.py) from the project root. Use
-ElevenLabs exclusively for course audio. If the API is unavailable, keep any
-existing recording and report the error.
+Use ElevenLabs exclusively. If unavailable, keep existing recordings and report the error. Run commands from the project root.
 
 ## Set up
 
-If the project already has `.venv-audio`, use that environment. Otherwise,
-create it with Python 3.12 and install the audio processing tools.
+Reuse `.venv-audio` or create it with Python 3.12. Install missing dependencies, including psycopg for publishing.
 
 ```sh
 python3.12 -m venv .venv-audio
 .venv-audio/bin/python -m pip install -r scripts/requirements-audio.txt
 ```
 
-Set `ELEVENLABS_API_KEY` in the environment or put the key on one line in
-`~/.elevenlabs-api-key`. Keep credentials outside the repository.
+Keep credentials outside the repository. Set `ELEVENLABS_API_KEY` or store the key on one line in `~/.elevenlabs-api-key`.
 
 ## Generate a lesson
 
+Check [speaker assignments](characters.md). Lessons with `Core Vocabs:` require a final `Speakers:` line naming two distinct characters. Legacy lessons without either line default to A=Sam and B=Sara.
+
 ```sh
-.venv-audio/bin/python scripts/generate_audio.py --level a1 --lessons 1-5
+.venv-audio/bin/python scripts/generate_audio.py --level a1 --lessons 1-5 --dry-run
 ```
 
-Use `--lessons 1` for a single lesson or `--lessons 1,4` for selected lessons.
-The script accepts both `1.txt` and `01_meeting_someone_new.txt` and stops
-if two files share an ID. Add `--dry-run` to check file selection and A/B
-assignments without generating audio. The script skips unchanged lessons.
+Preview file selection and voices for free. Remove `--dry-run` to generate. The [generator](../scripts/generate_audio.py) accepts single IDs, ranges and combinations like `1,3-5`. It recognizes `1.txt` and `01_title.txt`, rejects duplicate IDs and skips unchanged lessons.
 
-Follow [Characters and voices](characters.md) before recording. The generator
-reads the final `Speakers:` line in each lesson, such as `Speakers: A=Mia, B=Sam`
-in [A1/7](../lessons/a1/7.txt). Lessons with `Core Vocabs:` require two distinct
-characters. Older lessons without either line retain the Sam and Sara voices.
+**Each new take can cost credits.** One [ElevenLabs request](https://elevenlabs.io/docs/api-reference/text-to-dialogue/convert-with-timestamps) sends only English dialogue, voice IDs and synthesis settings.
 
-Each generation sends only the English dialogue, voice IDs and synthesis
-settings to the [ElevenLabs dialogue API](https://elevenlabs.io/docs/api-reference/text-to-dialogue/convert-with-timestamps).
-Each new take uses one request and can consume paid credits.
+Keep the Git-ignored `audio/.elevenlabs/` cache for approved audio, timing and hand-timed pauses. English lines, voices, model and sample rate identify a take. Each `--output` directory has its own cache.
 
-The original audio and timing data are cached in `audio/.elevenlabs/` and
-excluded from Git. The cache is keyed by the English lines, voices, model,
-and sample rate. Keep the cache to reproduce approved recordings, including
-any hand-timed pauses. A different `--output`
-directory has its own cache.
-
-- Use `--reprocess` to rebuild from the cache offline. A missing take stops
-  the run before any API request.
-- Use `--force` to request a new paid take and replace the cached one.
+- `--reprocess` rebuilds offline. A missing take stops the run without an API request.
+- `--force` orders a new paid take and replaces the cached one.
 
 ## Review the recording
 
-Each lesson has its own folder, such as `audio/a1/1/`. Play `conversation.mp3`
-for the whole dialogue or `01.mp3`, `02.mp3`, and so on for individual turns.
-The `turns` array in `metadata.json` stores each speaker, voice ID, English
-text, clip filename, and start and end times in milliseconds in the full
-recording. The generator uses 90% speaking speed with pitch preserved.
-It looks for quiet intervals near sentence and speaker boundaries. It aims
-for about 460 ms between sentences within a turn, 920 ms between speakers,
-and 1,040 ms after a question directed to the other speaker. It leaves
-connected phrases intact when there is no clean place to pause.
+In `audio/<level>/<lesson>/`, play `conversation.mp3` and numbered turns (`01.mp3`, `02.mp3`, …). Check names, questions, contractions and word endings. In `metadata.json`, the `turns` array records speaker, voice ID, English text, filename and start/end milliseconds in the full recording.
 
-Listen for clear names, questions, contractions, and complete word endings.
+Speed is 90% with pitch preserved. At quiet boundaries, target 460 ms between sentences, 920 ms between speakers and 1,040 ms after a question to the other speaker. Keep connected phrases intact when no clean pause exists.
 
-## Publish existing recordings to Learnup
+## Publish existing recordings to LearnUp
 
-Run these commands from the Language project. The audio environment needs the
-dependencies in `scripts/requirements-audio.txt`, including psycopg. The command
-uses the existing Learnup API deployment key and pinned host key in
-`~/.ssh/learnup-test/` and the `learnup_remote` login in `~/.pgpass`.
+Lessons must already exist. Use the deployment and pinned host keys in `~/.ssh/learnup-test/` and the `learnup_remote` login in `~/.pgpass`. Use the same ID syntax as generation.
 
 ```sh
-.venv-audio/bin/python -m pip install -r scripts/requirements-audio.txt
 ./deploy-audio a1 1-5 --dry-run
 ./deploy-audio a1 1-5
 ```
 
-The dry run checks the recording’s voice IDs against the local cast, verifies
-the files and metadata, and checks the ordered English turns and speakers in
-PostgreSQL. Use `1` for a single lesson or
-`1,3-5` for a selection. Each lesson must already exist in the course.
-Publishing uses existing MP3s and consumes no ElevenLabs credits.
+The preview validates files and metadata, matches voice IDs to the local cast and compares ordered English turns and speakers with PostgreSQL.
 
-The receiver compares SHA-256 checksums and requests only changed or missing
-files. It verifies the upload before replacing files and publishes
-`metadata.json` last. Only the full MP3, the numbered MP3s and the metadata
-are included. The generator cache stays local. Once the receiver confirms the
-installed checksums, the command sets the conversation's `VoiceId` to its
-folder (for example `audio/a1/1`) and sets the voiced flag. Repeating the
-command after an interruption is safe. Audio updates need no application restart.
+Publishing uses existing MP3s without credits. The [receiver](../scripts/receive_audio.py) compares SHA-256 checksums, requests only missing or changed files, verifies uploads before replacement and installs `metadata.json` last. Only full and numbered MP3s and metadata transfer. Once installed checksums match, deployment sets `VoiceId` to the folder (e.g. `audio/a1/1`) and marks the conversation voiced. Retry safely after interruptions. No restart is needed.
 
 ### Test server configuration
 
-The API service in `/etc/learnup/compose.yaml` mounts
-`/srv/learnup/audio:/files/audio:ro` alongside the existing writable
-`/opt/learnup/files:/files` mount. The host audio directory belongs to
-`learnup-api`. The root-owned executable `/usr/local/lib/learnup/receive-audio`
-is a copy of [the receiver](../scripts/receive_audio.py). The existing forced
-SSH command `/usr/local/lib/learnup/receive` dispatches the exact command
-`audio` to this executable for the API account only. Keep that dispatch when
-updating the server's release scripts.
-
-The player reads `metadata.json` for turn boundaries in milliseconds.
-Play and skip use `conversation.mp3`. Tapping a line plays its numbered clip.
-A deployed file can be checked through the Learnup tunnel at
-`/rest/Mobile/Files/audio/a1/1/metadata.json`.
+- In `/etc/learnup/compose.yaml`, keep the API mounts `/srv/learnup/audio:/files/audio:ro` and writable `/opt/learnup/files:/files`. The host audio directory belongs to `learnup-api`.
+- Keep the root-owned receiver executable at `/usr/local/lib/learnup/receive-audio`. Preserve the forced SSH dispatcher `/usr/local/lib/learnup/receive` for the exact command `audio` on the API account only.
+- Check `/rest/Mobile/Files/audio/a1/1/metadata.json` through the LearnUp tunnel. The player uses its turn boundaries for full-track playback and skipping. Tapping a line plays its numbered clip.

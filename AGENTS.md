@@ -4,7 +4,7 @@ Prefer American English when writing or revising course materials. Use American 
 
 # A1 conversations
 
-For A1 conversation reviews and revisions, follow the [A1 conversation workflow](workflows/a1_conversations.md). If the user asks to continue, find the next lesson from the current files.
+For A1 conversation reviews and revisions, follow the [A1 conversation workflow](workflows/revision.md). If the user asks to continue, find the next lesson from the current files.
 
 # Grammar lessons
 

@@ -1,112 +1,68 @@
-# Vocabulary Tracking Workflow
+# Vocabulary tracking
 
-## Files
+## Vocabulary selection
 
-| File | Purpose |
+Each level can use its own and lower-level vocabulary. Count only **first uses** from `vocabs/<level>.csv` in that level’s English dialogue. A1 has no minimum. A2–C2 require **at least 10 distinct new lemmas per conversation**.
+
+- Read only `lessons/<level>/*.txt` files starting with a numeric ID, in number order. Both `6.txt` and `06_title.txt` mean lesson 6. Ignore `_` drafts. Earlier dialogue counts even when its `Vocabulary:` line missed a word.
+- Count each eligible dictionary form once, including listed function words. Normalize *starts → start*, *books → book* and *don’t → do + not*. Exclude titles, summaries, translations, labels, names, countries, punctuation and vocabulary lists.
+- Check meaning and [grammar](grammar.md#determine-a-lessons-grammar-scope) separately. Replace unavailable words or add and classify them in the appropriate CSV. Track the 500 words in [b2_hard.csv](../vocabs/b2_hard.csv) at C1.
+- Choose [natural wording](dialog.md#natural-dialogue-workflow). Drop forced targets. Expand a relevant part of the scene if needed. Never pad the dialogue or dictionary to reach a count.
+
+### B1 word forms
+
+Use [reviewed aliases and exceptions](../vocabs/b1_word_forms.json). The earliest form earns the credit, including participial adjectives.
+
+| Case | Rule |
 | --- | --- |
-| `vocabs/a1.csv` | Canonical permitted A1 lemmas. |
-| `lessons/a1_used_vocabs.csv` | A1 lemmas introduced anywhere in A1 conversations. |
-| `lessons/a1_missing_vocabs.csv` | A1 lemmas not introduced yet. |
-| `vocabs/a2.csv` | Canonical permitted A2 lemmas. |
-| `lessons/a2_used_vocabs.csv` | A2 lemmas introduced anywhere in A2 conversations. |
-| `lessons/a2_missing_vocabs.csv` | A2 lemmas not introduced yet. |
-| `vocabs/b1.csv` | Canonical permitted B1 lemmas; A1 and A2 vocabulary is also permitted. |
-| `vocabs/b1_word_forms.json` | B1 form aliases and reviewed exceptions for unique-word counting. |
-| `lessons/b1_used_vocabs.csv` | B1 lemmas introduced anywhere in B1 conversations. |
-| `lessons/b1_missing_vocabs.csv` | B1 lemmas not introduced yet. |
-| `vocabs/b2.csv` | Canonical permitted B2 lemmas; A1, A2, and B1 vocabulary is also permitted. |
-| `vocabs/b2_hard.csv` | Record of the 500 lemmas moved from B2 to C1. Track them in C1. |
-| `lessons/b2_used_vocabs.csv` | B2 lemmas introduced anywhere in B2 conversations. |
-| `lessons/b2_missing_vocabs.csv` | B2 lemmas not introduced yet. |
-| `vocabs/c1.csv` | Canonical permitted C1 lemmas; A1, A2, B1, and B2 vocabulary is also permitted. |
-| `lessons/c1_used_vocabs.csv` | C1 lemmas introduced anywhere in C1 conversations. |
-| `lessons/c1_missing_vocabs.csv` | C1 lemmas not introduced yet. |
-| `vocabs/c2.csv` | Canonical C2 lemmas. C2 lessons also have access to A1 through C1 vocabulary. |
-| `lessons/c2_used_vocabs.csv` | C2 lemmas introduced in active C2 conversations. |
-| `lessons/c2_missing_vocabs.csv` | C2 lemmas not introduced yet. |
-| `lessons/need_attention.csv` | Conversation words not covered by the intended vocabulary lists. |
+| Inflections | Count *annoy*, *annoyed* and *annoying* once. Credit *qualified* to *qualify*. |
+| Earlier or later base | *Fixed → fix* and *relaxed → relax* earn no new B1 credit. For a higher-level base, retain the B1 representative (*disappointed → disappointing*). |
+| Distinct words | Keep *breath/breathe*, *responsible/responsibility*, adjectives and their *-ly* adverbs separate. Distinguish *goods/good*, *indoors/indoor* and *IT/it*. |
+| Irregular forms | Use reviewed mappings like *frozen → freeze*. Review others manually. Never infer by stripping letters or automatically credit *bought* to *buy*. |
+
+## After editing lessons
+
+1. Verify first uses in dialogue. Record A1’s actual count and check the A2–C2 minimum. List only new lemmas in `Vocabulary:`. If credit moves or forms merge, correct all affected lessons, including earlier ones. Keep valid dialogue forms. Replace lost credits where needed for the A2–C2 minimum.
+2. Update [trackers](#tracker-rules) only if level coverage changes. Add unresolved words to [need_attention.csv](../lessons/need_attention.csv) and remove resolved ones.
+3. From the project root, check each edited file with all allowed levels from A1 through the target, comma-separated. For example, run `python3 scripts/level_check.py lessons/b1/01_water_under_the_sink.txt a1,a2,b1`.
+4. Inspect above-level and unlisted words, inflections and split contractions. Check titles, first uses, counts, [grammar](grammar.md#determine-a-lessons-grammar-scope) and [dialogue](dialog.md) separately.
+
+## Tracker rules
+
+Each canonical lemma belongs in exactly one of its level’s two trackers under `lessons/`.
+
+- `<level>_used_vocabs.csv` lists lemmas used anywhere in active dialogue at that level, alphabetically.
+- `<level>_missing_vocabs.csv` keeps the remaining lemmas in source order. Return a removed word only after its last active use disappears.
+
+Validate coverage, uniqueness and order from the project root. Verify first uses against dialogue separately.
+
+```sh
+python3 - <<'PY'
+import csv
+def lemmas(path):
+    with open(path, encoding="utf-8-sig") as source:
+        return [row["lemma"] for row in csv.DictReader(source)]
+
+for level in "a1 a2 b1 b2 c1 c2".split():
+    source = lemmas(f"vocabs/{level}.csv")
+    used = lemmas(f"lessons/{level}_used_vocabs.csv")
+    missing = lemmas(f"lessons/{level}_missing_vocabs.csv")
+    assert len(source) == len(set(source)), (level, "duplicate source lemma")
+    seen = set(used)
+    assert used == sorted(seen) and seen <= set(source), (level, "used")
+    assert missing == [word for word in source if word not in seen], (level, "missing")
+PY
+```
 
 ## Lesson vocabulary order
 
-The lesson displays the comma-separated entries in `Core Vocabs:` in file order.
-If the lesson has no core list, it uses `Vocabulary:`. Keep expressions such as
-*nice to meet you* together. Each entry has its own one-based `LessonVocab.Order`
-within the lesson, even when other lessons use the same word.
+LearnUp displays comma-separated `Core Vocabs:` in file order, falling back to `Vocabulary:`. Keep expressions together. Each lesson’s `LessonVocab.Order` starts at 1.
 
-After reordering an existing lesson, run the [sync script](../scripts/sync_lesson_vocab_order.py)
-with Python 3 and psycopg 3. Set `DATABASE_URL` or use PostgreSQL's standard
-connection environment variables and `~/.pgpass`. The database needs the
-`AddLessonVocabOrder` migration. Preview the changes first, then apply them.
+After reordering existing lessons, preview the [sync](../scripts/sync_lesson_vocab_order.py), then apply. Use Python 3, psycopg 3, the `AddLessonVocabOrder` migration and either `DATABASE_URL` or standard PostgreSQL variables with `~/.pgpass`.
 
 ```sh
 python3 scripts/sync_lesson_vocab_order.py a1 1-5
 python3 scripts/sync_lesson_vocab_order.py a1 1-5 --apply
 ```
 
-The script checks every selected lesson title and vocabulary list before writing.
-It updates only positions and rolls back the batch if verification fails.
-
-## Vocabulary Selection
-
-- A1 conversations have **no minimum** number of new words. A2–C2 conversations must introduce **at least 10 distinct new lemmas** each. At every level, count only words from the level's canonical CSV that occur in the dialogue.
-- Each lesson's `Vocabulary:` line lists only **new lemmas from that lesson's CEFR vocabulary file, introduced for the first time at that level**.
-- Count only active lesson files whose names begin with a numeric lesson ID, such as `40_talking_about_hobbies.txt`. Files beginning with `_` are inactive drafts and do not affect the trackers.
-- Do not list words already introduced in earlier lessons at the same level, even if they appear again.
-- Check earlier dialogue as well as vocabulary lines. A missing entry in an earlier lesson's `Vocabulary:` line does not make an already used word new.
-- Use lemmas, not surface forms: `starts` -> `start`, `books` -> `book`.
-- B1 uses one vocabulary credit per base word and its inflected or participial forms, including participles used as adjectives. For example, `annoy`, `annoyed`, and `annoying` count once; `qualified` introduces `qualify`, not a second word. An earlier occurrence in any of these forms uses up that word's first introduction.
-- Use the reviewed aliases in `vocabs/b1_word_forms.json`. If the base is already taught at A1 or A2, its B1 form is not a new B1 word: for example, `fixed` -> `fix` and `relaxed` -> `relax`. If the base is unavailable at B1 or below, keep one existing family representative rather than automatically moving a higher-level verb into B1; for example, `disappointed` is grouped under `disappointing`.
-- Do not automatically merge different derived words such as `breath`/`breathe`, `responsible`/`responsibility`, or adjectives and their `-ly` adverbs. Preserve independent meanings such as `goods` versus `good`; the reviewed exceptions are recorded in the alias file. `indoors` is not a plural of `indoor`, and `IT` is not the pronoun `it`.
-- Do not infer irregular relationships by removing letters. Use an explicitly reviewed alias when one is provided, such as `frozen` -> `freeze`. Other advanced/irregular forms still need manual review; `bought` must not automatically introduce `buy`. Word-family counting does not unlock grammar or senses that are above the lesson's level.
-- Do not track names, speaker labels, countries, punctuation, or basic function forms not in the level's vocabulary CSV.
-- If a useful conversation word is not in the vocabulary available at that level or below, either replace it or add it to the appropriate vocabulary CSV and classify it.
-- Follow [Natural Dialogue](dialog.md#natural-dialogue-workflow) when selecting and using target words. If a word feels forced, omit it or choose a word that fits. In A2–C2, keep the minimum in mind and expand a relevant part of the scene if needed. Never add words to the canonical CSV just to reach a count.
-
-## Tracker Rules
-
-- Each level's used and missing tracker files must split that level's canonical vocabulary CSV exactly.
-- Every canonical lemma must appear in exactly one of the two tracker files for its level.
-- Move a lemma from missing to used when it is first introduced in a conversation at that level.
-- Move a lemma from used to missing only if it no longer appears in any active conversation at that level.
-- Keep each used tracker alphabetically sorted.
-- Keep each missing tracker in the same order as its canonical vocabulary CSV.
-
-## After Editing Lessons
-
-1. Check new lemmas against the level's vocabulary CSV and the dialogue in earlier active lessons. Record the actual count for A1. For A2–C2, confirm at least 10 distinct new lemmas.
-2. Update that lesson's `Vocabulary:` line with only those new lemmas.
-   - When consolidating duplicate forms, update affected earlier lessons too. A form may stay in the dialogue, but list and count only its canonical representative. Only for A2–C2, replace lost new-word credits with unused vocabulary that fits the scene.
-3. Move newly introduced lemmas from that level's missing tracker to its used tracker.
-4. Move removed lemmas back to missing only when no active conversation at that level still uses them.
-5. Remove covered words from `need_attention.csv`; add unresolved words there if needed.
-6. Run tracker validation and check that each listed new lemma appears in the dialogue. The tracker partition check below does not establish the new-word count or first use.
-7. Complete the natural dialogue review and grammar scope review after the final edits.
-
-## Validation
-
-Run this from the repository root:
-
-```powershell
-$a1 = (Import-Csv 'vocabs/a1.csv').lemma
-$used = (Import-Csv 'lessons/a1_used_vocabs.csv').lemma
-$missing = (Import-Csv 'lessons/a1_missing_vocabs.csv').lemma
-
-'Not tracked:'
-$a1 | Where-Object { $_ -notin $used -and $_ -notin $missing } | Sort-Object -Unique
-'In both trackers:'
-$used | Where-Object { $_ -in $missing } | Sort-Object -Unique
-'Not in a1.csv:'
-($used + $missing) | Where-Object { $_ -notin $a1 } | Sort-Object -Unique
-```
-
-All three sections should be empty.
-
-For A2, run the same validation with `a2.csv`, `a2_used_vocabs.csv`, and `a2_missing_vocabs.csv` substituted for the A1 paths.
-
-For B1, substitute `b1.csv`, `b1_used_vocabs.csv`, and `b1_missing_vocabs.csv`. When checking dialogue difficulty with `scripts/level_check.py`, pass `a1,a2,b1` as the allowed levels.
-
-For B2, substitute `b2.csv`, `b2_used_vocabs.csv`, and `b2_missing_vocabs.csv`. When checking dialogue difficulty with `scripts/level_check.py`, pass `a1,a2,b1,b2` as the allowed levels.
-
-For C1, substitute `c1.csv`, `c1_used_vocabs.csv`, and `c1_missing_vocabs.csv`. When checking dialogue difficulty with `scripts/level_check.py`, pass `a1,a2,b1,b2,c1` as the allowed levels.
-
-For C2, use `c2.csv`, `c2_used_vocabs.csv`, and `c2_missing_vocabs.csv`. Pass `a1,a2,b1,b2,c1,c2` to the level checker.
+Sync verifies all selected titles and vocabulary lists before writing. It changes only positions and rolls back the batch on verification failure.
