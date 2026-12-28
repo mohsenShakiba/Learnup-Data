@@ -39,9 +39,6 @@ class GrammarMarkdownTests(unittest.TestCase):
         directory = tempfile.TemporaryDirectory()
         self.addCleanup(directory.cleanup)
         self.root = Path(directory.name)
-        (self.root / "a1_grammar_to_lessons.csv").write_text(
-            "grammar_name,conversation_id\nArticles,2\nHave got,\n", encoding="utf-8"
-        )
         self.path = self.root / "a1-articles.md"
         self.path.write_text(LESSON, encoding="utf-8")
 
@@ -79,7 +76,7 @@ class GrammarMarkdownTests(unittest.TestCase):
         for before, after in [
             ("version: 1", "version: 2"), ("order: 4", "order: true"),
             ("minutes: 2", "minutes: 0"), ("minutes: 2", "duration: 2"),
-            ("minutes: 2", "order: 5"), ("Articles", "Missing"),
+            ("minutes: 2", "order: 5"), ("Articles", " "),
             ("# حروف تعریف", "## حروف تعریف"), ("## کتاب", "# کتاب"),
             ("## کتاب", "## خالی\n\n## کتاب"), ("**قاعده**", "*قاعده*"),
             ("> - FA: یه کتاب", "> - FA: "), ("> - FA: همون کتاب", ""),
@@ -116,22 +113,95 @@ class GrammarMarkdownTests(unittest.TestCase):
                     self.assertEqual(import_grammars.main(), 1)
                 post.assert_not_called()
 
-    def test_a1_catalog(self):
-        folder = GRAMMARS / "a1"
-        with (folder / "a1_grammar_to_lessons.csv").open(encoding="utf-8-sig") as source:
-            rows = list(csv.DictReader(source))
-        names = [row["grammar_name"] for row in rows]
-        assigned = {row["grammar_name"]: int(row["conversation_id"])
-                    for row in rows if row["conversation_id"]}
-        self.assertEqual(len(assigned), len(set(assigned.values())),
-                         "An A1 conversation can introduce at most one grammar topic")
-        sources = sorted(p for p in folder.glob("*.md") if p.name != "README.md")
-        self.assertFalse(list(folder.glob("*.json")))
-        self.assertCountEqual([load_markdown(p)["grammar"]["name"] for p in sources], names)
-        index = (folder / "README.md").read_text(encoding="utf-8")
-        for path in sources:
-            self.assertIn(f"]({path.name})", index)
-            number = assigned.get(load_markdown(path)["grammar"]["name"])
-            if number is not None:
-                self.assertRegex(path.name, rf"^{number:02d}-.+-{number:02d}\.md$")
-                self.assertTrue((GRAMMARS.parent / f"lessons/a1/{number}.txt").is_file())
+
+class GrammarMappingTests(unittest.TestCase):
+    def setUp(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.root = Path(directory.name)
+        self.folder = self.root / "a1"
+        self.folder.mkdir()
+        self.path = self.folder / "02-articles.md"
+        self.path.write_text(LESSON, encoding="utf-8")
+        self.csv = self.folder / "a1_grammar_to_lessons.csv"
+
+    def run_import(self, directory, check=True, expected=0):
+        args = ["import_grammars.py", str(directory)]
+        if check:
+            args.append("--check")
+        with patch("sys.argv", args), patch.object(import_grammars, "post_json") as post, \
+                redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+            self.assertEqual(import_grammars.main(), expected)
+            if check or expected:
+                post.assert_not_called()
+            else:
+                post.assert_called_once()
+
+    def test_rename_overrides_stale_csv_without_changing_library_order(self):
+        self.run_import(self.root)
+        header = "grammar_name,conversation_id\n"
+        self.assertEqual(self.csv.read_text(), header + "Articles,2\n")
+        self.csv.write_text("stale", encoding="utf-8")
+        moved = self.path.rename(self.folder / "31-articles.md")
+        self.run_import(self.folder, check=False)
+        self.assertEqual(self.csv.read_text(), header + "Articles,31\n")
+        self.assertEqual(load_markdown(moved)["grammar"]["order"], 4)
+        moved.rename(self.folder / "zz-articles.md")
+        self.run_import(self.root)
+        self.assertEqual(self.csv.read_text(), header + "Articles,\n")
+
+    def test_json_scoped_by_folder_and_sorted_by_lesson_then_topic(self):
+        folder = self.root / "a2"
+        folder.mkdir()
+        for order, (stem, name) in enumerate([
+            ("zz-later", "Later"), ("100-other", "Other"),
+            ("02-second", "Two"), ("02-first", "One, first")
+        ], 1):
+            data = {"grammar": {"name": name, "order": order, "levelId": 2}}
+            (folder / (stem + ".json")).write_text(json.dumps(data), encoding="utf-8")
+        self.run_import(self.root)
+        self.assertEqual((folder / "a2_grammar_to_lessons.csv").read_text(),
+                         'grammar_name,conversation_id\n"One, first",2\nTwo,2\nOther,100\nLater,\n')
+        self.path.unlink()
+        self.run_import(self.root)
+        self.assertEqual(self.csv.read_text(), "grammar_name,conversation_id\n")
+
+    def test_invalid_batch_leaves_exports_untouched(self):
+        self.csv.write_text("previous", encoding="utf-8")
+        folder = self.root / "b1"
+        folder.mkdir()
+        (folder / "01-example.json").write_text(
+            '{"name": "Wrong level", "levelId": 2, "order": 1}', encoding="utf-8")
+        self.run_import(self.root, check=False, expected=1)
+        self.assertEqual(self.csv.read_text(), "previous")
+        self.assertFalse((folder / "b1_grammar_to_lessons.csv").exists())
+
+    def test_invalid_filename_and_duplicate_a1_lesson(self):
+        for name in ("00-topic.md", "2-topic.md", "002-topic.md", "02-topic-02.md",
+                     "topic.md", "zz-.md", "02-other.md"):
+            with self.subTest(name=name):
+                other = self.folder / name
+                other.write_text(LESSON.replace("Articles", "New").replace("order: 4", "order: 5"))
+                with self.assertRaisesRegex(ValueError, name):
+                    import_grammars.load_directory(self.root)
+                other.unlink()
+
+    def test_course_exports_and_conversations(self):
+        payloads = import_grammars.load_directory(GRAMMARS)
+        for level in import_grammars.LEVELS:
+            folder = GRAMMARS / level
+            lessons = {int(p.stem.split("_")[0]) for p in (GRAMMARS.parent / "lessons" / level).glob("*.txt")
+                       if p.stem.split("_")[0].isdigit()}
+            expected = []
+            for path, payload in payloads.items():
+                if path.parent != folder:
+                    continue
+                if level == "a1":
+                    self.assertEqual(path.suffix, ".md")
+                prefix = path.stem.partition("-")[0]
+                number = "" if prefix == "zz" else str(int(prefix))
+                if number:
+                    self.assertIn(int(number), lessons, path)
+                expected.append([payload["grammar"]["name"], number])
+            with (folder / f"{level}_grammar_to_lessons.csv").open(encoding="utf-8-sig") as source:
+                self.assertEqual(list(csv.reader(source)), [["grammar_name", "conversation_id"], *expected])

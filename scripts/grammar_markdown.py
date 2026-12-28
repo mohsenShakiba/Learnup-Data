@@ -1,6 +1,5 @@
-"""Compile the small Markdown subset in workflows/grammar_markdown.md."""
+"""Compile the small Markdown subset in workflows/grammar.md#a1-markdown."""
 
-import csv
 import json
 import re
 from itertools import groupby
@@ -45,11 +44,6 @@ def read_header(path: Path, lines: list[str]) -> tuple[dict, int]:
         level, _, topic = path.stem.partition("-")
         if level not in LEVELS or not topic:
             raise ValueError(f"{path}:1: expected a course folder or <level>-<topic>.md")
-    mapping = path.with_name(f"{level}_grammar_to_lessons.csv")
-    with mapping.open(encoding="utf-8-sig", newline="") as source:
-        if not any(row.get("grammar_name") == fields["name"] for row in csv.DictReader(source)):
-            line = next(i for i, s in enumerate(lines, 1) if s.startswith("name: "))
-            raise ValueError(f"{path}:{line}: topic missing from {mapping.name}")
     return {
         "name": fields["name"],
         "levelId": LEVELS[level],

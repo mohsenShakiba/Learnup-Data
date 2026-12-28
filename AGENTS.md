@@ -8,7 +8,7 @@ For A1 conversation reviews and revisions, follow the [A1 conversation workflow]
 
 # Grammar lessons
 
-When writing or revising grammar lessons at any level, follow [Writing a Grammar Lesson](workflows/grammar_progression.md#writing-a-grammar-lesson).
+When writing or revising grammar lessons at any level, follow [Writing a Grammar Lesson](workflows/grammar.md#writing-a-grammar-lesson).
 
 # Lesson tests
 
