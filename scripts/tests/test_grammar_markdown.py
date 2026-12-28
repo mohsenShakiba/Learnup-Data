@@ -62,6 +62,40 @@ class GrammarMarkdownTests(unittest.TestCase):
                 self.path.write_text(LESSON + "\n" + grid)
                 load_markdown(self.path)
 
+    def test_numbered_section_with_examples_and_inline_practice(self):
+        self.path.write_text(LESSON + """
+## ۱. مثال
+
+- I know **him**. = من او را می‌شناسم.
+- She calls **me**.
+
+:::practice تمرین
+1. I know ____. | he | **him**
+2. She calls ____. | **me** | I
+:::
+""")
+        heading, items, quiz = load_markdown(self.path)["grammar"]["lessons"][-3:]
+        self.assertEqual(heading["title"], "۱. مثال")
+        self.assertEqual(items["htmlTag"], 6)
+        self.assertEqual(items["content"], "I know **him**. = من او را می‌شناسم.\nShe calls **me**.")
+        self.assertEqual(quiz["htmlTag"], 7)
+        self.assertEqual(json.loads(quiz["content"]), {
+            "type": "practice", "title": "تمرین", "questions": [
+                {"prompt": "I know ____.", "answer": 1, "choices": ["he", "him"]},
+                {"prompt": "She calls ____.", "answer": 0, "choices": ["me", "I"]},
+            ],
+        })
+
+    def test_invalid_lists_and_practice(self):
+        for block in ["- first\nsecond", "- **unfinished", ":::practice Quiz\n:::",
+                      ":::practice Quiz\n1. ____ | **me** | I",
+                      *[f":::practice Quiz\n{question}\n:::" for question in (
+                          "1. ____ | I | me", "1. ____ | **I** | **me**", "1. ____ | **me** | me",
+                          "1. ____ | **me**", "2. ____ | **me** | I", "1. text | **me** | I")]]:
+            with self.subTest(block=block), self.assertRaises(ValueError):
+                self.path.write_text(LESSON + "\n" + block)
+                load_markdown(self.path)
+
     def test_compiled_payload(self):
         grammar = load_markdown(self.path)["grammar"]
         rows = grammar.pop("lessons")
