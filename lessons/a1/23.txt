@@ -1,23 +1,25 @@
-Closing Time
+A Box at the Wrong Door
 
-ده دقیقه دیگه کافه می‌بنده و سارا و همکارش هنوز کلی کار دارن.
+همسایه‌ی سارا یه جعبه جلوی در خونه‌ش پیدا کرده و فکر می‌کنه مال ساراست.
 
-A: Sara, we close in ten minutes. Please take this bill to table two.
-B: OK. The customer at table three is still waiting.
-A: I know. His food’s ready now. I’ll take it to him.
-B: What about the dirty dishes on table one?
-A: Bring them to the kitchen. I’ll wash them.
-B: I’m really tired. I can’t wait to go home.
-A: Me too. Let’s finish up and go home.
+A: Sara, is this box for you? The driver left it at my door.
+B: Yes, that’s for me. Thanks!
+A: What’s in it?
+B: A camera for my sister. It’s her birthday today.
+A: I hope she likes it.
+B: Her party’s at seven tonight. Do you want to come?
+A: Yes! I finish work at six.
+B: Great! See you tonight.
 
-A: سارا، ده دقیقه دیگه می‌بندیم. لطفاً این صورت‌حساب رو ببر سر میز دو.
-B: باشه. مشتری میز سه هنوز منتظره.
-A: می‌دونم. غذاش دیگه آماده‌ست. خودم براش می‌برم.
-B: ظرف‌های کثیف میز یک چی؟
-A: بیارشون آشپزخونه. خودم می‌شورمشون.
-B: خیلی خسته‌م. دلم می‌خواد هرچی زودتر برم خونه.
-A: منم همین‌طور. بیا کارمون رو تموم کنیم و بریم خونه.
+A: سارا، این جعبه برای توئه؟ راننده گذاشتش جلوی در خونه‌ی من.
+B: آره، مال منه. ممنون!
+A: توش چیه؟
+B: یه دوربین برای خواهرم. امروز تولدشه.
+A: امیدوارم خوشش بیاد.
+B: مهمونیش امشب ساعت هفت شروع می‌شه. دوست داری بیای؟
+A: آره! کارم ساعت شیش تموم می‌شه.
+B: چه خوب! امشب می‌بینمت.
 
-Vocabulary: bill, customer, dirty, dish, finish, food, him, his, still, wash
-Core Vocabs: customer, waiter, food, bill, bring, still, him, dish, dirty, clean, wash, soap, mess, break, I can't wait
-Speakers: A=Alex, B=Sara
+Vocabulary: box, camera, door, driver, finish, hope, sister, that, this
+Core Vocabs: this, that, these, those, point, box, door, camera, picture, sister, brother, hope, tonight, work
+Speakers: A=Mia, B=Sara

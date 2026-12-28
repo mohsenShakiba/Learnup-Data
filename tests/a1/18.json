@@ -1,112 +1,112 @@
 [
   {
-    "Type": 3,
-    "Question": "Mia has a sister. ___ sister is a teacher.",
-    "Explanation": "برای گفتن «خواهر میا» می‌تونیم به جای اسم میا از Her استفاده کنیم و بگیم «Her sister».",
-    "Options": [
-      {"Text": "It", "IsCorrect": false},
-      {"Text": "Her", "IsCorrect": true},
-      {"Text": "She", "IsCorrect": false},
-      {"Text": "We", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "We ___ at the party last night.",
-    "Explanation": "عبارت «last night» به گذشته اشاره می‌کنه. برای we شکل گذشتهٔ are می‌شه were.",
-    "Options": [
-      {"Text": "were", "IsCorrect": true},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "was", "IsCorrect": false},
-      {"Text": "did", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "door",
-    "Explanation": "کلمهٔ door یعنی «دَر». «Open the door» یعنی «در رو باز کن».",
-    "Options": [
-      {"Text": "باغچه", "IsCorrect": false},
-      {"Text": "کافه", "IsCorrect": false},
-      {"Text": "در", "IsCorrect": true},
-      {"Text": "معلم", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "desk",
-    "Explanation": "میزی که پشتش می‌شینی و درس می‌خونی یا کار می‌کنی، desk یا «میز تحریر»ه.",
-    "Options": [
-      {"Text": "ساعت", "IsCorrect": false},
-      {"Text": "اسم", "IsCorrect": false},
-      {"Text": "میز تحریر", "IsCorrect": true},
-      {"Text": "کتاب", "IsCorrect": false}
-    ]
-  },
-  {
     "Type": 1,
-    "Question": "زمان",
-    "Explanation": "کلمهٔ time یعنی «زمان» یا «وقت». «I don’t have time» یعنی «وقت ندارم».",
+    "Question": "داشتن",
+    "Explanation": "وقتی می‌خوای بگی چیزی داری، از have استفاده می‌کنی. «I have a book» یعنی «یه کتاب دارم».",
     "Options": [
-      {"Text": "time", "IsCorrect": true},
-      {"Text": "name", "IsCorrect": false},
-      {"Text": "teacher", "IsCorrect": false},
-      {"Text": "umbrella", "IsCorrect": false}
+      {"Text": "have", "IsCorrect": true},
+      {"Text": "call", "IsCorrect": false},
+      {"Text": "help", "IsCorrect": false},
+      {"Text": "start", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "___ boxes are for Sara.",
-    "Explanation": "کلمهٔ boxes جمعه. برای اشاره به چند جعبهٔ نزدیک می‌گیم «These boxes» یعنی «این جعبه‌ها».",
+    "Question": "Should I rest? Yes, you ___.",
+    "Explanation": "توی جواب کوتاه، همون should رو تکرار می‌کنیم. کسی که با I سؤال پرسیده، توی جواب ما می‌شه you.",
     "Options": [
-      {"Text": "It", "IsCorrect": false},
-      {"Text": "These", "IsCorrect": true},
-      {"Text": "That", "IsCorrect": false},
-      {"Text": "This", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "دوربین",
-    "Explanation": "وسیله‌ای که باهاش عکس می‌گیری camera یا «دوربین»ه. خود عکس می‌شه photo.",
-    "Options": [
-      {"Text": "window", "IsCorrect": false},
-      {"Text": "mistake", "IsCorrect": false},
-      {"Text": "camera", "IsCorrect": true},
-      {"Text": "garden", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Will you come tonight? Yes, I ___.",
-    "Explanation": "سؤال با Will شروع شده، پس توی جواب کوتاه مثبت می‌گیم «Yes, I will».",
-    "Options": [
-      {"Text": "was", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
       {"Text": "do", "IsCorrect": false},
-      {"Text": "will", "IsCorrect": true}
+      {"Text": "should", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "have", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I’ll ___ you after work.",
-    "Explanation": "شکل کامل I’ll می‌شه I will. بعد از will شکل سادهٔ call میاد.",
+    "Question": "You should ___ home today.",
+    "Explanation": "بعد از should شکل سادهٔ فعل میاد. «You should stay home» یعنی «بهتره خونه بمونی».",
     "Options": [
-      {"Text": "call", "IsCorrect": true},
-      {"Text": "called", "IsCorrect": false},
-      {"Text": "to call", "IsCorrect": false},
-      {"Text": "calls", "IsCorrect": false}
+      {"Text": "stay", "IsCorrect": true},
+      {"Text": "to stay", "IsCorrect": false},
+      {"Text": "stays", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The plants ___ water.",
+    "Explanation": "چون plants جمعه، فعل حال ساده رو بدون s میاریم و می‌گیم «The plants need water».",
+    "Options": [
+      {"Text": "to need", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "need", "IsCorrect": true},
+      {"Text": "needs", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "rest",
+    "Explanation": "فعل rest یعنی «استراحت کردن». «You should rest» یعنی «بهتره استراحت کنی».",
+    "Options": [
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "زنگ زدن", "IsCorrect": false},
+      {"Text": "خوابیدن", "IsCorrect": false},
+      {"Text": "استراحت کردن", "IsCorrect": true}
     ]
   },
   {
     "Type": 1,
-    "Question": "خواهر",
-    "Explanation": "کلمهٔ sister یعنی «خواهر». «my sister» یعنی «خواهرم».",
+    "Question": "پزشک",
+    "Explanation": "کلمهٔ doctor یعنی «پزشک». «see a doctor» یعنی «پیش پزشک رفتن».",
     "Options": [
-      {"Text": "table", "IsCorrect": false},
-      {"Text": "class", "IsCorrect": false},
-      {"Text": "job", "IsCorrect": false},
-      {"Text": "sister", "IsCorrect": true}
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "plant", "IsCorrect": false},
+      {"Text": "doctor", "IsCorrect": true},
+      {"Text": "idea", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "خسته",
+    "Explanation": "برای گفتن اینکه خسته‌ای، از tired استفاده می‌کنی. «I’m very tired» یعنی «خیلی خسته‌م».",
+    "Options": [
+      {"Text": "early", "IsCorrect": false},
+      {"Text": "new", "IsCorrect": false},
+      {"Text": "tired", "IsCorrect": true},
+      {"Text": "good", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "water",
+    "Explanation": "کلمهٔ water اینجا اسمه و یعنی «آب». «a glass of water» یعنی «یه لیوان آب».",
+    "Options": [
+      {"Text": "ایده", "IsCorrect": false},
+      {"Text": "آب", "IsCorrect": true},
+      {"Text": "خانه", "IsCorrect": false},
+      {"Text": "شغل", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How often ___ you go to the cafe?",
+    "Explanation": "بعد از «How often» برای سؤال حال ساده با you از do استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Why should I stay home? ___ you need to rest.",
+    "Explanation": "سؤال با Why دلیل رو می‌پرسه. برای گفتن دلیل، جواب رو با Because به معنی «چون» شروع می‌کنیم.",
+    "Options": [
+      {"Text": "But", "IsCorrect": false},
+      {"Text": "And", "IsCorrect": false},
+      {"Text": "Or", "IsCorrect": false},
+      {"Text": "Because", "IsCorrect": true}
     ]
   }
 ]

@@ -119,10 +119,19 @@ class GrammarMarkdownTests(unittest.TestCase):
     def test_a1_catalog(self):
         folder = GRAMMARS / "a1"
         with (folder / "a1_grammar_to_lessons.csv").open(encoding="utf-8-sig") as source:
-            names = [row["grammar_name"] for row in csv.DictReader(source)]
+            rows = list(csv.DictReader(source))
+        names = [row["grammar_name"] for row in rows]
+        assigned = {row["grammar_name"]: int(row["conversation_id"])
+                    for row in rows if row["conversation_id"]}
+        self.assertEqual(len(assigned), len(set(assigned.values())),
+                         "An A1 conversation can introduce at most one grammar topic")
         sources = sorted(p for p in folder.glob("*.md") if p.name != "README.md")
         self.assertFalse(list(folder.glob("*.json")))
         self.assertCountEqual([load_markdown(p)["grammar"]["name"] for p in sources], names)
         index = (folder / "README.md").read_text(encoding="utf-8")
         for path in sources:
             self.assertIn(f"]({path.name})", index)
+            number = assigned.get(load_markdown(path)["grammar"]["name"])
+            if number is not None:
+                self.assertRegex(path.name, rf"^{number:02d}-.+-{number:02d}\.md$")
+                self.assertTrue((GRAMMARS.parent / f"lessons/a1/{number}.txt").is_file())

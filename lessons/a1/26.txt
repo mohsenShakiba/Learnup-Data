@@ -1,33 +1,27 @@
-Flowers and a Card
+Where’s My Phone?
 
-یه آقا از گل‌فروش می‌خواد چند شاخه گل بفرسته محل کار همسرش.
+تا یه دقیقه پیش گوشی دست سارا بود، ولی حالا هرچی می‌گرده پیداش نمی‌کنه.
 
-A: Hi. I’d like to send some flowers to my wife at work.
-B: What time do you want them there?
-A: Around three, please. She leaves at three thirty.
-B: What address should I use?
-A: She works at the cafe across from the old hospital.
-B: Would you like anything else?
-A: Yes, I’d like a card, too.
-B: What should I write on it?
-A: “Happy birthday, Sara!”
-B: Wait, I think I know her! She makes my coffee sometimes.
-A: Really?
-B: Yes! I’ll put in one more flower. This one’s from me.
+A: Mia, can you help me? I can’t find my phone.
+B: When did you last see it?
+A: A minute ago. I had it in my hand!
+B: I have your number. I’ll call you.
+A: I can hear it, but I can’t see it.
+B: Did it fall on the floor?
+A: I don’t know. Can you call me again?
+B: OK. Oh, I see a light under the table!
+A: Oh! There it is! When did it fall?
 
-A: سلام. می‌خوام چند شاخه گل بفرستم محل کار همسرم.
-B: می‌خواین ساعت چند به دستش برسه؟
-A: حدود ساعت سه، لطفاً. سه و نیم می‌ره.
-B: به چه آدرسی بفرستم؟
-A: همسرم توی کافه‌ی روبه‌روی بیمارستان قدیمی کار می‌کنه.
-B: چیز دیگه‌ای هم می‌خواین؟
-A: بله، یه کارت هم می‌خوام.
-B: روش چی بنویسم؟
-A: «سارا، تولدت مبارک!»
-B: اِ، فکر کنم می‌شناسمش! بعضی وقتا برام قهوه درست می‌کنه.
-A: جدی؟
-B: آره! یه شاخه گل دیگه هم می‌ذارم. این یکی از طرف من!
+A: میا، می‌تونی کمکم کنی؟ گوشیم رو پیدا نمی‌کنم.
+B: آخرین بار کِی دیدیش؟
+A: یه دقیقه پیش. توی دستم بود!
+B: شماره‌ت رو دارم. الان بهت زنگ می‌زنم.
+A: صداش رو می‌شنوم، ولی خودش رو نمی‌بینم.
+B: نکنه افتاده روی زمین؟
+A: نمی‌دونم. می‌تونی یه بار دیگه بهم زنگ بزنی؟
+B: باشه. آهان، زیر میز یه نوری می‌بینم!
+A: اِ! ایناهاش! کِی افتاد؟
 
-Vocabulary: across, address, anything, card, else, flower, hospital, send, sometimes, use, wife, write
-Core Vocabs: I'd like, Would you like, anything, else, more, flower, wife, husband, card, dear, send, letter, post, address, use, half, quarter, past
-Speakers: A=Alex, B=Mia
+Vocabulary: again, can, cannot, fall, find, floor, hand, hear, light, number, phone
+Core Vocabs: phone, number, again, text, message, find, floor, hear, see, can, cannot
+Speakers: A=Sara, B=Mia

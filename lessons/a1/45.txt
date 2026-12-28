@@ -1,0 +1,31 @@
+Job Interview Practice
+
+الکس فردا مصاحبه‌ی کاری داره و از سارا می‌خواد باهاش تمرین کنه.
+
+A: Sara, can you help me? I have a job interview tomorrow.
+B: Of course. Let’s practice.
+A: OK. Ask me something.
+B: Why do you want this job?
+A: Because I need money.
+B: Alex, you can’t say that!
+A: But it’s true!
+B: Try again. What do you like about this job?
+A: Well, the office is very close to my house.
+B: Anything else?
+A: They have free lunch.
+
+A: سارا، می‌تونی کمکم کنی؟ فردا مصاحبه‌ی کاری دارم.
+B: حتماً. بیا تمرین کنیم.
+A: باشه. یه چیزی ازم بپرس.
+B: چرا این شغل رو می‌خوای؟
+A: چون پول لازم دارم.
+B: الکس، اینو که نمی‌تونی بگی!
+A: آخه راست می‌گم!
+B: یه بار دیگه امتحان کن. از چیِ این شغل خوشت میاد؟
+A: خب، دفتر کارشون خیلی به خونه‌م نزدیکه.
+B: دیگه چی؟
+A: ناهار مجانی می‌دن.
+
+Vocabulary: interview, office, true
+Core Vocabs: interview, office, practice, ask, question, answer, good, bad, say, speak, listen, true, false, lie, free
+Speakers: A=Alex, B=Sara

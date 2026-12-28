@@ -1,21 +1,25 @@
-Clothes in the Rain
+A Bag and an Umbrella
 
-بارون گرفته و میا می‌ترسه دامن بنفشش خیس بشه.
+سارا دیروز کیفش رو روی میز دوستش جا گذاشته.
 
-A: Mia, it’s raining! Your clothes are getting wet.
-B: Oh no! Can you bring them in?
-A: Yes. Where should I put these shirts?
-B: On the chair, please. Is my purple skirt wet, too?
-A: No, it’s dry. I brought it in this morning.
-B: Oh, good! I want to wear it to the party tonight.
+A: Sara, you left your bag on my desk yesterday.
+B: Thanks! Did you see my umbrella?
+A: The black one?
+B: Yes. Where was it?
+A: Under my desk. Here you go.
+B: Let me buy you a coffee.
+A: Only a coffee? I brought your bag and your umbrella!
+B: OK, a coffee and a piece of cake!
 
-A: میا، داره بارون میاد! لباس‌هات دارن خیس می‌شن.
-B: وای! می‌تونی بیاریشون تو؟
-A: آره. این پیراهن‌ها رو کجا بذارم؟
-B: لطفاً بذارشون روی صندلی. دامن بنفشم هم خیس شده؟
-A: نه، خشکه. امروز صبح آوردمش تو.
-B: آخیش! می‌خوام برای مهمونی امشب بپوشمش.
+A: سارا، دیروز کیفت رو روی میزم جا گذاشتی.
+B: ممنون! چترم رو هم دیدی؟
+A: همون مشکیه؟
+B: آره. کجا بود؟
+A: زیر میزم. بیا، اینم چترت.
+B: بذار یه قهوه برات بخرم.
+A: فقط یه قهوه؟ هم کیفت رو آوردم، هم چترت رو!
+B: باشه، یه قهوه و یه تیکه کیک!
 
-Vocabulary: chair, clothes, dry, good, purple, put, rain, shirt, skirt, these, wear, wet
-Core Vocabs: clothes, wear, put, chair, shirt, t-shirt, sweater, pants, jeans, skirt, dress, jacket, coat, hat, boot, rain, wet, dry
-Speakers: A=Sam, B=Mia
+Vocabulary: black, bring, buy, desk, piece, umbrella, under, yesterday
+Core Vocabs: whose, my, your, his, her, our, their, desk, umbrella, over, under, behind, give, thank, please, piece
+Speakers: A=Alex, B=Sara

@@ -1,31 +1,35 @@
-Six in the Morning?
+No Lunch
 
-سارا می‌خواد با سَم بره باشگاه و ازش می‌پرسه معمولاً کِی می‌ره.
+الکس ناهارش رو خونه جا گذاشته و خونه‌ش هم دوره.
 
-A: Sam, how often do you go to the gym?
-B: Twice a week, on Tuesdays and Thursdays.
-A: I need to exercise more. Can I come with you on Tuesday?
-B: Of course! Let’s meet there at six.
-A: Great! I finish work at five.
-B: Sara, I mean six in the morning.
-A: Oh. Is the gym open on weekends?
-B: Yes, from eight to twelve on Saturday and Sunday.
-A: How about Saturday at ten?
-B: OK, but it’s usually busy then.
-A: It’s better than waking up at five!
+A: Alex, where’s your lunch?
+B: I left it at home.
+A: Can you go home and get it?
+B: No, I live too far away.
+A: Then let’s get pizza at the cafe across the street.
+B: What about your sandwich?
+A: I ate it at ten. But I’m hungry again!
+B: How much are the pizzas?
+A: Six dollars each, with a drink.
+B: OK, I’ll pay for lunch.
+A: Thanks! Let’s get two pizzas.
+B: Great. One for you and one for me.
+A: Oh, you want one, too?
 
-A: سَم، چند وقت یه بار می‌ری باشگاه؟
-B: هفته‌ای دو بار، سه‌شنبه‌ها و پنج‌شنبه‌ها.
-A: باید بیشتر ورزش کنم. می‌تونم سه‌شنبه باهات بیام؟
-B: حتماً! ساعت شیش اونجا همدیگه رو ببینیم.
-A: عالیه! کارم ساعت پنج تموم می‌شه.
-B: سارا، منظورم شیش صبحه.
-A: اِ! آخر هفته‌ها باشگاه بازه؟
-B: آره، شنبه‌ها و یکشنبه‌ها از هشت تا دوازده.
-A: شنبه ساعت ده چطوره؟
-B: باشه، ولی اون موقع معمولاً شلوغه.
-A: از ساعت پنج بیدار شدن که بهتره!
+A: الکس، ناهارت کجاست؟
+B: خونه جا گذاشتمش.
+A: می‌تونی بری خونه بیاریش؟
+B: نه، خونه‌م خیلی دوره.
+A: پس بیا از کافه‌ی اون طرف خیابون پیتزا بگیریم.
+B: پس ساندویچت چی؟
+A: ساعت ده خوردمش. ولی دوباره گرسنه‌م شده!
+B: پیتزاها چندن؟
+A: با نوشیدنی، دونه‌ای شش دلار.
+B: باشه، پول ناهار رو من می‌دم.
+A: مرسی! پس بیا دو تا پیتزا بگیریم.
+B: عالیه. یکی واسه تو، یکی واسه من.
+A: اِ، تو هم یکی می‌خوای؟
 
-Vocabulary: busy, exercise, gym, mean, often, Thursday, Tuesday, twice, wake, weekend
-Core Vocabs: gym, exercise, run, sport, strong, weak, week, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, weekend, once, twice, mean, wake, busy
-Speakers: A=Sara, B=Sam
+Vocabulary: away, each, far, lunch, pay, sandwich
+Core Vocabs: sandwich, pizza, burger, meat, fish, each, price, cheap, expensive, money, pay, street, across, way, turn, away
+Speakers: A=Mia, B=Alex

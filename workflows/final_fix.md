@@ -1,16 +1,16 @@
 # Revising A1 conversations
 
-Use this guide to review an existing English conversation and turn it into a short bilingual lesson. [A1/5](../lessons/a1/5.txt) shows how to teach *Here you go* and *You're welcome* in context. [A1/6](../lessons/a1/6.txt) shows how to teach individual words from an ordinary question.
+Use this guide to review an existing English conversation and turn it into a short bilingual lesson. [A1/5](../lessons/a1/5.txt) shows how to teach *Here you go* and *You're welcome* in context. [A1/7](../lessons/a1/7.txt) shows how to teach individual words from an ordinary question.
 
 ## Start in a new chat
 
 > Follow `workflows/a1_conversations.md` and update the next A1 conversation. Work on one lesson, including the Persian summary, translation, both vocabulary lists, speaker assignments, and first-use checks. Show me the revised dialogue.
 
-For a specific lesson, replace “the next A1 conversation” with its ID, such as **A1/9**. For feedback only, ask “Review A1/9 and suggest improvements without editing.”
+For a specific lesson, replace “the next A1 conversation” with its ID, such as **A1/10**. For feedback only, ask “Review A1/10 and suggest improvements without editing.”
 
 ## 1. Find the lesson and read the latest version
 
-- Work in `lessons/a1/`. Read the leading digits as an integer, so `9.txt` and `09_a_cafe_near_here.txt` both mean A1/9. Ignore drafts starting with `_`. Sort numerically. Check for duplicate IDs before renaming.
+- Work in `lessons/a1/`. Read the leading digits as an integer, so `6.txt` and `06_a_tennis_partner.txt` both mean A1/6. Ignore drafts starting with `_`. Sort numerically. Check for duplicate IDs before renaming.
 - For “next,” find the lowest numbered conversation that still needs conversion. Check its contents as well as its filename. A vocabulary edit in a later lesson does not mean the whole lesson is complete.
 - Read the current file and the preceding lesson if there is one. Preserve the user’s latest edits. For a review, give an opinion and a concrete alternative. For an update, apply the requested version and revise the summary, translation, vocabulary, and speaker assignments to match.
 
@@ -24,11 +24,11 @@ Follow [Characters and voices](characters.md). Assign two different speakers fro
 2. Look up the lesson number in the [A1 grammar map](../grammars/a1/a1_grammar_to_lessons.csv). Follow [Grammar Progression](grammar_progression.md) for the structures learners should produce. Give the current grammar point a natural use, such as *at home* and *at nine* for place and time.
 3. Keep the dialogue easy to say aloud. Use everyday American English, short turns, and natural contractions such as “I’m,” “it’s,” and “you’re.” Keep full forms where speech requires them, as in “Yes, I am.”
 4. A slightly advanced line can work when the situation makes its meaning clear. “Let me help you” works early. “Let me help you find it” adds a third verb. Simplify language that needs several new explanations. Using a line in the dialogue does not qualify it as a core expression or move the formal grammar lesson forward.
-5. Read the exchange aloud without the title or summary. Keep useful repetition and vary mechanical exchanges. In A1/9, “Is it on the table?” followed by “Maybe it’s in your bag” gives Sara two different ways to help. Apply the plausibility and wording checks in [Dialogue](dialog.md).
+5. Read the exchange aloud without the title or summary. Keep useful repetition and vary mechanical exchanges. In A1/10, “With milk?” asks about Mia’s coffee. Sara’s “With milk!” tells Alex how she likes her tea. Apply the plausibility and wording checks in [Dialogue](dialog.md).
 
 ## 4. Write the Persian
 
-Write one short, casual sentence under the English title. Set up the situation without giving away the ending when possible. Check who needs help, who offers it, and whose belongings are involved. Use spoken Iranian Persian. A1/6 sets up the misunderstanding in one line.
+Write one short, casual sentence under the English title. Set up the situation without giving away the ending when possible. Check who needs help, who offers it, and whose belongings are involved. Use spoken Iranian Persian. A1/7 sets up the misunderstanding in one line.
 
 > سَم هنوز خونه‌ست و فکر می‌کنه کلاسش ساعت ده شروع می‌شه.
 
@@ -43,7 +43,7 @@ Translate the complete exchange in a second block. Match every English turn to o
 
 - Follow [Vocabulary Tracking](vocab_tracking.md). Check earlier **English turns** in both filename formats against [the A1 list](../vocabs/a1.csv). Exclude titles, summaries, Persian lines, speaker labels, names, and both vocabulary lists. Normalize forms such as *books → book*, *starts → start*, and *don’t → do + not*. Count each eligible lemma once.
 - A1 conversations have no minimum number of new words. Choose words that fit the scene and report the actual count. Never add a line just to increase the count.
-- When a first use moves, adjust the affected `Vocabulary:` lines. Introducing *maybe* in A1/9 moved its credit from A1/27. When removing a word, find its next actual use and assign credit there. Leave other conversations and their core lists intact. Verify the first uses in all affected lessons.
+- When a first use moves, adjust the affected `Vocabulary:` lines. Introducing *coffee* in A1/10 moved its credit from A1/12. When removing a word, find its next actual use and assign credit there. Leave other conversations and their core lists intact. Verify the first uses in all affected lessons.
 - Update the [used](../lessons/a1_used_vocabs.csv) and [missing](../lessons/a1_missing_vocabs.csv) trackers only when coverage across the whole level changes. Moving a first use between lessons leaves both trackers unchanged.
 
 ### Decide whether a phrase qualifies as an expression
@@ -54,15 +54,15 @@ Compare a direct Persian rendering with what the speaker means in the scene. All
 
 | English in context | What a Persian speaker would understand | Decision |
 | --- | --- | --- |
-| *Here you go* in A1/4, A1/5, A1/7 and A1/17 | «اینجا می‌ری» suggests movement. The speaker is handing something over and means «بفرما». | Keep |
+| *Here you go* in A1/4, A1/5, A1/8 and A1/22 | «اینجا می‌ری» suggests movement. The speaker is handing something over and means «بفرما». | Keep |
 | *You're welcome* in A1/5 | «خوش اومدی» greets someone. The speaker is responding to thanks with «خواهش می‌کنم». | Keep |
-| *I can't wait* in A1/23 | «نمی‌تونم صبر کنم» could imply an inability to wait. The speaker means «دلم می‌خواد هرچی زودتر برم خونه». | Keep |
+| *I can't wait* in A1/29 | «نمی‌تونم صبر کنم» could imply an inability to wait. The speaker means «دلم می‌خواد هرچی زودتر برم خونه». | Keep |
 | *Thank you* in A1/5 | «ازت تشکر می‌کنم» already conveys the gratitude expressed by «ممنون». | Omit |
-| *Here it is* in A1/9 | «اینجاست» directly identifies the book’s location. | Omit |
-| *What about you?* in A1/16 | «تو چطور؟» returns the question to the other speaker. | Omit |
-| *You know what?* in A1/16 | «می‌دونی چیه؟» introduces a change of mind in Persian, too. | Omit |
+| *With milk?* in A1/10 | «با شیر؟» directly asks how someone takes their coffee. | Omit |
+| *What about you?* in A1/21 | «تو چطور؟» returns the question to the other speaker. | Omit |
+| *You know what?* in A1/21 | «می‌دونی چیه؟» introduces a change of mind in Persian, too. | Omit |
 
-Check the actual sense in each scene. In A1/17, *a piece of cake* means «یه تیکه کیک». The idiom *It's a piece of cake* would describe an easy task.
+Check the actual sense in each scene. In A1/22, *a piece of cake* means «یه تیکه کیک». The idiom *It's a piece of cake* would describe an easy task.
 
 Every multiword entry in `Core Vocabs:` must also match the `expression` column of [expressions.csv](../expressions/expressions.csv). Check the meaning first, even for existing rows. Copy the catalog wording and punctuation. For a missing expression, check spelling and apostrophe variants before adding a new ID and category. The automated check verifies membership. The meaning check requires reading both sides of the dialogue.
 
@@ -76,7 +76,7 @@ Keep *next to* and *get up* in `Vocabulary:` when they earn first-use credit as 
 4. Place selected partners next to each other, separated by a comma. If one partner is absent from the dialogue, add it only to `Core Vocabs:`. Its first actual use in English dialogue still determines its `Vocabulary:` entry and tracker status.
 5. Keep the list selective. There is no quota for core items or pairs and no separate expressions section.
 
-In A1/6, *early* and *finish* appear only in the core list.
+In A1/7, *early* and *finish* appear only in the core list.
 
 > Core Vocabs: home, time, start, finish, early, late, Monday, Friday
 
@@ -108,10 +108,10 @@ Core Vocabs: pen, pencil, class, have, need, sorry, Here you go, You're welcome
 Speakers: A=Sam, B=Sara
 ```
 
-Use as many turns as the scene needs. Run the level check from the project root on each edited lesson with its actual filename. This example assumes A1/9 has been converted.
+Use as many turns as the scene needs. Run the level check from the project root on each edited lesson with its actual filename. This example assumes A1/10 has been converted.
 
 ```sh
-python3 scripts/level_check.py lessons/a1/9.txt a1
+python3 scripts/level_check.py lessons/a1/10.txt a1
 python3 -m unittest scripts.tests.test_a1_expressions scripts.tests.test_a1_cast
 ```
 

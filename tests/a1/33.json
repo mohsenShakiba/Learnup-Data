@@ -1,112 +1,112 @@
 [
   {
     "Type": 3,
-    "Question": "___ is that little girl? She’s my sister.",
-    "Explanation": "جواب «She’s my sister» می‌گه اون دختر کیه. برای پرسیدن «کیه؟» از Who استفاده می‌کنیم.",
+    "Question": "Let’s ___ a funny movie.",
+    "Explanation": "برای پیشنهاد انجام یه کار با هم، بعد از Let’s شکل سادهٔ فعل میاد. «Let’s watch» یعنی «بیا تماشا کنیم».",
     "Options": [
-      {"Text": "Who", "IsCorrect": true},
-      {"Text": "When", "IsCorrect": false},
-      {"Text": "How", "IsCorrect": false},
-      {"Text": "Where", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "price",
-    "Explanation": "کلمهٔ price یعنی «قیمت». «the same price» یعنی «همون قیمت».",
-    "Options": [
-      {"Text": "آشپزخانه", "IsCorrect": false},
-      {"Text": "قیمت", "IsCorrect": true},
-      {"Text": "پنجره", "IsCorrect": false},
-      {"Text": "اتاق", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "grandfather",
-    "Explanation": "کلمهٔ grandfather یعنی «پدربزرگ». «my grandfather» یعنی «پدربزرگم».",
-    "Options": [
-      {"Text": "برادر", "IsCorrect": false},
-      {"Text": "خواهر", "IsCorrect": false},
-      {"Text": "مادربزرگ", "IsCorrect": false},
-      {"Text": "پدربزرگ", "IsCorrect": true}
+      {"Text": "watches", "IsCorrect": false},
+      {"Text": "to watch", "IsCorrect": false},
+      {"Text": "watched", "IsCorrect": false},
+      {"Text": "watch", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "How ___ tomatoes do we need?",
-    "Explanation": "گوجه‌ها رو می‌شه شمرد، پس برای پرسیدن تعدادشون می‌گیم «How many tomatoes».",
+    "Question": "Did you ___ the chocolate?",
+    "Explanation": "چون Did نشون می‌ده سؤال دربارهٔ گذشته‌ست، به جای ate شکل سادهٔ eat رو میاریم.",
     "Options": [
-      {"Text": "much", "IsCorrect": false},
-      {"Text": "old", "IsCorrect": false},
-      {"Text": "many", "IsCorrect": true},
-      {"Text": "long", "IsCorrect": false}
+      {"Text": "ate", "IsCorrect": false},
+      {"Text": "eat", "IsCorrect": true},
+      {"Text": "eats", "IsCorrect": false},
+      {"Text": "eating", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "photo",
-    "Explanation": "کلمهٔ photo یعنی «عکس». «a family photo» یعنی «یه عکس خانوادگی».",
+    "Question": "movie",
+    "Explanation": "کلمهٔ movie یعنی «فیلم». «watch a movie» یعنی «فیلم دیدن».",
     "Options": [
-      {"Text": "عکس", "IsCorrect": true},
-      {"Text": "کیف", "IsCorrect": false},
-      {"Text": "پیراهن", "IsCorrect": false},
-      {"Text": "کفش", "IsCorrect": false}
+      {"Text": "باغچه", "IsCorrect": false},
+      {"Text": "مبل", "IsCorrect": false},
+      {"Text": "فیلم", "IsCorrect": true},
+      {"Text": "میز", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "screen",
+    "Explanation": "به قسمتی از تلویزیون که تصویر رو نشون می‌ده می‌گیم screen یا «صفحهٔ نمایش».",
+    "Options": [
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "دوربین", "IsCorrect": false},
+      {"Text": "صفحهٔ نمایش", "IsCorrect": true},
+      {"Text": "کلید", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "job",
+    "Explanation": "کلمهٔ job یعنی «شغل». «a new job» یعنی «یه شغل جدید».",
+    "Options": [
+      {"Text": "شغل", "IsCorrect": true},
+      {"Text": "کف اتاق", "IsCorrect": false},
+      {"Text": "اشتباه", "IsCorrect": false},
+      {"Text": "تلفن", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "مو",
-    "Explanation": "کلمهٔ hair یعنی «مو». «long hair» یعنی «موی بلند».",
+    "Question": "خنده‌دار",
+    "Explanation": "چیزی که باعث می‌شه بخندی funny یا «خنده‌دار»ه. «a funny movie» یعنی «یه فیلم خنده‌دار».",
     "Options": [
-      {"Text": "hand", "IsCorrect": false},
-      {"Text": "hair", "IsCorrect": true},
-      {"Text": "shirt", "IsCorrect": false},
-      {"Text": "shoe", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "I’ll call ___ now.",
-    "Explanation": "کسی که بهش زنگ می‌زنیم مفعول جمله‌ست. شکل مفعولی he می‌شه him، پس می‌گیم «call him».",
-    "Options": [
-      {"Text": "he", "IsCorrect": false},
-      {"Text": "him", "IsCorrect": true},
-      {"Text": "his", "IsCorrect": false},
-      {"Text": "they", "IsCorrect": false}
+      {"Text": "dirty", "IsCorrect": false},
+      {"Text": "funny", "IsCorrect": true},
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "good", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "سوپ",
-    "Explanation": "کلمهٔ soup یعنی «سوپ». «tomato soup» یعنی «سوپ گوجه‌فرنگی».",
+    "Question": "کارت",
+    "Explanation": "اینجا card یعنی «کارت». «a birthday card» یعنی «یه کارت تبریک تولد».",
     "Options": [
-      {"Text": "cafe", "IsCorrect": false},
-      {"Text": "garden", "IsCorrect": false},
-      {"Text": "name", "IsCorrect": false},
-      {"Text": "soup", "IsCorrect": true}
+      {"Text": "sweater", "IsCorrect": false},
+      {"Text": "card", "IsCorrect": true},
+      {"Text": "flower", "IsCorrect": false},
+      {"Text": "house", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "My grandmother ___ at home yesterday.",
-    "Explanation": "کلمهٔ yesterday به گذشته اشاره می‌کنه. چون grandmother یه نفره، از was استفاده می‌کنیم.",
+    "Question": "I’d like to ___ the movie.",
+    "Explanation": "بعد از «I’d like to» شکل سادهٔ فعل میاد. برای گفتن «می‌خوام فیلم رو ببینم» از watch استفاده می‌کنیم.",
     "Options": [
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "were", "IsCorrect": false},
-      {"Text": "was", "IsCorrect": true},
-      {"Text": "are", "IsCorrect": false}
+      {"Text": "watch", "IsCorrect": true},
+      {"Text": "watching", "IsCorrect": false},
+      {"Text": "watches", "IsCorrect": false},
+      {"Text": "watched", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "My sister ___ upstairs.",
-    "Explanation": "توی حال ساده برای my sister هم مثل she به آخر live حرف s اضافه می‌کنیم و می‌شه lives.",
+    "Question": "The TV is ___ now.",
+    "Explanation": "دربارهٔ وضعیت تلویزیون همین الان حرف می‌زنیم. بعد از is شکل ing فعل میاد و «is working» یعنی «داره کار می‌کنه».",
     "Options": [
-      {"Text": "living", "IsCorrect": false},
-      {"Text": "live", "IsCorrect": false},
-      {"Text": "to live", "IsCorrect": false},
-      {"Text": "lives", "IsCorrect": true}
+      {"Text": "working", "IsCorrect": true},
+      {"Text": "works", "IsCorrect": false},
+      {"Text": "work", "IsCorrect": false},
+      {"Text": "worked", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you hungry after the movie last night?",
+    "Explanation": "عبارت «last night» یعنی «دیشب». برای پرسیدن اینکه اون موقع گرسنه بودی، می‌گیم «Were you hungry?»",
+    "Options": [
+      {"Text": "Did", "IsCorrect": false},
+      {"Text": "Was", "IsCorrect": false},
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Were", "IsCorrect": true}
     ]
   }
 ]

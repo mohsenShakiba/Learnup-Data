@@ -1,112 +1,112 @@
 [
   {
+    "Type": 3,
+    "Question": "I’d ___ a card, please.",
+    "Explanation": "برای درخواست مؤدبانه می‌گیم «I’d like» یعنی «می‌خوام». اینجا I’d کوتاه‌شدهٔ I would هست.",
+    "Options": [
+      {"Text": "liked", "IsCorrect": false},
+      {"Text": "like", "IsCorrect": true},
+      {"Text": "liking", "IsCorrect": false},
+      {"Text": "likes", "IsCorrect": false}
+    ]
+  },
+  {
     "Type": 1,
-    "Question": "کثیف",
-    "Explanation": "کلمهٔ dirty یعنی «کثیف». «dirty dishes» یعنی «ظرف‌های کثیف».",
+    "Question": "گل",
+    "Explanation": "کلمهٔ flower یعنی «گل». «some flowers» یعنی «چند شاخه گل».",
     "Options": [
-      {"Text": "green", "IsCorrect": false},
-      {"Text": "tired", "IsCorrect": false},
-      {"Text": "dirty", "IsCorrect": true},
-      {"Text": "good", "IsCorrect": false}
+      {"Text": "plant", "IsCorrect": false},
+      {"Text": "flower", "IsCorrect": true},
+      {"Text": "house", "IsCorrect": false},
+      {"Text": "meeting", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "How ___ tomatoes do we need?",
-    "Explanation": "گوجه‌ها رو می‌شه شمرد، پس برای پرسیدن تعدادشون می‌گیم «How many tomatoes».",
+    "Question": "The flowers are for my wife. Please give them to ___.",
+    "Explanation": "گل‌ها رو به همسرم می‌دیم. بعد از to برای اشاره به my wife از her استفاده می‌کنیم.",
     "Options": [
-      {"Text": "many", "IsCorrect": true},
-      {"Text": "old", "IsCorrect": false},
-      {"Text": "much", "IsCorrect": false},
-      {"Text": "long", "IsCorrect": false}
+      {"Text": "her", "IsCorrect": true},
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "she", "IsCorrect": false},
+      {"Text": "they", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "There ___ six tomatoes in the box.",
-    "Explanation": "دربارهٔ شش تا گوجه حرف می‌زنیم. چون tomatoes جمعه، از «There are» استفاده می‌کنیم.",
+    "Question": "I’d like ___ send some flowers.",
+    "Explanation": "اگه بعد از «I’d like» بخوایم یه کار رو بگیم، قبل از فعل to میاد. «I’d like to send» یعنی «می‌خوام بفرستم».",
     "Options": [
-      {"Text": "be", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "How ___ water do we need?",
-    "Explanation": "آب رو اینجا با لیوان یا بطری نمی‌شماریم. برای پرسیدن مقدارش می‌گیم «How much water».",
-    "Options": [
-      {"Text": "many", "IsCorrect": false},
-      {"Text": "often", "IsCorrect": false},
-      {"Text": "much", "IsCorrect": true},
-      {"Text": "old", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "We have a lot ___ tomatoes.",
-    "Explanation": "برای گفتن «تعداد زیادی گوجه»، کل عبارت «a lot of» رو قبل از tomatoes میاریم.",
-    "Options": [
-      {"Text": "to", "IsCorrect": false},
       {"Text": "at", "IsCorrect": false},
-      {"Text": "on", "IsCorrect": false},
-      {"Text": "of", "IsCorrect": true}
+      {"Text": "to", "IsCorrect": true},
+      {"Text": "of", "IsCorrect": false},
+      {"Text": "for", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Could you ___ the tomatoes, please?",
-    "Explanation": "برای درخواست مؤدبانه بعد از «Could you» شکل سادهٔ wash میاد.",
+    "Question": "___ you like anything else?",
+    "Explanation": "برای پیشنهاد مؤدبانه از «Would you like» استفاده می‌کنیم. سؤال یعنی «چیز دیگه‌ای هم میل دارین؟»",
     "Options": [
-      {"Text": "washed", "IsCorrect": false},
-      {"Text": "washes", "IsCorrect": false},
-      {"Text": "wash", "IsCorrect": true},
-      {"Text": "to wash", "IsCorrect": false}
+      {"Text": "Would", "IsCorrect": true},
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "گوجه‌فرنگی",
-    "Explanation": "کلمهٔ tomato یعنی «گوجه‌فرنگی». برای دو تا گوجه می‌گیم «two tomatoes».",
+    "Question": "کیک",
+    "Explanation": "کلمهٔ cake یعنی «کیک». «birthday cake» یعنی «کیک تولد».",
     "Options": [
-      {"Text": "tomato", "IsCorrect": true},
-      {"Text": "fruit", "IsCorrect": false},
-      {"Text": "sugar", "IsCorrect": false},
-      {"Text": "library", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "نمک",
-    "Explanation": "کلمهٔ salt یعنی «نمک». «a little salt» یعنی «یه کم نمک».",
-    "Options": [
-      {"Text": "cup", "IsCorrect": false},
-      {"Text": "screen", "IsCorrect": false},
-      {"Text": "garden", "IsCorrect": false},
-      {"Text": "salt", "IsCorrect": true}
+      {"Text": "park", "IsCorrect": false},
+      {"Text": "water", "IsCorrect": false},
+      {"Text": "plant", "IsCorrect": false},
+      {"Text": "cake", "IsCorrect": true}
     ]
   },
   {
     "Type": 2,
-    "Question": "soup",
-    "Explanation": "کلمهٔ soup یعنی «سوپ». «tomato soup» یعنی «سوپ گوجه‌فرنگی».",
+    "Question": "sweater",
+    "Explanation": "کلمهٔ sweater یعنی «پلیور» یا «بلوز بافتنی». «a red sweater» یعنی «یه پلیور قرمز».",
     "Options": [
-      {"Text": "سوپ", "IsCorrect": true},
+      {"Text": "باران", "IsCorrect": false},
+      {"Text": "در", "IsCorrect": false},
+      {"Text": "اسم", "IsCorrect": false},
+      {"Text": "پلیور", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "card",
+    "Explanation": "اینجا card یعنی «کارت». «a birthday card» یعنی «یه کارت تبریک تولد».",
+    "Options": [
+      {"Text": "شام", "IsCorrect": false},
       {"Text": "باغچه", "IsCorrect": false},
-      {"Text": "فنجان", "IsCorrect": false},
-      {"Text": "کیک", "IsCorrect": false}
+      {"Text": "کارت", "IsCorrect": true},
+      {"Text": "پنجره", "IsCorrect": false}
     ]
   },
   {
-    "Type": 2,
-    "Question": "same",
-    "Explanation": "کلمهٔ same یعنی «یکسان» یا «همون». «the same price» یعنی «قیمت یکسان».",
+    "Type": 3,
+    "Question": "She ___ at the cafe every day.",
+    "Explanation": "عبارت «every day» یه عادت رو نشون می‌ده. توی حال ساده با she به آخر work حرف s اضافه می‌کنیم و می‌شه works.",
     "Options": [
-      {"Text": "زود", "IsCorrect": false},
-      {"Text": "یکسان", "IsCorrect": true},
-      {"Text": "خیس", "IsCorrect": false},
-      {"Text": "نزدیک", "IsCorrect": false}
+      {"Text": "work", "IsCorrect": false},
+      {"Text": "working", "IsCorrect": false},
+      {"Text": "works", "IsCorrect": true},
+      {"Text": "to work", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "فرستادن",
+    "Explanation": "فعل send یعنی «فرستادن». «send some flowers» یعنی «چند شاخه گل فرستادن».",
+    "Options": [
+      {"Text": "help", "IsCorrect": false},
+      {"Text": "find", "IsCorrect": false},
+      {"Text": "send", "IsCorrect": true},
+      {"Text": "start", "IsCorrect": false}
     ]
   }
 ]

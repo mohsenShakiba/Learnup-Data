@@ -1,112 +1,112 @@
 [
   {
     "Type": 1,
-    "Question": "آشپزخانه",
-    "Explanation": "به جایی که توی خونه غذا درست می‌کنیم می‌گیم kitchen. «in the kitchen» یعنی «توی آشپزخونه».",
+    "Question": "گرسنه",
+    "Explanation": "وقتی گرسنه‌ای، می‌گی «I’m hungry» یعنی «گرسنه‌مه».",
     "Options": [
-      {"Text": "mistake", "IsCorrect": false},
-      {"Text": "kitchen", "IsCorrect": true},
-      {"Text": "class", "IsCorrect": false},
-      {"Text": "time", "IsCorrect": false}
+      {"Text": "near", "IsCorrect": false},
+      {"Text": "hungry", "IsCorrect": true},
+      {"Text": "tired", "IsCorrect": false},
+      {"Text": "late", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I’ll ___ you a cup of tea.",
-    "Explanation": "شکل کامل I’ll می‌شه I will. بعد از will شکل سادهٔ make میاد.",
+    "Question": "I want ___ a salad.",
+    "Explanation": "برای گفتن کاری که می‌خوای انجام بدی، بعد از want از to و شکل سادهٔ فعل استفاده کن. «want to eat» یعنی «می‌خوام بخورم».",
     "Options": [
-      {"Text": "to make", "IsCorrect": false},
-      {"Text": "makes", "IsCorrect": false},
-      {"Text": "make", "IsCorrect": true},
-      {"Text": "made", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "tea",
-    "Explanation": "کلمهٔ tea یعنی «چای». «a cup of tea» یعنی «یه فنجون چای».",
-    "Options": [
-      {"Text": "ساعت", "IsCorrect": false},
-      {"Text": "مداد", "IsCorrect": false},
-      {"Text": "دقیقه", "IsCorrect": false},
-      {"Text": "چای", "IsCorrect": true}
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "eats", "IsCorrect": false},
+      {"Text": "to eat", "IsCorrect": true},
+      {"Text": "ate", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "خانه",
-    "Explanation": "کلمهٔ house یعنی «خانه». «at my house» یعنی «توی خونهٔ من».",
+    "Question": "جدید",
+    "Explanation": "کلمهٔ new یعنی «جدید» و قبل از اسم میاد. «a new student» یعنی «یه دانش‌آموز جدید».",
     "Options": [
-      {"Text": "water", "IsCorrect": false},
-      {"Text": "mistake", "IsCorrect": false},
-      {"Text": "bag", "IsCorrect": false},
-      {"Text": "house", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "rest",
-    "Explanation": "فعل rest یعنی «استراحت کردن». «You should rest» یعنی «بهتره استراحت کنی».",
-    "Options": [
-      {"Text": "استراحت کردن", "IsCorrect": true},
-      {"Text": "زنگ زدن", "IsCorrect": false},
-      {"Text": "داشتن", "IsCorrect": false},
-      {"Text": "خوابیدن", "IsCorrect": false}
+      {"Text": "early", "IsCorrect": false},
+      {"Text": "new", "IsCorrect": true},
+      {"Text": "green", "IsCorrect": false},
+      {"Text": "good", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Can I ___ at your house?",
-    "Explanation": "برای اجازه گرفتن، بعد از «Can I» شکل سادهٔ فعل میاد. «Can I wait?» یعنی «می‌تونم منتظر بمونم؟»",
+    "Question": "___ the tables free last night?",
+    "Explanation": "عبارت «last night» یعنی «دیشب» و tables جمعه. پس برای سؤال از Were استفاده می‌کنیم.",
     "Options": [
-      {"Text": "wait", "IsCorrect": true},
-      {"Text": "waits", "IsCorrect": false},
-      {"Text": "to wait", "IsCorrect": false},
-      {"Text": "waited", "IsCorrect": false}
+      {"Text": "Did", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": false},
+      {"Text": "Were", "IsCorrect": true},
+      {"Text": "Was", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "She ___ her keys at home yesterday.",
-    "Explanation": "کلمهٔ yesterday به گذشته اشاره می‌کنه. گذشتهٔ leave می‌شه left و «left her keys» اینجا یعنی «کلیدهاش رو جا گذاشت».",
-    "Options": [
-      {"Text": "to leave", "IsCorrect": false},
-      {"Text": "leave", "IsCorrect": false},
-      {"Text": "leaves", "IsCorrect": false},
-      {"Text": "left", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "key",
-    "Explanation": "کلمهٔ key یعنی «کلید». «my keys» یعنی «کلیدهام».",
-    "Options": [
-      {"Text": "در", "IsCorrect": false},
-      {"Text": "تولد", "IsCorrect": false},
-      {"Text": "کلید", "IsCorrect": true},
-      {"Text": "دوربین", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "My keys ___ on the kitchen table.",
-    "Explanation": "کلمهٔ keys یعنی «کلیدها» و جمعه. برای همین باهاش از are استفاده می‌کنیم.",
+    "Question": "The restaurant ___ closed last night.",
+    "Explanation": "دربارهٔ یه رستوران توی گذشته حرف می‌زنیم. شکل گذشتهٔ is می‌شه was.",
     "Options": [
       {"Text": "is", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "be", "IsCorrect": false}
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "were", "IsCorrect": false},
+      {"Text": "was", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "minute",
+    "Explanation": "کلمهٔ minute یعنی «دقیقه». «five minutes ago» یعنی «پنج دقیقه پیش».",
+    "Options": [
+      {"Text": "دقیقه", "IsCorrect": true},
+      {"Text": "زمان", "IsCorrect": false},
+      {"Text": "ساعت", "IsCorrect": false},
+      {"Text": "آب", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Does your mom ___ a key?",
-    "Explanation": "وقتی سؤال با Does شروع می‌شه، فعل اصلی به شکل ساده میاد. اینجا به جای has می‌گیم have.",
+    "Question": "Was Sara hungry? No, she ___.",
+    "Explanation": "سؤال با Was شروع شده. برای جواب کوتاه منفی با she می‌گیم «No, she wasn’t».",
     "Options": [
-      {"Text": "to have", "IsCorrect": false},
-      {"Text": "have", "IsCorrect": true},
-      {"Text": "had", "IsCorrect": false},
-      {"Text": "has", "IsCorrect": false}
+      {"Text": "didn’t", "IsCorrect": false},
+      {"Text": "isn’t", "IsCorrect": false},
+      {"Text": "wasn’t", "IsCorrect": true},
+      {"Text": "weren’t", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Did you ___ the bus last night?",
+    "Explanation": "چون سؤال با Did شروع شده، فعل miss رو به شکل ساده میاریم.",
+    "Options": [
+      {"Text": "missed", "IsCorrect": false},
+      {"Text": "misses", "IsCorrect": false},
+      {"Text": "to miss", "IsCorrect": false},
+      {"Text": "miss", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "window",
+    "Explanation": "کلمهٔ window یعنی «پنجره». «a table by the window» یعنی «یه میز کنار پنجره».",
+    "Options": [
+      {"Text": "پنجره", "IsCorrect": true},
+      {"Text": "تولد", "IsCorrect": false},
+      {"Text": "اتوبوس", "IsCorrect": false},
+      {"Text": "کیک", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "سالاد",
+    "Explanation": "کلمهٔ salad یعنی «سالاد». «a small salad» یعنی «یه سالاد کوچیک».",
+    "Options": [
+      {"Text": "teacher", "IsCorrect": false},
+      {"Text": "salad", "IsCorrect": true},
+      {"Text": "bag", "IsCorrect": false},
+      {"Text": "class", "IsCorrect": false}
     ]
   }
 ]

@@ -1,35 +1,25 @@
-Movie Night
+Outside Without a Key
 
-سارا و سَم می‌خوان با هم فیلم ببینن، ولی سارا بین دو تا فیلم مونده.
+یکی از دوستای سَم پشت در مونده و بهش زنگ می‌زنه.
 
-A: Sam, I can’t choose between these two movies.
-B: Let’s watch the funny one. I hate scary movies.
-A: OK. Hey, why’s the screen black?
-B: Is the TV on?
-A: Yes. I can hear the movie.
-B: OK. Let me take a look.
-A: Hey, it’s working now!
-B: Great! Wait… where’s the chocolate?
-A: Sorry. I was hungry.
-B: Were you that hungry?
-A: I still am!
-B: I’ll get some more. This time, it’s for me!
-A: I’d like some, too!
+A: Sam, are you home? I can’t get into my house.
+B: What happened?
+A: I left my keys on the kitchen table. I can see them through the window!
+B: Does your mom have a key?
+A: Yes, but she’s at work until nine.
+B: It’s cold outside. Do you want to wait at my house?
+A: Yes, please. I’m really cold.
+B: I’ll make you a cup of tea.
 
-A: سَم، نمی‌دونم کدوم یکی از این دو تا فیلم رو انتخاب کنم.
-B: بیا اون فیلم خنده‌دار رو ببینیم. از فیلم ترسناک متنفرم.
-A: باشه. اِ، چرا صفحه سیاهه؟
-B: تلویزیون روشنه؟
-A: آره. صدای فیلم رو می‌شنوم.
-B: باشه، بذار یه نگاه بندازم.
-A: اِ، درست شد!
-B: عالیه! صبر کن ببینم… شکلات کجاست؟
-A: ببخشید، گرسنه‌م بود.
-B: این‌قدر گرسنه بودی؟
-A: هنوزم گرسنمه!
-B: یه کم دیگه میارم. این دفعه مال خودمه!
-A: منم یه کم می‌خوام!
+A: سَم، خونه‌ای؟ نمی‌تونم برم توی خونه‌مون.
+B: چی شده؟
+A: کلیدام رو روی میز آشپزخونه جا گذاشتم. از پشت پنجره می‌بینمشون!
+B: مامانت کلید داره؟
+A: آره، ولی تا ساعت نُه سر کاره.
+B: بیرون سرده. می‌خوای بیای خونه‌ی من منتظر بمونی؟
+A: آره، ممنون. خیلی سردمه.
+B: برات یه فنجون چای درست می‌کنم.
 
-Vocabulary: between, choose, funny, look, movie, scary, screen, TV, watch
-Core Vocabs: choose, between, movie, film, cinema, watch, screen, TV, television, on, off, actor, star, famous, story, funny, scary, laugh, cry
-Speakers: A=Sara, B=Sam
+Vocabulary: cup, happen, into, key, kitchen, through
+Core Vocabs: happen, key, get, kitchen, in, out, inside, outside, into, through, mom, dad, wait
+Speakers: A=Mia, B=Sam

@@ -1,112 +1,112 @@
 [
   {
-    "Type": 1,
-    "Question": "سفر",
-    "Explanation": "کلمهٔ trip یعنی «سفر». «take a short trip» یعنی «به یه سفر کوتاه رفتن».",
-    "Options": [
-      {"Text": "bill", "IsCorrect": false},
-      {"Text": "lunch", "IsCorrect": false},
-      {"Text": "hour", "IsCorrect": false},
-      {"Text": "trip", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "call",
-    "Explanation": "وقتی دربارهٔ تلفن حرف می‌زنیم، call یعنی «زنگ زدن». «I’ll call you» یعنی «بهت زنگ می‌زنم».",
-    "Options": [
-      {"Text": "ایستادن", "IsCorrect": false},
-      {"Text": "لازم داشتن", "IsCorrect": false},
-      {"Text": "شروع شدن", "IsCorrect": false},
-      {"Text": "زنگ زدن", "IsCorrect": true}
-    ]
-  },
-  {
     "Type": 3,
-    "Question": "Sara, can you help ___?",
-    "Explanation": "از سارا می‌خوام به من کمک کنه. بعد از help برای اشاره به خودم از me استفاده می‌کنم.",
+    "Question": "___ is that little girl? She’s my sister.",
+    "Explanation": "جواب «She’s my sister» می‌گه اون دختر کیه. برای پرسیدن «کیه؟» از Who استفاده می‌کنیم.",
     "Options": [
-      {"Text": "me", "IsCorrect": true},
-      {"Text": "I", "IsCorrect": false},
-      {"Text": "my", "IsCorrect": false},
-      {"Text": "we", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Let’s ___ together.",
-    "Explanation": "بعد از Let’s شکل سادهٔ فعل میاد. «Let’s practice together» یعنی «بیا با هم تمرین کنیم».",
-    "Options": [
-      {"Text": "practices", "IsCorrect": false},
-      {"Text": "practicing", "IsCorrect": false},
-      {"Text": "practice", "IsCorrect": true},
-      {"Text": "practiced", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "شغل",
-    "Explanation": "کلمهٔ job یعنی «شغل». «a new job» یعنی «یه شغل جدید».",
-    "Options": [
-      {"Text": "trip", "IsCorrect": false},
-      {"Text": "money", "IsCorrect": false},
-      {"Text": "job", "IsCorrect": true},
-      {"Text": "home", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "My room is bigger ___ your room.",
-    "Explanation": "برای مقایسهٔ اندازهٔ دو اتاق، بعد از bigger از than استفاده می‌کنیم. «bigger than» یعنی «بزرگ‌تر از».",
-    "Options": [
-      {"Text": "that", "IsCorrect": false},
-      {"Text": "than", "IsCorrect": true},
-      {"Text": "from", "IsCorrect": false},
-      {"Text": "then", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "true",
-    "Explanation": "وقتی حرفی درسته و واقعیت داره، می‌تونی بگی «That’s true» یعنی «درسته».",
-    "Options": [
-      {"Text": "دور", "IsCorrect": false},
-      {"Text": "درست", "IsCorrect": true},
-      {"Text": "گرسنه", "IsCorrect": false},
-      {"Text": "مشغول", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ do you want this job? Because I need money.",
-    "Explanation": "جواب با Because شروع شده و دلیل رو می‌گه. برای پرسیدن دلیل از Why به معنی «چرا» استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "Why", "IsCorrect": true},
+      {"Text": "Who", "IsCorrect": true},
       {"Text": "When", "IsCorrect": false},
-      {"Text": "Where", "IsCorrect": false},
-      {"Text": "Who", "IsCorrect": false}
+      {"Text": "How", "IsCorrect": false},
+      {"Text": "Where", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "free lunch",
-    "Explanation": "اینجا free یعنی «رایگان». «free lunch» یعنی ناهاری که بابتش پول نمی‌دی.",
+    "Question": "price",
+    "Explanation": "کلمهٔ price یعنی «قیمت». «the same price» یعنی «همون قیمت».",
     "Options": [
-      {"Text": "شام زودهنگام", "IsCorrect": false},
-      {"Text": "ناهار رایگان", "IsCorrect": true},
-      {"Text": "صبحانه‌ی گرم", "IsCorrect": false},
-      {"Text": "شام خانوادگی", "IsCorrect": false}
+      {"Text": "آشپزخانه", "IsCorrect": false},
+      {"Text": "قیمت", "IsCorrect": true},
+      {"Text": "پنجره", "IsCorrect": false},
+      {"Text": "اتاق", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "grandfather",
+    "Explanation": "کلمهٔ grandfather یعنی «پدربزرگ». «my grandfather» یعنی «پدربزرگم».",
+    "Options": [
+      {"Text": "برادر", "IsCorrect": false},
+      {"Text": "خواهر", "IsCorrect": false},
+      {"Text": "مادربزرگ", "IsCorrect": false},
+      {"Text": "پدربزرگ", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "Alex loves ___ for his friends.",
-    "Explanation": "برای گفتن اینکه الکس عاشق چه کاریه، می‌تونیم بعد از loves فعل رو با ing بیاریم. «loves cooking» یعنی «عاشق آشپزیه».",
+    "Question": "How ___ tomatoes do we need?",
+    "Explanation": "گوجه‌ها رو می‌شه شمرد، پس برای پرسیدن تعدادشون می‌گیم «How many tomatoes».",
     "Options": [
-      {"Text": "cook", "IsCorrect": false},
-      {"Text": "cooks", "IsCorrect": false},
-      {"Text": "cooked", "IsCorrect": false},
-      {"Text": "cooking", "IsCorrect": true}
+      {"Text": "much", "IsCorrect": false},
+      {"Text": "old", "IsCorrect": false},
+      {"Text": "many", "IsCorrect": true},
+      {"Text": "long", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "photo",
+    "Explanation": "کلمهٔ photo یعنی «عکس». «a family photo» یعنی «یه عکس خانوادگی».",
+    "Options": [
+      {"Text": "عکس", "IsCorrect": true},
+      {"Text": "کیف", "IsCorrect": false},
+      {"Text": "پیراهن", "IsCorrect": false},
+      {"Text": "کفش", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "مو",
+    "Explanation": "کلمهٔ hair یعنی «مو». «long hair» یعنی «موی بلند».",
+    "Options": [
+      {"Text": "hand", "IsCorrect": false},
+      {"Text": "hair", "IsCorrect": true},
+      {"Text": "shirt", "IsCorrect": false},
+      {"Text": "shoe", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’ll call ___ now.",
+    "Explanation": "کسی که بهش زنگ می‌زنیم مفعول جمله‌ست. شکل مفعولی he می‌شه him، پس می‌گیم «call him».",
+    "Options": [
+      {"Text": "he", "IsCorrect": false},
+      {"Text": "him", "IsCorrect": true},
+      {"Text": "his", "IsCorrect": false},
+      {"Text": "they", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "سوپ",
+    "Explanation": "کلمهٔ soup یعنی «سوپ». «tomato soup» یعنی «سوپ گوجه‌فرنگی».",
+    "Options": [
+      {"Text": "cafe", "IsCorrect": false},
+      {"Text": "garden", "IsCorrect": false},
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "soup", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My grandmother ___ at home yesterday.",
+    "Explanation": "کلمهٔ yesterday به گذشته اشاره می‌کنه. چون grandmother یه نفره، از was استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "were", "IsCorrect": false},
+      {"Text": "was", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My sister ___ upstairs.",
+    "Explanation": "توی حال ساده برای my sister هم مثل she به آخر live حرف s اضافه می‌کنیم و می‌شه lives.",
+    "Options": [
+      {"Text": "living", "IsCorrect": false},
+      {"Text": "live", "IsCorrect": false},
+      {"Text": "to live", "IsCorrect": false},
+      {"Text": "lives", "IsCorrect": true}
     ]
   }
 ]

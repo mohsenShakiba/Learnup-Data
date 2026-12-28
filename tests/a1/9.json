@@ -1,112 +1,112 @@
 [
   {
-    "Type": 2,
-    "Question": "bag",
-    "Explanation": "کلمهٔ bag یعنی «کیف». «in my bag» یعنی «توی کیفم».",
+    "Type": 1,
+    "Question": "خواستن",
+    "Explanation": "وقتی می‌خوای بگی دلت می‌خواد کاری بکنی، از want استفاده کن. «I want to work on Saturday» یعنی «می‌خوام شنبه کار کنم».",
     "Options": [
-      {"Text": "میز", "IsCorrect": false},
-      {"Text": "مداد", "IsCorrect": false},
-      {"Text": "کتاب", "IsCorrect": false},
-      {"Text": "کیف", "IsCorrect": true}
+      {"Text": "have", "IsCorrect": false},
+      {"Text": "need", "IsCorrect": false},
+      {"Text": "want", "IsCorrect": true},
+      {"Text": "work", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "___ the book on the table?",
-    "Explanation": "چون book مفرده، از is استفاده می‌کنیم. برای پرسیدن سؤال، Is رو قبل از the book میاریم.",
+    "Question": "I need ___ more money.",
+    "Explanation": "اگه بعد از need می‌خوای یه کار رو بگی، اول to و بعد شکل سادهٔ فعل رو بیار. «I need to make more money» یعنی «باید پول بیشتری دربیارم».",
     "Options": [
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Do", "IsCorrect": false},
-      {"Text": "Is", "IsCorrect": true},
-      {"Text": "Does", "IsCorrect": false}
+      {"Text": "make", "IsCorrect": false},
+      {"Text": "to make", "IsCorrect": true},
+      {"Text": "makes", "IsCorrect": false},
+      {"Text": "to makes", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "late",
+    "Explanation": "سَم می‌گه «I’m late!» یعنی «دیرم شد!» پس late یعنی «دیر».",
+    "Options": [
+      {"Text": "دیر", "IsCorrect": true},
+      {"Text": "زود", "IsCorrect": false},
+      {"Text": "امروز", "IsCorrect": false},
+      {"Text": "حالا", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My class starts at ten ___ Fridays.",
+    "Explanation": "وقتی می‌خوای بگی هر جمعه، قبل از Fridays از on استفاده کن. «at ten on Fridays» یعنی «جمعه‌ها ساعت ده».",
+    "Options": [
+      {"Text": "in", "IsCorrect": false},
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "on", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "day off",
+    "Explanation": "روز تعطیلی که سر کار نمی‌ری می‌شه day off. سَم می‌گه «It’s my day off» یعنی «روز تعطیلمه».",
+    "Options": [
+      {"Text": "روز کاری", "IsCorrect": false},
+      {"Text": "روز تعطیل", "IsCorrect": true},
+      {"Text": "آخر هفته", "IsCorrect": false},
+      {"Text": "صبح جمعه", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sam ___ to work on Sunday, too.",
+    "Explanation": "توی حال ساده برای Sam به آخر want یه s اضافه می‌کنی. بعد از to هم فعل work به شکل ساده میاد.",
+    "Options": [
+      {"Text": "wants", "IsCorrect": true},
+      {"Text": "want", "IsCorrect": false},
+      {"Text": "want to", "IsCorrect": false},
+      {"Text": "is want", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "دیر",
-    "Explanation": "وقتی دیر به جایی می‌رسی، می‌گی «I’m late» یعنی «دیر رسیدم».",
+    "Question": "تمیز",
+    "Explanation": "سَم دربارهٔ دوچرخه‌ش می‌گه «It’s just clean now!» یعنی «فقط الان تمیزه!» پس clean یعنی «تمیز».",
     "Options": [
-      {"Text": "early", "IsCorrect": false},
-      {"Text": "late", "IsCorrect": true},
-      {"Text": "first", "IsCorrect": false},
+      {"Text": "dirty", "IsCorrect": false},
+      {"Text": "old", "IsCorrect": false},
+      {"Text": "clean", "IsCorrect": true},
       {"Text": "new", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "The book ___ in the bag.",
-    "Explanation": "برای یه کتاب از is استفاده می‌کنیم. شکل کوتاه is not می‌شه isn’t.",
+    "Question": "Do you want ___ on Saturday?",
+    "Explanation": "میا از سَم می‌پرسه می‌خواد شنبه کار کنه یا نه. بعد از want برای گفتن «کار کردن» می‌گی to work.",
     "Options": [
-      {"Text": "isn’t", "IsCorrect": true},
-      {"Text": "doesn’t", "IsCorrect": false},
-      {"Text": "don’t", "IsCorrect": false},
-      {"Text": "aren’t", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ Sara have the book?",
-    "Explanation": "برای Sara سؤال حال ساده رو با Does شروع می‌کنیم و بعد از اسمش شکل سادهٔ have رو میاریم.",
-    "Options": [
-      {"Text": "Do", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": true},
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Is", "IsCorrect": false}
+      {"Text": "works", "IsCorrect": false},
+      {"Text": "to works", "IsCorrect": false},
+      {"Text": "work to", "IsCorrect": false},
+      {"Text": "to work", "IsCorrect": true}
     ]
   },
   {
     "Type": 2,
-    "Question": "class",
-    "Explanation": "کلمهٔ class یعنی «کلاس». «I have class at nine» یعنی «ساعت نُه کلاس دارم».",
+    "Question": "need",
+    "Explanation": "کلمهٔ need یعنی «لازم داشتن». «I need more money» یعنی «پول بیشتری لازم دارم».",
     "Options": [
-      {"Text": "معلم", "IsCorrect": false},
-      {"Text": "دانش‌آموز", "IsCorrect": false},
-      {"Text": "کتاب", "IsCorrect": false},
-      {"Text": "کلاس", "IsCorrect": true}
+      {"Text": "لازم داشتن", "IsCorrect": true},
+      {"Text": "کار کردن", "IsCorrect": false},
+      {"Text": "شروع کردن", "IsCorrect": false},
+      {"Text": "خواستن", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Let me ___ you.",
-    "Explanation": "بعد از «Let me» شکل سادهٔ فعل میاد. «Let me help you» یعنی «بذار کمکت کنم».",
+    "Question": "___ you have a pencil?",
+    "Explanation": "برای پرسیدن «مداد داری؟» توی حال ساده، قبل از you از do استفاده کن.",
     "Options": [
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "to help", "IsCorrect": false},
-      {"Text": "help", "IsCorrect": true},
-      {"Text": "helps", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "شاید",
-    "Explanation": "وقتی مطمئن نیستی، می‌تونی بگی «Maybe» یعنی «شاید».",
-    "Options": [
-      {"Text": "really", "IsCorrect": false},
-      {"Text": "too", "IsCorrect": false},
-      {"Text": "here", "IsCorrect": false},
-      {"Text": "maybe", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Sara ___ need the book.",
-    "Explanation": "برای منفی کردن حال ساده با Sara از doesn’t استفاده می‌کنیم و need ساده می‌مونه.",
-    "Options": [
-      {"Text": "doesn’t", "IsCorrect": true},
-      {"Text": "isn’t", "IsCorrect": false},
-      {"Text": "don’t", "IsCorrect": false},
-      {"Text": "aren’t", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Sara ___ a green pen.",
-    "Explanation": "توی جملهٔ مثبت حال ساده، برای Sara هم مثل she از has استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "have", "IsCorrect": false},
-      {"Text": "has", "IsCorrect": true},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": false}
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Do", "IsCorrect": true},
+      {"Text": "Is", "IsCorrect": false},
+      {"Text": "Am", "IsCorrect": false}
     ]
   }
 ]

@@ -12,7 +12,7 @@ Write **10 questions** per lesson. Aim for roughly half on the current lesson an
 Add a nonempty `Explanation` string to each A1 question, alongside `Question`. Leave it out for other levels. Use plain text and avoid references to option positions or the learner’s choice.
 
 - **Grammar.** Point out the clue in the sentence and explain how it determines the correct form. For “Let’s ___ together!” you could write “بعد از Let’s شکل سادهٔ فعل میاد. «Let’s cook together!» یعنی «بیا با هم آشپزی کنیم!»”
-- **Vocabulary.** Show the intended meaning in a familiar phrase or example. For “busy” in lesson 33, write “وقتی دربارهٔ یه مکان حرف می‌زنیم، busy یعنی «شلوغ». «The gym is busy» یعنی «باشگاه شلوغه».”
+- **Vocabulary.** Show the intended meaning in a familiar phrase or example. For “busy” in lesson 40, write “وقتی دربارهٔ یه مکان حرف می‌زنیم، busy یعنی «شلوغ». «The gym is busy» یعنی «باشگاه شلوغه».”
 
 ## Test format
 

@@ -1,43 +1,35 @@
-A New Hobby
+Dinner on Saturday
 
-سارا دنبال یه سرگرمی جدیده و میا چند تا پیشنهاد براش داره.
+سارا می‌خواد شنبه‌شب چند تا از دوستاش رو برای شام دعوت کنه خونه‌ش.
 
-A: Mia, I need a new hobby.
-B: What do you usually do in your free time?
-A: My husband and I watch movies.
-B: How often?
-A: Every night. Sometimes we watch two!
-B: Wow, you really like movies!
-A: It’s the only thing we both like.
-B: What about reading? Do you like books?
-A: Sometimes, but I usually don’t finish them.
-B: What about cooking? Do you ever cook?
-A: No, my husband does all the cooking.
-B: It’s really fun! Want to learn?
-A: I don’t know.
-B: I’m going to make banana bread on Sunday.
-A: Banana bread? How long does it take?
-B: About two hours.
-A: Great! We can watch a movie!
+A: Alex, do you like cooking?
+B: I love cooking! Why?
+A: I’m having some friends over for dinner on Saturday.
+B: That sounds nice. What are you going to make?
+A: Well, I hate cooking.
+B: I know.
+A: But everyone loves your cooking.
+B: Wait. Do you want me to cook for everyone?
+A: Of course not! Just come over for dinner.
+B: OK, I’ll come.
+A: Great! Come early. You’re making the chicken.
+B: What?!
+A: And the salad!
 
-A: میا، یه سرگرمی جدید می‌خوام.
-B: معمولاً توی وقت آزادت چی کار می‌کنی؟
-A: من و شوهرم فیلم می‌بینیم.
-B: چند وقت یه بار؟
-A: هر شب. بعضی شبا حتی دو تا فیلم می‌بینیم!
-B: وای، شما دو تا چقدر فیلم دوست دارین!
-A: تنها چیزیه که هر دومون دوست داریم.
-B: کتاب خوندن چطور؟ اهل کتابی؟
-A: گاهی آره، ولی معمولاً کتابا رو تا آخر نمی‌خونم.
-B: آشپزی چطور؟ گاهی آشپزی می‌کنی؟
-A: نه، همیشه شوهرم آشپزی می‌کنه.
-B: خیلی کیف می‌ده! دوست داری یاد بگیری؟
-A: نمی‌دونم.
-B: یکشنبه می‌خوام نون موزی بپزم.
-A: نون موزی؟ چقدر طول می‌کشه؟
-B: حدود دو ساعت.
-A: چه خوب! می‌تونیم یه فیلم ببینیم!
+A: الکس، آشپزی کردن رو دوست داری؟
+B: عاشق آشپزی‌ام! چطور مگه؟
+A: شنبه‌شب چند تا از دوستام برای شام میان خونه‌م.
+B: چه خوب! چی می‌خوای درست کنی؟
+A: خب، من از آشپزی متنفرم.
+B: می‌دونم.
+A: ولی همه عاشق آشپزیتن!
+B: صبر کن ببینم. می‌خوای من برای همه غذا درست کنم؟
+A: معلومه که نه! فقط برای شام بیا خونه‌م.
+B: باشه، میام.
+A: عالیه! زود بیا. مرغ رو تو درست می‌کنی.
+B: چی؟!
+A: سالاد رو هم همین‌طور!
 
-Vocabulary: bread, ever, hobby, husband, learn, read
-Core Vocabs: hobby, learn, read, writer, draw, paint, music, sing, song, play, game, ball, team, win, lose, ever, really, bread
-Speakers: A=Sara, B=Mia
+Vocabulary: chicken, cooking, everyone
+Core Vocabs: like, love, hate, enjoy, Have someone over, meal, everybody, cook, cooking, make, chicken, rice, egg, butter
+Speakers: A=Sara, B=Alex

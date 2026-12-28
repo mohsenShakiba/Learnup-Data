@@ -1,31 +1,23 @@
-Dinner at Mia’s House
+A New Pet
 
-سَم برای شام خونه‌ی میا دعوته، ولی باید برای کلاس فردا هم تمرین کنه.
+سَم به مامانش می‌گه دلش یه حیوون خونگی می‌خواد.
 
-A: Sam, will you be at Mia’s house for dinner tonight?
-B: Maybe. I need to practice for tomorrow’s English lesson.
-A: Why don’t we study together first?
-B: Where? The library closes at five.
-A: At my house.
-B: Where do you live?
-A: On Park Street. Mia lives next door.
-B: OK. What time is dinner?
-A: We need to be at Mia’s house at eight.
-B: Let’s study at five.
-A: Great! See you then.
+A: Mom, I want a pet.
+B: A dog or a cat?
+A: A dog!
+B: But who gets up early and walks the dog?
+A: Dad!
+B: Why Dad?
+A: Because he needs the exercise!
 
-A: سَم، امشب برای شام خونه‌ی میا هستی؟
-B: شاید. باید برای کلاس انگلیسی فردا تمرین کنم.
-A: چطوره اول با هم درس بخونیم؟
-B: کجا؟ کتابخونه ساعت پنج می‌بنده.
-A: خونه‌ی من.
-B: کجا زندگی می‌کنی؟
-A: خیابون پارک. میا همسایه‌ی دیواربه‌دیوارمونه.
-B: باشه. شام ساعت چنده؟
-A: ساعت هشت باید خونه‌ی میا باشیم.
-B: بیا ساعت پنج با هم درس بخونیم.
-A: عالیه! پس همون موقع می‌بینمت.
+A: مامان، یه حیوون خونگی می‌خوام.
+B: سگ یا گربه؟
+A: سگ!
+B: ولی کی صبح زود بیدار می‌شه و سگ رو می‌بره پیاده‌روی؟
+A: بابا!
+B: چرا بابا؟
+A: چون به ورزش نیاز داره!
 
-Vocabulary: be, close, dinner, house, lesson, library, live, practice, street, study, then, together
-Core Vocabs: lesson, study, group, partner, together, library, close, book, word, sentence, write, spell, history, art, house, live
-Speakers: A=Alex, B=Sam
+Vocabulary: cat, dad, exercise, mom, pet, walk, who
+Core Vocabs: pet, dog, cat, mom, dad, walk, exercise, who, why, and, or, but, because
+Speakers: A=Sam, B=Sara

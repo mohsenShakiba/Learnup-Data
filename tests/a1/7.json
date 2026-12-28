@@ -1,0 +1,112 @@
+[
+  {
+    "Type": 2,
+    "Question": "early",
+    "Explanation": "وقتی زود به جایی می‌رسی، می‌تونی بگی «I’m early» یعنی «زود رسیدم».",
+    "Options": [
+      {"Text": "همیشه", "IsCorrect": false},
+      {"Text": "زود", "IsCorrect": true},
+      {"Text": "حالا", "IsCorrect": false},
+      {"Text": "دیر", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My first class starts ___ nine.",
+    "Explanation": "برای گفتن ساعت شروع کلاس از at استفاده می‌کنیم. «at nine» یعنی «ساعت نُه».",
+    "Options": [
+      {"Text": "in", "IsCorrect": false},
+      {"Text": "on", "IsCorrect": false},
+      {"Text": "at", "IsCorrect": true},
+      {"Text": "to", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "pencil",
+    "Explanation": "کلمهٔ pencil یعنی «مداد». اگه خودکار بخوای، می‌گی pen.",
+    "Options": [
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "کلاس", "IsCorrect": false},
+      {"Text": "خودکار", "IsCorrect": false},
+      {"Text": "مداد", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We have class ___ Monday.",
+    "Explanation": "قبل از اسم روزهای هفته از on استفاده می‌کنیم. «on Monday» یعنی «روز دوشنبه».",
+    "Options": [
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "in", "IsCorrect": false},
+      {"Text": "on", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sam, are you ___ home?",
+    "Explanation": "برای گفتن «خونه» وقتی می‌پرسی کسی کجاست، از at home استفاده کن. «Sam, are you at home?» یعنی «سَم، خونه‌ای؟»",
+    "Options": [
+      {"Text": "at", "IsCorrect": true},
+      {"Text": "on", "IsCorrect": false},
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "in", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "شروع کردن",
+    "Explanation": "فعل start یعنی «شروع کردن» یا «شروع شدن». «We start at nine» یعنی «ساعت نُه شروع می‌کنیم».",
+    "Options": [
+      {"Text": "call", "IsCorrect": false},
+      {"Text": "start", "IsCorrect": true},
+      {"Text": "finish", "IsCorrect": false},
+      {"Text": "need", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Mia ___ English every day.",
+    "Explanation": "توی حال ساده برای Mia باید به فعل study پسوند اضافه کنیم. چون قبل از y حرف بی‌صدای d اومده، y رو برمی‌داریم و ies می‌ذاریم تا بشه studies.",
+    "Options": [
+      {"Text": "study", "IsCorrect": false},
+      {"Text": "is study", "IsCorrect": false},
+      {"Text": "studies", "IsCorrect": true},
+      {"Text": "to study", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "nice to meet you",
+    "Explanation": "وقتی برای اولین بار با کسی آشنا می‌شی، می‌گی «Nice to meet you» یعنی «از آشنایی باهات خوشحالم».",
+    "Options": [
+      {"Text": "از آشنایی باهات خوشحالم", "IsCorrect": true},
+      {"Text": "خواهش می‌کنم", "IsCorrect": false},
+      {"Text": "خداحافظ", "IsCorrect": false},
+      {"Text": "ممنونم", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I study ___ the morning.",
+    "Explanation": "برای گفتن «صبح‌ها» از عبارت «in the morning» استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "in", "IsCorrect": true},
+      {"Text": "on", "IsCorrect": false},
+      {"Text": "to", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کتاب",
+    "Explanation": "کلمهٔ book یعنی «کتاب». «my English book» یعنی «کتاب انگلیسی من».",
+    "Options": [
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "pen", "IsCorrect": false},
+      {"Text": "book", "IsCorrect": true},
+      {"Text": "pencil", "IsCorrect": false}
+    ]
+  }
+]

@@ -1,31 +1,29 @@
-Job Interview Practice
+An Old Photo
 
-الکس فردا مصاحبه‌ی کاری داره و از سارا می‌خواد باهاش تمرین کنه.
+میا داره یه عکس قدیمی از خانواده‌ی الکس رو نگاه می‌کنه.
 
-A: Sara, can you help me? I have a job interview tomorrow.
-B: Of course. Let’s practice.
-A: OK. Ask me something.
-B: Why do you want this job?
-A: Because I need money.
-B: Alex, you can’t say that!
-A: But it’s true!
-B: Try again. What do you like about this job?
-A: Well, the office is very close to my house.
-B: Anything else?
-A: They have free lunch.
+A: Alex, is this a photo of your family?
+B: Yes. That’s my grandmother and my grandfather.
+A: Your grandmother was very beautiful!
+B: She still is!
+A: And who’s that little girl with the long hair?
+B: That’s not a girl.
+A: Oh! Is that your brother?
+B: No, that’s me!
+A: Really? What happened to your hair?
+B: I ask myself that every morning.
 
-A: سارا، می‌تونی کمکم کنی؟ فردا مصاحبه‌ی کاری دارم.
-B: حتماً. بیا تمرین کنیم.
-A: باشه. یه چیزی ازم بپرس.
-B: چرا این شغل رو می‌خوای؟
-A: چون پول لازم دارم.
-B: الکس، اینو که نمی‌تونی بگی!
-A: آخه راست می‌گم!
-B: یه بار دیگه امتحان کن. از چیِ این شغل خوشت میاد؟
-A: خب، دفتر کارشون خیلی به خونه‌م نزدیکه.
-B: دیگه چی؟
-A: ناهار مجانی می‌دن.
+A: الکس، این عکس خانواده‌ته؟
+B: آره. اینا مادربزرگ و پدربزرگمن.
+A: مادربزرگت خیلی خوشگل بوده!
+B: هنوزم هست!
+A: اون دختر کوچولو که موهاش بلنده کیه؟
+B: اون دختر نیست.
+A: اِ! داداشته؟
+B: نه، اون خودمم!
+A: جدی؟ پس موهات چی شدن؟
+B: منم هر روز صبح همینو از خودم می‌پرسم.
 
-Vocabulary: interview, office, true
-Core Vocabs: interview, office, practice, ask, question, answer, good, bad, say, speak, listen, true, false, lie, free
-Speakers: A=Alex, B=Sara
+Vocabulary: brother, girl, grandfather, grandmother, hair, myself, photo
+Core Vocabs: photo, who, age, born, grandmother, grandfather, grandma, grandpa, girl, boy, hair, myself, yourself
+Speakers: A=Mia, B=Alex

@@ -1,29 +1,19 @@
-A Book at Home
+Saturday at Work
 
-سارا به دوستش کمک می‌کنه کتابی رو که برای کلاس لازم داره پیدا کنه.
+سَم به همکارش میا می‌گه که باید پول بیشتری دربیاره.
 
-A: Sara, where’s my book?
-B: The green one?
-A: Yes. I need it for class.
-B: Let me help you. Is it on the table?
-A: No, it isn’t.
-B: Maybe it’s in your bag.
-A: No, it’s not.
-B: Oh, here it is! It’s on the sofa.
-A: Thank you!
-B: You’re welcome.
+A: I need to make more money.
+B: Do you want to work on Saturday?
+A: No way! It’s my day off.
+B: It’s forty dollars an hour.
+A: I’m free on Sunday, too!
 
-A: سارا، کتابم کجاست؟
-B: همون سبزه؟
-A: آره، برای کلاس لازمش دارم.
-B: بذار کمکت کنم. روی میزه؟
-A: نه، نیست.
-B: شاید توی کیفت باشه.
-A: نه، اونجا هم نیست.
-B: آهان، اینجاست! روی مبله.
-A: ممنون!
-B: خواهش می‌کنم.
+A: باید پول بیشتری دربیارم.
+B: می‌خوای شنبه کار کنی؟
+A: عمراً! شنبه روز تعطیلمه.
+B: ساعتی چهل دلاره.
+A: یکشنبه هم وقتم آزاده!
 
-Vocabulary: book, green, help, let, maybe, me, sofa, table
-Core Vocabs: table, bag, sofa, maybe, green, red, blue, here, there, help
-Speakers: A=Alex, B=Sara
+Vocabulary: day, dollar, hour, make, money, more, off, Saturday, Sunday, way, work
+Core Vocabs: need, want, Make money, more, work, Saturday, Sunday, No way, Day off, dollar, hour, free, busy
+Speakers: A=Sam, B=Mia

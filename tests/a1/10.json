@@ -1,112 +1,112 @@
 [
   {
-    "Type": 3,
-    "Question": "Let’s ___ to the cafe.",
-    "Explanation": "بعد از «Let’s» شکل سادهٔ فعل میاد. «Let’s go» یعنی «بیا بریم».",
-    "Options": [
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "to go", "IsCorrect": false},
-      {"Text": "go", "IsCorrect": true},
-      {"Text": "goes", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "There ___ two cafes near here.",
-    "Explanation": "دربارهٔ دو تا کافه حرف می‌زنیم، پس برای گفتن اینکه اونجا هستن از «There are» استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "be", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true}
-    ]
-  },
-  {
     "Type": 2,
-    "Question": "park",
-    "Explanation": "کلمهٔ park یعنی «پارک». «near the park» یعنی «نزدیک پارک».",
+    "Question": "milk",
+    "Explanation": "توی سؤال «With milk?» کلمهٔ milk یعنی «شیر». الکس می‌پرسه «با شیر؟».",
     "Options": [
-      {"Text": "کیف", "IsCorrect": false},
-      {"Text": "کتاب", "IsCorrect": false},
-      {"Text": "مداد", "IsCorrect": false},
-      {"Text": "پارک", "IsCorrect": true}
+      {"Text": "چای", "IsCorrect": false},
+      {"Text": "شیر", "IsCorrect": true},
+      {"Text": "قهوه", "IsCorrect": false},
+      {"Text": "آب", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Are there two books on the table? Yes, ___.",
-    "Explanation": "سؤال با «Are there» شروع شده. توی جواب کوتاه مثبت جاشون عوض می‌شه و می‌گیم «Yes, there are».",
+    "Question": "___ Mia drink coffee?",
+    "Explanation": "برای سؤال با Mia مثل she از Does استفاده می‌کنی. فعل drink به شکل ساده می‌مونه.",
     "Options": [
-      {"Text": "it is", "IsCorrect": false},
-      {"Text": "there are", "IsCorrect": true},
-      {"Text": "there do", "IsCorrect": false},
-      {"Text": "there is", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ there a school near the park?",
-    "Explanation": "چون دربارهٔ یه مدرسه می‌پرسیم، سؤال رو با «Is there» شروع می‌کنیم.",
-    "Options": [
-      {"Text": "Does", "IsCorrect": false},
+      {"Text": "Do", "IsCorrect": false},
       {"Text": "Are", "IsCorrect": false},
-      {"Text": "Is", "IsCorrect": true},
-      {"Text": "Do", "IsCorrect": false}
+      {"Text": "Is", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": true}
     ]
   },
   {
     "Type": 1,
-    "Question": "نزدیک",
-    "Explanation": "برای گفتن اینکه چیزی به جایی نزدیکه، از near استفاده می‌کنیم. «near here» یعنی «نزدیک اینجا».",
+    "Question": "دیر",
+    "Explanation": "وقتی دیر به جایی می‌رسی، می‌گی «I’m late» یعنی «دیر رسیدم».",
     "Options": [
-      {"Text": "late", "IsCorrect": false},
-      {"Text": "good", "IsCorrect": false},
-      {"Text": "near", "IsCorrect": true},
+      {"Text": "early", "IsCorrect": false},
+      {"Text": "late", "IsCorrect": true},
+      {"Text": "first", "IsCorrect": false},
       {"Text": "new", "IsCorrect": false}
     ]
   },
   {
-    "Type": 1,
-    "Question": "معلم",
-    "Explanation": "کسی که بهت درس می‌ده teacher هست. «English teacher» یعنی «معلم انگلیسی».",
+    "Type": 3,
+    "Question": "I ___ drink coffee.",
+    "Explanation": "برای منفی کردن فعل drink با I از don’t استفاده می‌کنی. «I don’t drink coffee» یعنی «من قهوه نمی‌خورم».",
     "Options": [
-      {"Text": "teacher", "IsCorrect": true},
-      {"Text": "name", "IsCorrect": false},
-      {"Text": "book", "IsCorrect": false},
-      {"Text": "bag", "IsCorrect": false}
+      {"Text": "don’t", "IsCorrect": true},
+      {"Text": "doesn’t", "IsCorrect": false},
+      {"Text": "isn’t", "IsCorrect": false},
+      {"Text": "aren’t", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "green",
-    "Explanation": "کلمهٔ green اسم رنگ سبزه. «a green pen» یعنی «یه خودکار سبز».",
+    "Question": "class",
+    "Explanation": "کلمهٔ class یعنی «کلاس». «I have class at nine» یعنی «ساعت نُه کلاس دارم».",
     "Options": [
-      {"Text": "خوب", "IsCorrect": false},
-      {"Text": "سبز", "IsCorrect": true},
-      {"Text": "دیر", "IsCorrect": false},
-      {"Text": "جدید", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "کافه",
-    "Explanation": "کلمهٔ cafe یعنی «کافه». «Let’s go to the cafe» یعنی «بیا بریم کافه».",
-    "Options": [
-      {"Text": "cafe", "IsCorrect": true},
-      {"Text": "book", "IsCorrect": false},
-      {"Text": "class", "IsCorrect": false},
-      {"Text": "pencil", "IsCorrect": false}
+      {"Text": "معلم", "IsCorrect": false},
+      {"Text": "دانش‌آموز", "IsCorrect": false},
+      {"Text": "مدرسه", "IsCorrect": false},
+      {"Text": "کلاس", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "___ Sara need a pencil?",
-    "Explanation": "برای پرسیدن اینکه سارا چیزی لازم داره، از Does و شکل سادهٔ need استفاده می‌کنیم.",
+    "Question": "Mia doesn’t ___ milk.",
+    "Explanation": "بعد از doesn’t فعل اصلی به شکل ساده میاد. پس اینجا می‌گی «Mia doesn’t like milk».",
     "Options": [
-      {"Text": "Does", "IsCorrect": true},
-      {"Text": "Is", "IsCorrect": false},
-      {"Text": "Has", "IsCorrect": false},
-      {"Text": "Are", "IsCorrect": false}
+      {"Text": "likes", "IsCorrect": false},
+      {"Text": "to like", "IsCorrect": false},
+      {"Text": "like", "IsCorrect": true},
+      {"Text": "liking", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "چای",
+    "Explanation": "کلمهٔ tea یعنی «چای». «Tea with milk» یعنی «چای با شیر».",
+    "Options": [
+      {"Text": "tea", "IsCorrect": true},
+      {"Text": "coffee", "IsCorrect": false},
+      {"Text": "water", "IsCorrect": false},
+      {"Text": "milk", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "The coffee ___ hot.",
+    "Explanation": "کلمهٔ hot صفته و برای گفتن «قهوه داغ نیست» از is not یا شکل کوتاهش isn’t استفاده می‌کنی.",
+    "Options": [
+      {"Text": "doesn’t", "IsCorrect": false},
+      {"Text": "isn’t", "IsCorrect": true},
+      {"Text": "don’t", "IsCorrect": false},
+      {"Text": "aren’t", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کار کردن",
+    "Explanation": "توی «I work on Saturday» فعل work یعنی «کار کردن». کل جمله یعنی «شنبه کار می‌کنم».",
+    "Options": [
+      {"Text": "want", "IsCorrect": false},
+      {"Text": "drink", "IsCorrect": false},
+      {"Text": "work", "IsCorrect": true},
+      {"Text": "need", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Do you want ___ work on Sunday?",
+    "Explanation": "بعد از want یه فعل دیگه اومده، پس قبل از work کلمهٔ to رو می‌ذاری. «می‌خوای یکشنبه کار کنی؟»",
+    "Options": [
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "in", "IsCorrect": false},
+      {"Text": "on", "IsCorrect": false},
+      {"Text": "to", "IsCorrect": true}
     ]
   }
 ]

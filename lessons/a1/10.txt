@@ -1,21 +1,25 @@
-A Cafe Near Here
+With Milk?
 
-یکی از دوستای سارا ازش می‌پرسه همین نزدیکی‌ها کافه‌ای هست یا نه.
+الکس می‌خواد برای سارا و میا نوشیدنی درست کنه و از سارا می‌پرسه هر کدوم چی دوست دارن.
 
-A: Sara, is there a cafe near here?
-B: There are two. There’s one near the park and one next to the school.
-A: Is the one near the park open now?
-B: No, but the one next to the school is open.
-A: Great! I really want a coffee.
-B: Me too. Let’s go!
+A: Sara, do you want coffee?
+B: No, thanks. I don’t drink coffee.
+A: Does Mia drink coffee?
+B: Yes, she does.
+A: With milk?
+B: No, she doesn’t like milk.
+A: And tea for you?
+B: Yes, please. With milk!
 
-A: سارا، همین نزدیکی‌ها کافه‌ای هست؟
-B: دو تا هست. یکی نزدیک پارکه، یکی هم کنار مدرسه.
-A: اونی که نزدیک پارکه الان بازه؟
-B: نه، ولی اونی که کنار مدرسه‌ست بازه.
-A: چه خوب! خیلی دلم یه قهوه می‌خواد.
-B: منم همین‌طور. بریم!
+A: سارا، قهوه می‌خوای؟
+B: نه، مرسی. من قهوه نمی‌خورم.
+A: میا قهوه می‌خوره؟
+B: آره، می‌خوره.
+A: با شیر؟
+B: نه، اون شیر دوست نداره.
+A: برای تو هم چای؟
+B: آره، لطفاً. با شیر!
 
-Vocabulary: but, cafe, coffee, near, next, next to, open, park, school, there, us
-Core Vocabs: cafe, coffee, tea, milk, juice, cup, spoon, sugar, near, far, park, open, closed, now, want, go
-Speakers: A=Mia, B=Sara
+Vocabulary: coffee, drink, like, milk, she, tea, with
+Core Vocabs: coffee, tea, milk, drink, like, want, with
+Speakers: A=Alex, B=Sara

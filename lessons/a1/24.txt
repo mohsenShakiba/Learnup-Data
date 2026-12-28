@@ -1,25 +1,23 @@
-A Family Visit
+Learning to Drive
 
-سارا و دوستش می‌خوان برای خانواده‌ی سارا سالاد میوه درست کنن.
+سارا می‌خواد رانندگی یاد بگیره و از باباش کمک می‌خواد.
 
-A: Sara, when will your family arrive?
-B: Around seven. Why?
-A: I want to make a fruit salad. Do we have any fruit?
-B: We have some apples, but we don’t have any bananas.
-A: But I bought some yesterday!
-B: I know. They were really good!
-A: You ate them all?
-B: You only bought two!
+A: Dad, will you help me learn to drive?
+B: Of course! We’ll start tomorrow.
+A: And you won’t get angry?
+B: No, I won’t.
+A: Good!
+B: Why didn’t you ask Mom?
+A: I did. She said, “Ask Dad.”
 
-A: سارا، خانواده‌ت کِی می‌رسن؟
-B: حدود هفت. چرا؟
-A: می‌خوام سالاد میوه درست کنم. میوه داریم؟
-B: چند تا سیب داریم، ولی موز نداریم.
-A: ولی من دیروز چند تا خریدم!
-B: می‌دونم. خیلی خوشمزه بودن!
-A: همه‌شون رو خوردی؟
-B: آخه تو فقط دو تا خریدی!
+A: بابا، کمکم می‌کنی رانندگی یاد بگیرم؟
+B: حتماً! از فردا شروع می‌کنیم.
+A: عصبانی که نمی‌شی؟
+B: نه، نمی‌شم.
+A: خوبه!
+B: چرا از مامانت نخواستی؟
+A: خواستم. گفت «به بابات بگو!»
 
-Vocabulary: all, any, apple, around, arrive, banana, family, fruit, some
-Core Vocabs: family, baby, child, children, adult, cousin, around, fruit, vegetable, apple, banana, some, any, only, all
-Speakers: A=Mia, B=Sara
+Vocabulary: angry, ask, course, drive, help, learn, will
+Core Vocabs: dad, mom, help, learn, drive, Of course, will, start, tomorrow, angry, ask, say
+Speakers: A=Sara, B=Alex

@@ -38,7 +38,7 @@ class A1CastTests(unittest.TestCase):
                         self.assertEqual(cast[listener], name)
 
     def test_people_only_mentioned_do_not_speak(self):
-        for lesson, name in ((11, "Sara"), (12, "Sara"), (19, "Mia"), (26, "Sara")):
+        for lesson, name in ((14, "Sara"), (16, "Sara"), (25, "Mia"), (32, "Sara")):
             with self.subTest(lesson=lesson):
                 path = audio.find_lesson(audio.ROOT / "lessons/a1", lesson)
                 self.assertNotIn(name, audio.read_cast(path).values())

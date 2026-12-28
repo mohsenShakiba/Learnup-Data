@@ -1,37 +1,33 @@
-A Spider in the Bathroom
+A Weekend Trip
 
-الکس توی دستشویی یه عنکبوت دیده و از سَم کمک می‌خواد.
+سَم و میا برای آخر هفته برنامه‌ی سفر دارن و سَم از الکس می‌خواد باهاشون بیاد.
 
-A: Sam, could you come upstairs?
-B: What’s wrong?
-A: There’s a big spider in the bathroom!
-B: Where is it?
-A: On the wall above the toilet.
-B: You’re afraid of that little thing?
-A: Yes! Can you please take it outside?
-B: OK. I need a cup and a piece of paper.
-A: Here you go.
-B: Wait. Where did it go?
-A: Sam… don’t move.
-B: Why?
-A: It’s on your leg.
-B: Ah! Get it off me! Please!
+A: Alex, Mia and I are going to take a short trip this weekend. Want to come?
+B: Maybe. Where are you going?
+A: To a small town just north of here.
+B: Are you going to drive?
+A: No, we’re going to take the train. It’s only an hour.
+B: What are you going to do there?
+A: We’re going to visit the gardens and take a boat ride on the river.
+B: And where are we going to eat?
+A: There’s a restaurant by the river. You can see the mountains from there.
+B: Great! I’ll come.
+A: Are you looking at photos of the town?
+B: No, I’m looking at the menu!
 
-A: سَم، می‌شه بیای بالا؟
-B: چی شده؟
-A: یه عنکبوت بزرگ توی دستشوییه!
-B: کجاست؟
-A: روی دیوار، بالای توالت.
-B: از این کوچولو می‌ترسی؟
-A: آره! می‌شه لطفاً ببریش بیرون؟
-B: باشه. یه لیوان و یه تیکه کاغذ لازم دارم.
-A: بیا.
-B: صبر کن ببینم. کجا رفت؟
-A: سَم… تکون نخور.
-B: چرا؟
-A: روی پاته.
-B: وای! از روم برش دار! تو رو خدا!
+A: الکس، من و میا قراره این آخر هفته بریم یه سفر کوتاه. تو هم میای؟
+B: شاید. کجا می‌رین؟
+A: یه شهر کوچیک، یه کم شمال‌تر از اینجا.
+B: قراره با ماشین برین؟
+A: نه، قراره با قطار بریم. فقط یه ساعت راهه.
+B: اونجا قراره چی کار کنین؟
+A: قراره بریم باغ‌ها رو ببینیم و بعدش هم روی رودخونه قایق‌سواری کنیم.
+B: خب، کجا قراره غذا بخوریم؟
+A: کنار رودخونه یه رستوران هست. از اونجا می‌تونی کوه‌ها رو ببینی.
+B: عالیه! منم میام.
+A: داری عکس‌های شهر رو نگاه می‌کنی؟
+B: نه، دارم منوی رستوران رو نگاه می‌کنم!
 
-Vocabulary: above, afraid, bathroom, leg, paper, thing, toilet, wall
-Core Vocabs: bathroom, toilet, bath, shower, wall, paper, above, below, body, head, face, eye, ear, nose, mouth, tooth, arm, hand, leg, foot, afraid, thing, Get it off me
-Speakers: A=Alex, B=Sam
+Vocabulary: boat, menu, north, ride, town, train, trip, visit
+Core Vocabs: trip, town, city, country, map, north, south, east, west, drive, train, boat, ride, mile, fast, slow, visit, museum, island
+Speakers: A=Sam, B=Alex

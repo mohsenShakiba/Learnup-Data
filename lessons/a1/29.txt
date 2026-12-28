@@ -1,33 +1,23 @@
-Two Left Shoes
+Closing Time
 
-یه مشتری توی کفش‌فروشی داره یه جفت کفش رو امتحان می‌کنه.
+ده دقیقه دیگه کافه می‌بنده و سارا و همکارش هنوز کلی کار دارن.
 
-B: Is everything OK?
-A: There’s a problem with these shoes.
-B: Are they too small?
-A: No. Where’s the right shoe? These are both for my left foot!
-B: Oh, I’m sorry! I’ll get another pair.
-A: Thanks.
-B: Here you go. Try these.
-A: These are smaller than the first pair! I need a nine.
-B: You’re right. I got the wrong box. How about these?
-A: These are brown. I wanted black!
-B: I’ll get another pair.
-A: Please don’t. I’ll try another shop.
+A: Sara, we close in ten minutes. Please take this bill to table two.
+B: OK. The customer at table three is still waiting.
+A: I know. His food’s ready now. I’ll take it to him.
+B: What about the dirty dishes on table one?
+A: Bring them to the kitchen. I’ll wash them.
+B: I’m really tired. I can’t wait to go home.
+A: Me too. Let’s finish up and go home.
 
-B: همه‌چی خوبه؟
-A: این کفش‌ها یه مشکلی دارن.
-B: خیلی کوچیکن؟
-A: نه، لنگه‌ی راستش کجاست؟ اینا هر دو برای پای چپمن!
-B: وای، ببخشید! یه جفت دیگه میارم.
-A: ممنون.
-B: بفرمایید. اینا رو امتحان کنید.
-A: اینا از جفت اول هم کوچیک‌ترن! من سایز نُه می‌پوشم.
-B: حق با شماست. جعبه رو اشتباهی آوردم. اینا چطورن؟
-A: اینا قهوه‌ای‌ان. من مشکی می‌خواستم!
-B: یه جفت دیگه میارم.
-A: خواهش می‌کنم دیگه نیارین! می‌رم یه مغازه‌ی دیگه.
+A: سارا، ده دقیقه دیگه می‌بندیم. لطفاً این صورت‌حساب رو ببر سر میز دو.
+B: باشه. مشتری میز سه هنوز منتظره.
+A: می‌دونم. غذاش دیگه آماده‌ست. خودم براش می‌برم.
+B: ظرف‌های کثیف میز یک چی؟
+A: بیارشون آشپزخونه. خودم می‌شورمشون.
+B: خیلی خسته‌م. دلم می‌خواد هرچی زودتر برم خونه.
+A: منم همین‌طور. بیا کارمون رو تموم کنیم و بریم خونه.
 
-Vocabulary: both, everything, foot, left, pair, problem, right, shoe, shop, than, try, wrong
-Core Vocabs: shop, shoe, sock, pair, try, left, right, wrong, both, another, other, size, large, than, problem, OK
-Speakers: A=Sara, B=Alex
+Vocabulary: bill, customer, dirty, dish, food, his, still, wash
+Core Vocabs: customer, waiter, food, bill, bring, still, him, dish, dirty, clean, wash, soap, mess, break, I can't wait
+Speakers: A=Alex, B=Sara

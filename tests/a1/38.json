@@ -1,112 +1,112 @@
 [
   {
     "Type": 1,
-    "Question": "گوشت مرغ",
-    "Explanation": "وقتی دربارهٔ غذا حرف می‌زنیم، chicken یعنی «گوشت مرغ». «chicken and rice» یعنی «مرغ و برنج».",
+    "Question": "کثیف",
+    "Explanation": "کلمهٔ dirty یعنی «کثیف». «dirty dishes» یعنی «ظرف‌های کثیف».",
     "Options": [
-      {"Text": "cheese", "IsCorrect": false},
-      {"Text": "cake", "IsCorrect": false},
-      {"Text": "chicken", "IsCorrect": true},
-      {"Text": "soup", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "خوابیدن",
-    "Explanation": "فعل sleep یعنی «خوابیدن». «I need to sleep» یعنی «باید بخوابم».",
-    "Options": [
-      {"Text": "start", "IsCorrect": false},
-      {"Text": "help", "IsCorrect": false},
-      {"Text": "sleep", "IsCorrect": true},
-      {"Text": "walk", "IsCorrect": false}
+      {"Text": "green", "IsCorrect": false},
+      {"Text": "tired", "IsCorrect": false},
+      {"Text": "dirty", "IsCorrect": true},
+      {"Text": "good", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "What are you going to ___ for dinner?",
-    "Explanation": "برای پرسیدن برنامهٔ شام، بعد از «going to» شکل سادهٔ make میاد.",
+    "Question": "How ___ tomatoes do we need?",
+    "Explanation": "گوجه‌ها رو می‌شه شمرد، پس برای پرسیدن تعدادشون می‌گیم «How many tomatoes».",
     "Options": [
-      {"Text": "makes", "IsCorrect": false},
-      {"Text": "made", "IsCorrect": false},
-      {"Text": "making", "IsCorrect": false},
-      {"Text": "make", "IsCorrect": true}
+      {"Text": "many", "IsCorrect": true},
+      {"Text": "old", "IsCorrect": false},
+      {"Text": "much", "IsCorrect": false},
+      {"Text": "long", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I hate ___ the dishes.",
-    "Explanation": "برای گفتن اینکه از کاری بدت میاد، می‌تونی بعد از hate فعل رو با ing بیاری. «washing the dishes» یعنی «ظرف شستن».",
+    "Question": "There ___ six tomatoes in the box.",
+    "Explanation": "دربارهٔ شش تا گوجه حرف می‌زنیم. چون tomatoes جمعه، از «There are» استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How ___ water do we need?",
+    "Explanation": "آب رو اینجا با لیوان یا بطری نمی‌شماریم. برای پرسیدن مقدارش می‌گیم «How much water».",
+    "Options": [
+      {"Text": "many", "IsCorrect": false},
+      {"Text": "often", "IsCorrect": false},
+      {"Text": "much", "IsCorrect": true},
+      {"Text": "old", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We have a lot ___ tomatoes.",
+    "Explanation": "برای گفتن «تعداد زیادی گوجه»، کل عبارت «a lot of» رو قبل از tomatoes میاریم.",
+    "Options": [
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "on", "IsCorrect": false},
+      {"Text": "of", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Could you ___ the tomatoes, please?",
+    "Explanation": "برای درخواست مؤدبانه بعد از «Could you» شکل سادهٔ wash میاد.",
     "Options": [
       {"Text": "washed", "IsCorrect": false},
-      {"Text": "wash", "IsCorrect": false},
       {"Text": "washes", "IsCorrect": false},
-      {"Text": "washing", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ you like cooking?",
-    "Explanation": "اینجا فعل اصلی like هست. برای سؤال حال ساده با you از Do استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "Do", "IsCorrect": true},
-      {"Text": "Is", "IsCorrect": false},
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": false}
+      {"Text": "wash", "IsCorrect": true},
+      {"Text": "to wash", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "زود",
-    "Explanation": "وقتی زود به جایی می‌رسی، می‌تونی بگی «I’m early» یعنی «زود رسیدم».",
+    "Question": "گوجه‌فرنگی",
+    "Explanation": "کلمهٔ tomato یعنی «گوجه‌فرنگی». برای دو تا گوجه می‌گیم «two tomatoes».",
     "Options": [
-      {"Text": "late", "IsCorrect": false},
-      {"Text": "early", "IsCorrect": true},
-      {"Text": "often", "IsCorrect": false},
-      {"Text": "always", "IsCorrect": false}
+      {"Text": "tomato", "IsCorrect": true},
+      {"Text": "fruit", "IsCorrect": false},
+      {"Text": "sugar", "IsCorrect": false},
+      {"Text": "library", "IsCorrect": false}
     ]
   },
   {
-    "Type": 3,
-    "Question": "Are you going to take the train? Yes, I ___.",
-    "Explanation": "سؤال با «Are you» شروع شده. وقتی دربارهٔ برنامهٔ خودت جواب می‌دی، با I از am استفاده می‌کنی و می‌گی «Yes, I am».",
+    "Type": 1,
+    "Question": "نمک",
+    "Explanation": "کلمهٔ salt یعنی «نمک». «a little salt» یعنی «یه کم نمک».",
     "Options": [
-      {"Text": "was", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": true},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "have someone over",
-    "Explanation": "عبارت «have someone over» یعنی کسی رو به خونه‌ت دعوت کنی. «have friends over» یعنی «دوست‌هات رو دعوت کنی خونه‌ت».",
-    "Options": [
-      {"Text": "کسی رو به خونه دعوت کردن", "IsCorrect": true},
-      {"Text": "به کسی زنگ زدن", "IsCorrect": false},
-      {"Text": "از کسی کمک خواستن", "IsCorrect": false},
-      {"Text": "با کسی حرف زدن", "IsCorrect": false}
+      {"Text": "cup", "IsCorrect": false},
+      {"Text": "screen", "IsCorrect": false},
+      {"Text": "garden", "IsCorrect": false},
+      {"Text": "salt", "IsCorrect": true}
     ]
   },
   {
     "Type": 2,
-    "Question": "trip",
-    "Explanation": "کلمهٔ trip یعنی «سفر». «take a short trip» یعنی «به یه سفر کوتاه رفتن».",
+    "Question": "soup",
+    "Explanation": "کلمهٔ soup یعنی «سوپ». «tomato soup» یعنی «سوپ گوجه‌فرنگی».",
     "Options": [
-      {"Text": "کتابخونه", "IsCorrect": false},
-      {"Text": "قطار", "IsCorrect": false},
-      {"Text": "سفر", "IsCorrect": true},
-      {"Text": "در", "IsCorrect": false}
+      {"Text": "سوپ", "IsCorrect": true},
+      {"Text": "باغچه", "IsCorrect": false},
+      {"Text": "فنجان", "IsCorrect": false},
+      {"Text": "کیک", "IsCorrect": false}
     ]
   },
   {
-    "Type": 3,
-    "Question": "Alex loves ___ for his friends.",
-    "Explanation": "برای گفتن اینکه الکس عاشق چه کاریه، می‌تونیم بعد از loves فعل رو با ing بیاریم. «loves cooking» یعنی «عاشق آشپزیه».",
+    "Type": 2,
+    "Question": "same",
+    "Explanation": "کلمهٔ same یعنی «یکسان» یا «همون». «the same price» یعنی «قیمت یکسان».",
     "Options": [
-      {"Text": "cook", "IsCorrect": false},
-      {"Text": "cooking", "IsCorrect": true},
-      {"Text": "cooks", "IsCorrect": false},
-      {"Text": "cooked", "IsCorrect": false}
+      {"Text": "زود", "IsCorrect": false},
+      {"Text": "یکسان", "IsCorrect": true},
+      {"Text": "خیس", "IsCorrect": false},
+      {"Text": "نزدیک", "IsCorrect": false}
     ]
   }
 ]

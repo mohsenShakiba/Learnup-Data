@@ -1,29 +1,35 @@
-An Old Photo
+Movie Night
 
-میا داره یه عکس قدیمی از خانواده‌ی الکس رو نگاه می‌کنه.
+سارا و سَم می‌خوان با هم فیلم ببینن، ولی سارا بین دو تا فیلم مونده.
 
-A: Alex, is this a photo of your family?
-B: Yes. That’s my grandmother and my grandfather.
-A: Your grandmother was very beautiful!
-B: She still is!
-A: And who’s that little girl with the long hair?
-B: That’s not a girl.
-A: Oh! Is that your brother?
-B: No, that’s me!
-A: Really? What happened to your hair?
-B: I ask myself that every morning.
+A: Sam, I can’t choose between these two movies.
+B: Let’s watch the funny one. I hate scary movies.
+A: OK. Hey, why’s the screen black?
+B: Is the TV on?
+A: Yes. I can hear the movie.
+B: OK. Let me take a look.
+A: Hey, it’s working now!
+B: Great! Wait… where’s the chocolate?
+A: Sorry. I was hungry.
+B: Were you that hungry?
+A: I still am!
+B: I’ll get some more. This time, it’s for me!
+A: I’d like some, too!
 
-A: الکس، این عکس خانواده‌ته؟
-B: آره. اینا مادربزرگ و پدربزرگمن.
-A: مادربزرگت خیلی خوشگل بوده!
-B: هنوزم هست!
-A: اون دختر کوچولو که موهاش بلنده کیه؟
-B: اون دختر نیست.
-A: اِ! داداشته؟
-B: نه، اون خودمم!
-A: جدی؟ پس موهات چی شدن؟
-B: منم هر روز صبح همینو از خودم می‌پرسم.
+A: سَم، نمی‌دونم کدوم یکی از این دو تا فیلم رو انتخاب کنم.
+B: بیا اون فیلم خنده‌دار رو ببینیم. از فیلم ترسناک متنفرم.
+A: باشه. اِ، چرا صفحه سیاهه؟
+B: تلویزیون روشنه؟
+A: آره. صدای فیلم رو می‌شنوم.
+B: باشه، بذار یه نگاه بندازم.
+A: اِ، درست شد!
+B: عالیه! صبر کن ببینم… شکلات کجاست؟
+A: ببخشید، گرسنه‌م بود.
+B: این‌قدر گرسنه بودی؟
+A: هنوزم گرسنمه!
+B: یه کم دیگه میارم. این دفعه مال خودمه!
+A: منم یه کم می‌خوام!
 
-Vocabulary: ask, brother, girl, grandfather, grandmother, hair, myself, photo, who
-Core Vocabs: photo, who, age, born, grandmother, grandfather, grandma, grandpa, girl, boy, hair, myself, yourself
-Speakers: A=Mia, B=Alex
+Vocabulary: between, choose, funny, look, scary, screen, watch
+Core Vocabs: choose, between, movie, film, cinema, watch, screen, TV, television, on, off, actor, star, famous, story, funny, scary, laugh, cry
+Speakers: A=Sara, B=Sam

@@ -1,21 +1,23 @@
-A New Job
+Eggs for Dinner?
 
-سارا از فردا می‌ره سر کار جدیدش و باید صبح زود بیدار شه.
+الکس خسته‌ست و امشب حوصلهٔ آشپزی نداره.
 
-A: Sara starts a new job tomorrow.
-B: At the cafe near the park?
-A: Yes. She starts early, at seven every morning.
-B: Seven? She usually gets up at nine!
-A: I know. I need to call her at six.
-B: You? You always sleep until ten!
+A: I’m tired. I don’t want to cook tonight.
+B: Let me make dinner.
+A: Do we have anything?
+B: Just eggs.
+A: Eggs? For dinner?
+B: I make the best eggs!
+A: OK... but let’s get hot dogs, too!
 
-A: سارا از فردا می‌ره سر کار جدیدش.
-B: توی همون کافه‌ی نزدیک پارک؟
-A: آره، کارش زود شروع می‌شه. هر روز صبح ساعت هفت.
-B: هفت؟ سارا معمولاً ساعت نُه از خواب پا می‌شه!
-A: می‌دونم. باید ساعت شیش بهش زنگ بزنم.
-B: تو؟ تو که همیشه تا ساعت ده می‌خوابی!
+A: خسته‌ام. نمی‌خوام امشب آشپزی کنم.
+B: بذار من شام درست کنم.
+A: چیزی داریم؟
+B: فقط تخم‌مرغ.
+A: تخم‌مرغ؟ برای شام؟
+B: من بهترین تخم‌مرغ دنیا رو درست می‌کنم!
+A: باشه... ولی بیا هات‌داگ هم بگیریم!
 
-Vocabulary: always, call, early, every, get, get up, her, job, know, morning, she, sleep, tomorrow, until, up, usually
-Core Vocabs: job, sleep, until, morning, afternoon, evening, night, midnight, yesterday, today, tomorrow, every, day, always, usually, often, sometimes, never
-Speakers: A=Sam, B=Alex
+Vocabulary: anything, but, cook, dinner, dog, egg, get, hot, let, me, tired, tonight, us, we
+Core Vocabs: tired, tonight, cook, make, breakfast, lunch, dinner, anything, just, egg, Hot dog, get
+Speakers: A=Alex, B=Sara

@@ -1,112 +1,112 @@
 [
   {
-    "Type": 1,
-    "Question": "خوب",
-    "Explanation": "کلمهٔ good یعنی «خوب». «a good idea» یعنی «یه فکر خوب».",
-    "Options": [
-      {"Text": "near", "IsCorrect": false},
-      {"Text": "good", "IsCorrect": true},
-      {"Text": "new", "IsCorrect": false},
-      {"Text": "late", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "birthday",
-    "Explanation": "کلمهٔ birthday یعنی «روز تولد». برای تبریک تولد می‌گی «Happy birthday!»",
-    "Options": [
-      {"Text": "مبل", "IsCorrect": false},
-      {"Text": "معلم", "IsCorrect": false},
-      {"Text": "تولد", "IsCorrect": true},
-      {"Text": "کیف", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "ساعت",
-    "Explanation": "کلمهٔ hour مدت زمان رو نشون می‌ده. «an hour» یعنی «یه ساعت» یا همون شصت دقیقه.",
-    "Options": [
-      {"Text": "hour", "IsCorrect": true},
-      {"Text": "bag", "IsCorrect": false},
-      {"Text": "sofa", "IsCorrect": false},
-      {"Text": "book", "IsCorrect": false}
-    ]
-  },
-  {
     "Type": 3,
-    "Question": "Sara needs a pen. Do you have one for ___?",
-    "Explanation": "خودکار برای ساراست. بعد از for برای اشاره به سارا می‌گیم her.",
+    "Question": "Let’s ___ to the cafe.",
+    "Explanation": "بعد از «Let’s» شکل سادهٔ فعل میاد. «Let’s go» یعنی «بیا بریم».",
     "Options": [
-      {"Text": "we", "IsCorrect": false},
-      {"Text": "her", "IsCorrect": true},
-      {"Text": "they", "IsCorrect": false},
-      {"Text": "she", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "What time ___ the party?",
-    "Explanation": "چون party مفرده، برای پرسیدن ساعت مهمونی می‌گیم «What time is the party?»",
-    "Options": [
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": true},
-      {"Text": "does", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ do you need the cake? At five.",
-    "Explanation": "جواب «At five» زمان رو می‌گه. برای پرسیدن «کِی؟» از When استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "Who", "IsCorrect": false},
-      {"Text": "When", "IsCorrect": true},
-      {"Text": "Where", "IsCorrect": false},
-      {"Text": "Why", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "early",
-    "Explanation": "وقتی زود به جایی می‌رسی، می‌تونی بگی «I’m early» یعنی «زود رسیدم».",
-    "Options": [
-      {"Text": "نزدیک", "IsCorrect": false},
-      {"Text": "جدید", "IsCorrect": false},
-      {"Text": "دیر", "IsCorrect": false},
-      {"Text": "زود", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "How long ___ it take?",
-    "Explanation": "برای it توی سؤال حال ساده از does استفاده می‌کنیم. «How long does it take?» یعنی «چقدر طول می‌کشه؟»",
-    "Options": [
-      {"Text": "does", "IsCorrect": true},
-      {"Text": "are", "IsCorrect": false},
       {"Text": "is", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "کیک",
-    "Explanation": "کلمهٔ cake یعنی «کیک». «birthday cake» یعنی «کیک تولد».",
-    "Options": [
-      {"Text": "bag", "IsCorrect": false},
-      {"Text": "park", "IsCorrect": false},
-      {"Text": "home", "IsCorrect": false},
-      {"Text": "cake", "IsCorrect": true}
+      {"Text": "to go", "IsCorrect": false},
+      {"Text": "go", "IsCorrect": true},
+      {"Text": "goes", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "My English class starts ___ nine.",
-    "Explanation": "برای ساعت مشخص از at استفاده می‌کنیم. «at nine» یعنی «ساعت نُه».",
+    "Question": "There ___ two cafes near here.",
+    "Explanation": "دربارهٔ دو تا کافه حرف می‌زنیم، پس برای گفتن اینکه اونجا هستن از «There are» استفاده می‌کنیم.",
     "Options": [
-      {"Text": "on", "IsCorrect": false},
-      {"Text": "in", "IsCorrect": false},
-      {"Text": "at", "IsCorrect": true},
-      {"Text": "to", "IsCorrect": false}
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "park",
+    "Explanation": "کلمهٔ park یعنی «پارک». «near the park» یعنی «نزدیک پارک».",
+    "Options": [
+      {"Text": "کیف", "IsCorrect": false},
+      {"Text": "کتاب", "IsCorrect": false},
+      {"Text": "مداد", "IsCorrect": false},
+      {"Text": "پارک", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Are there two books on the table? Yes, ___.",
+    "Explanation": "سؤال با «Are there» شروع شده. توی جواب کوتاه مثبت جاشون عوض می‌شه و می‌گیم «Yes, there are».",
+    "Options": [
+      {"Text": "it is", "IsCorrect": false},
+      {"Text": "there are", "IsCorrect": true},
+      {"Text": "there do", "IsCorrect": false},
+      {"Text": "there is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ there a school near the park?",
+    "Explanation": "چون دربارهٔ یه مدرسه می‌پرسیم، سؤال رو با «Is there» شروع می‌کنیم.",
+    "Options": [
+      {"Text": "Does", "IsCorrect": false},
+      {"Text": "Are", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": true},
+      {"Text": "Do", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "نزدیک",
+    "Explanation": "برای گفتن اینکه چیزی به جایی نزدیکه، از near استفاده می‌کنیم. «near here» یعنی «نزدیک اینجا».",
+    "Options": [
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "good", "IsCorrect": false},
+      {"Text": "near", "IsCorrect": true},
+      {"Text": "new", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "معلم",
+    "Explanation": "کسی که بهت درس می‌ده teacher هست. «English teacher» یعنی «معلم انگلیسی».",
+    "Options": [
+      {"Text": "teacher", "IsCorrect": true},
+      {"Text": "name", "IsCorrect": false},
+      {"Text": "book", "IsCorrect": false},
+      {"Text": "bag", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "green",
+    "Explanation": "کلمهٔ green اسم رنگ سبزه. «a green pen» یعنی «یه خودکار سبز».",
+    "Options": [
+      {"Text": "خوب", "IsCorrect": false},
+      {"Text": "سبز", "IsCorrect": true},
+      {"Text": "دیر", "IsCorrect": false},
+      {"Text": "جدید", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کافه",
+    "Explanation": "کلمهٔ cafe یعنی «کافه». «Let’s go to the cafe» یعنی «بیا بریم کافه».",
+    "Options": [
+      {"Text": "cafe", "IsCorrect": true},
+      {"Text": "book", "IsCorrect": false},
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "pencil", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ Sara need a pencil?",
+    "Explanation": "برای پرسیدن اینکه سارا چیزی لازم داره، از Does و شکل سادهٔ need استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "Does", "IsCorrect": true},
+      {"Text": "Is", "IsCorrect": false},
+      {"Text": "Has", "IsCorrect": false},
+      {"Text": "Are", "IsCorrect": false}
     ]
   }
 ]

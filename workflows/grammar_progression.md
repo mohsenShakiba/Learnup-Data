@@ -10,7 +10,7 @@ A lesson after the latest mapped introduction is a review lesson unless the mapp
 
 ## Determine a Lesson's Grammar Scope
 
-1. Get the level and lesson number from its path and filename. For example, `lessons/a1/13.txt` is A1 lesson 13 and `lessons/a2/02_the_lost_phone.txt` is A2 lesson 2.
+1. Get the level and lesson number from its path and filename. For example, `lessons/a1/14.txt` is A1 lesson 14 and `lessons/a2/02_the_lost_phone.txt` is A2 lesson 2.
 2. Read the mapping for the lesson's level, such as `grammars/a1/a1_grammar_to_lessons.csv`, `grammars/a2/a2_grammar_to_lessons.csv`, `grammars/b1/b1_grammar_to_lessons.csv`, `grammars/b2/b2_grammar_to_lessons.csv`, or `grammars/c1/c1_grammar_to_lessons.csv`.
 3. Include every row whose numeric `conversation_id` is less than or equal to the lesson number.
 4. Treat the resulting grammar points as the lesson's permitted grammar inventory.
@@ -31,7 +31,7 @@ Use the compact LearnUp format for new and revised grammar lessons at every leve
 
 ### Choose what to teach
 
-1. **Give each topic its own file.** A conversation can introduce more than one topic. A1/5 links to [Present simple](../grammars/a1/05-present-simple-05.md) and [Basic sentence order](../grammars/a1/05-basic-sentence-order-05.md) separately. Keep the situation, such as meeting someone, as context for the examples.
+1. **Give each topic its own file.** In A1, link at most one new grammar topic to each conversation. A1/5 introduces [Present simple](../grammars/a1/05-present-simple-05.md) and A1/6 introduces [Basic sentence order](../grammars/a1/06-basic-sentence-order-06.md). Keep the situation, such as meeting someone, as context for the examples.
 2. **Start A1 lessons with a short rule in Persian, then show examples.** At higher levels, a useful example can also open the lesson. Reuse a line from the conversation when it illustrates the point. In [Articles](../grammars/a1/02-articles-02.md), comparing “Is it a book?” with “Is it the book?” shows how the listener’s knowledge changes the article.
 3. **Cover the essential forms.** Give each use a short, descriptive Persian heading. Show what changes with the subject, word order, or meaning. Include important exceptions and short answers where relevant. For example, show all three subjects in the *he is / she is / it is* group. Cut repeated explanations, extra reviews, and examples that add no new information.
 4. **Keep it brief.** Aim for 2–3 minutes at A1. Use simple Persian explanations, natural American English examples, and Persian translations that match the speaker and situation. Leave exercises, quizzes, and practice prompts out of grammar files.
@@ -42,7 +42,7 @@ Write the Persian explanation as if you’re helping one learner in a friendly c
 
 Give each English example a situation when it helps explain the choice. Keep the form being taught visible. If the lesson compares full forms and contractions, keep both forms and give their shared meaning once.
 
-End with a brief reminder only when it helps learners make a tricky choice or takes pressure off memorizing exceptions. Reuse a familiar example and give one specific takeaway. In [Past simple](../grammars/a1/15-past-simple-15.md), *made* and *didn’t make* give learners a manageable starting point for irregular verbs.
+End with a brief reminder only when it helps learners make a tricky choice or takes pressure off memorizing exceptions. Reuse a familiar example and give one specific takeaway. In [Past simple](../grammars/a1/20-past-simple-20.md), *made* and *didn’t make* give learners a manageable starting point for irregular verbs.
 
 Skip the recap when the last example already makes the point. Avoid a repeated sign-off, a new rule or a promise that everything will be easy. These reminders belong in A1 grammar lessons only.
 
@@ -73,7 +73,7 @@ Save UTF-8 JSON in `grammars/<level>/<lesson>-<topic>-<lesson>.json`. The follow
 | One example | Follow one English paragraph with its Persian translation in «…». A brief note can follow the translation. |
 | Related forms or a useful contrast | Put the English sentences in one paragraph separated by `\n`. Follow it immediately with **one** Persian paragraph under the same title. Use one translation per line in the same sequence. LearnUp pairs the lines when the counts match. |
 | Full form and contraction | Put both forms in one English paragraph, full form first. In `I am from France.\nI’m from France.` only the verb form changes. Give the shared Persian meaning once on one line. LearnUp highlights matching *am*, *is*, and *are* pairs automatically. |
-| Dialogue or unrelated examples | Give each turn or independent example its own card and translation. Alternative replies to the same question can share a card, as in [Basic negatives and questions](../grammars/a1/09-basic-negatives-and-questions-09.md). |
+| Dialogue or unrelated examples | Give each turn or independent example its own card and translation. Alternative replies to the same question can share a card, as in [Basic negatives and questions](../grammars/a1/10-basic-negatives-and-questions-10.md). |
 
 ### Review the grammar file
 
@@ -89,31 +89,37 @@ Save UTF-8 JSON in `grammars/<level>/<lesson>-<topic>-<lesson>.json`. The follow
 | 2 | Articles |
 | 3 | Basic adjectives |
 | 4 | Singular and plural nouns |
-| 5 | Basic sentence order, Present simple |
-| 6 | Prepositions of place and time |
-| 7 | [شکل‌های کوتاه در گفت‌وگو](../grammars/a1/07-contractions-07.md) (contractions) |
-| 8 | Want to and need to |
-| 9 | Basic negatives and questions, Let me and let's |
-| 10 | There is / There are and [Very, really and too](../grammars/a1/10-very-really-and-too-10.md) |
-| 11 | Adverbs of frequency, Object pronouns |
-| 12 | Question words (wh-) |
-| 13 | Countable and uncountable nouns |
-| 14 | Should for advice, Basic conjunctions |
-| 15 | Past simple |
-| 16 | Past simple of be |
-| 17 | Possessive adjectives |
-| 18 | Demonstratives, Future will |
-| 19 | Possessive 's |
-| 20 | Can / cannot |
-| 22 | Present continuous |
-| 23 | Imperatives |
-| 24 | Some and any |
-| 26 | I'd like |
-| 29 | Basic comparisons |
-| 31 | Could and couldn't |
-| 32 | How much, how many, and a lot of |
-| 37 | Going to for plans |
-| 38 | Like, love, and hate + -ing |
+| 5 | Present simple |
+| 6 | Basic sentence order |
+| 7 | Prepositions of place and time |
+| 8 | [شکل‌های کوتاه در گفت‌وگو](../grammars/a1/08-contractions-08.md) (contractions) |
+| 9 | Want to and need to |
+| 10 | Basic negatives and questions |
+| 11 | Let me and let's |
+| 12 | There is / There are |
+| 13 | [Very, really and too](../grammars/a1/13-very-really-and-too-13.md) |
+| 14 | Adverbs of frequency |
+| 15 | Object pronouns |
+| 16 | Question words (wh-) |
+| 17 | Countable and uncountable nouns |
+| 18 | Should for advice |
+| 19 | Basic conjunctions |
+| 20 | Past simple |
+| 21 | Past simple of be |
+| 22 | Possessive adjectives |
+| 23 | Demonstratives |
+| 24 | Future will |
+| 25 | Possessive 's |
+| 26 | Can / cannot |
+| 28 | Present continuous |
+| 29 | Imperatives |
+| 30 | Some and any |
+| 32 | I'd like |
+| 35 | Basic comparisons |
+| 37 | Could and couldn't |
+| 38 | How much, how many, and a lot of |
+| 43 | Going to for plans |
+| 44 | Like, love, and hate + -ing |
 
 *Have got* is optional and has no assigned lesson.
 
@@ -123,17 +129,20 @@ A topic in the map includes the uses taught in its grammar file. When two topics
 
 | First lesson and topic | Available from that lesson | Later development |
 | --- | --- | --- |
-| 1 · To be | Full and short forms of *be* in conversation, positive short answers with the full verb, *my/your* before a noun, *What’s your name?*, *Where are you from?* and *And you?* | 7 teaches how to form contractions, 12 builds new questions and 17 covers the other possessive adjectives. |
-| 3 · Basic adjectives | Adjectives before a noun and after *be* | 10 introduces degree and 29 introduces comparisons. |
-| 4 · Singular and plural nouns | Counting with *one adult and two kids* and asking for tickets with *Three tickets, please.* | 14 covers joining actions and clauses. |
-| 5 · Present simple | *Do you …?*, *one* for an item of the same kind and *it* for an identified object | 9 contrasts *do/does* and 11 covers the full object pronoun set. |
-| 6 · Prepositions of place and time | *What time is it?* and location with *Where is …?* | 12 compares questions with *be* and ordinary verbs. |
-| 7 · Contractions | *’m*, *’s*, *’re*, *aren’t*, and replies to *Aren’t you cold?* and *You’re not cold?*. *You’re the best!* expresses thanks. | 9 expands negatives and questions. |
-| 9 · Let me and let's | *Let me help you*, *Let’s go* | 23 contrasts a joint suggestion with a command. |
-| 10 · [Very, really and too](../grammars/a1/10-very-really-and-too-10.md) | *very* and *really* before adjectives, *really want*, and *too* for excess. Earlier *too* in “Nice to meet you too” means “also.” | A2 covers *too … to* and *enough*. |
-| 13 · Countable and uncountable nouns | *a lot of water*, *How much is …?* for prices | 32 compares prices, amounts and numbers, including *a lot of* with plurals. |
-| 26 · I'd like | Polite requests with *I’d like* followed by a noun or *to* and a verb, plus offers with *Would you like …?* and short replies | Other uses of *would* remain outside A1. |
-| 37 · Going to for plans | Personal plans | A2 adds predictions based on evidence. |
+| 1 · To be | Full and short forms of *be* in conversation, positive short answers with the full verb, *my/your* before a noun, *What’s your name?*, *Where are you from?* and *And you?* | 8 teaches how to form contractions, 16 builds new questions and 22 covers the other possessive adjectives. |
+| 3 · Basic adjectives | Adjectives before a noun and after *be* | 13 introduces degree and 35 introduces comparisons. |
+| 4 · Singular and plural nouns | Counting with *one adult and two kids* and asking for tickets with *Three tickets, please.* | 19 covers joining actions and clauses. |
+| 5 · Present simple | *Do you …?*, *one* for an item of the same kind and *it* for an identified object | 10 contrasts *do/does* and 15 covers the full object pronoun set. |
+| 6 · Basic sentence order | Subject and verb, with the object after the verb in *I love tennis* and *I need a partner* | 15 covers object pronouns. |
+| 7 · Prepositions of place and time | *What time is it?* and location with *Where is …?* | 16 compares questions with *be* and ordinary verbs. |
+| 8 · Contractions | *’m*, *’s*, *’re*, *aren’t*, and replies to *Aren’t you cold?* and *You’re not cold?*. *You’re the best!* expresses thanks. | 10 expands negatives and questions. |
+| 11 · Let me and let's | *Let me make dinner*, *Let’s go* | 29 contrasts a joint suggestion with a command. |
+| 13 · [Very, really and too](../grammars/a1/13-very-really-and-too-13.md) | *very* and *really* before adjectives, *really like* and *really want*, and *too* for excess. Earlier *too* in “Nice to meet you too” means “also.” | A2 covers *too … to* and *enough*. |
+| 17 · Countable and uncountable nouns | *a lot of water*, *How much is …?* for prices | 38 compares prices, amounts and numbers, including *a lot of* with plurals. |
+| 18 · Should for advice | *You should stay home and rest* and a short answer to *Why …?* with *Because …* | 19 teaches how to use *and*, *or*, *but* and *because* to connect ideas. |
+| 24 · Future will | Decisions, offers, predictions, requests with *Will you …?* and promises with *won’t*. *Ask Dad* appears as a short quote. | 29 teaches imperatives and 43 introduces *going to* for plans. |
+| 32 · I'd like | Polite requests with *I’d like* followed by a noun or *to* and a verb, plus offers with *Would you like …?* and short replies | Other uses of *would* remain outside A1. |
+| 43 · Going to for plans | Personal plans | A2 adds predictions based on evidence. |
 
 ## Current A2 Introduction Order
 

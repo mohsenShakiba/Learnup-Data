@@ -1,112 +1,112 @@
 [
   {
-    "Type": 3,
-    "Question": "We’re going to ___ at the hotel.",
-    "Explanation": "برای گفتن برنامهٔ آینده، بعد از «going to» شکل سادهٔ eat رو میاریم.",
-    "Options": [
-      {"Text": "ate", "IsCorrect": false},
-      {"Text": "eats", "IsCorrect": false},
-      {"Text": "eating", "IsCorrect": false},
-      {"Text": "eat", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "When are you ___ back?",
-    "Explanation": "برای پرسیدن زمان برگشت، از حال استمراری استفاده می‌کنیم. بعد از «When are you» می‌گیم «coming back».",
-    "Options": [
-      {"Text": "coming", "IsCorrect": true},
-      {"Text": "come", "IsCorrect": false},
-      {"Text": "came", "IsCorrect": false},
-      {"Text": "comes", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "The kids ___ staying with my parents.",
-    "Explanation": "چون kids جمعه، برای ساختن حال استمراری قبل از staying از are استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": true},
-      {"Text": "do", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "plane",
-    "Explanation": "کلمهٔ plane یعنی «هواپیما». «The plane landed» یعنی «هواپیما فرود اومد».",
-    "Options": [
-      {"Text": "پارک", "IsCorrect": false},
-      {"Text": "خانه", "IsCorrect": false},
-      {"Text": "هواپیما", "IsCorrect": true},
-      {"Text": "جلسه", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ you like swimming?",
-    "Explanation": "اینجا دربارهٔ علاقه به شنا می‌پرسیم. برای سؤال حال ساده با you و فعل like سؤال رو با Do شروع می‌کنیم.",
-    "Options": [
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Do", "IsCorrect": true},
-      {"Text": "Is", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "What time did the plane ___?",
-    "Explanation": "چون did گذشته رو نشون می‌ده، بعد از «the plane» شکل سادهٔ land به معنی «فرود اومدن» میاد.",
-    "Options": [
-      {"Text": "landing", "IsCorrect": false},
-      {"Text": "lands", "IsCorrect": false},
-      {"Text": "landed", "IsCorrect": false},
-      {"Text": "land", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "beach",
+    "Type": 1,
+    "Question": "ساحل",
     "Explanation": "کلمهٔ beach یعنی «ساحل». «at the beach» یعنی «کنار دریا».",
     "Options": [
-      {"Text": "خانه", "IsCorrect": false},
-      {"Text": "ساحل", "IsCorrect": true},
-      {"Text": "کفش", "IsCorrect": false},
+      {"Text": "rain", "IsCorrect": false},
+      {"Text": "beach", "IsCorrect": true},
+      {"Text": "river", "IsCorrect": false},
+      {"Text": "park", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How many ___ are in the photo?",
+    "Explanation": "بعد از «How many» اسم قابل‌شمارش رو به شکل جمع میاریم. جمع girl می‌شه girls.",
+    "Options": [
+      {"Text": "girl’s", "IsCorrect": false},
+      {"Text": "a girl", "IsCorrect": false},
+      {"Text": "girls", "IsCorrect": true},
+      {"Text": "girl", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How ___ do you go to the gym? Twice a week.",
+    "Explanation": "جواب «Twice a week» یعنی «هفته‌ای دو بار». برای پرسیدن اینکه هر چند وقت یه بار باشگاه می‌ری، از «How often» استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "much", "IsCorrect": false},
+      {"Text": "many", "IsCorrect": false},
+      {"Text": "often", "IsCorrect": true},
+      {"Text": "old", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "What ___ you wearing?",
+    "Explanation": "برای پرسیدن اینکه الان چی پوشیدی، از حال استمراری استفاده می‌کنیم. با you فعل are میاد و توی سؤال قبل از you قرار می‌گیره.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "weather",
+    "Explanation": "کلمهٔ weather یعنی «آب‌وهوا». «How’s the weather?» یعنی «هوا چطوره؟»",
+    "Options": [
+      {"Text": "آب‌وهوا", "IsCorrect": true},
+      {"Text": "رودخونه", "IsCorrect": false},
+      {"Text": "پنجره", "IsCorrect": false},
+      {"Text": "بعدازظهر", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "shorts",
+    "Explanation": "کلمهٔ shorts یعنی «شلوارک». حتی برای یه شلوارک هم می‌گیم «a pair of shorts».",
+    "Options": [
+      {"Text": "پالتو", "IsCorrect": false},
+      {"Text": "پلیور", "IsCorrect": false},
+      {"Text": "پیراهن", "IsCorrect": false},
+      {"Text": "شلوارک", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Look! It’s ___ outside.",
+    "Explanation": "کلمهٔ Look توجهت رو به اتفاقی جلب می‌کنه که الان داره می‌افته. «It’s snowing» یعنی «داره برف میاد».",
+    "Options": [
+      {"Text": "snowing", "IsCorrect": true},
+      {"Text": "snow", "IsCorrect": false},
+      {"Text": "snows", "IsCorrect": false},
+      {"Text": "snowed", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "cup",
+    "Explanation": "کلمهٔ cup یعنی «فنجان». «a cup of coffee» یعنی «یه فنجون قهوه».",
+    "Options": [
+      {"Text": "دقیقه", "IsCorrect": false},
+      {"Text": "فنجان", "IsCorrect": true},
+      {"Text": "مبل", "IsCorrect": false},
       {"Text": "سالاد", "IsCorrect": false}
     ]
   },
   {
-    "Type": 2,
-    "Question": "message",
-    "Explanation": "کلمهٔ message یعنی «پیام». «send a message» یعنی «پیام فرستادن».",
+    "Type": 1,
+    "Question": "باشگاه",
+    "Explanation": "به جایی که برای ورزش می‌ری می‌گیم gym یا «باشگاه». «go to the gym» یعنی «باشگاه رفتن».",
     "Options": [
-      {"Text": "پیام", "IsCorrect": true},
-      {"Text": "عکس", "IsCorrect": false},
-      {"Text": "صورت‌حساب", "IsCorrect": false},
-      {"Text": "کیف", "IsCorrect": false}
+      {"Text": "gym", "IsCorrect": true},
+      {"Text": "sister", "IsCorrect": false},
+      {"Text": "rain", "IsCorrect": false},
+      {"Text": "floor", "IsCorrect": false}
     ]
   },
   {
-    "Type": 1,
-    "Question": "شنا کردن",
-    "Explanation": "فعل swim یعنی «شنا کردن». «I can swim» یعنی «می‌تونم شنا کنم».",
+    "Type": 3,
+    "Question": "The class starts ___ Saturday morning.",
+    "Explanation": "برای صبح یه روز مشخص از on استفاده می‌کنیم. «on Saturday morning» یعنی «صبح شنبه».",
     "Options": [
-      {"Text": "drive", "IsCorrect": false},
-      {"Text": "swim", "IsCorrect": true},
-      {"Text": "stand", "IsCorrect": false},
-      {"Text": "need", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "فرودگاه",
-    "Explanation": "فرودگاه جاییه که هواپیماها بلند می‌شن و فرود میان. «at the airport» یعنی «توی فرودگاه».",
-    "Options": [
-      {"Text": "apartment", "IsCorrect": false},
-      {"Text": "hotel", "IsCorrect": false},
-      {"Text": "airport", "IsCorrect": true},
-      {"Text": "restaurant", "IsCorrect": false}
+      {"Text": "to", "IsCorrect": false},
+      {"Text": "at", "IsCorrect": false},
+      {"Text": "on", "IsCorrect": true},
+      {"Text": "in", "IsCorrect": false}
     ]
   }
 ]

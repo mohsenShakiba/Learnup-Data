@@ -1,21 +1,21 @@
-The Wrong Time
+A Tennis Partner
 
-سَم هنوز خونه‌ست و فکر می‌کنه کلاسش ساعت ده شروع می‌شه.
+الکس برای بازی تنیس دنبال یه هم‌بازی می‌گرده.
 
-A: Sam, are you at home?
-B: Yeah. What time is it?
-A: It’s nine. Class starts now!
-B: My first class starts at ten.
-A: On Fridays, Sam. Today’s Monday!
-B: Oh no! I’m late!
+A: Mia, do you play tennis?
+B: Yes! I love tennis!
+A: Great! I need a partner. Are you free tomorrow?
+B: Yes, I am.
+A: Is nine OK?
+B: Nine’s good!
 
-A: سَم، خونه‌ای؟
-B: آره. ساعت چنده؟
-A: ساعت نُهه. کلاس همین الان شروع می‌شه!
-B: اولین کلاسم ساعت ده شروع می‌شه.
-A: جمعه‌ها، سَم. امروز دوشنبه‌ست!
-B: وای نه! دیرم شد!
+A: میا، تنیس بازی می‌کنی؟
+B: آره! عاشق تنیسم!
+A: عالیه! یه هم‌بازی لازم دارم. فردا آزادی؟
+B: آره، آزادم.
+A: ساعت نُه خوبه؟
+B: نُه خوبه!
 
-Vocabulary: at, first, Friday, home, late, Monday, nine, on, start, time
-Core Vocabs: home, time, start, finish, early, late, Monday, Friday
-Speakers: A=Mia, B=Sam
+Vocabulary: love, nine, OK, partner, play, tomorrow
+Core Vocabs: play, love, partner, free, busy, today, tomorrow, nine, OK
+Speakers: A=Alex, B=Mia

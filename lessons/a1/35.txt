@@ -1,33 +1,33 @@
-Beach Weather
+Two Left Shoes
 
-سارا و سَم تلفنی درباره‌ی هوای شهرهاشون حرف می‌زنن.
+یه مشتری توی کفش‌فروشی داره یه جفت کفش رو امتحان می‌کنه.
 
-A: Sam, how’s the weather?
-B: It’s snowing here!
-A: Are you cold?
-B: A little. How’s the weather in your city?
-A: It’s nice and warm! I’m wearing shorts and a T-shirt.
-B: Shorts? I’m wearing two sweaters and a coat!
-A: I’m going for a walk on the beach this afternoon.
-B: I miss the beach so much!
-A: And then I’ll go for a swim.
-B: Sara, please!
-A: What?
-B: Can we talk about something else?
+B: Is everything OK?
+A: There’s a problem with these shoes.
+B: Are they too small?
+A: No. Where’s the right shoe? These are both for my left foot!
+B: Oh, I’m sorry! I’ll get another pair.
+A: Thanks.
+B: Here you go. Try these.
+A: These are smaller than the first pair! I need a nine.
+B: You’re right. I got the wrong box. How about these?
+A: These are brown. I wanted black!
+B: I’ll get another pair.
+A: Please don’t. I’ll try another shop.
 
-A: سَم، هوا چطوره؟
-B: اینجا داره برف میاد!
-A: سردته؟
-B: یه کم. هوای شهر شما چطوره؟
-A: هوا خیلی خوب و گرمه! من شلوارک و تی‌شرت پوشیدم.
-B: شلوارک؟ من دو تا پلیور و یه پالتو پوشیدم!
-A: امروز بعدازظهر می‌رم لب ساحل قدم بزنم.
-B: خیلی دلم برای ساحل تنگ شده!
-A: بعدشم می‌رم شنا.
-B: سارا، تو رو خدا!
-A: چیه؟
-B: می‌شه درباره‌ی یه چیز دیگه حرف بزنیم؟
+B: همه‌چی خوبه؟
+A: این کفش‌ها یه مشکلی دارن.
+B: خیلی کوچیکن؟
+A: نه، لنگه‌ی راستش کجاست؟ اینا هر دو برای پای چپمن!
+B: وای، ببخشید! یه جفت دیگه میارم.
+A: ممنون.
+B: بفرمایید. اینا رو امتحان کنید.
+A: اینا از جفت اول هم کوچیک‌ترن! من سایز نُه می‌پوشم.
+B: حق با شماست. جعبه رو اشتباهی آوردم. اینا چطورن؟
+A: اینا قهوه‌ای‌ان. من مشکی می‌خواستم!
+B: یه جفت دیگه میارم.
+A: خواهش می‌کنم دیگه نیارین! می‌رم یه مغازه‌ی دیگه.
 
-Vocabulary: afternoon, beach, city, coat, shorts, snow, swim, t-shirt, talk, walk, warm, weather
-Core Vocabs: weather, sun, snow, spring, summer, fall, winter, cold, cool, warm, hot, shorts, beach, sea, walk, swim, swimming, pool
-Speakers: A=Sara, B=Sam
+Vocabulary: both, everything, foot, left, pair, problem, right, shoe, shop, than, try, wrong
+Core Vocabs: shop, shoe, sock, pair, try, left, right, wrong, both, another, other, size, large, than, problem, OK
+Speakers: A=Sara, B=Alex

@@ -1,31 +1,25 @@
-Sam’s New House
+A Family Visit
 
-میا برای اولین بار رفته خونه‌ی جدید سَم.
+سارا و دوستش می‌خوان برای خانواده‌ی سارا سالاد میوه درست کنن.
 
-A: Sam, I love your new house! When did you move in?
-B: Yesterday. Come upstairs. I’ll show you my bedroom.
-A: There’s nothing in here!
-B: Hey, there’s a pillow!
-A: Did you sleep on the sofa last night?
-B: I don’t have a sofa. I slept on the floor.
-A: Why didn’t you buy a bed?
-B: I needed the money for something more important.
-A: More important than a bed?
-B: Come downstairs. Let me show you.
-A: Sam! That TV’s bigger than my bed!
+A: Sara, when will your family arrive?
+B: Around seven. Why?
+A: I want to make a fruit salad. Do we have any fruit?
+B: We have some apples, but we don’t have any bananas.
+A: But I bought some yesterday!
+B: I know. They were really good!
+A: You ate them all?
+B: You only bought two!
 
-A: سَم، عاشق خونه‌ی جدیدتم! کِی اسباب‌کشی کردی؟
-B: دیروز. بیا بالا، اتاق خوابم رو نشونت بدم.
-A: اینجا که هیچی نیست!
-B: یه بالش که هست!
-A: دیشب روی مبل خوابیدی؟
-B: مبل ندارم. روی زمین خوابیدم.
-A: چرا تخت نخریدی؟
-B: پولش رو برای یه چیز مهم‌تر لازم داشتم.
-A: مهم‌تر از تخت؟
-B: بیا پایین. بذار نشونت بدم.
-A: سَم! اون تلویزیون از تخت منم بزرگ‌تره!
+A: سارا، خانواده‌ت کِی می‌رسن؟
+B: حدود هفت. چرا؟
+A: می‌خوام سالاد میوه درست کنم. میوه داریم؟
+B: چند تا سیب داریم، ولی موز نداریم.
+A: ولی من دیروز چند تا خریدم!
+B: می‌دونم. خیلی خوشمزه بودن!
+A: همه‌شون رو خوردی؟
+B: آخه تو فقط دو تا خریدی!
 
-Vocabulary: bed, bedroom, downstairs, important, love, move, nothing, pillow, show, something, upstairs
-Core Vocabs: move, build, show, bedroom, stairs, upstairs, downstairs, up, down, furniture, bed, pillow, nothing, something, everything, important
-Speakers: A=Mia, B=Sam
+Vocabulary: all, any, apple, around, arrive, banana, family, fruit, some
+Core Vocabs: family, baby, child, children, adult, cousin, around, fruit, vegetable, apple, banana, some, any, only, all
+Speakers: A=Mia, B=Sara

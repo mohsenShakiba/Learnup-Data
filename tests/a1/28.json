@@ -1,112 +1,112 @@
 [
   {
-    "Type": 1,
-    "Question": "ناهار",
-    "Explanation": "به وعدهٔ غذایی وسط روز می‌گیم lunch. «after lunch» یعنی «بعد از ناهار».",
-    "Options": [
-      {"Text": "lunch", "IsCorrect": true},
-      {"Text": "shirt", "IsCorrect": false},
-      {"Text": "garden", "IsCorrect": false},
-      {"Text": "dinner", "IsCorrect": false}
-    ]
-  },
-  {
     "Type": 2,
-    "Question": "movie",
-    "Explanation": "کلمهٔ movie یعنی «فیلم». «watch a movie» یعنی «فیلم دیدن».",
+    "Question": "chair",
+    "Explanation": "کلمهٔ chair یعنی «صندلی». «on the chair» یعنی «روی صندلی».",
     "Options": [
-      {"Text": "تلفن", "IsCorrect": false},
-      {"Text": "باغچه", "IsCorrect": false},
-      {"Text": "فیلم", "IsCorrect": true},
-      {"Text": "باران", "IsCorrect": false}
+      {"Text": "اشتباه", "IsCorrect": false},
+      {"Text": "صندلی", "IsCorrect": true},
+      {"Text": "اتوبوس", "IsCorrect": false},
+      {"Text": "گیاه", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "How much ___ the pizzas?",
-    "Explanation": "برای پرسیدن قیمت از «How much» استفاده می‌کنیم. چون pizzas جمعه، بعدش are میاد.",
+    "Question": "Your clothes ___ getting wet.",
+    "Explanation": "کلمهٔ clothes توی انگلیسی جمعه. برای گفتن اینکه لباس‌ها دارن خیس می‌شن، می‌گیم «are getting wet».",
     "Options": [
-      {"Text": "does", "IsCorrect": false},
       {"Text": "are", "IsCorrect": true},
       {"Text": "is", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": false}
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Can we ___ two pizzas?",
-    "Explanation": "برای سفارش دادن، بعد از «Can we» شکل سادهٔ فعل میاد. «Can we get two pizzas?» یعنی «می‌شه دو تا پیتزا بدین؟»",
+    "Question": "___ skirt is dry.",
+    "Explanation": "کلمهٔ skirt مفرده. برای اشاره به یه دامن نزدیک می‌گیم «This skirt» یعنی «این دامن».",
     "Options": [
-      {"Text": "gets", "IsCorrect": false},
-      {"Text": "got", "IsCorrect": false},
-      {"Text": "getting", "IsCorrect": false},
-      {"Text": "get", "IsCorrect": true}
+      {"Text": "They", "IsCorrect": false},
+      {"Text": "These", "IsCorrect": false},
+      {"Text": "This", "IsCorrect": true},
+      {"Text": "Those", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "کتاب",
-    "Explanation": "کلمهٔ book یعنی «کتاب». «my English book» یعنی «کتاب انگلیسی من».",
+    "Question": "خیس",
+    "Explanation": "کلمهٔ wet یعنی «خیس» و برعکسش dry یعنی «خشک». «My shirt is wet» یعنی «پیراهنم خیسه».",
     "Options": [
-      {"Text": "book", "IsCorrect": true},
-      {"Text": "flower", "IsCorrect": false},
-      {"Text": "minute", "IsCorrect": false},
-      {"Text": "plant", "IsCorrect": false}
+      {"Text": "new", "IsCorrect": false},
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "wet", "IsCorrect": true},
+      {"Text": "green", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "ساعت",
+    "Explanation": "کلمهٔ hour مدت زمان رو نشون می‌ده. «an hour» یعنی «یه ساعت» یا همون شصت دقیقه.",
+    "Options": [
+      {"Text": "cafe", "IsCorrect": false},
+      {"Text": "hour", "IsCorrect": true},
+      {"Text": "home", "IsCorrect": false},
+      {"Text": "class", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "باران",
+    "Explanation": "کلمهٔ rain یعنی «باران». برای گفتن «داره بارون میاد» می‌گیم «It’s raining».",
+    "Options": [
+      {"Text": "pen", "IsCorrect": false},
+      {"Text": "cake", "IsCorrect": false},
+      {"Text": "phone", "IsCorrect": false},
+      {"Text": "rain", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "How ___ is a sandwich? Six dollars.",
-    "Explanation": "جواب «Six dollars» قیمته. برای پرسیدن قیمت ساندویچ سؤال رو با «How much» شروع می‌کنیم.",
+    "Question": "Is it raining? No, it ___.",
+    "Explanation": "سؤال با «Is it» شروع شده. توی جواب کوتاه منفی می‌گیم «No, it isn’t».",
     "Options": [
-      {"Text": "long", "IsCorrect": false},
-      {"Text": "much", "IsCorrect": true},
-      {"Text": "old", "IsCorrect": false},
-      {"Text": "often", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "ساندویچ",
-    "Explanation": "کلمهٔ sandwich یعنی «ساندویچ». «two sandwiches» یعنی «دو تا ساندویچ».",
-    "Options": [
-      {"Text": "screen", "IsCorrect": false},
-      {"Text": "sandwich", "IsCorrect": true},
-      {"Text": "floor", "IsCorrect": false},
-      {"Text": "sister", "IsCorrect": false}
+      {"Text": "didn’t", "IsCorrect": false},
+      {"Text": "isn’t", "IsCorrect": true},
+      {"Text": "aren’t", "IsCorrect": false},
+      {"Text": "doesn’t", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "pay",
-    "Explanation": "فعل pay یعنی «پرداخت کردن». «I’ll pay for lunch» یعنی «پول ناهار رو من می‌دم».",
+    "Question": "find",
+    "Explanation": "فعل find یعنی «پیدا کردن». «I can’t find my phone» یعنی «نمی‌تونم تلفنم رو پیدا کنم».",
     "Options": [
       {"Text": "زنگ زدن", "IsCorrect": false},
-      {"Text": "لازم داشتن", "IsCorrect": false},
-      {"Text": "شروع شدن", "IsCorrect": false},
-      {"Text": "پرداخت کردن", "IsCorrect": true}
+      {"Text": "خوابیدن", "IsCorrect": false},
+      {"Text": "داشتن", "IsCorrect": false},
+      {"Text": "پیدا کردن", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "Alex ___ his lunch at home yesterday.",
-    "Explanation": "کلمهٔ yesterday یعنی «دیروز»، پس از left که گذشتهٔ leave هست استفاده می‌کنیم. الکس ناهارش رو خونه جا گذاشت.",
+    "Question": "Can you ___ these shirts on the chair?",
+    "Explanation": "بعد از «Can you» شکل سادهٔ فعل میاد. اینجا put یعنی «گذاشتن».",
     "Options": [
-      {"Text": "leaving", "IsCorrect": false},
-      {"Text": "leaves", "IsCorrect": false},
-      {"Text": "left", "IsCorrect": true},
-      {"Text": "leave", "IsCorrect": false}
+      {"Text": "put", "IsCorrect": true},
+      {"Text": "puts", "IsCorrect": false},
+      {"Text": "putting", "IsCorrect": false},
+      {"Text": "to put", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "I’ll ___ for lunch.",
-    "Explanation": "شکل کامل I’ll می‌شه I will. بعد از will شکل سادهٔ pay میاد.",
+    "Question": "My shirt is ___ wet.",
+    "Explanation": "پیراهن داره خیس می‌شه. برای حال استمراری، بعد از is به get یه t دیگه و بعد ing اضافه می‌کنیم و می‌شه getting.",
     "Options": [
-      {"Text": "pay", "IsCorrect": true},
-      {"Text": "paid", "IsCorrect": false},
-      {"Text": "pays", "IsCorrect": false},
-      {"Text": "to pay", "IsCorrect": false}
+      {"Text": "to get", "IsCorrect": false},
+      {"Text": "gets", "IsCorrect": false},
+      {"Text": "get", "IsCorrect": false},
+      {"Text": "getting", "IsCorrect": true}
     ]
   }
 ]

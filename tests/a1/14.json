@@ -1,112 +1,112 @@
 [
   {
     "Type": 1,
-    "Question": "داشتن",
-    "Explanation": "وقتی می‌خوای بگی چیزی داری، از have استفاده می‌کنی. «I have a book» یعنی «یه کتاب دارم».",
+    "Question": "نزدیک",
+    "Explanation": "برای گفتن اینکه چیزی به جایی نزدیکه، از near استفاده می‌کنیم. «near here» یعنی «نزدیک اینجا».",
     "Options": [
-      {"Text": "have", "IsCorrect": true},
-      {"Text": "call", "IsCorrect": false},
-      {"Text": "help", "IsCorrect": false},
-      {"Text": "start", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Should I rest? Yes, you ___.",
-    "Explanation": "توی جواب کوتاه، همون should رو تکرار می‌کنیم. کسی که با I سؤال پرسیده، توی جواب ما می‌شه you.",
-    "Options": [
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "should", "IsCorrect": true},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "have", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "You should ___ home today.",
-    "Explanation": "بعد از should شکل سادهٔ فعل میاد. «You should stay home» یعنی «بهتره خونه بمونی».",
-    "Options": [
-      {"Text": "stay", "IsCorrect": true},
-      {"Text": "to stay", "IsCorrect": false},
-      {"Text": "stays", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "The plants ___ water.",
-    "Explanation": "چون plants جمعه، فعل حال ساده رو بدون s میاریم و می‌گیم «The plants need water».",
-    "Options": [
-      {"Text": "to need", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "need", "IsCorrect": true},
-      {"Text": "needs", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "rest",
-    "Explanation": "فعل rest یعنی «استراحت کردن». «You should rest» یعنی «بهتره استراحت کنی».",
-    "Options": [
-      {"Text": "لازم داشتن", "IsCorrect": false},
-      {"Text": "زنگ زدن", "IsCorrect": false},
-      {"Text": "خوابیدن", "IsCorrect": false},
-      {"Text": "استراحت کردن", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "پزشک",
-    "Explanation": "کلمهٔ doctor یعنی «پزشک». «see a doctor» یعنی «پیش پزشک رفتن».",
-    "Options": [
-      {"Text": "name", "IsCorrect": false},
-      {"Text": "plant", "IsCorrect": false},
-      {"Text": "doctor", "IsCorrect": true},
-      {"Text": "idea", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "خسته",
-    "Explanation": "برای گفتن اینکه خسته‌ای، از tired استفاده می‌کنی. «I’m very tired» یعنی «خیلی خسته‌م».",
-    "Options": [
-      {"Text": "early", "IsCorrect": false},
       {"Text": "new", "IsCorrect": false},
-      {"Text": "tired", "IsCorrect": true},
+      {"Text": "near", "IsCorrect": true},
+      {"Text": "late", "IsCorrect": false},
       {"Text": "good", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "water",
-    "Explanation": "کلمهٔ water اینجا اسمه و یعنی «آب». «a glass of water» یعنی «یه لیوان آب».",
+    "Question": "name",
+    "Explanation": "کلمهٔ name یعنی «اسم». برای پرسیدن اسم کسی می‌گی «What’s your name?»",
     "Options": [
-      {"Text": "ایده", "IsCorrect": false},
-      {"Text": "آب", "IsCorrect": true},
-      {"Text": "خانه", "IsCorrect": false},
-      {"Text": "شغل", "IsCorrect": false}
+      {"Text": "اسم", "IsCorrect": true},
+      {"Text": "کافه", "IsCorrect": false},
+      {"Text": "پارک", "IsCorrect": false},
+      {"Text": "کلاس", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "early",
+    "Explanation": "وقتی زود به جایی می‌رسی، می‌تونی بگی «I’m early» یعنی «زود رسیدم».",
+    "Options": [
+      {"Text": "خوب", "IsCorrect": false},
+      {"Text": "جدید", "IsCorrect": false},
+      {"Text": "زود", "IsCorrect": true},
+      {"Text": "دیر", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "How often ___ you go to the cafe?",
-    "Explanation": "بعد از «How often» برای سؤال حال ساده با you از do استفاده می‌کنیم.",
+    "Question": "Sara needs ___ early.",
+    "Explanation": "بعد از needs برای گفتن کاری که لازمه انجام بشه، to میاد. «needs to get up» یعنی «لازمه از خواب بلند بشه».",
     "Options": [
-      {"Text": "does", "IsCorrect": false},
-      {"Text": "do", "IsCorrect": true},
       {"Text": "is", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false}
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "gets up", "IsCorrect": false},
+      {"Text": "to get up", "IsCorrect": true}
     ]
   },
   {
     "Type": 3,
-    "Question": "Why should I stay home? ___ you need to rest.",
-    "Explanation": "سؤال با Why دلیل رو می‌پرسه. برای گفتن دلیل، جواب رو با Because به معنی «چون» شروع می‌کنیم.",
+    "Question": "Sara usually ___ up at nine.",
+    "Explanation": "کلمهٔ usually می‌گه سارا معمولاً این کار رو می‌کنه. برای Sara توی حال ساده، get up می‌شه gets up.",
     "Options": [
-      {"Text": "But", "IsCorrect": false},
-      {"Text": "And", "IsCorrect": false},
-      {"Text": "Or", "IsCorrect": false},
-      {"Text": "Because", "IsCorrect": true}
+      {"Text": "to get", "IsCorrect": false},
+      {"Text": "get", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "gets", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "شغل",
+    "Explanation": "کلمهٔ job یعنی «شغل». «a new job» یعنی «یه شغل جدید».",
+    "Options": [
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "writer", "IsCorrect": false},
+      {"Text": "job", "IsCorrect": true},
+      {"Text": "time", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "sleep",
+    "Explanation": "فعل sleep یعنی «خوابیدن». «I need to sleep» یعنی «باید بخوابم».",
+    "Options": [
+      {"Text": "کمک کردن", "IsCorrect": false},
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "خوابیدن", "IsCorrect": true},
+      {"Text": "زنگ زدن", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We’re here. Do you need ___?",
+    "Explanation": "توی جملهٔ اول we یعنی «ما». وقتی می‌پرسیم «به ما نیاز داری؟»، بعد از need شکل مفعولی we یعنی us میاد.",
+    "Options": [
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "us", "IsCorrect": true},
+      {"Text": "they", "IsCorrect": false},
+      {"Text": "I", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sara’s at home. I need to call ___.",
+    "Explanation": "کسی که بهش زنگ می‌زنیم ساراست. بعد از call برای اشاره به سارا از her استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "her", "IsCorrect": true},
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "he", "IsCorrect": false},
+      {"Text": "she", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "There ___ a book in my bag.",
+    "Explanation": "توی کیف یه کتاب هست. برای گفتن اینکه یه چیز جایی هست، از «There is» استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "be", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true}
     ]
   }
 ]

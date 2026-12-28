@@ -3,29 +3,35 @@ version: 1
 name: "Have got"
 order: 3
 minutes: 2
-description: "«دارم» رو هم با I have می‌تونی بگی، هم با I’ve got."
+description: "چطور با have got بگی «دارم»؟ توی جمله‌ای مثل She’s got a bike، شکل کامل She’s چیه؟"
 ---
 
 # دو راه برای گفتن «دارم»
 
-برای گفتن «دارم» دو راه داری. هم می‌تونی بگی **I have**، هم **I’ve got**.
+وقتی می‌خوای بگی چیزی داری، هم می‌تونی از **have** استفاده کنی، هم از **have got**. توی گفت‌وگو معمولاً **I have got** رو کوتاه می‌کنی و می‌گی **I’ve got**.
 
-> - EN: I have a pen.
-> - FA: یه خودکار دارم.
-> - EN: I’ve got a pen.
-> - FA: یه خودکار دارم.
+> - EN: I have a bike.
+> - FA: دوچرخه دارم.
+> - EN: I’ve got a bike.
+> - FA: دوچرخه دارم.
 
-## شکل کوتاه have got
+با **I**، **you**، **we** و **they** از **have got** استفاده کن.
 
-توی **I’ve got**، همون **have** رو کوتاه کردیم.
+> - EN: We have got two cats.
+> - EN: We’ve got two cats.
+> - FA-BOTH: دو تا گربه داریم.
 
-> - EN: I have got a pen.
-> - EN: I’ve got a pen.
-> - FA-BOTH: یه خودکار دارم.
+## کِی می‌گم has got؟
 
-## چطور بپرسم «داری؟»
+با **he**، **she**، **it** یا اسم مفرد، **have** می‌شه **has**. اینجا **She’s** شکل کوتاه **She has** هست.
 
-توی انگلیسی آمریکایی وقتی می‌خوای بپرسی «خودکار داری؟»، معمولاً سؤالت رو با **Do you have** شروع می‌کنی.
+> - EN: She has got a bike.
+> - EN: She’s got a bike.
+> - FA-BOTH: اون دوچرخه داره.
+
+## چطور بپرسم «داری؟» و جواب بدم؟
+
+توی انگلیسی آمریکایی برای پرسیدن «داری؟» معمولاً می‌گی **Do you have**. اگه از **have got** استفاده کنی، خودِ **have** رو قبل از فاعل میاری و **got** بعد از فاعل می‌مونه.
 
 > - EN: Do you have a pen?
 > - FA: خودکار داری؟
@@ -34,3 +40,20 @@ description: "«دارم» رو هم با I have می‌تونی بگی، هم �
 > - FA: آره، دارم.
 > - EN: No, I don’t.
 > - FA: نه، ندارم.
+
+اگه سؤال با **have** شروع بشه، توی جواب کوتاه هم از **have** یا **haven’t** استفاده می‌کنی.
+
+> - EN: Have you got a pen?
+> - FA: خودکار داری؟
+
+> - EN: Yes, I have.
+> - FA: آره، دارم.
+> - EN: No, I haven’t.
+> - FA: نه، ندارم.
+
+برای گفتن «ندارم» می‌تونی بگی **I don’t have** یا **I haven’t got**. برای «نداره» هم با **he**، **she** یا **it** از **doesn’t have** یا **hasn’t got** استفاده می‌کنی.
+
+> - EN: She doesn’t have a car.
+> - FA: اون ماشین نداره.
+> - EN: She hasn’t got a car.
+> - FA: اون ماشین نداره.

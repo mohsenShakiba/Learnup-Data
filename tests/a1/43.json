@@ -1,112 +1,112 @@
 [
   {
     "Type": 3,
-    "Question": "Look at the spider. ___ legs are long.",
-    "Explanation": "پاها مال عنکبوتن. برای نشون دادن این رابطه قبل از legs از Its بدون آپاستروف استفاده می‌کنیم.",
+    "Question": "There ___ a restaurant by the river.",
+    "Explanation": "دربارهٔ یه رستوران حرف می‌زنیم. برای گفتن اینکه کنار رودخونه یه رستوران هست، از «There is» استفاده می‌کنیم.",
     "Options": [
-      {"Text": "They", "IsCorrect": false},
-      {"Text": "It", "IsCorrect": false},
-      {"Text": "Its", "IsCorrect": true},
-      {"Text": "It’s", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Please ___ it outside.",
-    "Explanation": "برای درخواست مؤدبانه، بعد از Please شکل سادهٔ فعل میاد. «Please take it outside» یعنی «لطفاً ببرش بیرون».",
-    "Options": [
-      {"Text": "to take", "IsCorrect": false},
-      {"Text": "taking", "IsCorrect": false},
-      {"Text": "takes", "IsCorrect": false},
-      {"Text": "take", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "paper",
-    "Explanation": "کلمهٔ paper یعنی «کاغذ». «a piece of paper» یعنی «یه تکه کاغذ».",
-    "Options": [
-      {"Text": "ناهار", "IsCorrect": false},
-      {"Text": "اشتباه", "IsCorrect": false},
-      {"Text": "صفحهٔ نمایش", "IsCorrect": false},
-      {"Text": "کاغذ", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "ترسیده",
-    "Explanation": "کلمهٔ afraid یعنی «ترسیده». «I’m afraid of spiders» یعنی «از عنکبوت‌ها می‌ترسم».",
-    "Options": [
-      {"Text": "afraid", "IsCorrect": true},
-      {"Text": "tired", "IsCorrect": false},
-      {"Text": "dirty", "IsCorrect": false},
-      {"Text": "late", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Can I have a piece ___ paper?",
-    "Explanation": "برای گفتن «یه تکه کاغذ»، بین piece و paper از of استفاده می‌کنیم و می‌گیم «a piece of paper».",
-    "Options": [
-      {"Text": "on", "IsCorrect": false},
-      {"Text": "of", "IsCorrect": true},
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "to", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "There ___ a photo on the wall.",
-    "Explanation": "برای گفتن اینکه یه عکس روی دیواره، از «There is» استفاده می‌کنیم چون photo مفرده.",
-    "Options": [
-      {"Text": "is", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false},
       {"Text": "be", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false}
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "am", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "meeting",
-    "Explanation": "کلمهٔ meeting یعنی «جلسه». «I have a meeting» یعنی «جلسه دارم».",
+    "Question": "dinner",
+    "Explanation": "به وعدهٔ غذایی شب می‌گیم dinner. «after dinner» یعنی «بعد از شام».",
     "Options": [
-      {"Text": "پیراهن زنانه", "IsCorrect": false},
-      {"Text": "شغل", "IsCorrect": false},
-      {"Text": "جلسه", "IsCorrect": true},
-      {"Text": "بزرگسال", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "wall",
-    "Explanation": "کلمهٔ wall یعنی «دیوار». «on the wall» یعنی «روی دیوار».",
-    "Options": [
-      {"Text": "نویسنده", "IsCorrect": false},
-      {"Text": "زمان", "IsCorrect": false},
-      {"Text": "دیوار", "IsCorrect": true},
-      {"Text": "شام", "IsCorrect": false}
+      {"Text": "چتر", "IsCorrect": false},
+      {"Text": "شام", "IsCorrect": true},
+      {"Text": "صورت‌حساب", "IsCorrect": false},
+      {"Text": "خودکار", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Could you ___ upstairs, please?",
-    "Explanation": "برای درخواست مؤدبانه، بعد از «Could you» شکل سادهٔ come میاد. «come upstairs» یعنی «بیا طبقهٔ بالا».",
+    "Question": "This is the ___ restaurant in town.",
+    "Explanation": "داریم بهترین رستوران شهر رو معرفی می‌کنیم. برای گفتن «بهترین» شکل good عوض می‌شه و می‌گیم «the best».",
     "Options": [
-      {"Text": "come", "IsCorrect": true},
-      {"Text": "comes", "IsCorrect": false},
-      {"Text": "came", "IsCorrect": false},
-      {"Text": "coming", "IsCorrect": false}
+      {"Text": "more good", "IsCorrect": false},
+      {"Text": "better than", "IsCorrect": false},
+      {"Text": "goodest", "IsCorrect": false},
+      {"Text": "best", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "trip",
+    "Explanation": "کلمهٔ trip یعنی «سفر». «take a short trip» یعنی «به یه سفر کوتاه رفتن».",
+    "Options": [
+      {"Text": "کلاس", "IsCorrect": false},
+      {"Text": "زمان", "IsCorrect": false},
+      {"Text": "سفر", "IsCorrect": true},
+      {"Text": "تلفن", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "ساحل",
-    "Explanation": "کلمهٔ beach یعنی «ساحل». «at the beach» یعنی «کنار دریا».",
+    "Question": "قطار",
+    "Explanation": "کلمهٔ train یعنی «قطار». «take the train» یعنی «با قطار رفتن».",
     "Options": [
-      {"Text": "library", "IsCorrect": false},
-      {"Text": "beach", "IsCorrect": true},
+      {"Text": "coat", "IsCorrect": false},
+      {"Text": "train", "IsCorrect": true},
+      {"Text": "camera", "IsCorrect": false},
+      {"Text": "friend", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "boat",
+    "Explanation": "کلمهٔ boat یعنی «قایق». «a boat ride» یعنی «قایق‌سواری».",
+    "Options": [
+      {"Text": "ساحل", "IsCorrect": false},
+      {"Text": "در", "IsCorrect": false},
+      {"Text": "ناهار", "IsCorrect": false},
+      {"Text": "قایق", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "She’s going to ___ her grandmother.",
+    "Explanation": "برای گفتن برنامهٔ آینده، بعد از «going to» شکل سادهٔ visit میاد. قراره بره دیدن مادربزرگش.",
+    "Options": [
+      {"Text": "visits", "IsCorrect": false},
+      {"Text": "visit", "IsCorrect": true},
+      {"Text": "visited", "IsCorrect": false},
+      {"Text": "visiting", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "We’re going ___ the train.",
+    "Explanation": "برای گفتن برنامهٔ سفر، بعد از going از to و شکل سادهٔ فعل استفاده می‌کنیم. «We’re going to take the train» یعنی «قراره با قطار بریم».",
+    "Options": [
+      {"Text": "takes", "IsCorrect": false},
+      {"Text": "to taking", "IsCorrect": false},
+      {"Text": "took", "IsCorrect": false},
+      {"Text": "to take", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ you going to drive?",
+    "Explanation": "برای پرسیدن برنامهٔ طرف مقابل، جای you و are رو عوض می‌کنیم و می‌گیم «Are you going to drive?»",
+    "Options": [
+      {"Text": "Are", "IsCorrect": true},
+      {"Text": "Do", "IsCorrect": false},
+      {"Text": "Does", "IsCorrect": false},
+      {"Text": "Is", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "دوست",
+    "Explanation": "کلمهٔ friend یعنی «دوست». «my best friend» یعنی «بهترین دوستم».",
+    "Options": [
+      {"Text": "friend", "IsCorrect": true},
       {"Text": "sofa", "IsCorrect": false},
-      {"Text": "sweater", "IsCorrect": false}
+      {"Text": "window", "IsCorrect": false},
+      {"Text": "lunch", "IsCorrect": false}
     ]
   }
 ]

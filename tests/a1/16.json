@@ -1,112 +1,112 @@
 [
   {
     "Type": 1,
-    "Question": "گرسنه",
-    "Explanation": "وقتی گرسنه‌ای، می‌گی «I’m hungry» یعنی «گرسنه‌مه».",
+    "Question": "خوب",
+    "Explanation": "کلمهٔ good یعنی «خوب». «a good idea» یعنی «یه فکر خوب».",
     "Options": [
       {"Text": "near", "IsCorrect": false},
-      {"Text": "hungry", "IsCorrect": true},
-      {"Text": "tired", "IsCorrect": false},
+      {"Text": "good", "IsCorrect": true},
+      {"Text": "new", "IsCorrect": false},
       {"Text": "late", "IsCorrect": false}
     ]
   },
   {
-    "Type": 3,
-    "Question": "I want ___ a salad.",
-    "Explanation": "برای گفتن کاری که می‌خوای انجام بدی، بعد از want از to و شکل سادهٔ فعل استفاده کن. «want to eat» یعنی «می‌خوام بخورم».",
+    "Type": 2,
+    "Question": "birthday",
+    "Explanation": "کلمهٔ birthday یعنی «روز تولد». برای تبریک تولد می‌گی «Happy birthday!»",
     "Options": [
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "eats", "IsCorrect": false},
-      {"Text": "to eat", "IsCorrect": true},
-      {"Text": "ate", "IsCorrect": false}
+      {"Text": "مبل", "IsCorrect": false},
+      {"Text": "معلم", "IsCorrect": false},
+      {"Text": "تولد", "IsCorrect": true},
+      {"Text": "کیف", "IsCorrect": false}
     ]
   },
   {
     "Type": 1,
-    "Question": "جدید",
-    "Explanation": "کلمهٔ new یعنی «جدید» و قبل از اسم میاد. «a new student» یعنی «یه دانش‌آموز جدید».",
+    "Question": "ساعت",
+    "Explanation": "کلمهٔ hour مدت زمان رو نشون می‌ده. «an hour» یعنی «یه ساعت» یا همون شصت دقیقه.",
     "Options": [
-      {"Text": "early", "IsCorrect": false},
-      {"Text": "new", "IsCorrect": true},
-      {"Text": "green", "IsCorrect": false},
-      {"Text": "good", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ the tables free last night?",
-    "Explanation": "عبارت «last night» یعنی «دیشب» و tables جمعه. پس برای سؤال از Were استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "Did", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": false},
-      {"Text": "Were", "IsCorrect": true},
-      {"Text": "Was", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "The restaurant ___ closed last night.",
-    "Explanation": "دربارهٔ یه رستوران توی گذشته حرف می‌زنیم. شکل گذشتهٔ is می‌شه was.",
-    "Options": [
-      {"Text": "is", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "were", "IsCorrect": false},
-      {"Text": "was", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "minute",
-    "Explanation": "کلمهٔ minute یعنی «دقیقه». «five minutes ago» یعنی «پنج دقیقه پیش».",
-    "Options": [
-      {"Text": "دقیقه", "IsCorrect": true},
-      {"Text": "زمان", "IsCorrect": false},
-      {"Text": "ساعت", "IsCorrect": false},
-      {"Text": "آب", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Was Sara hungry? No, she ___.",
-    "Explanation": "سؤال با Was شروع شده. برای جواب کوتاه منفی با she می‌گیم «No, she wasn’t».",
-    "Options": [
-      {"Text": "didn’t", "IsCorrect": false},
-      {"Text": "isn’t", "IsCorrect": false},
-      {"Text": "wasn’t", "IsCorrect": true},
-      {"Text": "weren’t", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "Did you ___ the bus last night?",
-    "Explanation": "چون سؤال با Did شروع شده، فعل miss رو به شکل ساده میاریم.",
-    "Options": [
-      {"Text": "missed", "IsCorrect": false},
-      {"Text": "misses", "IsCorrect": false},
-      {"Text": "to miss", "IsCorrect": false},
-      {"Text": "miss", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "window",
-    "Explanation": "کلمهٔ window یعنی «پنجره». «a table by the window» یعنی «یه میز کنار پنجره».",
-    "Options": [
-      {"Text": "پنجره", "IsCorrect": true},
-      {"Text": "تولد", "IsCorrect": false},
-      {"Text": "اتوبوس", "IsCorrect": false},
-      {"Text": "کیک", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "سالاد",
-    "Explanation": "کلمهٔ salad یعنی «سالاد». «a small salad» یعنی «یه سالاد کوچیک».",
-    "Options": [
-      {"Text": "teacher", "IsCorrect": false},
-      {"Text": "salad", "IsCorrect": true},
+      {"Text": "hour", "IsCorrect": true},
       {"Text": "bag", "IsCorrect": false},
-      {"Text": "class", "IsCorrect": false}
+      {"Text": "sofa", "IsCorrect": false},
+      {"Text": "book", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Sara needs a pen. Do you have one for ___?",
+    "Explanation": "خودکار برای ساراست. بعد از for برای اشاره به سارا می‌گیم her.",
+    "Options": [
+      {"Text": "we", "IsCorrect": false},
+      {"Text": "her", "IsCorrect": true},
+      {"Text": "they", "IsCorrect": false},
+      {"Text": "she", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "What time ___ the party?",
+    "Explanation": "چون party مفرده، برای پرسیدن ساعت مهمونی می‌گیم «What time is the party?»",
+    "Options": [
+      {"Text": "do", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": true},
+      {"Text": "does", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "___ do you need the cake? At five.",
+    "Explanation": "جواب «At five» زمان رو می‌گه. برای پرسیدن «کِی؟» از When استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "Who", "IsCorrect": false},
+      {"Text": "When", "IsCorrect": true},
+      {"Text": "Where", "IsCorrect": false},
+      {"Text": "Why", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "early",
+    "Explanation": "وقتی زود به جایی می‌رسی، می‌تونی بگی «I’m early» یعنی «زود رسیدم».",
+    "Options": [
+      {"Text": "نزدیک", "IsCorrect": false},
+      {"Text": "جدید", "IsCorrect": false},
+      {"Text": "دیر", "IsCorrect": false},
+      {"Text": "زود", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How long ___ it take?",
+    "Explanation": "برای it توی سؤال حال ساده از does استفاده می‌کنیم. «How long does it take?» یعنی «چقدر طول می‌کشه؟»",
+    "Options": [
+      {"Text": "does", "IsCorrect": true},
+      {"Text": "are", "IsCorrect": false},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کیک",
+    "Explanation": "کلمهٔ cake یعنی «کیک». «birthday cake» یعنی «کیک تولد».",
+    "Options": [
+      {"Text": "bag", "IsCorrect": false},
+      {"Text": "park", "IsCorrect": false},
+      {"Text": "home", "IsCorrect": false},
+      {"Text": "cake", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My English class starts ___ nine.",
+    "Explanation": "برای ساعت مشخص از at استفاده می‌کنیم. «at nine» یعنی «ساعت نُه».",
+    "Options": [
+      {"Text": "on", "IsCorrect": false},
+      {"Text": "in", "IsCorrect": false},
+      {"Text": "at", "IsCorrect": true},
+      {"Text": "to", "IsCorrect": false}
     ]
   }
 ]

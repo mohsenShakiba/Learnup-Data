@@ -1,112 +1,112 @@
 [
   {
-    "Type": 1,
-    "Question": "پول",
-    "Explanation": "کلمهٔ money یعنی «پول». «I need money» یعنی «پول لازم دارم».",
+    "Type": 3,
+    "Question": "My meeting ___ in five minutes.",
+    "Explanation": "دربارهٔ زمان شروع یه جلسه حرف می‌زنیم. چون meeting مفرده، توی حال ساده start می‌شه starts.",
     "Options": [
-      {"Text": "bag", "IsCorrect": false},
-      {"Text": "money", "IsCorrect": true},
-      {"Text": "time", "IsCorrect": false},
-      {"Text": "hour", "IsCorrect": false}
+      {"Text": "starts", "IsCorrect": true},
+      {"Text": "start", "IsCorrect": false},
+      {"Text": "to start", "IsCorrect": false},
+      {"Text": "starting", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "meeting",
+    "Explanation": "کلمهٔ meeting یعنی «جلسه». «I have a meeting» یعنی «جلسه دارم».",
+    "Options": [
+      {"Text": "خواهر", "IsCorrect": false},
+      {"Text": "جلسه", "IsCorrect": true},
+      {"Text": "گیاه", "IsCorrect": false},
+      {"Text": "چای", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "There ___ a pillow on the floor.",
-    "Explanation": "دربارهٔ یه بالش حرف می‌زنیم. برای گفتن اینکه یه بالش روی زمینه، از «There is» استفاده می‌کنیم.",
+    "Question": "Please ___ me the yellow shirt.",
+    "Explanation": "برای درخواست مؤدبانه بعد از Please شکل سادهٔ give میاد. «Please give me» یعنی «لطفاً به من بده».",
     "Options": [
-      {"Text": "do", "IsCorrect": false},
-      {"Text": "are", "IsCorrect": false},
-      {"Text": "is", "IsCorrect": true},
-      {"Text": "does", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "river",
-    "Explanation": "کلمهٔ river یعنی «رودخانه». «by the river» یعنی «کنار رودخونه».",
-    "Options": [
-      {"Text": "خانواده", "IsCorrect": false},
-      {"Text": "رودخانه", "IsCorrect": true},
-      {"Text": "دقیقه", "IsCorrect": false},
-      {"Text": "کیف", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "tired",
-    "Explanation": "برای گفتن اینکه خسته‌ای، از tired استفاده می‌کنی. «I’m very tired» یعنی «خیلی خسته‌م».",
-    "Options": [
-      {"Text": "خسته", "IsCorrect": true},
-      {"Text": "گرسنه", "IsCorrect": false},
-      {"Text": "خوشحال", "IsCorrect": false},
-      {"Text": "آماده", "IsCorrect": false}
+      {"Text": "gives", "IsCorrect": false},
+      {"Text": "giving", "IsCorrect": false},
+      {"Text": "gave", "IsCorrect": false},
+      {"Text": "give", "IsCorrect": true}
     ]
   },
   {
     "Type": 1,
-    "Question": "جاده",
-    "Explanation": "کلمهٔ road یعنی «جاده». «near the road» یعنی «نزدیک جاده».",
+    "Question": "پلیور",
+    "Explanation": "کلمهٔ sweater یعنی «پلیور» یا «بلوز بافتنی». «a red sweater» یعنی «یه پلیور قرمز».",
     "Options": [
-      {"Text": "umbrella", "IsCorrect": false},
-      {"Text": "door", "IsCorrect": false},
-      {"Text": "road", "IsCorrect": true},
-      {"Text": "minute", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "I couldn’t ___ last night.",
-    "Explanation": "کلمهٔ couldn’t یعنی «نتونستم». بعدش فعل به شکل ساده میاد، پس می‌گیم «couldn’t sleep».",
-    "Options": [
-      {"Text": "slept", "IsCorrect": false},
-      {"Text": "sleep", "IsCorrect": true},
-      {"Text": "sleeps", "IsCorrect": false},
-      {"Text": "sleeping", "IsCorrect": false}
+      {"Text": "sweater", "IsCorrect": true},
+      {"Text": "doctor", "IsCorrect": false},
+      {"Text": "sister", "IsCorrect": false},
+      {"Text": "floor", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "price",
-    "Explanation": "کلمهٔ price یعنی «قیمت». «the same price» یعنی «همون قیمت».",
+    "Question": "shirt",
+    "Explanation": "کلمهٔ shirt یعنی «پیراهن». «a white shirt» یعنی «یه پیراهن سفید».",
     "Options": [
-      {"Text": "اتاق", "IsCorrect": false},
-      {"Text": "کلید", "IsCorrect": false},
-      {"Text": "قیمت", "IsCorrect": true},
-      {"Text": "پنجره", "IsCorrect": false}
+      {"Text": "گیاه", "IsCorrect": false},
+      {"Text": "پیراهن", "IsCorrect": true},
+      {"Text": "خواهر", "IsCorrect": false},
+      {"Text": "تولد", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Could you ___ me to another room?",
-    "Explanation": "برای درخواست مؤدبانه بعد از «Could you» شکل سادهٔ move میاد.",
+    "Question": "You can ___ my sweater.",
+    "Explanation": "بعد از can شکل سادهٔ فعل میاد. «You can wear» یعنی «می‌تونی بپوشی».",
     "Options": [
-      {"Text": "move", "IsCorrect": true},
-      {"Text": "to move", "IsCorrect": false},
-      {"Text": "moves", "IsCorrect": false},
-      {"Text": "moved", "IsCorrect": false}
+      {"Text": "wears", "IsCorrect": false},
+      {"Text": "wearing", "IsCorrect": false},
+      {"Text": "to wear", "IsCorrect": false},
+      {"Text": "wear", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "bus",
+    "Explanation": "کلمهٔ bus یعنی «اتوبوس». «miss the bus» یعنی «از اتوبوس جا موندن».",
+    "Options": [
+      {"Text": "نویسنده", "IsCorrect": false},
+      {"Text": "معلم", "IsCorrect": false},
+      {"Text": "اتوبوس", "IsCorrect": true},
+      {"Text": "ایده", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "کثیف",
+    "Explanation": "کلمهٔ dirty یعنی «کثیف». «dirty dishes» یعنی «ظرف‌های کثیف».",
+    "Options": [
+      {"Text": "late", "IsCorrect": false},
+      {"Text": "tired", "IsCorrect": false},
+      {"Text": "dirty", "IsCorrect": true},
+      {"Text": "good", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "This room is a little bigger ___ that one.",
-    "Explanation": "عبارت «a little bigger» یعنی «یه کم بزرگ‌تر». برای گفتن اینکه از چی بزرگ‌تره، بعدش than میاد.",
+    "Question": "___ you at home yesterday?",
+    "Explanation": "کلمهٔ yesterday به گذشته اشاره می‌کنه. برای you از were استفاده می‌کنیم و توی سؤال اول می‌گیم «Were you».",
     "Options": [
-      {"Text": "that", "IsCorrect": false},
-      {"Text": "to", "IsCorrect": false},
-      {"Text": "then", "IsCorrect": false},
-      {"Text": "than", "IsCorrect": true}
+      {"Text": "Did", "IsCorrect": false},
+      {"Text": "Were", "IsCorrect": true},
+      {"Text": "Do", "IsCorrect": false},
+      {"Text": "Was", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Could you hear the cars last night? Yes, I ___.",
-    "Explanation": "سؤال دربارهٔ توانایی شنیدن صدا توی گذشته‌ست. توی جواب کوتاه هم could رو تکرار می‌کنیم و می‌گیم «Yes, I could».",
+    "Question": "I don’t have ___ clean shirts.",
+    "Explanation": "جمله با don’t منفی شده. «I don’t have any clean shirts» یعنی «هیچ پیراهن تمیزی ندارم».",
     "Options": [
-      {"Text": "was", "IsCorrect": false},
-      {"Text": "am", "IsCorrect": false},
-      {"Text": "can", "IsCorrect": false},
-      {"Text": "could", "IsCorrect": true}
+      {"Text": "an", "IsCorrect": false},
+      {"Text": "it", "IsCorrect": false},
+      {"Text": "any", "IsCorrect": true},
+      {"Text": "a", "IsCorrect": false}
     ]
   }
 ]

@@ -1,35 +1,21 @@
-No Lunch
+Clothes in the Rain
 
-الکس ناهارش رو خونه جا گذاشته و خونه‌ش هم دوره.
+بارون گرفته و میا می‌ترسه دامن بنفشش خیس بشه.
 
-A: Alex, where’s your lunch?
-B: I left it at home.
-A: Can you go home and get it?
-B: No, I live too far away.
-A: Then let’s get pizza at the cafe across the street.
-B: What about your sandwich?
-A: I ate it at ten. But I’m hungry again!
-B: How much are the pizzas?
-A: Six dollars each, with a drink.
-B: OK, I’ll pay for lunch.
-A: Thanks! Let’s get two pizzas.
-B: Great. One for you and one for me.
-A: Oh, you want one, too?
+A: Mia, it’s raining! Your clothes are getting wet.
+B: Oh no! Can you bring them in?
+A: Yes. Where should I put these shirts?
+B: On the chair, please. Is my purple skirt wet, too?
+A: No, it’s dry. I brought it in this morning.
+B: Oh, good! I want to wear it to the party tonight.
 
-A: الکس، ناهارت کجاست؟
-B: خونه جا گذاشتمش.
-A: می‌تونی بری خونه بیاریش؟
-B: نه، خونه‌م خیلی دوره.
-A: پس بیا از کافه‌ی اون طرف خیابون پیتزا بگیریم.
-B: پس ساندویچت چی؟
-A: ساعت ده خوردمش. ولی دوباره گرسنه‌م شده!
-B: پیتزاها چندن؟
-A: با نوشیدنی، دونه‌ای شش دلار.
-B: باشه، پول ناهار رو من می‌دم.
-A: مرسی! پس بیا دو تا پیتزا بگیریم.
-B: عالیه. یکی واسه تو، یکی واسه من.
-A: اِ، تو هم یکی می‌خوای؟
+A: میا، داره بارون میاد! لباس‌هات دارن خیس می‌شن.
+B: وای! می‌تونی بیاریشون تو؟
+A: آره. این پیراهن‌ها رو کجا بذارم؟
+B: لطفاً بذارشون روی صندلی. دامن بنفشم هم خیس شده؟
+A: نه، خشکه. امروز صبح آوردمش تو.
+B: آخیش! می‌خوام برای مهمونی امشب بپوشمش.
 
-Vocabulary: away, drink, each, far, lunch, pay, sandwich, with
-Core Vocabs: sandwich, pizza, burger, meat, fish, each, price, cheap, expensive, money, pay, street, across, way, turn, away
-Speakers: A=Mia, B=Alex
+Vocabulary: chair, clothes, dry, purple, put, rain, shirt, skirt, these, wear, wet
+Core Vocabs: clothes, wear, put, chair, shirt, t-shirt, sweater, pants, jeans, skirt, dress, jacket, coat, hat, boot, rain, wet, dry
+Speakers: A=Sam, B=Mia

@@ -1,27 +1,31 @@
-Coffee on a Shirt
+Dinner at Mia’s House
 
-یکی از همکارا چند دقیقه مونده به جلسه روی پیراهن سفیدش قهوه می‌ریزه.
+سَم برای شام خونه‌ی میا دعوته، ولی باید برای کلاس فردا هم تمرین کنه.
 
-A: Oh no! I got coffee on my white shirt!
-B: Do you have time to change?
-A: My meeting starts in five minutes. I don’t have another shirt!
-B: You can wear my red sweater over it.
-A: It’s too short for me.
-B: Well, I have a clean shirt in my bag. It’s yellow.
-A: I hate yellow!
-B: You have four minutes.
-A: OK, give me the yellow shirt.
+A: Sam, will you be at Mia’s house for dinner tonight?
+B: Maybe. I need to practice for tomorrow’s English lesson.
+A: Why don’t we study together first?
+B: Where? The library closes at five.
+A: At my house.
+B: Where do you live?
+A: On Park Street. Mia lives next door.
+B: OK. What time is dinner?
+A: We need to be at Mia’s house at eight.
+B: Let’s study at five.
+A: Great! See you then.
 
-A: وای! روی پیراهن سفیدم قهوه ریختم!
-B: وقت داری لباست رو عوض کنی؟
-A: پنج دقیقه دیگه جلسه‌م شروع می‌شه. پیراهن دیگه‌ای هم ندارم!
-B: می‌تونی پلیور قرمزم رو روش بپوشی.
-A: واسه من زیادی کوتاهه.
-B: خب، یه پیراهن تمیز توی کیفم دارم. زرده.
-A: از زرد متنفرم!
-B: چهار دقیقه وقت داری.
-A: باشه، همون پیراهن زرد رو بده بهم.
+A: سَم، امشب برای شام خونه‌ی میا هستی؟
+B: شاید. باید برای کلاس انگلیسی فردا تمرین کنم.
+A: چطوره اول با هم درس بخونیم؟
+B: کجا؟ کتابخونه ساعت پنج می‌بنده.
+A: خونه‌ی من.
+B: کجا زندگی می‌کنی؟
+A: خیابون پارک. میا همسایه‌ی دیواربه‌دیوارمونه.
+B: باشه. شام ساعت چنده؟
+A: ساعت هشت باید خونه‌ی میا باشیم.
+B: بیا ساعت پنج با هم درس بخونیم.
+A: عالیه! پس همون موقع می‌بینمت.
 
-Vocabulary: another, change, give, hate, meeting, over, red, short, white, yellow
-Core Vocabs: change, meeting, white, black, yellow, orange, purple, pink, brown, light, dark, too, short, long
-Speakers: A=Sam, B=Alex
+Vocabulary: be, close, house, lesson, library, live, maybe, practice, street, study, then, together
+Core Vocabs: lesson, study, group, partner, together, library, close, book, word, sentence, write, spell, history, art, house, live
+Speakers: A=Alex, B=Sam

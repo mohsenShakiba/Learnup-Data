@@ -1,112 +1,112 @@
 [
   {
-    "Type": 3,
-    "Question": "Let’s ___ a funny movie.",
-    "Explanation": "برای پیشنهاد انجام یه کار با هم، بعد از Let’s شکل سادهٔ فعل میاد. «Let’s watch» یعنی «بیا تماشا کنیم».",
+    "Type": 1,
+    "Question": "آشپزخانه",
+    "Explanation": "به جایی که توی خونه غذا درست می‌کنیم می‌گیم kitchen. «in the kitchen» یعنی «توی آشپزخونه».",
     "Options": [
-      {"Text": "watches", "IsCorrect": false},
-      {"Text": "to watch", "IsCorrect": false},
-      {"Text": "watched", "IsCorrect": false},
-      {"Text": "watch", "IsCorrect": true}
+      {"Text": "mistake", "IsCorrect": false},
+      {"Text": "kitchen", "IsCorrect": true},
+      {"Text": "class", "IsCorrect": false},
+      {"Text": "time", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "Did you ___ the chocolate?",
-    "Explanation": "چون Did نشون می‌ده سؤال دربارهٔ گذشته‌ست، به جای ate شکل سادهٔ eat رو میاریم.",
+    "Question": "I’ll ___ you a cup of tea.",
+    "Explanation": "شکل کامل I’ll می‌شه I will. بعد از will شکل سادهٔ make میاد.",
     "Options": [
-      {"Text": "ate", "IsCorrect": false},
-      {"Text": "eat", "IsCorrect": true},
-      {"Text": "eats", "IsCorrect": false},
-      {"Text": "eating", "IsCorrect": false}
+      {"Text": "to make", "IsCorrect": false},
+      {"Text": "makes", "IsCorrect": false},
+      {"Text": "make", "IsCorrect": true},
+      {"Text": "made", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "movie",
-    "Explanation": "کلمهٔ movie یعنی «فیلم». «watch a movie» یعنی «فیلم دیدن».",
+    "Question": "tea",
+    "Explanation": "کلمهٔ tea یعنی «چای». «a cup of tea» یعنی «یه فنجون چای».",
     "Options": [
-      {"Text": "باغچه", "IsCorrect": false},
-      {"Text": "مبل", "IsCorrect": false},
-      {"Text": "فیلم", "IsCorrect": true},
-      {"Text": "میز", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "screen",
-    "Explanation": "به قسمتی از تلویزیون که تصویر رو نشون می‌ده می‌گیم screen یا «صفحهٔ نمایش».",
-    "Options": [
-      {"Text": "کتاب", "IsCorrect": false},
-      {"Text": "دوربین", "IsCorrect": false},
-      {"Text": "صفحهٔ نمایش", "IsCorrect": true},
-      {"Text": "کلید", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 2,
-    "Question": "job",
-    "Explanation": "کلمهٔ job یعنی «شغل». «a new job» یعنی «یه شغل جدید».",
-    "Options": [
-      {"Text": "شغل", "IsCorrect": true},
-      {"Text": "کف اتاق", "IsCorrect": false},
-      {"Text": "اشتباه", "IsCorrect": false},
-      {"Text": "تلفن", "IsCorrect": false}
+      {"Text": "ساعت", "IsCorrect": false},
+      {"Text": "مداد", "IsCorrect": false},
+      {"Text": "دقیقه", "IsCorrect": false},
+      {"Text": "چای", "IsCorrect": true}
     ]
   },
   {
     "Type": 1,
-    "Question": "خنده‌دار",
-    "Explanation": "چیزی که باعث می‌شه بخندی funny یا «خنده‌دار»ه. «a funny movie» یعنی «یه فیلم خنده‌دار».",
+    "Question": "خانه",
+    "Explanation": "کلمهٔ house یعنی «خانه». «at my house» یعنی «توی خونهٔ من».",
     "Options": [
-      {"Text": "dirty", "IsCorrect": false},
-      {"Text": "funny", "IsCorrect": true},
-      {"Text": "late", "IsCorrect": false},
-      {"Text": "good", "IsCorrect": false}
+      {"Text": "water", "IsCorrect": false},
+      {"Text": "mistake", "IsCorrect": false},
+      {"Text": "bag", "IsCorrect": false},
+      {"Text": "house", "IsCorrect": true}
     ]
   },
   {
-    "Type": 1,
-    "Question": "کارت",
-    "Explanation": "اینجا card یعنی «کارت». «a birthday card» یعنی «یه کارت تبریک تولد».",
+    "Type": 2,
+    "Question": "rest",
+    "Explanation": "فعل rest یعنی «استراحت کردن». «You should rest» یعنی «بهتره استراحت کنی».",
     "Options": [
-      {"Text": "sweater", "IsCorrect": false},
-      {"Text": "card", "IsCorrect": true},
-      {"Text": "flower", "IsCorrect": false},
-      {"Text": "house", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "I’d like to ___ the movie.",
-    "Explanation": "بعد از «I’d like to» شکل سادهٔ فعل میاد. برای گفتن «می‌خوام فیلم رو ببینم» از watch استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "watch", "IsCorrect": true},
-      {"Text": "watching", "IsCorrect": false},
-      {"Text": "watches", "IsCorrect": false},
-      {"Text": "watched", "IsCorrect": false}
+      {"Text": "استراحت کردن", "IsCorrect": true},
+      {"Text": "زنگ زدن", "IsCorrect": false},
+      {"Text": "داشتن", "IsCorrect": false},
+      {"Text": "خوابیدن", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "The TV is ___ now.",
-    "Explanation": "دربارهٔ وضعیت تلویزیون همین الان حرف می‌زنیم. بعد از is شکل ing فعل میاد و «is working» یعنی «داره کار می‌کنه».",
+    "Question": "Can I ___ at your house?",
+    "Explanation": "برای اجازه گرفتن، بعد از «Can I» شکل سادهٔ فعل میاد. «Can I wait?» یعنی «می‌تونم منتظر بمونم؟»",
     "Options": [
-      {"Text": "working", "IsCorrect": true},
-      {"Text": "works", "IsCorrect": false},
-      {"Text": "work", "IsCorrect": false},
-      {"Text": "worked", "IsCorrect": false}
+      {"Text": "wait", "IsCorrect": true},
+      {"Text": "waits", "IsCorrect": false},
+      {"Text": "to wait", "IsCorrect": false},
+      {"Text": "waited", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "___ you hungry after the movie last night?",
-    "Explanation": "عبارت «last night» یعنی «دیشب». برای پرسیدن اینکه اون موقع گرسنه بودی، می‌گیم «Were you hungry?»",
+    "Question": "She ___ her keys at home yesterday.",
+    "Explanation": "کلمهٔ yesterday به گذشته اشاره می‌کنه. گذشتهٔ leave می‌شه left و «left her keys» اینجا یعنی «کلیدهاش رو جا گذاشت».",
     "Options": [
-      {"Text": "Did", "IsCorrect": false},
-      {"Text": "Was", "IsCorrect": false},
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Were", "IsCorrect": true}
+      {"Text": "to leave", "IsCorrect": false},
+      {"Text": "leave", "IsCorrect": false},
+      {"Text": "leaves", "IsCorrect": false},
+      {"Text": "left", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "key",
+    "Explanation": "کلمهٔ key یعنی «کلید». «my keys» یعنی «کلیدهام».",
+    "Options": [
+      {"Text": "در", "IsCorrect": false},
+      {"Text": "تولد", "IsCorrect": false},
+      {"Text": "کلید", "IsCorrect": true},
+      {"Text": "دوربین", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "My keys ___ on the kitchen table.",
+    "Explanation": "کلمهٔ keys یعنی «کلیدها» و جمعه. برای همین باهاش از are استفاده می‌کنیم.",
+    "Options": [
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "am", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "be", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Does your mom ___ a key?",
+    "Explanation": "وقتی سؤال با Does شروع می‌شه، فعل اصلی به شکل ساده میاد. اینجا به جای has می‌گیم have.",
+    "Options": [
+      {"Text": "to have", "IsCorrect": false},
+      {"Text": "have", "IsCorrect": true},
+      {"Text": "had", "IsCorrect": false},
+      {"Text": "has", "IsCorrect": false}
     ]
   }
 ]

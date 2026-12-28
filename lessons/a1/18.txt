@@ -1,25 +1,23 @@
-A Box at the Wrong Door
+A Visit to the Doctor
 
-همسایه‌ی سارا یه جعبه جلوی در خونه‌ش پیدا کرده و فکر می‌کنه مال ساراست.
+یه دانش‌آموز سرما خورده و از دکتر می‌پرسه امروز بره مدرسه یا نه.
 
-A: Sara, is this box for you? The driver left it at my door.
-B: Yes, that’s for me. Thanks!
-A: What’s in it?
-B: A camera for my sister. It’s her birthday today.
-A: I hope she likes it.
-B: Her party’s at seven tonight. Do you want to come?
-A: Yes! I’ll come after work.
-B: Great! See you tonight.
+A: Doctor, I have a cold. Should I go to school today?
+B: How do you feel?
+A: Not very well. I’m really tired.
+B: You should stay home and rest.
+A: Great!
+B: Why are you so happy?
+A: Because we have a test today!
 
-A: سارا، این جعبه برای توئه؟ راننده گذاشتش جلوی در خونه‌ی من.
-B: آره، مال منه. ممنون!
-A: توش چیه؟
-B: یه دوربین برای خواهرم. امروز تولدشه.
-A: امیدوارم خوشش بیاد.
-B: مهمونیش امشب ساعت هفت شروع می‌شه. دوست داری بیای؟
-A: آره! بعد از کار میام.
-B: چه خوب! امشب می‌بینمت.
+A: دکتر، سرما خوردم. امروز برم مدرسه؟
+B: حالت چطوره؟
+A: زیاد خوب نیستم. خیلی خسته‌ام.
+B: بهتره خونه بمونی و استراحت کنی.
+A: عالیه!
+B: چرا این‌قدر خوشحالی؟
+A: چون امروز امتحان داریم!
 
-Vocabulary: after, box, camera, door, driver, hope, like, sister, that, this, tonight, will
-Core Vocabs: this, that, these, those, point, box, door, camera, picture, sister, brother, hope, tonight, work
-Speakers: A=Mia, B=Sara
+Vocabulary: because, doctor, feel, rest, should, stay, well, why
+Core Vocabs: doctor, nurse, hospital, medicine, sick, healthy, feel, very, well, tired, rest, should, stay, test, why, because, so, angry
+Speakers: A=Mia, B=Alex

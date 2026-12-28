@@ -1,112 +1,112 @@
 [
   {
-    "Type": 2,
-    "Question": "busy",
-    "Explanation": "وقتی دربارهٔ یه مکان حرف می‌زنیم، busy یعنی «شلوغ». «The gym is busy» یعنی «باشگاه شلوغه».",
-    "Options": [
-      {"Text": "زود", "IsCorrect": false},
-      {"Text": "کثیف", "IsCorrect": false},
-      {"Text": "نزدیک", "IsCorrect": false},
-      {"Text": "شلوغ", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "The gym is open ___ Saturday.",
-    "Explanation": "قبل از اسم روزهای هفته از on استفاده می‌کنیم. «on Saturday» یعنی «روز شنبه».",
-    "Options": [
-      {"Text": "to", "IsCorrect": false},
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "on", "IsCorrect": true},
-      {"Text": "in", "IsCorrect": false}
-    ]
-  },
-  {
     "Type": 1,
-    "Question": "خنده‌دار",
-    "Explanation": "چیزی که باعث می‌شه بخندی funny یا «خنده‌دار»ه. «a funny movie» یعنی «یه فیلم خنده‌دار».",
+    "Question": "ناهار",
+    "Explanation": "به وعدهٔ غذایی وسط روز می‌گیم lunch. «after lunch» یعنی «بعد از ناهار».",
     "Options": [
-      {"Text": "late", "IsCorrect": false},
-      {"Text": "funny", "IsCorrect": true},
-      {"Text": "early", "IsCorrect": false},
-      {"Text": "green", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 1,
-    "Question": "باشگاه",
-    "Explanation": "به جایی که برای ورزش می‌ری می‌گیم gym یا «باشگاه». «go to the gym» یعنی «باشگاه رفتن».",
-    "Options": [
-      {"Text": "river", "IsCorrect": false},
+      {"Text": "lunch", "IsCorrect": true},
       {"Text": "shirt", "IsCorrect": false},
-      {"Text": "teacher", "IsCorrect": false},
-      {"Text": "gym", "IsCorrect": true}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "We exercise ___ the morning.",
-    "Explanation": "برای گفتن اینکه صبح‌ها ورزش می‌کنیم، از عبارت «in the morning» استفاده می‌کنیم.",
-    "Options": [
-      {"Text": "in", "IsCorrect": true},
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "to", "IsCorrect": false},
-      {"Text": "on", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "How ___ do you exercise? Once a week.",
-    "Explanation": "جواب «Once a week» یعنی «هفته‌ای یه بار». برای پرسیدن اینکه هر چند وقت یه بار ورزش می‌کنی، می‌گیم «How often».",
-    "Options": [
-      {"Text": "often", "IsCorrect": true},
-      {"Text": "many", "IsCorrect": false},
-      {"Text": "old", "IsCorrect": false},
-      {"Text": "long", "IsCorrect": false}
-    ]
-  },
-  {
-    "Type": 3,
-    "Question": "___ the gym open now?",
-    "Explanation": "اینجا open یعنی «باز» و gym مفرده. برای پرسیدن اینکه باشگاه بازه یا نه، می‌گیم «Is the gym open?»",
-    "Options": [
-      {"Text": "Are", "IsCorrect": false},
-      {"Text": "Do", "IsCorrect": false},
-      {"Text": "Does", "IsCorrect": false},
-      {"Text": "Is", "IsCorrect": true}
+      {"Text": "garden", "IsCorrect": false},
+      {"Text": "dinner", "IsCorrect": false}
     ]
   },
   {
     "Type": 2,
-    "Question": "soup",
-    "Explanation": "کلمهٔ soup یعنی «سوپ». «tomato soup» یعنی «سوپ گوجه‌فرنگی».",
+    "Question": "movie",
+    "Explanation": "کلمهٔ movie یعنی «فیلم». «watch a movie» یعنی «فیلم دیدن».",
     "Options": [
       {"Text": "تلفن", "IsCorrect": false},
-      {"Text": "ایده", "IsCorrect": false},
-      {"Text": "سوپ", "IsCorrect": true},
-      {"Text": "آشپزخانه", "IsCorrect": false}
+      {"Text": "باغچه", "IsCorrect": false},
+      {"Text": "فیلم", "IsCorrect": true},
+      {"Text": "باران", "IsCorrect": false}
     ]
   },
   {
     "Type": 3,
-    "Question": "The gym is open from six ___ ten.",
-    "Explanation": "برای گفتن ساعت شروع و پایان از from و to استفاده می‌کنیم. «from six to ten» یعنی «از ساعت شش تا ده».",
+    "Question": "How much ___ the pizzas?",
+    "Explanation": "برای پرسیدن قیمت از «How much» استفاده می‌کنیم. چون pizzas جمعه، بعدش are میاد.",
     "Options": [
-      {"Text": "on", "IsCorrect": false},
-      {"Text": "at", "IsCorrect": false},
-      {"Text": "to", "IsCorrect": true},
-      {"Text": "in", "IsCorrect": false}
+      {"Text": "does", "IsCorrect": false},
+      {"Text": "are", "IsCorrect": true},
+      {"Text": "is", "IsCorrect": false},
+      {"Text": "do", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Can we ___ two pizzas?",
+    "Explanation": "برای سفارش دادن، بعد از «Can we» شکل سادهٔ فعل میاد. «Can we get two pizzas?» یعنی «می‌شه دو تا پیتزا بدین؟»",
+    "Options": [
+      {"Text": "gets", "IsCorrect": false},
+      {"Text": "got", "IsCorrect": false},
+      {"Text": "getting", "IsCorrect": false},
+      {"Text": "get", "IsCorrect": true}
     ]
   },
   {
     "Type": 1,
-    "Question": "آخر هفته",
-    "Explanation": "کلمهٔ weekend یعنی «آخر هفته». «this weekend» یعنی «این آخر هفته».",
+    "Question": "کتاب",
+    "Explanation": "کلمهٔ book یعنی «کتاب». «my English book» یعنی «کتاب انگلیسی من».",
     "Options": [
-      {"Text": "hour", "IsCorrect": false},
-      {"Text": "weekend", "IsCorrect": true},
-      {"Text": "park", "IsCorrect": false},
-      {"Text": "key", "IsCorrect": false}
+      {"Text": "book", "IsCorrect": true},
+      {"Text": "flower", "IsCorrect": false},
+      {"Text": "minute", "IsCorrect": false},
+      {"Text": "plant", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "How ___ is a sandwich? Six dollars.",
+    "Explanation": "جواب «Six dollars» قیمته. برای پرسیدن قیمت ساندویچ سؤال رو با «How much» شروع می‌کنیم.",
+    "Options": [
+      {"Text": "long", "IsCorrect": false},
+      {"Text": "much", "IsCorrect": true},
+      {"Text": "old", "IsCorrect": false},
+      {"Text": "often", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 1,
+    "Question": "ساندویچ",
+    "Explanation": "کلمهٔ sandwich یعنی «ساندویچ». «two sandwiches» یعنی «دو تا ساندویچ».",
+    "Options": [
+      {"Text": "screen", "IsCorrect": false},
+      {"Text": "sandwich", "IsCorrect": true},
+      {"Text": "floor", "IsCorrect": false},
+      {"Text": "sister", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 2,
+    "Question": "pay",
+    "Explanation": "فعل pay یعنی «پرداخت کردن». «I’ll pay for lunch» یعنی «پول ناهار رو من می‌دم».",
+    "Options": [
+      {"Text": "زنگ زدن", "IsCorrect": false},
+      {"Text": "لازم داشتن", "IsCorrect": false},
+      {"Text": "شروع شدن", "IsCorrect": false},
+      {"Text": "پرداخت کردن", "IsCorrect": true}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "Alex ___ his lunch at home yesterday.",
+    "Explanation": "کلمهٔ yesterday یعنی «دیروز»، پس از left که گذشتهٔ leave هست استفاده می‌کنیم. الکس ناهارش رو خونه جا گذاشت.",
+    "Options": [
+      {"Text": "leaving", "IsCorrect": false},
+      {"Text": "leaves", "IsCorrect": false},
+      {"Text": "left", "IsCorrect": true},
+      {"Text": "leave", "IsCorrect": false}
+    ]
+  },
+  {
+    "Type": 3,
+    "Question": "I’ll ___ for lunch.",
+    "Explanation": "شکل کامل I’ll می‌شه I will. بعد از will شکل سادهٔ pay میاد.",
+    "Options": [
+      {"Text": "pay", "IsCorrect": true},
+      {"Text": "paid", "IsCorrect": false},
+      {"Text": "pays", "IsCorrect": false},
+      {"Text": "to pay", "IsCorrect": false}
     ]
   }
 ]
