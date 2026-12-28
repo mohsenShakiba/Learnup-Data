@@ -1,8 +1,16 @@
-.anthropic-api-key
+# Local tools and macOS metadata
+.DS_Store
+/.vscode/
+/.qwen/
+.agents/
+
+# Python and audio generation
 __pycache__/
+*.pyc
 .venv-audio/
 /audio/.elevenlabs/
 
 # Local development credentials
-/.env
+.anthropic-api-key
+.env
 /setup.sh
