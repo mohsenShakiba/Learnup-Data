@@ -1,7 +1,7 @@
 ---
 version: 1
 name: "Let me and let's"
-order: 31
+order: 11
 minutes: 2
 description: "چطور پیشنهاد بدی خودت کاری رو انجام بدی یا با هم انجامش بدین؟"
 ---

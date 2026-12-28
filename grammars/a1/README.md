@@ -4,7 +4,7 @@ Each of the 36 topics links to its lesson and the conversation that introduces i
 
 | Lesson | Topic | Conversation example | عنوان درس |
 | --- | --- | --- | --- |
-| [1](../../lessons/a1/1.txt) | [To be](01-verb-be.md) | I’m from France. | انتخاب بین am، is و are |
+| [1](../../lessons/a1/1.txt) | [To be](01-verb-be.md) | My name is Sam. | انتخاب بین am، is و are |
 | [2](../../lessons/a1/2.txt) | [Articles](02-articles.md) | I’m an English teacher. | حروف تعریف a، an و the |
 | [3](../../lessons/a1/3.txt) | [Basic adjectives](03-basic-adjectives.md) | It’s my old bike. | جای صفت در انگلیسی |
 | [4](../../lessons/a1/4.txt) | [Singular and plural nouns](04-singular-and-plural-nouns.md) | One adult and two kids. | اسم مفرد و جمع |

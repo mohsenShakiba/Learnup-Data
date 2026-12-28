@@ -42,6 +42,26 @@ class GrammarMarkdownTests(unittest.TestCase):
         self.path = self.root / "a1-articles.md"
         self.path.write_text(LESSON, encoding="utf-8")
 
+    def test_table_is_one_block_with_header_and_rows(self):
+        grid = "| کی؟ | کی رو؟ |\n| --- | --- |\n| he | him |\n| she | her |"
+        self.path.write_text(LESSON.replace("## کتاب", grid + "\n\n## کتاب"))
+        rows = load_markdown(self.path)["grammar"]["lessons"]
+        self.assertEqual(rows[2], dict(title="حروف تعریف", htmlTag=17, order=3,
+                                        content="کی؟\tکی رو؟\nhe\thim\nshe\ther",
+                                        language="fa", voiceId=0))
+        self.assertEqual(rows[3]["htmlTag"], 2)
+        self.path.write_text(LESSON + "\n" + grid)
+        self.assertEqual(load_markdown(self.path)["grammar"]["lessons"][-1]["htmlTag"], 17)
+
+    def test_invalid_tables(self):
+        for grid in ("| A | B |\n| --- | --- |", "| A | B |\n| x | y |\n| x | y |",
+                     "| A | B |\n| --- | --- |\n| x | y | z |",
+                     "| A | B |\n| --- | --- |\n| x | |",
+                     "| A | B |\n| --- | --- |\n| x | y\tz |"):
+            with self.subTest(grid=grid), self.assertRaises(ValueError):
+                self.path.write_text(LESSON + "\n" + grid)
+                load_markdown(self.path)
+
     def test_compiled_payload(self):
         grammar = load_markdown(self.path)["grammar"]
         rows = grammar.pop("lessons")
@@ -185,6 +205,12 @@ class GrammarMappingTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, name):
                     import_grammars.load_directory(self.root)
                 other.unlink()
+
+    def test_a1_library_follows_curriculum(self):
+        topics = import_grammars.load_directory(GRAMMARS / "a1")
+        orders = [payload["grammar"]["order"] for path, payload in topics.items()
+                  if import_grammars.lesson_number(path) is not None]
+        self.assertEqual(orders, sorted(orders))
 
     def test_course_exports_and_conversations(self):
         payloads = import_grammars.load_directory(GRAMMARS)

@@ -1,7 +1,7 @@
 ---
 version: 1
 name: "Basic comparisons"
-order: 33
+order: 32
 minutes: 3
 description: "چطور دو چیز رو با هم مقایسه کنی یا بگی کدوم از همه کوچیک‌تره؟"
 ---

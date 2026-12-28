@@ -1,7 +1,7 @@
 ---
 version: 1
 name: "Basic conjunctions"
-order: 26
+order: 19
 minutes: 2
 description: "کِی از and، or، but یا because استفاده کنی؟"
 ---

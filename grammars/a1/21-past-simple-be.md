@@ -1,7 +1,7 @@
 ---
 version: 1
 name: "Past simple of be"
-order: 27
+order: 21
 minutes: 2
 description: "برای گفتن «بود» و «بودن» چطور بین was و were انتخاب کنی؟"
 ---

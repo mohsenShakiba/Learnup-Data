@@ -1,7 +1,7 @@
 ---
 version: 1
 name: "Should for advice"
-order: 17
+order: 18
 minutes: 2
 description: "چطور بگی بهتره کسی چه کاری بکنه یا نکنه؟"
 ---

@@ -1,78 +1,89 @@
 ---
 version: 1
 name: "Prepositions of place and time"
-order: 10
+order: 7
 minutes: 3
-description: "برای گفتن جا و زمان چطور بین at، on و in انتخاب کنی؟"
+description: "برای گفتن جا و زمان چطور بین on، at و in انتخاب کنی؟"
 ---
 
-# حروف اضافهٔ زمان و مکان
+# کاربرد on
 
-برای گفتن مکان، **at** محل کلی رو نشون می‌ده، **in** یعنی «داخل» و **on** یعنی «روی یه سطح».
+برای گفتن اینکه چیزی روی چه سطحیه، از **on** استفاده کن. قبل از اسم روز یا تاریخ هم **on** میاد.
 
-> - EN: Are you at home?
-> - FA: خونه‌ای؟
-
-> - EN: No, I’m at school.
-> - FA: نه، مدرسه‌ام.
-
-> - EN: Where is the key?
-> - FA: کلید کجاست؟
-
-> - EN: The key is in the box.
-> - FA: کلید توی جعبه‌ست.
+> - EN: The key is on the table.
+> - FA: کلید روی میزه.
 > - EN: The key is on the box.
 > - FA: کلید روی جعبه‌ست.
 
-برای گفتن جای یه چیز نسبت به چیز دیگه، از کلمه‌هایی مثل **under**، **next to** و **near** استفاده کن.
+> - EN: Class starts on Monday.
+> - FA: کلاس دوشنبه شروع می‌شه.
+> - EN: Class starts on May 5.
+> - FA: کلاس پنجم مه شروع می‌شه.
 
-> - EN: under the chair
-> - FA: زیر صندلی
-> - EN: next to the door
-> - FA: کنار در
-> - EN: near the window
-> - FA: نزدیک پنجره
+> - EN: We have class on Friday.
+> - FA: جمعه کلاس داریم.
+> - EN: We have class on Fridays.
+> - FA: جمعه‌ها کلاس داریم.
 
-## ساعت، روز و ماه
+## کاربرد at
 
-برای ساعت مشخص **at**، برای روز و تاریخ **on** و برای ماه، فصل و سال **in** بیار.
+با **at** می‌تونی بگی کسی خونه‌ست، مدرسه‌ست یا سر کاره. برای گفتن ساعت مشخص هم از **at** استفاده کن.
 
-> - EN: We have class at nine.
-> - FA: ساعت نُه کلاس داریم.
-> - EN: We have class on Monday.
-> - FA: دوشنبه کلاس داریم.
-> - EN: We have class in the summer.
-> - FA: تابستون کلاس داریم.
+> - EN: Sam is at home.
+> - FA: سَم خونه‌ست.
+> - EN: Sara is at school.
+> - FA: سارا مدرسه‌ست.
+> - EN: I am at work.
+> - FA: سر کارم.
 
-برای گفتن اینکه کاری چند دقیقه دیگه شروع می‌شه، قبل از مدت زمان **in** بیار.
+> - EN: Class starts at ten.
+> - FA: کلاس ساعت ده شروع می‌شه.
 
-> - EN: Class starts in ten minutes.
-> - FA: کلاس ده دقیقه دیگه شروع می‌شه.
+اگه ساعت و روز رو با هم می‌گی، قبل از ساعت **at** و قبل از روز **on** بیار.
 
-خود ساعت رو بدون **at** می‌گی.
+> - EN: Class starts at nine on Mondays.
+> - FA: دوشنبه‌ها کلاس ساعت نُه شروع می‌شه.
+> - EN: Class starts at ten on Fridays.
+> - FA: جمعه‌ها کلاس ساعت ده شروع می‌شه.
 
-> - EN: What time is it?
-> - FA: ساعت چنده؟
+برای «شب‌ها» هم بگو **at night**.
 
-> - EN: It’s nine.
-> - FA: ساعت نُهه.
+> - EN: I work at night.
+> - FA: شب‌ها کار می‌کنم.
 
-برای صبح، بعدازظهر و عصر از **in** استفاده کن. برای «شب‌ها» بگو **at night**. اگه روز رو هم مشخص کنی، **on** میاد. برای تکرار هفتگی، آخر اسم روز **s** بذار.
+## کاربرد in
 
-> - EN: in the morning
-> - FA: صبح
-> - EN: at night
-> - FA: شب‌ها
-> - EN: on Friday night
-> - FA: جمعه‌شب
-> - EN: on Fridays
-> - FA: جمعه‌ها
+برای گفتن اینکه کسی یا چیزی داخل چه فضاییه، از **in** استفاده کن. قبل از ماه، فصل و سال هم **in** میاد.
 
-## شروع و پایان
+> - EN: The key is in the box.
+> - FA: کلید توی جعبه‌ست.
+> - EN: The key is in the bag.
+> - FA: کلید توی کیفه.
 
-برای «از … تا …» از **from** و **to** استفاده کن. اگه فقط زمان پایان رو می‌گی، می‌تونی **until** بیاری.
+با **at home** می‌گی کسی خونه‌ست. اگه بخوای بگی توی کدوم اتاقه، از **in** استفاده کن.
 
-> - EN: I work from nine to five.
-> - FA: از نُه تا پنج کار می‌کنم.
-> - EN: I work until five.
-> - FA: تا پنج کار می‌کنم.
+> - EN: Sam is in the kitchen.
+> - FA: سَم توی آشپزخونه‌ست.
+> - EN: Sara is in the classroom.
+> - FA: سارا توی کلاسه.
+
+اگه فقط ماه رو می‌گی، قبلش **in** بیار. اگه روز ماه رو هم می‌گی، از **on** استفاده کن.
+
+> - EN: Class starts in May.
+> - FA: کلاس توی ماه مه شروع می‌شه.
+
+برای فصل و سال هم **in** بیار.
+
+> - EN: in the summer
+> - FA: تابستون
+> - EN: in 2027
+> - FA: توی سال ۲۰۲۷
+
+برای صبح، بعدازظهر و عصر از **in** استفاده کن.
+
+> - EN: I work in the morning.
+> - FA: صبح‌ها کار می‌کنم.
+> - EN: I work in the afternoon.
+> - FA: بعدازظهرها کار می‌کنم.
+> - EN: I work in the evening.
+> - FA: عصرها کار می‌کنم.

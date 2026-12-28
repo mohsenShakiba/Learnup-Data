@@ -60,6 +60,7 @@ description: "کِی از a، an یا the استفاده کنی؟"
 - **Header** — All five fields are required, one per line. Use double-quoted JSON strings and positive integers. Optional `parentGrammarId` defaults to 0.
 - **Sections** — Use one Persian `#` title, then `##` headings. LearnUp highlights a final section of Persian paragraphs alone as a [reminder](#tone-and-closing-reminders-for-a1-grammar).
 - **Prose** — Separate blocks with blank lines. Wrapped lines join with spaces. Preserve Persian half-spaces. Use `**bold**` for emphasis and «…» for meanings.
+- **Tables** — Use a separate Markdown pipe table with at least two columns. Include outer pipes, a header, a separator row with `---` in each cell, and one or more data rows. Keep cells nonempty and free of tabs and pipes. The importer emits one `htmlTag: 17` block with tab-separated cells and newline-separated rows, header first.
 - **Cards** — One blockquote per card, one line per role. Repeat `EN` and `FA` pairs even for identical translations. The importer adds «…». Put full forms before contractions with one shared translation.
 
 ```markdown

@@ -1,7 +1,7 @@
 ---
 version: 1
 name: "Future will"
-order: 19
+order: 24
 minutes: 2
 description: "چطور با will تصمیم بگیری، قول بدی یا چیزی رو پیش‌بینی کنی؟"
 ---

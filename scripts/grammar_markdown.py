@@ -8,6 +8,7 @@ from pathlib import Path
 LEVELS = {"a1": 1, "a2": 2, "b1": 3, "b2": 4, "c1": 5}
 REQUIRED = {"version", "name", "order", "minutes", "description"}
 ROLE = re.compile(r"> - (EN|FA|FA-BOTH|NOTE): (.+)")
+TABLE = 17  # LearnUp HTMLTag.Table
 
 
 def read_header(path: Path, lines: list[str]) -> tuple[dict, int]:
@@ -83,6 +84,26 @@ def card(path: Path, block: list[tuple[int, str]]) -> tuple[str, str]:
     return "\n".join(english), "\n".join(persian)
 
 
+def table(path: Path, block: list[tuple[int, str]]) -> str:
+    """Send a header and plain-text rows as tab-separated cells."""
+    if len(block) < 3:
+        raise ValueError(f"{path}:{block[0][0]}: expected table header, separator and data")
+    rows = []
+    for i, (n, line) in enumerate(block):
+        location = f"{path}:{n}"
+        if not line.startswith("|") or not line.endswith("|") or "\t" in line:
+            raise ValueError(f"{location}: expected a pipe-delimited table row")
+        cells = [cell.strip() for cell in line[1:-1].split("|")]
+        if len(cells) < 2 or (i and len(cells) != len(rows[0])):
+            raise ValueError(f"{location}: invalid table column count")
+        if i == 1:
+            if not all(re.fullmatch(r"-{3,}", cell) for cell in cells):
+                raise ValueError(f"{location}: expected --- in each table separator cell")
+            continue
+        rows.append([plain(cell, location) for cell in cells])
+    return "\n".join("\t".join(row) for row in rows)
+
+
 def load_markdown(path: Path) -> dict:
     lines = path.read_text(encoding="utf-8-sig").splitlines()
     grammar, start = read_header(path, lines)
@@ -106,12 +127,16 @@ def load_markdown(path: Path) -> dict:
             prefix = "## " if lessons else "# "
             if not first.startswith(prefix) or len(block) != 1:
                 raise ValueError(f"{location}: expected {prefix}heading on its own block")
-            if lessons and lessons[-1]["htmlTag"]:
+            if lessons and lessons[-1]["htmlTag"] in (1, 2):
                 raise ValueError(f"{location}: previous section is empty")
             title = plain(first[len(prefix):], location)
             add(title, 2 if lessons else 1)
         elif not lessons:
             raise ValueError(f"{location}: expected a # title")
+        elif first.startswith("|"):
+            if len(lessons) == 1:
+                raise ValueError(f"{location}: put a short rule before the first table")
+            add(table(path, block), TABLE)
         elif first.startswith(">"):
             if len(lessons) == 1:
                 raise ValueError(f"{location}: put a short rule before the first example")
@@ -120,11 +145,11 @@ def load_markdown(path: Path) -> dict:
             add(fa)
         else:
             for line_number, line in block:
-                if re.match(r"\s*(?:[#>]|---|(?:- )?[A-Z-]+: )", line):
+                if re.match(r"\s*(?:[#>|]|---|(?:- )?[A-Z-]+: )", line):
                     raise ValueError(f"{path}:{line_number}: expected a separate heading or card")
             add(plain(" ".join(line.strip() for _, line in block), location))
 
-    if not lessons or lessons[-1]["htmlTag"]:
+    if not lessons or lessons[-1]["htmlTag"] in (1, 2):
         raise ValueError(f"{path}:{len(lines)}: empty lesson or section")
     if not any(entry["language"] == "en" for entry in lessons):
         raise ValueError(f"{path}:{len(lines)}: expected an example card")
