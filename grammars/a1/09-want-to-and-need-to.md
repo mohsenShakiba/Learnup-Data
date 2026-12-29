@@ -36,3 +36,8 @@ description: "کِی از want to و کِی از need to استفاده کنی؟
 > - FA: یه بلیت لازم دارم.
 > - EN: I need to buy a ticket.
 > - FA: باید یه بلیت بخرم.
+
+برای گفتن «می‌خوام یه بلیت بخرم»، بین **want** و **buy** کلمهٔ **to** رو یادت نره.
+
+- ❌ I want **buy** a ticket.
+- ✅ I want **to buy** a ticket.

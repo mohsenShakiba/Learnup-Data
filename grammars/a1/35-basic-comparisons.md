@@ -8,47 +8,71 @@ description: "چطور دو چیز رو با هم مقایسه کنی یا بگ�
 
 # مقایسه با صفت‌ها
 
-برای مقایسهٔ دو چیز، به آخر بیشتر صفت‌های کوتاه **er** اضافه کن. اگه می‌خوای بگی «از چی»، قبل از مورد دوم **than** بیار.
+توی فارسی برای مقایسه از «تر» و «ترین» استفاده می‌کنیم. مثلاً می‌گیم «کوچیک»، «کوچیک‌تر» و «کوچیک‌ترین». توی انگلیسی هم صفت‌ها شکل‌های مقایسه‌ای دارن.
 
-> - EN: This box is smaller than that one.
-> - FA: این جعبه از اون یکی کوچیک‌تره.
+| صفت | برتر (تر) | برترین (ترین) |
+| --- | --- | --- |
+| small | smaller | the smallest |
+| tall | taller | the tallest |
+| big | bigger | the biggest |
+| easy | easier | the easiest |
+| expensive | more expensive | the most expensive |
+| good | better | the best |
+| bad | worse | the worst |
 
-با اسم جمع هم شکل صفت ثابت می‌مونه.
+## مقایسهٔ دو نفر یا دو چیز
 
-> - EN: These boxes are smaller than those boxes.
-> - FA: این جعبه‌ها از اون جعبه‌ها کوچیک‌ترن.
+برای گفتن «تر»، به آخر بیشتر صفت‌های کوتاه **er** اضافه می‌کنی. اگه بخوای بگی «از کی» یا «از چی»، قبل از نفر یا چیز دوم **than** میاری.
 
-برای گفتن «از همه»، معمولاً قبل از صفت **the** و آخرش **est** بذار.
+> - EN: Alex is taller than Sara.
+> - FA: الکس از سارا بلندقدتره.
+> - EN: These shoes are smaller than the first pair.
+> - FA: این کفش‌ها از جفت اول کوچیک‌ترن.
 
+## مقایسه با یه گروه
+
+برای اینکه بگی کسی یا چیزی توی یه گروه از همه بلندتر یا کوچیک‌تره، معمولاً قبل از صفت کوتاه **the** میاری و به آخرش **est** اضافه می‌کنی.
+
+> - EN: Alex is the tallest student in the class.
+> - FA: الکس بلندقدترین دانش‌آموز کلاسه.
 > - EN: This is the smallest box here.
 > - FA: این کوچیک‌ترین جعبهٔ اینجاست.
 
-گاهی املای صفت عوض می‌شه. توی **big** حرف آخر دوبار میاد و توی **easy** حرف **y** به **i** تبدیل می‌شه.
-
-> - EN: big, bigger, the biggest
-> - FA: بزرگ، بزرگ‌تر، بزرگ‌ترین
-> - EN: easy, easier, the easiest
-> - FA: آسون، آسون‌تر، آسون‌ترین
-
 ## صفت‌های بلند
 
-برای بیشتر صفت‌های بلند، قبل از صفت **more** یا **the most** بذار. خود صفت تغییری نمی‌کنه.
+برای بیشتر صفت‌های بلند، قبل از صفت **more** به معنی «تر» یا **the most** به معنی «ترین» میاری. خود صفت تغییری نمی‌کنه.
 
-> - EN: This bike is more expensive than that one.
-> - FA: این دوچرخه از اون یکی گرون‌تره.
-> - EN: This is the most expensive bike here.
-> - FA: این گرون‌ترین دوچرخهٔ اینجاست.
+> - EN: This car is more expensive than that one.
+> - FA: این ماشین از اون یکی گرون‌تره.
+> - EN: This is the most expensive car here.
+> - FA: این گرون‌ترین ماشین اینجاست.
 
-## شکل‌های بی‌قاعده
+:::important
+اگه به آخر صفت **er** اضافه کردی، دیگه قبلش **more** نمیاری. با **est** هم از **most** استفاده نمی‌کنی.
+:::
 
-برای «خوب» و «بد» شکل‌های جداگانه داریم.
+- ❌ This box is **more smaller**.
+- ✅ This box is **smaller**.
+
+- ❌ This is the **most biggest** box.
+- ✅ This is the **biggest** box.
+
+## تغییر املای صفت‌ها
+
+- چون **nice** به **e** ختم می‌شه، فقط **r** یا **st** اضافه می‌کنی و می‌نویسی **nicer** و **nicest**.
+- برای ساختن **bigger** و **biggest**، حرف **g** آخر **big** رو دو بار می‌نویسی.
+- توی **easy** قبل از **y** یه حرف بی‌صدا اومده، پس **y** رو به **i** تبدیل می‌کنی و می‌نویسی **easier** و **easiest**.
+
+## صفت‌های بی‌قاعده
+
+شکل‌های مقایسه‌ای **good** و **bad** رو باید جدا یاد بگیری.
 
 > - EN: good, better, the best
 > - FA: خوب، بهتر، بهترین
 > - EN: bad, worse, the worst
 > - FA: بد، بدتر، بدترین
 
-> - EN: This movie is better than the first one.
-> - FA: این فیلم از اولی بهتره.
-> - EN: It’s the best movie of the year.
-> - FA: بهترین فیلم ساله.
+> - EN: These shoes are better than the first pair.
+> - FA: این کفش‌ها از جفت اول بهترن.
+> - EN: This is the worst movie of the year.
+> - FA: این بدترین فیلم ساله.

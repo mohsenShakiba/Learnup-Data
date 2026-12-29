@@ -8,40 +8,48 @@ description: "چطور با have got و has got بگی چه چیزی داری؟"
 
 # گفتن «دارم» با have got
 
-برای گفتن اینکه الان چیزی داری، می‌تونی از **have** یا **have got** استفاده کنی. توی گفت‌وگو **have got** رو معمولاً کوتاه می‌کنی.
+برای گفتن اینکه چیزی داری، می‌تونی از **have** یا **have got** استفاده کنی. هر دو جملهٔ زیر یه معنی دارن.
 
-> - EN: I have a key.
-> - FA: یه کلید دارم.
-> - EN: I’ve got a key.
-> - FA: یه کلید دارم.
+> - EN: I have a car.
+> - FA: یه ماشین دارم.
+> - EN: I’ve got a car.
+> - FA: یه ماشین دارم.
 
 ## انتخاب بین have got و has got
 
-با **I**، **you**، **we** و **they** از **have got** و با **he**، **she** و **it** از **has got** استفاده کن.
+با **he**، **she** و **it** از **has got** استفاده می‌کنی. توی گفت‌وگو معمولاً شکل کوتاه این عبارت‌ها رو می‌شنوی.
 
-> - EN: We have got two cats.
-> - EN: We’ve got two cats.
-> - FA-BOTH: دو تا گربه داریم.
+| فاعل | شکل کامل | شکل کوتاه |
+| --- | --- | --- |
+| I | I have got | I’ve got |
+| You | You have got | You’ve got |
+| He | He has got | He’s got |
+| She | She has got | She’s got |
+| It | It has got | It’s got |
+| We | We have got | We’ve got |
+| They | They have got | They’ve got |
 
-> - EN: She has got a bike.
 > - EN: She’s got a bike.
-> - FA-BOTH: اون یه دوچرخه داره.
+> - FA: اون یه دوچرخه داره.
+> - EN: We’ve got two cats.
+> - FA: دو تا گربه داریم.
 
-توی **she’s got**، شکل کامل **’s** می‌شه **has**.
+:::important
+توی **he’s got**، **she’s got** و **it’s got**، **’s** شکل کوتاه **has** هست.
+:::
 
 ## سؤال و جملهٔ منفی
 
-توی انگلیسی آمریکایی برای پرسیدن «خودکار داری؟» معمولاً می‌گی **Do you have a pen?** اگه از **have got** استفاده می‌کنی، خود **have** یا **has** رو قبل از فاعل بیار و **got** رو بعد از فاعل بذار.
+برای سؤال پرسیدن با **have got**، کلمهٔ **have** یا **has** رو قبل از فاعل بیار. برای منفی کردن هم از **haven’t got** یا **hasn’t got** استفاده کن.
 
-> - EN: Have you got a pen?
-> - FA: خودکار داری؟
+| با have | با have got |
+| --- | --- |
+| I have a pen. = یه خودکار دارم. | I’ve got a pen. = یه خودکار دارم. |
+| I don’t have a pen. = خودکار ندارم. | I haven’t got a pen. = خودکار ندارم. |
+| Do you have a pen? = خودکار داری؟ | Have you got a pen? = خودکار داری؟ |
 
-> - EN: Yes, I have.
-> - FA: آره، دارم.
-> - EN: No, I haven’t.
-> - FA: نه، ندارم.
+توی انگلیسی آمریکایی **Do you have a pen?** رایج‌تره. اگه سؤالت رو با **do** یا **does** شروع می‌کنی، دیگه **got** نمیاری.
 
-برای منفی کردن جمله، **haven’t** یا **hasn’t** رو قبل از **got** بیار.
-
-> - EN: She hasn’t got a car.
-> - FA: اون ماشین نداره.
+- ❌ Do you **have got** a pen?
+- ✅ **Have** you **got** a pen?
+- ✅ Do you **have** a pen?

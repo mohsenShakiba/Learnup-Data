@@ -8,34 +8,48 @@ description: "کِی با how many می‌پرسی «چند تا» و کِی ب�
 
 # تعداد، مقدار و قیمت
 
-برای پرسیدن تعداد، **how many** رو قبل از اسم جمع بذار. برای پرسیدن مقدار، **how much** رو قبل از اسم غیرقابل‌شمارش بیار.
+## تفاوت How many و How much
 
-> - EN: How many bottles of water do we need?
-> - FA: چند بطری آب لازم داریم؟
-> - EN: How much water do we need?
-> - FA: چقدر آب لازم داریم؟
+قبلاً با اسم‌های قابل‌شمارش و غیرقابل‌شمارش آشنا شدیم. برای پرسیدن تعداد از **How many** و برای پرسیدن مقدار از **How much** استفاده می‌کنیم.
 
-**hour** یعنی «ساعت» و قابل‌شمارشه. **time** به معنی «زمان» غیرقابل‌شمارشه.
+| عبارت | معنی | نوع اسم |
+| --- | --- | --- |
+| How many | چند تا؟ | قابل‌شمارشِ جمع |
+| How much | چقدر؟ | غیرقابل‌شمارش |
+
+> - EN: How many tomatoes do you need?
+> - FA: چند تا گوجه‌فرنگی لازم داری؟
+> - EN: How much water do you need?
+> - FA: چقدر آب لازم داری؟
+
+می‌تونی ساعت‌ها رو بشمری، پس با **hours** از **how many** استفاده می‌کنی. اما **time** به معنی «وقت» غیرقابل‌شمارشه.
 
 > - EN: How many hours do we have?
 > - FA: چند ساعت وقت داریم؟
 > - EN: How much time do we have?
 > - FA: چقدر وقت داریم؟
 
-## جواب با a lot of
+:::important
+بعد از **how many** اسم رو جمع می‌بندی.
+:::
 
-برای گفتن «زیاد»، هم قبل از اسم جمع و هم قبل از اسم غیرقابل‌شمارش می‌تونی **a lot of** بذاری.
+- ❌ How many **book** do you have?
+- ✅ How many **books** do you have?
 
-> - EN: We have a lot of books.
-> - FA: کلی کتاب داریم.
-> - EN: We have a lot of time.
-> - FA: خیلی وقت داریم.
+## استفاده از a lot of
+
+برای گفتن «زیاد» یا «کلی» از **a lot of** استفاده می‌کنی. این عبارت هم قبل از اسم قابل‌شمارشِ جمع میاد و هم قبل از اسم غیرقابل‌شمارش.
+
+> - EN: We have a lot of tomatoes.
+> - FA: کلی گوجه‌فرنگی داریم.
+> - EN: We have a lot of water.
+> - FA: آب زیادی داریم.
 
 ## پرسیدن قیمت
 
-برای قیمت، حتی اگه چند تا چیز می‌خری، با **how much** شروع کن. برای یه چیز **is** و برای چند چیز **are** بیار.
+برای پرسیدن قیمت از **How much** استفاده کن، حتی اگه اسم قابل‌شمارش باشه. برای اسم مفرد **is** و برای اسم جمع **are** بیار.
 
-> - EN: How much is the milk?
-> - FA: شیر چنده؟
-> - EN: How much are these apples?
-> - FA: این سیب‌ها چندن؟
+> - EN: How much is this shirt?
+> - FA: این پیراهن چنده؟
+> - EN: How much are these shoes?
+> - FA: این کفش‌ها چندن؟

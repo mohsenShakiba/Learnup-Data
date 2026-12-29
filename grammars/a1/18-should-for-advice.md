@@ -8,37 +8,41 @@ description: "چطور بگی بهتره کسی چه کاری بکنه یا نک
 
 # توصیه کردن با should
 
-برای توصیه کردن، بعد از فاعل **should** یعنی «بهتره» بذار. بعدش فعل رو به شکل ساده و بدون **to** بیار. حتی با **he** و **she** هم فعل **s** نمی‌گیره.
+وقتی می‌خوای به کسی بگی «بهتره» کاری رو انجام بده، **should** رو بعد از فاعل می‌ذاری.
 
-> - EN: You should stay home and rest.
-> - FA: بهتره خونه بمونی و استراحت کنی.
-> - EN: She should stay home and rest.
-> - FA: بهتره اون خونه بمونه و استراحت کنه.
+> - EN: You should rest.
+> - FA: بهتره استراحت کنی.
+> - EN: She should stay home.
+> - FA: بهتره اون خونه بمونه.
+> - EN: We should leave now.
+> - FA: بهتره الان بریم.
 
-برای گفتن «بهتره باشی» از **should be** استفاده کن.
+:::important
+بعد از **should** فعل رو به شکل ساده میاری. قبل از فعل **to** نمی‌ذاری و حتی با **he** و **she** هم به فعل **s** اضافه نمی‌کنی.
+:::
 
-> - EN: You should be at school at eight.
-> - FA: بهتره ساعت هشت مدرسه باشی.
+- ❌ You should **to rest**.
+- ✅ You should **rest**.
 
-## توصیه به انجام ندادن یه کار
+- ❌ She should **stays** home.
+- ✅ She should **stay** home.
 
-بعد از **should** کلمهٔ **not** رو بذار. شکل کوتاهش می‌شه **shouldn’t**.
+## منفی کردن با should not
+
+اگه می‌خوای بگی «بهتره کاری رو انجام ندی»، از **should not** یا شکل کوتاهش **shouldn’t** استفاده کن.
 
 > - EN: You should not drink coffee at night.
 > - EN: You shouldn’t drink coffee at night.
 > - FA-BOTH: بهتره شب‌ها قهوه نخوری.
 
-## نظر خواستن
+## سؤال پرسیدن با should
 
-برای پرسیدن نظر کسی، **should** رو قبل از فاعل بذار.
+وقتی می‌خوای نظر کسی رو بپرسی، **should** رو قبل از فاعل بذار.
 
-> - EN: Should I call her now?
-> - FA: به نظرت الان بهش زنگ بزنم؟
+> - EN: Should I go to school today?
+> - FA: به نظرت امروز برم مدرسه؟
 
 > - EN: Yes, you should.
-> - FA: آره، بهتره زنگ بزنی.
+> - FA: آره، بهتره بری.
 > - EN: No, you shouldn’t.
-> - FA: نه، بهتره زنگ نزنی.
-
-> - EN: When should I call her?
-> - FA: به نظرت کِی بهش زنگ بزنم؟
+> - FA: نه، بهتره نری.

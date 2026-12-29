@@ -53,6 +53,26 @@ class GrammarMarkdownTests(unittest.TestCase):
         self.path.write_text(LESSON + "\n" + grid)
         self.assertEqual(load_markdown(self.path)["grammar"]["lessons"][-1]["htmlTag"], 17)
 
+    def test_table_can_follow_the_lesson_title(self):
+        grid = "| کلمه | معنی |\n| --- | --- |\n| where | کجا؟ |"
+        self.path.write_text(LESSON.replace("این **قاعده** در دو\nخط نوشته شده است.", grid))
+        rows = load_markdown(self.path)["grammar"]["lessons"]
+        self.assertEqual([row["htmlTag"] for row in rows[:3]], [1, 17, 2])
+        self.assertEqual(rows[1]["title"], rows[0]["content"])
+
+    def test_first_subheading_and_table_examples_without_cards(self):
+        intro = LESSON.split("این **قاعده**")[0]
+        self.path.write_text(intro + "## کتاب\n\n| مثال | معنی |\n| --- | --- |\n| a book | یه کتاب |")
+        rows = load_markdown(self.path)["grammar"]["lessons"]
+        self.assertEqual([row["htmlTag"] for row in rows], [1, 2, 17])
+        self.assertEqual(rows[-1]["title"], "کتاب")
+
+    def test_table_header_alone_does_not_count_as_a_bilingual_example(self):
+        intro = LESSON.split("## کتاب")[0]
+        self.path.write_text(intro + "| مفرد | جمع |\n| --- | --- |\n| book | books |")
+        with self.assertRaisesRegex(ValueError, "expected an example"):
+            load_markdown(self.path)
+
     def test_invalid_tables(self):
         for grid in ("| A | B |\n| --- | --- |", "| A | B |\n| x | y |\n| x | y |",
                      "| A | B |\n| --- | --- |\n| x | y | z |",
@@ -62,36 +82,48 @@ class GrammarMarkdownTests(unittest.TestCase):
                 self.path.write_text(LESSON + "\n" + grid)
                 load_markdown(self.path)
 
-    def test_numbered_section_with_examples_and_inline_practice(self):
+    def test_important_rule_and_bilingual_cell(self):
+        self.path.write_text(LESSON + """
+:::important
+بعد از **does** فعل رو
+به شکل ساده بیار.
+:::
+
+| نوع | مثال |
+| --- | --- |
+| مثبت | You drink coffee. = تو قهوه می‌خوری. |
+""")
+        rule, table = load_markdown(self.path)["grammar"]["lessons"][-2:]
+        self.assertEqual(rule, dict(title="کتاب", htmlTag=13, order=6, language="fa",
+                                   voiceId=0, content="بعد از does فعل رو به شکل ساده بیار."))
+        self.assertEqual(table["content"], "نوع\tمثال\nمثبت\tYou drink coffee. = تو قهوه می‌خوری.")
+
+    def test_invalid_important_rule(self):
+        for block in (":::important\n:::", ":::important\nناقص", ":::important text\n:::",
+                      ":::important\nمتن\n:::\n:::important\nمتن\n:::", "متن\n:::important\nمتن\n:::"):
+            with self.subTest(block=block), self.assertRaises(ValueError):
+                self.path.write_text(LESSON + "\n" + block)
+                load_markdown(self.path)
+
+    def test_numbered_section_with_examples(self):
         self.path.write_text(LESSON + """
 ## ۱. مثال
 
 - I know **him**. = من او را می‌شناسم.
 - She calls **me**.
-
-:::practice تمرین
-1. I know ____. | he | **him**
-2. She calls ____. | **me** | I
-:::
 """)
-        heading, items, quiz = load_markdown(self.path)["grammar"]["lessons"][-3:]
+        heading, items = load_markdown(self.path)["grammar"]["lessons"][-2:]
         self.assertEqual(heading["title"], "۱. مثال")
         self.assertEqual(items["htmlTag"], 6)
         self.assertEqual(items["content"], "I know **him**. = من او را می‌شناسم.\nShe calls **me**.")
-        self.assertEqual(quiz["htmlTag"], 7)
-        self.assertEqual(json.loads(quiz["content"]), {
-            "type": "practice", "title": "تمرین", "questions": [
-                {"prompt": "I know ____.", "answer": 1, "choices": ["he", "him"]},
-                {"prompt": "She calls ____.", "answer": 0, "choices": ["me", "I"]},
-            ],
-        })
 
-    def test_invalid_lists_and_practice(self):
-        for block in ["- first\nsecond", "- **unfinished", ":::practice Quiz\n:::",
-                      ":::practice Quiz\n1. ____ | **me** | I",
-                      *[f":::practice Quiz\n{question}\n:::" for question in (
-                          "1. ____ | I | me", "1. ____ | **I** | **me**", "1. ____ | **me** | me",
-                          "1. ____ | **me**", "2. ____ | **me** | I", "1. text | **me** | I")]]:
+    def test_retired_practice_directive_is_rejected(self):
+        self.path.write_text(LESSON + "\n:::practice تمرین\n1. I know ____. | he | **him**\n:::\n")
+        with self.assertRaisesRegex(ValueError, "unexpected directive"):
+            load_markdown(self.path)
+
+    def test_invalid_lists(self):
+        for block in ("- first\nsecond", "- **unfinished"):
             with self.subTest(block=block), self.assertRaises(ValueError):
                 self.path.write_text(LESSON + "\n" + block)
                 load_markdown(self.path)

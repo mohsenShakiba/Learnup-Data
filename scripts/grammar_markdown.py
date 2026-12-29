@@ -9,7 +9,7 @@ LEVELS = {"a1": 1, "a2": 2, "b1": 3, "b2": 4, "c1": 5}
 REQUIRED = {"version", "name", "order", "minutes", "description"}
 ROLE = re.compile(r"> - (EN|FA|FA-BOTH|NOTE): (.+)")
 UNORDERED_LIST = 6
-ORDERED_LIST = 7
+IMPORTANT = 13  # LearnUp HTMLTag.Strong
 TABLE = 17  # LearnUp HTMLTag.Table
 
 
@@ -117,27 +117,6 @@ def bullets(path: Path, block: list[tuple[int, str]]) -> str:
     return "\n".join(items)
 
 
-def practice(path: Path, block: list[tuple[int, str]]) -> str:
-    n, first = block[0]
-    if len(block) < 3 or block[-1][1] != ":::":
-        raise ValueError(f"{path}:{n}: expected questions and a closing :::")
-    title = plain(first.removeprefix(":::practice "), f"{path}:{n}")
-    questions = []
-    for i, (n, line) in enumerate(block[1:-1], 1):
-        location = f"{path}:{n}"
-        prompt, *options = (s.strip() for s in line.split("|"))
-        if not prompt.startswith(f"{i}. ") or prompt.count("____") != 1:
-            raise ValueError(f"{location}: expected question {i} with one ____ blank")
-        prompt = prompt.removeprefix(f"{i}. ")
-        plain(prompt.replace("____", "blank"), location)
-        choices = [plain(option, location) for option in options]
-        answers = [j for j, option in enumerate(options) if option == f"**{choices[j]}**"]
-        if len(choices) < 2 or len(set(choices)) != len(choices) or len(answers) != 1:
-            raise ValueError(f"{location}: use distinct options and mark one **answer**")
-        questions.append(dict(prompt=prompt, choices=choices, answer=answers[0]))
-    return json.dumps(dict(type="practice", title=title, questions=questions), ensure_ascii=False)
-
-
 def load_markdown(path: Path) -> dict:
     lines = path.read_text(encoding="utf-8-sig").splitlines()
     grammar, start = read_header(path, lines)
@@ -161,7 +140,7 @@ def load_markdown(path: Path) -> dict:
             prefix = "## " if lessons else "# "
             if not first.startswith(prefix) or len(block) != 1:
                 raise ValueError(f"{location}: expected {prefix}heading on its own block")
-            if lessons and lessons[-1]["htmlTag"] in (1, 2):
+            if lessons and lessons[-1]["htmlTag"] == 2:
                 raise ValueError(f"{location}: previous section is empty")
             number, heading = re.fullmatch(r"(\d+\. )?(.*)", first[len(prefix):]).groups()
             title = (number or "") + plain(heading, location)
@@ -170,11 +149,16 @@ def load_markdown(path: Path) -> dict:
             raise ValueError(f"{location}: expected a # title")
         elif first.startswith("- "):
             add(bullets(path, block), UNORDERED_LIST)
-        elif first.startswith(":::practice "):
-            add(practice(path, block), ORDERED_LIST)
+        elif first == ":::important":
+            if len(block) < 3 or block[-1][1] != ":::":
+                raise ValueError(f"{location}: expected a rule and closing :::")
+            rule = " ".join(plain(line, f"{path}:{number}") for number, line in block[1:-1])
+            if ":::" in rule:
+                raise ValueError(f"{location}: expected one important rule")
+            add(rule, IMPORTANT)
+        elif first.startswith(":::"):
+            raise ValueError(f"{location}: unexpected directive")
         elif first.startswith("|"):
-            if len(lessons) == 1:
-                raise ValueError(f"{location}: put a short rule before the first table")
             add(table(path, block), TABLE)
         elif first.startswith(">"):
             if len(lessons) == 1:
@@ -184,12 +168,17 @@ def load_markdown(path: Path) -> dict:
             add(fa)
         else:
             for line_number, line in block:
-                if re.match(r"\s*(?:[#>|]|---|(?:- )?[A-Z-]+: )", line):
+                if re.match(r"\s*(?:[#>|]|---|:::|(?:- )?[A-Z-]+: )", line):
                     raise ValueError(f"{path}:{line_number}: expected a separate heading or card")
             add(plain(" ".join(line.strip() for _, line in block), location))
 
     if not lessons or lessons[-1]["htmlTag"] in (1, 2):
         raise ValueError(f"{path}:{len(lines)}: empty lesson or section")
-    if not any(entry["language"] == "en" for entry in lessons):
-        raise ValueError(f"{path}:{len(lines)}: expected an example card")
+    has_table_example = any(
+        re.search(r"[A-Za-z]", row) and re.search(r"[آ-ی]", row)
+        for entry in lessons if entry["htmlTag"] == TABLE
+        for row in entry["content"].splitlines()[1:]
+    )
+    if not has_table_example and not any(entry["language"] == "en" for entry in lessons):
+        raise ValueError(f"{path}:{len(lines)}: expected an example card or bilingual table row")
     return {"grammar": {**grammar, "lessons": lessons}}
