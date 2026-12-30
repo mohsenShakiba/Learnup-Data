@@ -1,23 +1,25 @@
-By the Window
+Do They Miss You?
 
-سَم و میا توی یه مهمونی‌ان و سَم دو نفر رو کنار پنجره به میا نشون می‌ده.
+میا از سَم می‌پرسه دلش برای سگ و گربه‌ش تنگ شده یا نه.
 
-A: Mia, do you see the man by the window?
-B: Oh, I know him! He’s on TV!
-A: And the woman next to him?
-B: I know her, too! She’s a movie star!
-A: Do you want to meet them?
-B: Wait… you know them?
-A: Yeah. They’re my parents.
+A: Do you miss your dog?
+B: Yeah, I really miss him.
+A: And your cat?
+B: I miss her, too.
+A: What about them? Do they miss you, too?
+B: My dog does. He waits for me by the door every evening.
+A: And your cat?
+B: Well… she waits for dinner.
 
-A: میا، اون آقایی رو که کنار پنجره‌ست می‌بینی؟
-B: اِ، می‌شناسمش! توی تلویزیونه!
-A: اون خانمی که کنارش ایستاده چی؟
-B: اونم می‌شناسم! ستارهٔ سینماست!
-A: دوست داری باهاشون آشنا بشی؟
-B: صبر کن ببینم… تو می‌شناسیشون؟
-A: آره، مامان و بابامن.
+A: دلت برای سگت تنگ شده؟
+B: آره، خیلی دلم براش تنگ شده.
+A: گربه‌ت چی؟
+B: دلم برای اونم تنگ شده.
+A: اونا چی؟ اونا هم دلشون برات تنگ می‌شه؟
+B: سگم که آره. هر روز عصر دم در منتظرم می‌مونه.
+A: گربه‌ت چی؟
+B: خب… اون منتظر شام می‌مونه.
 
-Vocabulary: by, he, her, him, man, movie, parent, see, star, them, TV, wait, window, woman
-Core Vocabs: he, him, she, her, them, man, woman, see, know, meet, TV, movie, star, parent
-Speakers: A=Sam, B=Mia
+Vocabulary: about, by, cat, door, evening, he, her, him, miss, them, wait, well
+Core Vocabs: miss, dog, cat, he, him, she, her, they, them, I, me, wait, for, by, door, evening, well, dinner
+Speakers: A=Mia, B=Sam

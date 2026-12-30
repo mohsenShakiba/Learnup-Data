@@ -28,6 +28,6 @@ B: سارا، تو رو خدا!
 A: چیه؟
 B: می‌شه درباره‌ی یه چیز دیگه حرف بزنیم؟
 
-Vocabulary: afternoon, beach, city, coat, shorts, snow, swim, t-shirt, talk, warm, weather
+Vocabulary: afternoon, beach, city, coat, shorts, snow, swim, t-shirt, talk, weather
 Core Vocabs: weather, sun, snow, spring, summer, fall, winter, cold, cool, warm, hot, shorts, beach, sea, walk, swim, swimming, pool
 Speakers: A=Sara, B=Sam

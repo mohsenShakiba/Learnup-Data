@@ -18,6 +18,6 @@ A: عالیه!
 B: چرا این‌قدر خوشحالی؟
 A: چون امروز امتحان داریم!
 
-Vocabulary: because, doctor, feel, rest, should, stay, well, why
+Vocabulary: because, doctor, feel, rest, should, stay, why
 Core Vocabs: doctor, nurse, hospital, medicine, sick, healthy, feel, very, well, tired, rest, should, stay, test, why, because, so, angry
 Speakers: A=Mia, B=Alex

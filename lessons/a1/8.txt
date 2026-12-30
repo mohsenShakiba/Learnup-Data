@@ -1,21 +1,25 @@
 A Cold Morning
 
-میا و سَم منتظر اتوبوسن و سَم فقط یه تی‌شرت پوشیده.
+میا و سَم دارن پیاده برمی‌گردن خونه و سَم فقط یه تی‌شرت پوشیده.
 
-A: Aren’t you cold?
-B: Yeah, I am. My jacket’s at home.
-A: Do you want my sweater? It’s in my bag.
-B: Really? You’re not cold?
-A: No, I’m fine. Here you go.
-B: Thanks, Mia! You’re the best!
+A: Sam, where’s your jacket?
+B: At home.
+A: Are you cold?
+B: Yes, I am.
+A: I have a jacket in my bag. Here you go.
+B: It’s pink!
+A: I know, but it’s warm!
+B: OK… thanks!
 
-A: سردت نیست؟
-B: چرا، سردمه. کاپشنم خونه‌ست.
-A: پلیورم رو می‌خوای؟ توی کیفمه.
-B: جدی؟ خودت سردت نیست؟
-A: نه، خوبم. بفرما.
-B: مرسی میا! حرف نداری!
+A: سَم، کاپشنت کجاست؟
+B: خونه‌ست.
+A: سردته؟
+B: آره، سردمه.
+A: یه کاپشن توی کیفم دارم. بیا.
+B: این که صورتیه!
+A: می‌دونم، ولی گرمه!
+B: باشه… مرسی!
 
-Vocabulary: bag, best, cold, fine, in, jacket, really, sweater, want
-Core Vocabs: cold, warm, jacket, sweater, bag, want, really, fine, Here you go, You're the best
+Vocabulary: bag, but, cold, in, jacket, know, pink, warm
+Core Vocabs: jacket, cold, warm, in, bag, Here you go, pink, know, but
 Speakers: A=Mia, B=Sam

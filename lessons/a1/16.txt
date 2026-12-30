@@ -22,6 +22,6 @@ A: امروز ساعت پنج. مهمونی ساعت شیش شروع می‌شه
 B: پنج خوبه. روی کیک چی بنویسم؟
 A: لطفاً بنویسین «سارا، تولدت مبارک».
 
-Vocabulary: birthday, cake, chocolate, happy, how, kind, long, party, ready, small, take, when
+Vocabulary: birthday, cake, chocolate, fine, happy, how, kind, long, party, ready, small, take, when
 Core Vocabs: birthday, party, happy, sad, date, month, year, cake, chocolate, kind, small, big, what, which, when, how, ready, take, hour
 Speakers: A=Alex, B=Mia

@@ -24,6 +24,6 @@ B: نه، اون خودمم!
 A: جدی؟ پس موهات چی شدن؟
 B: منم هر روز صبح همینو از خودم می‌پرسم.
 
-Vocabulary: brother, girl, grandfather, grandmother, hair, myself, photo
+Vocabulary: brother, girl, grandfather, grandmother, hair, myself, photo, who
 Core Vocabs: photo, who, age, born, grandmother, grandfather, grandma, grandpa, girl, boy, hair, myself, yourself
 Speakers: A=Mia, B=Alex

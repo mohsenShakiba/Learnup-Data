@@ -22,6 +22,6 @@ A: از زرد متنفرم!
 B: چهار دقیقه وقت داری.
 A: باشه، همون پیراهن زرد رو بده بهم.
 
-Vocabulary: another, change, give, hate, meeting, over, red, short, white, yellow
+Vocabulary: another, change, give, hate, meeting, over, red, short, sweater, white, yellow
 Core Vocabs: change, meeting, white, black, yellow, orange, purple, pink, brown, light, dark, too, short, long
 Speakers: A=Sam, B=Alex

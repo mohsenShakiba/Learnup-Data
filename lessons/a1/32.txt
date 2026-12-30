@@ -28,6 +28,6 @@ B: اِ، فکر کنم می‌شناسمش! بعضی وقتا برام قهوه
 A: جدی؟
 B: آره! یه شاخه گل دیگه هم می‌ذارم. این یکی از طرف من!
 
-Vocabulary: across, address, card, else, flower, hospital, send, sometimes, use, wife, write
+Vocabulary: across, address, card, else, flower, hospital, send, sometimes, wife, write
 Core Vocabs: I'd like, Would you like, anything, else, more, flower, wife, husband, card, dear, send, letter, post, address, use, half, quarter, past
 Speakers: A=Alex, B=Mia

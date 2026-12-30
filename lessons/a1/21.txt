@@ -26,6 +26,6 @@ A: یه پیتزای بزرگ پنیری.
 B: می‌دونی چیه؟ منم پیتزا می‌خوام.
 A: می‌دونستم!
 
-Vocabulary: about, big, cheese, closed, eat, hey, hungry, last, night, people, pizza, restaurant, salad, table, think
+Vocabulary: big, cheese, closed, eat, hey, hungry, last, night, people, pizza, restaurant, salad, table, think, window
 Core Vocabs: restaurant, menu, breakfast, lunch, dinner, last, just, hungry, thirsty, eat, drink, glass, bottle, sit, window, salad, cheese
 Speakers: A=Sam, B=Alex

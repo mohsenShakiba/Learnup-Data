@@ -16,6 +16,6 @@ B: هفت؟ سارا معمولاً ساعت نُه از خواب پا می‌ش
 A: می‌دونم. باید ساعت شیش به سارا زنگ بزنم.
 B: تو؟ تو که همیشه تا ساعت ده می‌خوابی!
 
-Vocabulary: always, call, early, every, get up, job, know, morning, sleep, until, up, usually
+Vocabulary: always, call, early, every, get up, job, morning, sleep, until, up, usually
 Core Vocabs: job, sleep, until, morning, afternoon, evening, night, midnight, yesterday, today, tomorrow, every, day, always, usually, often, sometimes, never
 Speakers: A=Sam, B=Alex

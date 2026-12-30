@@ -32,6 +32,6 @@ B: نه، تو رو نگاه نمی‌کنه.
 A: می‌رم باهاش حرف بزنم.
 B: صبر کن! وایسا!
 
-Vocabulary: daughter, dress, mother, pink, scientist, their, uncle, young
+Vocabulary: daughter, dress, mother, scientist, their, uncle, woman, young
 Core Vocabs: uncle, aunt, daughter, son, mother, father, person, people, woman, man, young, old, scientist, look, beautiful, tall, talk, tell
 Speakers: A=Sam, B=Mia

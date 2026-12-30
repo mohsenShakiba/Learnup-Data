@@ -20,6 +20,6 @@ B: مهمونیش امشب ساعت هفت شروع می‌شه. دوست دار
 A: آره! کارم ساعت شیش تموم می‌شه.
 B: چه خوب! امشب می‌بینمت.
 
-Vocabulary: box, camera, door, driver, finish, hope, sister, that, this
+Vocabulary: box, camera, driver, finish, hope, sister, that, this
 Core Vocabs: this, that, these, those, point, box, door, camera, picture, sister, brother, hope, tonight, work
 Speakers: A=Mia, B=Sara

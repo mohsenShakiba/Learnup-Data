@@ -1,23 +1,27 @@
 A New Pet
 
-سَم به مامانش می‌گه دلش یه حیوون خونگی می‌خواد.
+سَم به الکس پیشنهاد می‌ده با هم یه حیوون خونگی بگیرن.
 
-A: Mom, I want a pet.
+A: Alex, let’s get a pet!
 B: A dog or a cat?
 A: A dog!
-B: But who gets up early and walks the dog?
-A: Dad!
-B: Why Dad?
-A: Because he needs the exercise!
+B: Oh, no.
+A: Why not?
+B: Because dogs need a walk every morning and every evening.
+A: No problem! I love morning walks!
+B: But you always sleep until ten!
+A: Ten is still morning!
 
-A: مامان، یه حیوون خونگی می‌خوام.
+A: الکس، بیا یه حیوون خونگی بگیریم!
 B: سگ یا گربه؟
 A: سگ!
-B: ولی کی صبح زود بیدار می‌شه و سگ رو می‌بره پیاده‌روی؟
-A: بابا!
-B: چرا بابا؟
-A: چون به ورزش نیاز داره!
+B: وای، نه.
+A: چرا نه؟
+B: چون سگ‌ها رو باید هر روز صبح و عصر برد پیاده‌روی.
+A: مشکلی نیست! من عاشق پیاده‌روی صبحم!
+B: ولی تو که همیشه تا ساعت ده می‌خوابی!
+A: ساعت ده که هنوز صبحه!
 
-Vocabulary: cat, dad, exercise, mom, pet, walk, who
-Core Vocabs: pet, dog, cat, mom, dad, walk, exercise, who, why, and, or, but, because
-Speakers: A=Sam, B=Sara
+Vocabulary: pet, problem, still, walk
+Core Vocabs: pet, dog, cat, walk, morning, evening, problem, sleep, until, still, or, because, and, but
+Speakers: A=Sam, B=Alex
