@@ -10,9 +10,9 @@ description: "چطور am، is و are رو توی گفت‌وگو کوتاه ک�
 
 توی گفت‌وگو معمولاً **am**، **is** و **are** رو کوتاه می‌کنی و به کلمهٔ قبلی می‌چسبونی.
 
-> - EN: I am ready.
-> - EN: I’m ready.
-> - FA-BOTH: آماده‌ام.
+> - EN: I am cold.
+> - EN: I’m cold.
+> - FA-BOTH: سردمه.
 
 > - EN: You are late.
 > - EN: You’re late.
@@ -22,13 +22,13 @@ description: "چطور am، is و are رو توی گفت‌وگو کوتاه ک�
 > - EN: He’s at home.
 > - FA-BOTH: اون خونه‌ست.
 
-> - EN: She is happy.
-> - EN: She’s happy.
-> - FA-BOTH: اون خوشحاله.
+> - EN: She is busy.
+> - EN: She’s busy.
+> - FA-BOTH: اون سرش شلوغه.
 
-> - EN: It is cold.
-> - EN: It’s cold.
-> - FA-BOTH: هوا سرده.
+> - EN: It is pink.
+> - EN: It’s pink.
+> - FA-BOTH: صورتیه.
 
 > - EN: We are at school.
 > - EN: We’re at school.
@@ -48,13 +48,13 @@ description: "چطور am، is و are رو توی گفت‌وگو کوتاه ک�
 
 ## کِی فعل رو کامل می‌گی؟
 
-آخر جواب کوتاه مثبت، **am**، **is** و **are** رو کامل می‌گی. فرض کن ازت می‌پرسن «آماده‌ای؟» و می‌خوای بگی «آره، آماده‌ام».
+آخر جواب کوتاه مثبت، **am**، **is** و **are** رو کامل می‌گی. فرض کن ازت می‌پرسن «سردته؟» و می‌خوای بگی «آره، سردمه».
 
 - ❌ Yes, **I’m**.
 - ✅ Yes, **I am**.
 
-اگه بعدش **ready** رو هم بگی، می‌تونی فعل رو کوتاه کنی.
+اگه بعدش **cold** رو هم بگی، می‌تونی فعل رو کوتاه کنی.
 
-> - EN: Yes, I am ready.
-> - EN: Yes, I’m ready.
-> - FA-BOTH: آره، آماده‌ام.
+> - EN: Yes, I am cold.
+> - EN: Yes, I’m cold.
+> - FA-BOTH: آره، سردمه.

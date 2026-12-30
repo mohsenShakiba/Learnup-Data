@@ -10,10 +10,10 @@ description: "کِی از want to و کِی از need to استفاده کنی؟
 
 اگه دلت می‌خواد کاری بکنی، از **want to** استفاده کن. اگه لازمه اون کار رو انجام بدی، **need to** بیار. بعد از **to** فعل رو به شکل ساده بیار.
 
-> - EN: I want to leave now.
-> - FA: می‌خوام الان برم.
-> - EN: I need to leave now.
-> - FA: باید الان برم.
+> - EN: I want to go home now.
+> - FA: می‌خوام الان برم خونه.
+> - EN: I need to go home now.
+> - FA: باید الان برم خونه.
 
 > - EN: Sam wants to work on Saturday.
 > - FA: سَم می‌خواد شنبه کار کنه.
@@ -27,10 +27,10 @@ description: "کِی از want to و کِی از need to استفاده کنی؟
 
 بعد از **want** یا **need**، اگه فعل میاد، قبلش **to** بذار. اگه اسم میاد، **to** نذار.
 
-> - EN: I want a sandwich.
-> - FA: یه ساندویچ می‌خوام.
-> - EN: I want to make a sandwich.
-> - FA: می‌خوام یه ساندویچ درست کنم.
+> - EN: I want more money.
+> - FA: پول بیشتری می‌خوام.
+> - EN: I want to make more money.
+> - FA: می‌خوام پول بیشتری دربیارم.
 
 > - EN: I need a ticket.
 > - FA: یه بلیت لازم دارم.

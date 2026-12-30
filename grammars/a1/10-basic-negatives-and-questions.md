@@ -110,12 +110,12 @@ description: "چطور توی حال ساده سؤال بپرسی، جواب ک�
 
 | نوع جمله | با be | با drink |
 | --- | --- | --- |
-| مثبت | She is happy. = اون خوشحاله. | She drinks coffee. = اون قهوه می‌خوره. |
-| سؤالی | Is she happy? = اون خوشحاله؟ | Does she drink coffee? = اون قهوه می‌خوره؟ |
-| منفی | She isn’t happy. = اون خوشحال نیست. | She doesn’t drink coffee. = اون قهوه نمی‌خوره. |
+| مثبت | She is busy. = اون سرش شلوغه. | She drinks coffee. = اون قهوه می‌خوره. |
+| سؤالی | Is she busy? = سرش شلوغه؟ | Does she drink coffee? = اون قهوه می‌خوره؟ |
+| منفی | She isn’t busy. = سرش شلوغ نیست. | She doesn’t drink coffee. = اون قهوه نمی‌خوره. |
 
-- ❌ **Do you are** ready?
-- ✅ **Are you** ready?
+- ❌ **Do you are** free?
+- ✅ **Are you** free?
 
 > - EN: The coffee is not hot.
 > - EN: The coffee isn’t hot.
