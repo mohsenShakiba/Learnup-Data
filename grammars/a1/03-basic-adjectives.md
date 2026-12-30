@@ -24,8 +24,8 @@ description: "کِی صفت رو قبل از اسم میاری و کِی بعد 
 
 برای گفتن اینکه یه نفر یا یه چیز چه ویژگی‌ای داره، صفت رو بعد از **am**، **is** یا **are** بیار.
 
-> - EN: I am tired.
-> - FA: خسته‌ام.
+> - EN: My bike is dirty.
+> - FA: دوچرخه‌م کثیفه.
 > - EN: The bike is blue.
 > - FA: دوچرخه آبیه.
 > - EN: You are nice.

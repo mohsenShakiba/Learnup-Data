@@ -31,8 +31,8 @@ description: "چطور از یه چیز یا چند تا از همون چیز ح
 
 > - EN: one box, two boxes
 > - FA: یه جعبه، دو تا جعبه
-> - EN: one watch, two watches
-> - FA: یه ساعت مچی، دو تا ساعت مچی
+> - EN: one class, two classes
+> - FA: یه کلاس، دو تا کلاس
 
 اگه قبل از **y** حرف بی‌صدا باشه، **y** رو به **ies** تبدیل کن. اگه حرف صدادار باشه، فقط **s** اضافه کن.
 
@@ -58,7 +58,7 @@ description: "چطور از یه چیز یا چند تا از همون چیز ح
 
 با اسم مفرد از **is** و با اسم جمع از **are** استفاده کن.
 
-> - EN: The bike is blue.
-> - FA: دوچرخه آبیه.
-> - EN: The bikes are blue.
-> - FA: دوچرخه‌ها آبی‌ان.
+> - EN: The ticket is free.
+> - FA: بلیت رایگانه.
+> - EN: The tickets are free.
+> - FA: بلیت‌ها رایگانن.

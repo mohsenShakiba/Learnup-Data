@@ -42,8 +42,8 @@ description: "ضمیر فاعلی چیه و چطور بین am، is و are ان�
 
 اول فاعل میاد، بعد **am**، **is** یا **are** و بعد چیزی که می‌خوای دربارهٔ فاعل بگی.
 
-> - EN: I am tired.
-> - FA: من خسته‌ام.
+> - EN: I am from Italy.
+> - FA: من اهل ایتالیا هستم.
 > - EN: She is a teacher.
 > - FA: اون معلمه.
 > - EN: We are at home.
@@ -56,14 +56,14 @@ description: "ضمیر فاعلی چیه و چطور بین am، is و are ان�
 
 کافیه **not** رو بعد از فعل بذاریم.
 
-> - EN: I am not tired.
-> - FA: من خسته نیستم.
+> - EN: I am not from Italy.
+> - FA: من اهل ایتالیا نیستم.
 
 ## چطور سؤال بپرسیم؟
 
 برای سؤال‌های بله یا نه، جای فعل و فاعل رو عوض می‌کنیم.
 
-> - EN: You are tired.
-> - FA: تو خسته‌ای.
-> - EN: Are you tired?
-> - FA: خسته‌ای؟
+> - EN: You are from France.
+> - FA: تو اهل فرانسه‌ای.
+> - EN: Are you from France?
+> - FA: اهل فرانسه‌ای؟
