@@ -9,7 +9,6 @@ B: Yes, I am.
 A: I have a jacket in my bag. Here you go.
 B: It’s pink!
 A: I know, but it’s warm!
-B: OK… thanks!
 
 A: سَم، کاپشنت کجاست؟
 B: خونه‌ست.
@@ -18,8 +17,7 @@ B: آره، سردمه.
 A: یه کاپشن توی کیفم دارم. بیا.
 B: این که صورتیه!
 A: می‌دونم، ولی گرمه!
-B: باشه… مرسی!
 
-Vocabulary: bag, but, cold, in, jacket, know, pink, warm
+Vocabulary: bag, but, cold, have, in, jacket, know, pink, warm
 Core Vocabs: jacket, cold, warm, in, bag, Here you go, pink, know, but
 Speakers: A=Mia, B=Sam

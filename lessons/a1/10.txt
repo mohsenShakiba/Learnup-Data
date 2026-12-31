@@ -20,6 +20,6 @@ B: نه، اون شیر دوست نداره.
 A: برای تو هم چای؟
 B: آره، لطفاً. با شیر!
 
-Vocabulary: coffee, drink, like, milk, not, she, tea, with
+Vocabulary: coffee, drink, for, like, milk, not, she, tea
 Core Vocabs: coffee, tea, milk, drink, like, want, with
 Speakers: A=Alex, B=Sara

@@ -22,6 +22,6 @@ A: کوچیکش چنده؟
 B: پنج دلار.
 A: چه خوب! برای باغچه یه دونه می‌خوام.
 
-Vocabulary: beautiful, garden, little, local, lot, market, much, of, plant, water, week
+Vocabulary: beautiful, garden, little, local, lot, market, much, of, plant, thank, water, week
 Core Vocabs: garden, plant, tree, water, lot, little, every, week, local, market, buy, sell, much, dollar
 Speakers: A=Sam, B=Mia

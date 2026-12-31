@@ -16,6 +16,6 @@ B: نه، ولی اونی که کنار مدرسه‌ست بازه.
 A: چه خوب! یه قهوه لازم دارم.
 B: بریم!
 
-Vocabulary: cafe, near, next, next to, open, park, school, there
+Vocabulary: cafe, near, next to, open, park, there
 Core Vocabs: cafe, coffee, tea, milk, juice, cup, spoon, sugar, near, far, park, open, closed, now, want, go
 Speakers: A=Mia, B=Sara

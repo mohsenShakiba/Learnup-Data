@@ -18,6 +18,6 @@ A: چه خوب! پس فقط یه بلیت لطفاً.
 B: بفرمایید.
 A: ممنون!
 
-Vocabulary: adult, free, go, great, kid, please, ticket, today
-Core Vocabs: ticket, adult, kid, free, today, just, please, Here you go
+Vocabulary: adult, free, go, great, here, just, kid, no, please, ticket, today
+Core Vocabs: one, two, three, adult, kid, ticket, free, today, just, please, Here you go
 Speakers: A=Sara, B=Alex

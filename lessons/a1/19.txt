@@ -22,6 +22,6 @@ A: مشکلی نیست! من عاشق پیاده‌روی صبحم!
 B: ولی تو که همیشه تا ساعت ده می‌خوابی!
 A: ساعت ده که هنوز صبحه!
 
-Vocabulary: pet, problem, still, walk
+Vocabulary: pet, problem, still
 Core Vocabs: pet, dog, cat, walk, morning, evening, problem, sleep, until, still, or, because, and, but
 Speakers: A=Sam, B=Alex

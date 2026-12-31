@@ -26,6 +26,6 @@ A: ساعت هشت باید خونه‌ی میا باشیم.
 B: بیا ساعت پنج با هم درس بخونیم.
 A: عالیه! پس همون موقع می‌بینمت.
 
-Vocabulary: be, close, house, lesson, library, live, maybe, practice, street, study, then, together
+Vocabulary: be, lesson, library, maybe, practice, street, study, then, together
 Core Vocabs: lesson, study, group, partner, together, library, close, book, word, sentence, write, spell, history, art, house, live
 Speakers: A=Alex, B=Sam

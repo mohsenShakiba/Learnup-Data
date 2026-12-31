@@ -1,21 +1,21 @@
-A Pen for Class
+Close to Work
 
-سَم برای کلاس از سارا یه خودکار می‌خواد.
+سَم جلوی خونهٔ سارا ازش می‌پرسه چطور می‌ره سر کار.
 
-A: Sara, I need a pen for class.
-B: Sorry, I only have a pencil.
-A: A pencil’s fine!
-B: Here you go.
-A: Thank you!
-B: You’re welcome.
+A: Is this your house?
+B: Yes, it’s close to work.
+A: Do you walk to work?
+B: Yes, I walk with my friend Mia.
+A: Mia lives here, too?
+B: Yes, she lives next door.
 
-A: سارا، برای کلاس یه خودکار لازم دارم.
-B: ببخشید، فقط یه مداد دارم.
-A: مداد هم خوبه!
-B: بیا.
-A: ممنون!
-B: خواهش می‌کنم.
+A: این خونهٔ توئه؟
+B: آره، به محل کارم نزدیکه.
+A: پیاده می‌ری سر کار؟
+B: آره، با دوستم میا پیاده می‌رم.
+A: میا هم اینجا زندگی می‌کنه؟
+B: آره، همسایهٔ دیواربه‌دیوارمونه.
 
-Vocabulary: class, fine, for, have, need, only, pen, pencil, sorry, thank
-Core Vocabs: pen, pencil, class, have, need, sorry, only, fine, Here you go, You're welcome
+Vocabulary: close, do, door, friend, house, live, next, walk, with, work
+Core Vocabs: house, home, work, walk, live, friend, close, far, with, too, Next door
 Speakers: A=Sam, B=Sara
