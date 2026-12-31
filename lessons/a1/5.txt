@@ -2,20 +2,20 @@ A Pen for Class
 
 سَم برای کلاس از سارا یه خودکار می‌خواد.
 
-A: Sara, I need a pen for class. Do you have one?
-B: Sorry, I don’t. I have a pencil.
-A: Do you need it?
-B: No. Here you go.
+A: Sara, I need a pen for class.
+B: Sorry, I only have a pencil.
+A: A pencil’s fine!
+B: Here you go.
 A: Thank you!
 B: You’re welcome.
 
-A: سارا، برای کلاس یه خودکار لازم دارم. تو داری؟
-B: ببخشید، ندارم. یه مداد دارم.
-A: خودت لازمش داری؟
-B: نه، بیا.
+A: سارا، برای کلاس یه خودکار لازم دارم.
+B: ببخشید، فقط یه مداد دارم.
+A: مداد هم خوبه!
+B: بیا.
 A: ممنون!
 B: خواهش می‌کنم.
 
-Vocabulary: class, do, for, have, need, not, pen, pencil, sorry, thank
-Core Vocabs: pen, pencil, class, have, need, sorry, Here you go, You're welcome
+Vocabulary: class, fine, for, have, need, only, pen, pencil, sorry, thank
+Core Vocabs: pen, pencil, class, have, need, sorry, only, fine, Here you go, You're welcome
 Speakers: A=Sam, B=Sara

@@ -16,6 +16,6 @@ B: آره، آزادم.
 A: ساعت نُه خوبه؟
 B: نُه خوبه!
 
-Vocabulary: love, nine, OK, partner, play, tomorrow
+Vocabulary: do, love, nine, OK, partner, play, tomorrow
 Core Vocabs: play, love, partner, free, busy, today, tomorrow, nine, OK
 Speakers: A=Alex, B=Mia
