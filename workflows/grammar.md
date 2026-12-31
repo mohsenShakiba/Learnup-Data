@@ -12,7 +12,7 @@
 
 Write as if one learner asked you to explain the topic in a chat. Use everyday Iranian Persian and natural American English examples suited to their level. Give them enough context to understand when and how to use the grammar on their own.
 
-Choose the approach, order and length that best explain this topic. Use sections, tables, comparisons or a closing tip only when they help. Keep quizzes in the [separate lesson tests](../tests/README.md).
+Choose the approach, order and length that best explain this topic. Use sections, tables, comparisons or a closing tip only when they help. Keep quizzes in the [separate lesson tests](tests.md).
 
 ## File formats
 

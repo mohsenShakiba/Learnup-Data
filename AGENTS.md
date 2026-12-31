@@ -12,4 +12,4 @@ When writing or revising grammar lessons at any level, follow [Writing a Grammar
 
 # Lesson tests
 
-When writing or revising lesson tests, follow [Writing lesson tests](tests/README.md).
+When writing or revising lesson tests, follow [Writing lesson tests](workflows/tests.md).
