@@ -1,17 +1,17 @@
-A New Bike?
+A New Car?
 
-میا دوچرخهٔ سَم رو می‌بینه و فکر می‌کنه نوئه.
+میا یه ماشین می‌بینه و از سَم می‌پرسه مال اونه یا نه.
 
-A: Nice bike, Sam! Is it new?
-B: No, it’s my old bike.
-A: Your old bike’s brown!
-B: It’s blue, Mia. It’s just clean now!
+A: Is this your new car, Sam?
+B: Yes, it is.
+A: It’s nice!
+B: Thanks!
 
-A: چه دوچرخهٔ قشنگی، سَم! نوئه؟
-B: نه، همون دوچرخهٔ قدیمیمه.
-A: دوچرخهٔ قدیمیت که قهوه‌ایه!
-B: آبیه، میا. فقط الان تمیزه!
+A: سَم، این ماشین جدیدته؟
+B: آره، خودشه.
+A: چه قشنگه!
+B: مرسی!
 
-Vocabulary: bike, blue, brown, clean, it, just, new, no, now, old
-Core Vocabs: bike, nice, new, old, brown, blue, clean, dirty, just, now
+Vocabulary: car, it, this
+Core Vocabs: my, your, this, that, car, new, old, nice
 Speakers: A=Mia, B=Sam
