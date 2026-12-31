@@ -24,6 +24,6 @@ B: عمراً! هنوز از دستم عصبانیه.
 A: چرا؟
 B: خب… یه تصادف کوچولو کردم.
 
-Vocabulary: accident, angry, ask, car, course, dad, drive, help, learn, little, mom, use, will
+Vocabulary: accident, angry, ask, car, course, dad, drive, help, learn, mom, use, will
 Core Vocabs: dad, mom, help, learn, drive, Of course, will, start, tomorrow, angry, use, car, ask, No way, still, little, accident
 Speakers: A=Sara, B=Alex

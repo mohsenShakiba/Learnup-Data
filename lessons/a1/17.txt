@@ -5,7 +5,7 @@ A New Plant
 A: Mia, the new plant is beautiful!
 B: Thank you!
 A: Does it need a lot of water?
-B: No, it’s easy to take care of. I water it once a week.
+B: No, just a little water every week.
 A: Where’s it from?
 B: The local market.
 A: How much is a small one?
@@ -15,13 +15,13 @@ A: Great! I want one for the garden.
 A: میا، گیاه جدیدت خیلی قشنگه!
 B: ممنون!
 A: خیلی آب می‌خواد؟
-B: نه، نگهداریش راحته. هفته‌ای یه بار بهش آب می‌دم.
+B: نه، هر هفته فقط یه کم آب کافیه.
 A: از کجا گرفتیش؟
 B: از بازار محله.
 A: کوچیکش چنده؟
 B: پنج دلار.
 A: چه خوب! برای باغچه یه دونه می‌خوام.
 
-Vocabulary: beautiful, care, easy, garden, local, lot, market, much, of, once, plant, water, week
-Core Vocabs: garden, plant, tree, water, care, easy, hard, local, market, buy, sell, much, dollar
+Vocabulary: beautiful, garden, little, local, lot, market, much, of, plant, water, week
+Core Vocabs: garden, plant, tree, water, lot, little, every, week, local, market, buy, sell, much, dollar
 Speakers: A=Sam, B=Mia

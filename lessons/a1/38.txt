@@ -34,6 +34,6 @@ A: ولی گوجه‌ها خیلی زیادن! تا صبح طول می‌کشه!
 B: خب، می‌تونیم برای صبحونه سوپ بخوریم!
 A: وای نه!
 
-Vocabulary: breakfast, cut, hard, large, many, salt, soup, supermarket, tomato
+Vocabulary: breakfast, cut, easy, hard, large, many, salt, soup, supermarket, tomato
 Core Vocabs: supermarket, tomato, salt, pepper, soup, many, few, lot, pound, less, most, fill, full, empty, cut, about
 Speakers: A=Mia, B=Sam
