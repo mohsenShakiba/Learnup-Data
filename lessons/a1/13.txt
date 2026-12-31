@@ -18,6 +18,6 @@ A: چی؟
 B: بیا بیرون بشینیم!
 A: چه فکر خوبی!
 
-Vocabulary: good, idea, music, noisy, outside, really, sit, sorry, very
+Vocabulary: idea, music, noisy, outside, really, sit, sorry, very
 Core Vocabs: really, very, too, music, good, noisy, quiet, sit, inside, outside, idea
 Speakers: A=Mia, B=Sara

@@ -1,21 +1,21 @@
-A Tennis Partner
+Tennis Tomorrow?
 
-الکس برای بازی تنیس دنبال یه هم‌بازی می‌گرده.
+الکس می‌خواد فردا تنیس بازی کنه و از میا می‌پرسه وقت داره یا نه.
 
-A: Mia, do you play tennis?
-B: Yes! I love tennis!
-A: Great! I need a partner. Are you free tomorrow?
+A: Mia, are you free tomorrow?
 B: Yes, I am.
+A: Great! I want to play tennis.
+B: I love tennis!
 A: Is nine OK?
 B: Nine’s good!
 
-A: میا، تنیس بازی می‌کنی؟
-B: آره! عاشق تنیسم!
-A: عالیه! یه هم‌بازی لازم دارم. فردا آزادی؟
+A: میا، فردا آزادی؟
 B: آره، آزادم.
+A: عالیه! می‌خوام تنیس بازی کنم.
+B: عاشق تنیسم!
 A: ساعت نُه خوبه؟
 B: نُه خوبه!
 
-Vocabulary: love, need, nine, OK, partner, play, tomorrow
-Core Vocabs: play, love, partner, free, busy, today, tomorrow, nine, OK
+Vocabulary: good, love, nine, OK, play, tennis, tomorrow, want
+Core Vocabs: want, play, love, tennis, free, busy, today, tomorrow, nine, good, great, OK
 Speakers: A=Alex, B=Mia
