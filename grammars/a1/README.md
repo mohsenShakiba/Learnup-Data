@@ -27,7 +27,7 @@ Each of the 36 topics links to its lesson and the conversation that introduces i
 | [21](../../lessons/a1/21.txt) | [Past simple of be](21-past-simple-be.md) | It was closed last night. | گذشتهٔ فعل be |
 | [22](../../lessons/a1/22.txt) | [Possessive adjectives](22-possessive-adjectives.md) | You left your bag on my desk yesterday. | صفت‌های ملکی |
 | [23](../../lessons/a1/23.txt) | [Demonstratives](23-demonstratives.md) | Is this box for you? | اشاره به دور و نزدیک |
-| [24](../../lessons/a1/24.txt) | [Future will](24-future-will.md) | Will you help me learn to drive? | حرف زدن از آینده با will |
+| [24](../../lessons/a1/24.txt) | [Future will](24-future-will.md) | Will you help me? | حرف زدن از آینده با will |
 | [25](../../lessons/a1/25.txt) | [Possessive 's](25-possessive-s.md) | Mia’s house | مالکیت با ’s |
 | [26](../../lessons/a1/26.txt) | [Can / cannot](26-can-cannot.md) | I can’t find my phone. | بیان توانایی با can |
 | [28](../../lessons/a1/28.txt) | [Present continuous](28-present-continuous.md) | Your clothes are getting wet. | حال استمراری |

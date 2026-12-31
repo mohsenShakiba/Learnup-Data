@@ -2,7 +2,7 @@ Learning to Drive
 
 سارا می‌خواد رانندگی یاد بگیره و از باباش کمک می‌خواد.
 
-A: Dad, will you help me learn to drive?
+A: Dad, I want to learn to drive. Will you help me?
 B: Of course! We’ll start tomorrow.
 A: And you won’t get angry?
 B: No, I won’t.
@@ -13,7 +13,7 @@ B: No way! She’s still angry with me.
 A: Why?
 B: Well… I had a little accident.
 
-A: بابا، کمکم می‌کنی رانندگی یاد بگیرم؟
+A: بابا، می‌خوام رانندگی یاد بگیرم. کمکم می‌کنی؟
 B: حتماً! از فردا شروع می‌کنیم.
 A: عصبانی که نمی‌شی؟
 B: نه، نمی‌شم.

@@ -11,7 +11,7 @@ B: That’s not a girl.
 A: Oh! Is that your brother?
 B: No, that’s me!
 A: Really? What happened to your hair?
-B: I ask myself that every morning.
+B: I ask the same question every morning!
 
 A: الکس، این عکس خانواده‌ته؟
 B: آره. اینا مادربزرگ و پدربزرگمن.
@@ -22,8 +22,8 @@ B: اون دختر نیست.
 A: اِ! داداشته؟
 B: نه، اون خودمم!
 A: جدی؟ پس موهات چی شدن؟
-B: منم هر روز صبح همینو از خودم می‌پرسم.
+B: منم هر روز صبح همین سؤال رو می‌پرسم!
 
-Vocabulary: brother, girl, grandfather, grandmother, hair, myself, photo, who
-Core Vocabs: photo, who, age, born, grandmother, grandfather, grandma, grandpa, girl, boy, hair, myself, yourself
+Vocabulary: brother, girl, grandfather, grandmother, hair, photo, question, who
+Core Vocabs: photo, who, age, born, grandmother, grandfather, grandma, grandpa, girl, boy, hair, same, question
 Speakers: A=Mia, B=Alex

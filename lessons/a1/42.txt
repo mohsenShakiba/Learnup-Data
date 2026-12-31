@@ -6,7 +6,7 @@ A: Mia, do you know anyone here?
 B: Just my boyfriend and his friends.
 A: Where’s your boyfriend?
 B: He’s standing by the door.
-A: Who’s that boy he’s talking to?
+A: Who’s that boy next to him?
 B: That’s his best friend.
 A: They’re having fun.
 B: What about you?
@@ -21,7 +21,7 @@ A: میا، اینجا کسی رو می‌شناسی؟
 B: فقط دوست‌پسرم و دوستاش رو.
 A: دوست‌پسرت کجاست؟
 B: دم در وایساده.
-A: اون پسری که داره باهاش حرف می‌زنه کیه؟
+A: اون پسری که کنارشه کیه؟
 B: صمیمی‌ترین دوستشه.
 A: داره بهشون خوش می‌گذره.
 B: به تو چی؟
