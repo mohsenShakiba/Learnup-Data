@@ -20,6 +20,6 @@ B: سگم که آره. هر روز عصر دم در منتظرم می‌مونه
 A: گربه‌ت چی؟
 B: خب… اون منتظر شام می‌مونه.
 
-Vocabulary: about, by, cat, evening, he, her, him, miss, them, wait, well
+Vocabulary: about, by, cat, door, evening, he, her, him, miss, them, wait, well
 Core Vocabs: miss, dog, cat, he, him, she, her, they, them, I, me, wait, for, by, door, evening, well, dinner
 Speakers: A=Mia, B=Sam

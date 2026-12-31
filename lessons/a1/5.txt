@@ -6,16 +6,16 @@ A: Is this your house?
 B: Yes, it’s close to work.
 A: Do you walk to work?
 B: Yes, I walk with my friend Mia.
-A: Mia lives here, too?
-B: Yes, she lives next door.
+A: Mia lives here?
+B: Yes, we live together.
 
 A: این خونهٔ توئه؟
 B: آره، به محل کارم نزدیکه.
 A: پیاده می‌ری سر کار؟
 B: آره، با دوستم میا پیاده می‌رم.
-A: میا هم اینجا زندگی می‌کنه؟
-B: آره، همسایهٔ دیواربه‌دیوارمونه.
+A: میا اینجا زندگی می‌کنه؟
+B: آره، با هم زندگی می‌کنیم.
 
-Vocabulary: close, do, door, friend, house, live, next, walk, with, work
-Core Vocabs: house, home, work, walk, live, friend, close, far, with, too, Next door
+Vocabulary: close, do, friend, house, live, together, walk, we, with, work
+Core Vocabs: house, home, work, walk, live, friend, close, far, with, we, together
 Speakers: A=Sam, B=Sara

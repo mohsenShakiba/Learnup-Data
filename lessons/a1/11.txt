@@ -18,6 +18,6 @@ A: تخم‌مرغ؟ برای شام؟
 B: من بهترین تخم‌مرغ دنیا رو درست می‌کنم!
 A: باشه... ولی بیا هات‌داگ هم بگیریم!
 
-Vocabulary: anything, best, cook, dinner, dog, egg, get, hot, let, me, tired, tonight, us, we
+Vocabulary: anything, best, cook, dinner, dog, egg, get, hot, let, me, tired, tonight, us
 Core Vocabs: tired, tonight, cook, make, breakfast, lunch, dinner, anything, just, egg, Hot dog, get
 Speakers: A=Alex, B=Sara
