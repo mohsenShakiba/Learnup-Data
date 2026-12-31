@@ -30,6 +30,6 @@ A: مرسی! پس بیا دو تا پیتزا بگیریم.
 B: عالیه. یکی واسه تو، یکی واسه من.
 A: اِ، تو هم یکی می‌خوای؟
 
-Vocabulary: away, each, far, lunch, pay, sandwich
+Vocabulary: away, each, far, lunch, sandwich
 Core Vocabs: sandwich, pizza, burger, meat, fish, each, price, cheap, expensive, money, pay, street, across, way, turn, away
 Speakers: A=Mia, B=Alex
