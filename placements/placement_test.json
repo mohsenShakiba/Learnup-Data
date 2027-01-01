@@ -1,36 +1,36 @@
 {
     "title": "آزمون تعیین سطح",
-    "description": "لطفا برای دریافت بهترین سطح زبان انگلیسی خود، این آزمون را انجام دهید. سوالات به تدریج سخت‌تر می‌شوند و سطح شما بر اساس بالاترین سطحی که در آن بیشترین پاسخ صحیح را داده‌اید تعیین می‌شود.",
-    "instructions": "Choose the best option for each question. Questions get harder as you go. Your level is based on the highest band where you answer most questions correctly.",
+    "description": "برای تعیین سطح زبان انگلیسی‌تان به ۶۰ سؤال پاسخ دهید. برای هر سؤال بهترین گزینه را انتخاب کنید. سؤال‌ها از سطح A1 شروع می‌شوند و به‌تدریج تا سطح C2 سخت‌تر می‌شوند. برای قبولی در هر سطح باید دست‌کم به ۷ سؤال از ۱۰ سؤال آن سطح درست پاسخ دهید. بالاترین سطحی که در آن و همهٔ سطح‌های قبل از آن قبول شده‌اید، سطح شروع شماست. اگر در سطح A1 قبول نشوید، از همان سطح شروع می‌کنید.",
+    "instructions": "Choose the best answer for each of the 60 questions. The questions get harder as you go from A1 to C2. You need at least 7 correct answers out of 10 to pass a level. You start at the highest level you pass along with all the levels below it. If you don’t pass A1, you start at A1.",
     "scoring": {
-        "method": "Count correct answers per CEFR band.",
+        "method": "Count correct answers separately for each CEFR level. Each correct answer is worth one point.",
         "bands": [
             {
                 "level": "A1",
-                "questions": "1-4"
+                "questions": "1-10"
             },
             {
                 "level": "A2",
-                "questions": "5-8"
+                "questions": "11-20"
             },
             {
                 "level": "B1",
-                "questions": "9-12"
+                "questions": "21-30"
             },
             {
                 "level": "B2",
-                "questions": "13-16"
+                "questions": "31-40"
             },
             {
                 "level": "C1",
-                "questions": "17-20"
+                "questions": "41-50"
             },
             {
                 "level": "C2",
-                "questions": "21-24"
+                "questions": "51-60"
             }
         ],
-        "rule": "A student is placed at the highest band where they answer at least 3 of 4 questions correctly, provided all lower bands are also passed."
+        "rule": "A score of 7 or more out of 10 passes a level. Starting at A1, stop at the first level the learner does not pass. Place the learner at the last level passed, or at A1 if the learner does not pass A1. If the learner passes all six levels, place them at C2."
     },
     "questions": [
         {
@@ -39,10 +39,10 @@
             "skill": "grammar",
             "prompt": "She ___ a teacher.",
             "options": [
-                "is",
-                "are",
                 "am",
-                "be"
+                "are",
+                "be",
+                "is"
             ],
             "answer": "is"
         },
@@ -50,12 +50,12 @@
             "id": 2,
             "level": "A1",
             "skill": "vocabulary",
-            "prompt": "What is the opposite of 'big'?",
+            "prompt": "What is the opposite of “big”?",
             "options": [
-                "small",
+                "short",
                 "tall",
                 "long",
-                "fast"
+                "small"
             ],
             "answer": "small"
         },
@@ -67,8 +67,8 @@
             "options": [
                 "Do",
                 "Does",
-                "Are",
-                "Is"
+                "Is",
+                "Are"
             ],
             "answer": "Do"
         },
@@ -76,274 +76,742 @@
             "id": 4,
             "level": "A1",
             "skill": "vocabulary",
-            "prompt": "I have two ___.",
+            "prompt": "My mom’s sister is my ___.",
             "options": [
-                "cats",
-                "cat",
-                "cates",
-                "a cat"
+                "grandmother",
+                "aunt",
+                "cousin",
+                "daughter"
             ],
-            "answer": "cats"
+            "answer": "aunt"
         },
         {
             "id": 5,
-            "level": "A2",
-            "skill": "grammar",
-            "prompt": "Yesterday I ___ to the cinema.",
+            "level": "A1",
+            "skill": "vocabulary",
+            "prompt": "I need a drink. I’m really ___.",
             "options": [
-                "went",
-                "go",
-                "going",
-                "goes"
+                "cold",
+                "thirsty",
+                "sleepy",
+                "hungry"
             ],
-            "answer": "went"
+            "answer": "thirsty"
         },
         {
             "id": 6,
-            "level": "A2",
+            "level": "A1",
             "skill": "grammar",
-            "prompt": "There aren't ___ apples in the fridge.",
+            "prompt": "One child is in the kitchen. Two ___ are in the yard.",
             "options": [
-                "any",
-                "some",
-                "much",
-                "a"
+                "children’s",
+                "child",
+                "child’s",
+                "children"
             ],
-            "answer": "any"
+            "answer": "children"
         },
         {
             "id": 7,
+            "level": "A1",
+            "skill": "grammar",
+            "prompt": "My English class starts ___ nine o’clock.",
+            "options": [
+                "in",
+                "on",
+                "at",
+                "to"
+            ],
+            "answer": "at"
+        },
+        {
+            "id": 8,
+            "level": "A1",
+            "skill": "vocabulary",
+            "prompt": "The movie started at seven. We got there at seven thirty. We were thirty minutes ___.",
+            "options": [
+                "early",
+                "late",
+                "fast",
+                "slow"
+            ],
+            "answer": "late"
+        },
+        {
+            "id": 9,
+            "level": "A1",
+            "skill": "grammar",
+            "prompt": "Where are my keys? I can’t find ___.",
+            "options": [
+                "theirs",
+                "they",
+                "them",
+                "their"
+            ],
+            "answer": "them"
+        },
+        {
+            "id": 10,
+            "level": "A1",
+            "skill": "vocabulary",
+            "prompt": "This box has nothing in it. It’s ___.",
+            "options": [
+                "empty",
+                "open",
+                "heavy",
+                "full"
+            ],
+            "answer": "empty"
+        },
+        {
+            "id": 11,
             "level": "A2",
             "skill": "vocabulary",
-            "prompt": "My brother is taller ___ me.",
+            "prompt": "I forgot my pen. Can I ___ yours for a minute?",
+            "options": [
+                "give",
+                "borrow",
+                "own",
+                "lend"
+            ],
+            "answer": "borrow"
+        },
+        {
+            "id": 12,
+            "level": "A2",
+            "skill": "grammar",
+            "prompt": "My brother is taller ___ I am.",
             "options": [
                 "than",
-                "then",
                 "as",
-                "that"
+                "like",
+                "then"
             ],
             "answer": "than"
         },
         {
-            "id": 8,
+            "id": 13,
             "level": "A2",
             "skill": "grammar",
-            "prompt": "We ___ watching TV when the phone rang.",
+            "prompt": "We ___ live downtown, but last year we moved to a small town.",
             "options": [
-                "were",
-                "was",
-                "are",
-                "have"
+                "used to",
+                "get used to",
+                "use to",
+                "are used to"
             ],
-            "answer": "were"
+            "answer": "used to"
         },
         {
-            "id": 9,
-            "level": "B1",
-            "skill": "grammar",
-            "prompt": "If it rains tomorrow, we ___ stay at home.",
+            "id": 14,
+            "level": "A2",
+            "skill": "vocabulary",
+            "prompt": "The bus was so ___ that there was no room for anyone else.",
             "options": [
-                "will",
-                "would",
-                "are",
-                "did"
+                "slow",
+                "quiet",
+                "crowded",
+                "early"
             ],
-            "answer": "will"
+            "answer": "crowded"
         },
         {
-            "id": 10,
+            "id": 15,
+            "level": "A2",
+            "skill": "grammar",
+            "prompt": "Is this your jacket, or is it ___?",
+            "options": [
+                "me",
+                "myself",
+                "mine",
+                "my"
+            ],
+            "answer": "mine"
+        },
+        {
+            "id": 16,
+            "level": "A2",
+            "skill": "vocabulary",
+            "prompt": "I want to make that soup again, but I can’t remember how. Do you still have the ___?",
+            "options": [
+                "menu",
+                "bill",
+                "order",
+                "recipe"
+            ],
+            "answer": "recipe"
+        },
+        {
+            "id": 17,
+            "level": "A2",
+            "skill": "grammar",
+            "prompt": "It was ___ a funny movie that we watched it twice.",
+            "options": [
+                "such",
+                "enough",
+                "so",
+                "too"
+            ],
+            "answer": "such"
+        },
+        {
+            "id": 18,
+            "level": "A2",
+            "skill": "vocabulary",
+            "prompt": "Dr. Lee has no other patients between two and four. She’s ___ for an appointment at three.",
+            "options": [
+                "absent",
+                "available",
+                "busy",
+                "late"
+            ],
+            "answer": "available"
+        },
+        {
+            "id": 19,
+            "level": "A2",
+            "skill": "vocabulary",
+            "prompt": "I’m afraid I’ll forget my lines in the school play. I always get ___ before I go on stage.",
+            "options": [
+                "angry",
+                "bored",
+                "proud",
+                "nervous"
+            ],
+            "answer": "nervous"
+        },
+        {
+            "id": 20,
+            "level": "A2",
+            "skill": "grammar",
+            "prompt": "If it rains tomorrow, we ___ the picnic indoors.",
+            "options": [
+                "had",
+                "have had",
+                "will have",
+                "would have"
+            ],
+            "answer": "will have"
+        },
+        {
+            "id": 21,
             "level": "B1",
             "skill": "grammar",
-            "prompt": "I have lived here ___ 2015.",
+            "prompt": "We ___ TV when the phone rang halfway through the show.",
+            "options": [
+                "watch",
+                "are watching",
+                "were watching",
+                "have watched"
+            ],
+            "answer": "were watching"
+        },
+        {
+            "id": 22,
+            "level": "B1",
+            "skill": "vocabulary",
+            "prompt": "Keep your ___. You’ll need it to prove you paid for the shoes.",
+            "options": [
+                "price tag",
+                "receipt",
+                "discount code",
+                "shopping list"
+            ],
+            "answer": "receipt"
+        },
+        {
+            "id": 23,
+            "level": "B1",
+            "skill": "vocabulary",
+            "prompt": "The rent would take up my entire paycheck. I can’t ___ to live here.",
+            "options": [
+                "earn",
+                "owe",
+                "afford",
+                "charge"
+            ],
+            "answer": "afford"
+        },
+        {
+            "id": 24,
+            "level": "B1",
+            "skill": "grammar",
+            "prompt": "I’ve lived here ___ 2015.",
             "options": [
                 "since",
+                "ago",
                 "for",
-                "from",
-                "ago"
+                "during"
             ],
             "answer": "since"
         },
         {
-            "id": 11,
+            "id": 25,
             "level": "B1",
             "skill": "vocabulary",
-            "prompt": "She was ___ tired that she fell asleep on the sofa.",
+            "prompt": "I’m worried I’ll forget the appointment. Could you ___ me about it tomorrow morning?",
             "options": [
-                "so",
-                "such",
-                "too",
-                "very much"
+                "describe",
+                "explain",
+                "remember",
+                "remind"
             ],
-            "answer": "so"
+            "answer": "remind"
         },
         {
-            "id": 12,
+            "id": 26,
+            "level": "B1",
+            "skill": "grammar",
+            "prompt": "Do you know what time ___ on Sundays?",
+            "options": [
+                "the library open",
+                "opens the library",
+                "does the library open",
+                "the library opens"
+            ],
+            "answer": "the library opens"
+        },
+        {
+            "id": 27,
+            "level": "B1",
+            "skill": "grammar",
+            "prompt": "We decided to avoid ___ during rush hour.",
+            "options": [
+                "driving",
+                "to drive",
+                "drove",
+                "drive"
+            ],
+            "answer": "driving"
+        },
+        {
+            "id": 28,
+            "level": "B1",
+            "skill": "vocabulary",
+            "prompt": "The hotel is right next to the station, so catching our early train will be easy. The location is really ___.",
+            "options": [
+                "familiar",
+                "peaceful",
+                "private",
+                "convenient"
+            ],
+            "answer": "convenient"
+        },
+        {
+            "id": 29,
             "level": "B1",
             "skill": "grammar",
             "prompt": "The report ___ by the manager last week.",
             "options": [
-                "was written",
                 "wrote",
-                "has wrote",
-                "is writing"
+                "was written",
+                "has been written",
+                "was writing"
             ],
             "answer": "was written"
         },
         {
-            "id": 13,
-            "level": "B2",
-            "skill": "grammar",
-            "prompt": "I wish I ___ more time to finish the project.",
+            "id": 30,
+            "level": "B1",
+            "skill": "vocabulary",
+            "prompt": "Students pay $16 instead of the usual $20. That’s a 20% ___.",
             "options": [
-                "had",
-                "have",
-                "will have",
-                "am having"
+                "increase",
+                "discount",
+                "fee",
+                "deposit"
             ],
-            "answer": "had"
+            "answer": "discount"
         },
         {
-            "id": 14,
+            "id": 31,
             "level": "B2",
             "skill": "vocabulary",
-            "prompt": "He finally ___ up the courage to ask for a raise.",
+            "prompt": "The doors closed a second after we got on the train. We ___ made it.",
             "options": [
-                "plucked",
-                "picked",
-                "pulled",
-                "took"
+                "easily",
+                "nearly",
+                "almost",
+                "barely"
             ],
-            "answer": "plucked"
+            "answer": "barely"
         },
         {
-            "id": 15,
+            "id": 32,
             "level": "B2",
             "skill": "grammar",
-            "prompt": "By the time we arrived, the film ___.",
+            "prompt": "By the time we got to the theater last night, the movie ___.",
             "options": [
                 "had already started",
-                "already started",
-                "has already started",
-                "was already start"
+                "will already have started",
+                "is already starting",
+                "has already started"
             ],
             "answer": "had already started"
         },
         {
-            "id": 16,
+            "id": 33,
             "level": "B2",
             "skill": "vocabulary",
-            "prompt": "The new policy will ___ into effect next month.",
+            "prompt": "The mechanic can’t give me an exact price until she sees the car, but she gave me a rough ___ over the phone.",
             "options": [
-                "come",
-                "go",
-                "get",
-                "fall"
+                "deposit",
+                "receipt",
+                "estimate",
+                "refund"
             ],
-            "answer": "come"
+            "answer": "estimate"
         },
         {
-            "id": 17,
+            "id": 34,
+            "level": "B2",
+            "skill": "grammar",
+            "prompt": "I wish I ___ more time to work on this project, but it’s due in an hour.",
+            "options": [
+                "had",
+                "will have",
+                "am having",
+                "have"
+            ],
+            "answer": "had"
+        },
+        {
+            "id": 35,
+            "level": "B2",
+            "skill": "vocabulary",
+            "prompt": "The last day to apply was Friday. Since we missed the ___, we’ll have to wait until next year.",
+            "options": [
+                "schedule",
+                "deadline",
+                "appointment",
+                "notice"
+            ],
+            "answer": "deadline"
+        },
+        {
+            "id": 36,
+            "level": "B2",
+            "skill": "grammar",
+            "prompt": "If you’d told me your flight was delayed, I ___ home so early yesterday.",
+            "options": [
+                "hadn’t left",
+                "won’t have left",
+                "wouldn’t leave",
+                "wouldn’t have left"
+            ],
+            "answer": "wouldn’t have left"
+        },
+        {
+            "id": 37,
+            "level": "B2",
+            "skill": "grammar",
+            "prompt": "Our office is closed this week because the elevators ___ right now.",
+            "options": [
+                "were being replaced",
+                "have been replaced",
+                "are being replaced",
+                "are replacing"
+            ],
+            "answer": "are being replaced"
+        },
+        {
+            "id": 38,
+            "level": "B2",
+            "skill": "vocabulary",
+            "prompt": "My work hours are ___. I can start anytime between seven and ten as long as I work eight hours.",
+            "options": [
+                "irregular",
+                "flexible",
+                "limited",
+                "temporary"
+            ],
+            "answer": "flexible"
+        },
+        {
+            "id": 39,
+            "level": "B2",
+            "skill": "vocabulary",
+            "prompt": "The lab compared the two samples and found no difference at all. Their chemical makeup was ___.",
+            "options": [
+                "variable",
+                "unrelated",
+                "identical",
+                "unusual"
+            ],
+            "answer": "identical"
+        },
+        {
+            "id": 40,
+            "level": "B2",
+            "skill": "grammar",
+            "prompt": "You ___ have seen Maya at the concert last night. She’s been in Japan all week, and the concert was in Chicago.",
+            "options": [
+                "can’t",
+                "might",
+                "must",
+                "should"
+            ],
+            "answer": "can’t"
+        },
+        {
+            "id": 41,
             "level": "C1",
             "skill": "grammar",
-            "prompt": "Not only ___ late, but he also forgot the documents.",
+            "prompt": "Only after the last guest had left ___ that my wallet was missing.",
             "options": [
-                "was he",
-                "he was",
-                "he is",
-                "did he was"
+                "I had realized",
+                "did I realize",
+                "I did realize",
+                "I realized"
             ],
-            "answer": "was he"
+            "answer": "did I realize"
         },
         {
-            "id": 18,
+            "id": 42,
             "level": "C1",
             "skill": "vocabulary",
-            "prompt": "Her argument was compelling, but it ___ the central issue entirely.",
+            "prompt": "The ad promises rooms for $80, but a mandatory $50 fee is buried in the fine print. The price in the ad is ___.",
             "options": [
-                "sidestepped",
-                "sidewalked",
-                "overlooked at",
-                "passed by from"
+                "misleading",
+                "competitive",
+                "approximate",
+                "negotiable"
             ],
-            "answer": "sidestepped"
+            "answer": "misleading"
         },
         {
-            "id": 19,
+            "id": 43,
             "level": "C1",
             "skill": "grammar",
-            "prompt": "___ harder, she would have passed the exam.",
+            "prompt": "If I’d accepted that job in Seattle last spring, I ___ there now instead of here in Denver.",
             "options": [
-                "Had she studied",
-                "If she studied",
-                "She had studied",
-                "Would she study"
+                "had been living",
+                "will be living",
+                "would be living",
+                "would have lived"
             ],
-            "answer": "Had she studied"
+            "answer": "would be living"
         },
         {
-            "id": 20,
+            "id": 44,
             "level": "C1",
             "skill": "vocabulary",
-            "prompt": "The committee's decision was met with ___ criticism from all sides.",
+            "prompt": "I was ___ to recommend someone I’d never worked with, but I finally agreed after reading her references.",
             "options": [
-                "scathing",
-                "scalding",
-                "scattering",
-                "scarce"
+                "determined",
+                "inclined",
+                "reluctant",
+                "eager"
             ],
-            "answer": "scathing"
+            "answer": "reluctant"
         },
         {
-            "id": 21,
+            "id": 45,
+            "level": "C1",
+            "skill": "vocabulary",
+            "prompt": "The two teams reached a ___ on the launch date. Each gave up a little to meet the other halfway.",
+            "options": [
+                "stalemate",
+                "verdict",
+                "turning point",
+                "compromise"
+            ],
+            "answer": "compromise"
+        },
+        {
+            "id": 46,
+            "level": "C1",
+            "skill": "grammar",
+            "prompt": "___ twice for the same purchase, I called the store to get my money back.",
+            "options": [
+                "Having charged",
+                "Having been charged",
+                "Charging",
+                "To be charged"
+            ],
+            "answer": "Having been charged"
+        },
+        {
+            "id": 47,
+            "level": "C1",
+            "skill": "vocabulary",
+            "prompt": "The director never mentioned layoffs, but by saying that some desks would soon be empty, she seemed to ___ that jobs were at risk.",
+            "options": [
+                "deny",
+                "infer",
+                "rule out",
+                "imply"
+            ],
+            "answer": "imply"
+        },
+        {
+            "id": 48,
+            "level": "C1",
+            "skill": "grammar",
+            "prompt": "It was only when I tried to file a claim ___ I realized the warranty had expired.",
+            "options": [
+                "that",
+                "when",
+                "what",
+                "which"
+            ],
+            "answer": "that"
+        },
+        {
+            "id": 49,
+            "level": "C1",
+            "skill": "vocabulary",
+            "prompt": "The copy editor was the first to notice a contradiction that everyone else had ___.",
+            "options": [
+                "dismissed",
+                "corrected",
+                "acknowledged",
+                "overlooked"
+            ],
+            "answer": "overlooked"
+        },
+        {
+            "id": 50,
+            "level": "C1",
+            "skill": "grammar",
+            "prompt": "The committee requested that each application ___ by two independent reviewers before next month’s vote.",
+            "options": [
+                "was evaluated",
+                "be evaluated",
+                "had been evaluated",
+                "has been evaluated"
+            ],
+            "answer": "be evaluated"
+        },
+        {
+            "id": 51,
             "level": "C2",
             "skill": "vocabulary",
-            "prompt": "His speech, though eloquent, was ultimately a piece of ___ designed to obscure the truth.",
+            "prompt": "The panel chose a cutoff of 47 points but could offer no reason to prefer it to 46 or 48. Critics called the cutoff ___.",
             "options": [
-                "sophistry",
-                "sophistication",
-                "soliloquy",
-                "sobriety"
+                "arbitrary",
+                "conservative",
+                "provisional",
+                "inconsistent"
             ],
-            "answer": "sophistry"
+            "answer": "arbitrary"
         },
         {
-            "id": 22,
+            "id": 52,
             "level": "C2",
             "skill": "grammar",
-            "prompt": "Seldom ___ such a flagrant disregard for the rules.",
+            "prompt": "The reviewer objected less to what the biographer had included ___ to what she had quietly left out.",
             "options": [
-                "have we witnessed",
-                "we have witnessed",
-                "we witnessed",
-                "did we witnessed"
+                "rather",
+                "than",
+                "but",
+                "as"
             ],
-            "answer": "have we witnessed"
+            "answer": "than"
         },
         {
-            "id": 23,
+            "id": 53,
             "level": "C2",
             "skill": "vocabulary",
-            "prompt": "The novel's ___ prose rewards readers willing to untangle its dense, allusive sentences.",
+            "prompt": "The agency uses its first year’s figures as a ___ against which it measures subsequent performance.",
             "options": [
-                "labyrinthine",
-                "labyrinth",
-                "laborious of",
-                "labourial"
+                "quota",
+                "forecast",
+                "projection",
+                "benchmark"
             ],
-            "answer": "labyrinthine"
+            "answer": "benchmark"
         },
         {
-            "id": 24,
+            "id": 54,
+            "level": "C2",
+            "skill": "grammar",
+            "prompt": "___ for a passing remark by an intern, the discrepancy might never have come to light.",
+            "options": [
+                "Should it have been",
+                "Had it not been",
+                "Were it to be",
+                "Were there to be"
+            ],
+            "answer": "Had it not been"
+        },
+        {
+            "id": 55,
             "level": "C2",
             "skill": "vocabulary",
-            "prompt": "Far from being a panacea, the reform merely ___ the underlying tensions for a few years.",
+            "prompt": "The award carries no cash prize, but it does ___ considerable prestige on the recipient.",
             "options": [
-                "papered over",
-                "papered on",
-                "paled over",
-                "papered out"
+                "assign",
+                "entrust",
+                "attribute",
+                "confer"
             ],
-            "answer": "papered over"
+            "answer": "confer"
+        },
+        {
+            "id": 56,
+            "level": "C2",
+            "skill": "grammar",
+            "prompt": "“It is by no means certain that an earlier intervention would have averted the crisis.” Which sentence preserves the writer’s meaning?",
+            "options": [
+                "Even if we had acted sooner, the crisis might still have occurred.",
+                "If we had acted sooner, the crisis would certainly have been averted.",
+                "There was no chance of averting the crisis, however soon we acted.",
+                "The crisis might have been averted only if we had acted later."
+            ],
+            "answer": "Even if we had acted sooner, the crisis might still have occurred."
+        },
+        {
+            "id": 57,
+            "level": "C2",
+            "skill": "vocabulary",
+            "prompt": "The board feared that granting an exception would set a ___ that future applicants could cite in support of their own requests.",
+            "options": [
+                "condition",
+                "constraint",
+                "precedent",
+                "priority"
+            ],
+            "answer": "precedent"
+        },
+        {
+            "id": 58,
+            "level": "C2",
+            "skill": "grammar",
+            "prompt": "The inquiry heard from six witnesses, only two of ___ accounts could be independently verified.",
+            "options": [
+                "whose",
+                "which",
+                "whom",
+                "their"
+            ],
+            "answer": "whose"
+        },
+        {
+            "id": 59,
+            "level": "C2",
+            "skill": "grammar",
+            "prompt": "“The proposal need not have been withdrawn.” Which paraphrase captures both what happened and whether it was necessary?",
+            "options": [
+                "The proposal was never withdrawn, although it should have been.",
+                "The proposal had to be withdrawn, but no one withdrew it.",
+                "The proposal was withdrawn, although it didn’t have to be.",
+                "The proposal wasn’t withdrawn because there was no need to do so."
+            ],
+            "answer": "The proposal was withdrawn, although it didn’t have to be."
+        },
+        {
+            "id": 60,
+            "level": "C2",
+            "skill": "vocabulary",
+            "prompt": "The auditors stopped short of alleging fraud, but the gaps in the records were serious enough to warrant closer ___.",
+            "options": [
+                "disclosure",
+                "compliance",
+                "scrutiny",
+                "accountability"
+            ],
+            "answer": "scrutiny"
         }
     ]
 }
